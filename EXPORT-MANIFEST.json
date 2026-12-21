@@ -1,7 +1,7 @@
 {
   "product": "Mầm Hán Ngữ",
   "edition": "community",
-  "createdAt": "2026-12-21T04:26:59.533Z",
+  "createdAt": "2026-12-21T04:38:25.534Z",
   "codeLicense": "MIT",
   "thirdPartyNotice": "THIRD_PARTY_NOTICES.md",
   "bookContent": "removed",
@@ -176,7 +176,7 @@
     },
     {
       "path": "docs/COMMUNITY_README.en.md",
-      "sha256": "bc46f304ae7c8cd128ff9cf4e8e8dcd5b2e6772de522385eed5ad4caa0430d9f"
+      "sha256": "898aea7619b695198a4678543f09f8fc62403e0006c6cce3c20d09ba0a188f66"
     },
     {
       "path": "docs/COMMUNITY_README.md",
@@ -260,7 +260,7 @@
     },
     {
       "path": "docs/OPEN_SOURCE.md",
-      "sha256": "4e469cca20684609669feb237dcedf093fef2ec267f7c45417fb508cd56822dc"
+      "sha256": "d70726a7945f7fd612c6a863ad388f70e6cf270a1227c4b3792b70126d68e9fc"
     },
     {
       "path": "docs/RESOURCE_SOURCES.md",
@@ -58032,7 +58032,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "0f1f91cbbcbc3a62620b7281d37731bcc512df44a021dbe7131f42a323dd759f"
+      "sha256": "f591882c4078ec3a358aea852bb9e601960f9d9c7a48e9ca5b1ebe5c58eb5734"
     },
     {
       "path": "scripts/audit-dictionary-format.ts",

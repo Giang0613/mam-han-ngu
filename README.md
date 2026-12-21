@@ -84,9 +84,20 @@ Optional AI and speech providers use server-side environment variables described
 in `.env.example`. Without configuration, guided practice and local recording
 playback remain available. Microsoft sample speech requires an online service;
 new lesson text is sent to that provider. Do not place API keys in client code.
+Email/password accounts are available without an external sign-in provider.
+Optional Google sign-in requires `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`
+on the server, plus the matching `{APP_ORIGIN}/api/auth/google/callback` as an
+authorized redirect URI.
 
-This edition is designed for local study. Profiles use browser cookies with a separate recovery code available in Settings; account sign-in and cross-server sync are not implemented. Read [security](SECURITY.md)
-before running an Internet-facing instance. See the [verified review findings](CODE_REVIEW_2026-10-22.md) for unresolved reliability and deployment limits.
+Guest profiles can be restored with a separate recovery code from Settings.
+Register with email/password or use Google sign-in when OAuth is configured.
+Signing in from another browser reopens the account's saved progress on the
+same server deployment. Separate self-hosted installations do not share
+accounts or progress, and offline results are not queued for later
+server synchronization. Read
+[security](SECURITY.md) before running an Internet-facing instance. See the
+[verified review findings](CODE_REVIEW_2026-10-22.md) for unresolved reliability
+and deployment limits.
 
 See [recovery, budgets, backups and Docker setup](BACKEND_RELIABILITY.md). Local dev/start commands back up and migrate existing storage before starting.
 

@@ -2,13 +2,14 @@
 
 Public repository: [Giang0613/mam-han-ngu](https://github.com/Giang0613/mam-han-ngu).
 
-**Experimental preview · Bản thử nghiệm.** The current development source contains
+**Experimental preview · Bản thử nghiệm.** The public repository contains
 application code and independent vocabulary, dictionary, handwriting and Shadowing
 resources. Supplied HSK 1 book content and its processing tools have been withdrawn.
 See [resource scope](RESOURCE_SOURCES.md) and [notices](../THIRD_PARTY_NOTICES.md).
 
-GitHub publishing is paused. These local changes do not update existing public
-repositories, releases or Git history.
+Prepare public updates with the source exporter below. It creates a community
+checkout that excludes withdrawn book content, learner data, credentials and
+generated files while retaining the source and resources covered by this scope.
 
 The source exporter creates a new directory, excludes withdrawn book paths and
 private/generated files, and never reads or copies learner databases:
