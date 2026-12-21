@@ -1,0 +1,2305 @@
+{
+  "revision": "sprout-hsk1-passages-20261027-v1",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "scope": "Original contextual reading practice based on the retained HSK 1 lexicon; not an official exam bank.",
+  "passages": [
+    {
+      "id": "hsk1-passage-v1-01",
+      "number": 1,
+      "stage": 1,
+      "title": {
+        "vi": "Ngày đầu ở lớp tiếng Trung",
+        "en": "A first day in Chinese class"
+      },
+      "text": "今天是小禾第一天来学校学中文。他站在教室门口，对老师说：“您好，我{{1}}小禾。”老师请他坐下，又问他的{{2}}怎么写。小禾在本子上写了自己的名字，也写了一个“人”字。旁边的女生叫安安，她也是新同学。两个人今天第一次见面，以前不{{3}}。安安先说“你{{4}}”，小禾{{5}}向她问好。他们一起看书，一起听老师说话。下课以后，安安问小禾明天来不来。他说自己{{6}}在这里工作，{{7}}这里的学生，每天都来学习。两个人都觉得老师{{8}}好，希望以后还能一起上课。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0176",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0245",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0305",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0138",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0424",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0034",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0336",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0146",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0176",
+        "hskpdf-1-0245",
+        "hskpdf-1-0305",
+        "hskpdf-1-0138",
+        "hskpdf-1-0424",
+        "hskpdf-1-0034",
+        "hskpdf-1-0336",
+        "hskpdf-1-0146",
+        "hskpdf-1-0340",
+        "hskpdf-1-0344"
+      ],
+      "characterCount": 177
+    },
+    {
+      "id": "hsk1-passage-v1-02",
+      "number": 2,
+      "stage": 1,
+      "title": {
+        "vi": "Giới thiệu bạn với người mới",
+        "en": "Introducing friends to a classmate"
+      },
+      "text": "下课了，小禾带安安去看几个新朋友。门口站着一个男生，小禾说：“{{1}}叫阿文，是我的{{2}}。”阿文旁边有一个女生，{{3}}叫小雨。安安走过去说：“{{4}}好，我叫安安。”阿文请大家一起坐下，四个人拿出书本，开始看今天的课文。小禾{{5}}阿文坐在左边，安安和小雨坐在右边。{{6}}喜欢读课文，{{7}}喜欢先听再说。虽然学习的方法不一样，但是大家{{8}}想把中文学好。老师走进来，看见四个人正在认真学习，很高兴。放学的时候，大家互相说再见，约好明天继续一起学习。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0353",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0364",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0355",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0271",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0145",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0354",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0356",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0089",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0353",
+        "hskpdf-1-0364",
+        "hskpdf-1-0355",
+        "hskpdf-1-0271",
+        "hskpdf-1-0145",
+        "hskpdf-1-0354",
+        "hskpdf-1-0356",
+        "hskpdf-1-0089",
+        "hskpdf-1-0099",
+        "hskpdf-1-0448"
+      ],
+      "characterCount": 180
+    },
+    {
+      "id": "hsk1-passage-v1-03",
+      "number": 3,
+      "stage": 1,
+      "title": {
+        "vi": "Lời mời vào ngày mưa",
+        "en": "An invitation on a rainy day"
+      },
+      "text": "今天下雨，安安来到小禾家门口。她的衣服有一点儿湿，不知道能不能进去。小禾打开门说：“{{1}}，外面冷，先到里面来。”安安进门以后，小禾拿来一把椅子，说：“{{2}}，我给你拿杯水。”安安接过水，对他说了声“{{3}}”。小禾笑着回答：“{{4}}，我们是朋友。”过了一会儿，安安拿书的时候，不小心把一点儿水放到了桌子上。她马上说：“{{5}}，我把桌子弄湿了。”小禾说：“{{6}}，用这个擦一下儿就好了。”两个人一起把桌子弄干净，然后认真看书。雨停以后，安安准备回家。她说“{{7}}”，小禾回答：“明天我们{{8}}一起学中文。”",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0297",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0299",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0409",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0032",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0093",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0233",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0453",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0452",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0297",
+        "hskpdf-1-0299",
+        "hskpdf-1-0409",
+        "hskpdf-1-0032",
+        "hskpdf-1-0093",
+        "hskpdf-1-0233",
+        "hskpdf-1-0453",
+        "hskpdf-1-0452",
+        "hskpdf-1-0429",
+        "hskpdf-1-0162"
+      ],
+      "characterCount": 196
+    },
+    {
+      "id": "hsk1-passage-v1-04",
+      "number": 4,
+      "stage": 1,
+      "title": {
+        "vi": "Sách và vở của ai?",
+        "en": "Whose book and notebook?"
+      },
+      "text": "教室里有几本书，也有几个本子。安安看见桌子上的一本书，问小禾：“{{1}}是你的书吗？”小禾说那本书不是自己的。安安又指着门旁边说：“{{2}}本呢？”小禾看了看，告诉她那是林老师{{3}}书。老师现在不在教室，安安想先把书放好。她问：“我的本子在{{4}}？刚才还在桌子上。”小禾说：“你在{{5}}找一找，我去门口看看。”过了一会儿，小禾找到一个本子，又问：“这是{{6}}的？”安安打开本子，看见上面{{7}}自己的名字，就知道是自己的。她的本子找到了，可是书包里还{{8}}课本。两个人只好再到刚才坐过的地方去找。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0463",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0254",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0067",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0251",
+          "accepted": [
+            "哪儿"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0465",
+          "accepted": [
+            "这儿"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0324",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0440",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0236",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0463",
+        "hskpdf-1-0254",
+        "hskpdf-1-0067",
+        "hskpdf-1-0251",
+        "hskpdf-1-0465",
+        "hskpdf-1-0324",
+        "hskpdf-1-0440",
+        "hskpdf-1-0236",
+        "hskpdf-1-0144",
+        "hskpdf-1-0046"
+      ],
+      "characterCount": 194
+    },
+    {
+      "id": "hsk1-passage-v1-05",
+      "number": 5,
+      "stage": 1,
+      "title": {
+        "vi": "Từ nghe đến viết trong một buổi học",
+        "en": "From listening to writing"
+      },
+      "text": "林老师今天带学生学几个新的汉字。上课以前，大家先把书和本子放在桌子上。老师问：“你们为什么来这里{{1}}？”安安说，她想看懂中文书，也想跟朋友说中文。小禾说自己认识的字不多，还不会写很多{{2}}。老师先读课文，让大家认真{{3}}。然后，他请小禾{{4}}第一句话，请安安说说自己听到了什么。两个人读完以后，老师在黑板上{{5}}了几个字。大家先{{6}}，再在本子上试着写。林老师告诉大家：“今天我来{{7}}，你们自己也要多练。”下课的时候，小禾已经{{8}}写自己的名字了。他很高兴，回家以后还想给家人看今天写的字。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0419",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0137",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0360",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0090",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0408",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0192",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0175",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0160",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0419",
+        "hskpdf-1-0137",
+        "hskpdf-1-0360",
+        "hskpdf-1-0090",
+        "hskpdf-1-0408",
+        "hskpdf-1-0192",
+        "hskpdf-1-0175",
+        "hskpdf-1-0160",
+        "hskpdf-1-0293",
+        "hskpdf-1-0448"
+      ],
+      "characterCount": 203
+    },
+    {
+      "id": "hsk1-passage-v1-06",
+      "number": 6,
+      "stage": 2,
+      "title": {
+        "vi": "Đếm số cốc trên bàn",
+        "en": "Counting the cups on the table"
+      },
+      "text": "今天中文课要练习说数字。老师先在黑板上写下{{1}}、二、三，让大家一起读。安安从四读到{{2}}，小禾接着读六、{{3}}、八、九、十。读完以后，老师让大家看看桌子上有什么。那里有{{4}}个杯子，也有一些书和本子。安安把杯子拿到另一张桌子上，一个一个地数。小禾发现一本书的第一页上有一个{{5}}，就问老师这个字是不是数字。老师说是的，零也很重要。接着，老师又写了{{6}}和{{7}}，让大家仔细看清楚，不要把两个数字写错。最后，大家在本子上写了十{{8}}数字，又用数字介绍自己的学生号。下课以后，两个人还在门口一起练习。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0426",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0381",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0285",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0310",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0216",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0217",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0185",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0120",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0426",
+        "hskpdf-1-0381",
+        "hskpdf-1-0285",
+        "hskpdf-1-0310",
+        "hskpdf-1-0216",
+        "hskpdf-1-0217",
+        "hskpdf-1-0185",
+        "hskpdf-1-0120",
+        "hskpdf-1-0359",
+        "hskpdf-1-0004"
+      ],
+      "characterCount": 203
+    },
+    {
+      "id": "hsk1-passage-v1-07",
+      "number": 7,
+      "stage": 2,
+      "title": {
+        "vi": "Tìm lớp số hai",
+        "en": "Finding Class Two"
+      },
+      "text": "安安今天到一个新的学校上课。她走进{{1}}，看见门口有很多学生。一个男生问她要去哪个{{2}}，她说自己在一年级二班。男生告诉她，教室在楼上，可以一起走。上楼的时候，两个人聊起以前的学校。安安说自己上过{{3}}和中学，现在已经是{{4}}了。男生说他的妹妹还是小学生，哥哥在一所{{5}}读书。到了教室，老师让大家说自己的学生{{6}}。安安说她是八号，又拿出自己的书。老师请大家打开{{7}}一页。安安没有听清楚，问是不是第二页，老师又说了一遍。她终于找到了正确的一页，认真在一本{{8}}上记下今天学的字。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0177",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0009",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0405",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0063",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0062",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0143",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0075",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0023",
+          "accepted": [
+            "笔记本"
+          ]
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0177",
+        "hskpdf-1-0009",
+        "hskpdf-1-0405",
+        "hskpdf-1-0063",
+        "hskpdf-1-0062",
+        "hskpdf-1-0143",
+        "hskpdf-1-0075",
+        "hskpdf-1-0023",
+        "hskpdf-1-0274",
+        "hskpdf-1-0345"
+      ],
+      "characterCount": 208
+    },
+    {
+      "id": "hsk1-passage-v1-08",
+      "number": 8,
+      "stage": 2,
+      "title": {
+        "vi": "Cuối tuần thăm gia đình",
+        "en": "A weekend family visit"
+      },
+      "text": "星期日，小禾带一张家里的照片来学校。安安想知道照片里的人都是谁。小禾说，站在前面的两个人是他的{{1}}和{{2}}，旁边的老人是{{3}}和{{4}}。后面几个孩子里面，有他的{{5}}、姐姐，还有弟弟和{{6}}。安安问照片是什么时候拍的，小禾说是上次全家一起吃饭的时候。那天家里人很多，桌子上放了大家喜欢吃的菜。吃完饭以后，大人们聊天，孩子们一起玩儿。小禾还跟家人一起看了一会儿电视，然后把桌子收拾好。他说，自己的{{7}}虽然不大，但是大家在一起的时候很高兴。这个周末，他还想回去看看{{8}}，把学校里的事告诉他们。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0004",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0224",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0423",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0259",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0118",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0237",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0169",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0171",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0004",
+        "hskpdf-1-0224",
+        "hskpdf-1-0423",
+        "hskpdf-1-0259",
+        "hskpdf-1-0118",
+        "hskpdf-1-0237",
+        "hskpdf-1-0169",
+        "hskpdf-1-0171",
+        "hskpdf-1-0225",
+        "hskpdf-1-0107"
+      ],
+      "characterCount": 213
+    },
+    {
+      "id": "hsk1-passage-v1-09",
+      "number": 9,
+      "stage": 2,
+      "title": {
+        "vi": "Mọi người trong công viên",
+        "en": "People in the park"
+      },
+      "text": "下午，小禾和安安到学校旁边的公园走一走。公园里面有很多{{1}}，有的在看书，有的在打球。一个小{{2}}站在树旁边，手里拿着一个小球。他旁边的{{3}}正在跟妈妈说话。小禾告诉安安，那两个{{4}}是他的弟弟和妹妹。过了一会儿，几个{{5}}走过来，请大家一起玩球。旁边也有几个{{6}}，她们先看了一会儿，后来也一起玩。公园门口坐着一位{{7}}，他看大家玩得很高兴，也跟着笑了起来。天快黑的时候，小禾请弟弟妹妹回家吃晚饭。安安说，今天公园里的{{8}}都很有精神，大家在一起玩儿，真是一个快乐的下午。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0304",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0261",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0277",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0135",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0264",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0280",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0208",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0403",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0304",
+        "hskpdf-1-0261",
+        "hskpdf-1-0277",
+        "hskpdf-1-0135",
+        "hskpdf-1-0264",
+        "hskpdf-1-0280",
+        "hskpdf-1-0208",
+        "hskpdf-1-0403",
+        "hskpdf-1-0077",
+        "hskpdf-1-0163"
+      ],
+      "characterCount": 206
+    },
+    {
+      "id": "hsk1-passage-v1-10",
+      "number": 10,
+      "stage": 2,
+      "title": {
+        "vi": "Ghi ngày sinh nhật lên lịch",
+        "en": "Marking a birthday"
+      },
+      "text": "安安买了一个新的本子，准备把家人的生日写下来。她先在第一页写今天的{{1}}，又在后面画了一个小小的月历。小禾问她的{{2}}是哪一天，她说是五月八{{3}}。小禾认真记住这个日子，想在那天送她一份礼物。安安告诉他，自己{{4}}十八{{5}}，去年还是十七岁。她希望{{6}}能认识更多朋友，也能读懂更多中文书。写完自己的生日以后，她又写了爸爸和妈妈的生日，怕自己太忙的时候会忘记。小禾说，过生日不一定要买很贵的东西，一起吃饭也很好。到了{{7}}，安安还想{{8}}家人一本自己做的小书，让大家看看她这一年学到了什么。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0308",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0330",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0307",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0180",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0352",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0247",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0411",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0351",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0308",
+        "hskpdf-1-0330",
+        "hskpdf-1-0307",
+        "hskpdf-1-0180",
+        "hskpdf-1-0352",
+        "hskpdf-1-0247",
+        "hskpdf-1-0411",
+        "hskpdf-1-0351",
+        "hskpdf-1-0395",
+        "hskpdf-1-0386"
+      ],
+      "characterCount": 212
+    },
+    {
+      "id": "hsk1-passage-v1-11",
+      "number": 11,
+      "stage": 3,
+      "title": {
+        "vi": "Hẹn học trong một tuần",
+        "en": "Planning a study week"
+      },
+      "text": "安安和小禾想找时间一起复习中文。他们先看看各自的课表，发现这个星期有三天下课比较早。{{1}}是星期三，安安上午有课，下午可以到图书馆。小禾说自己{{2}}才有空，因为今天放学后要回家看弟弟。两个人又想了想，{{3}}也可以一起学。安安把两个日子记在本子上，又问小禾什么{{4}}来。小禾说明天下午三点到。两个人约好以后，开始说起这个星期前面几天的事。安安说{{5}}自己一直在学校，{{6}}在家帮妈妈做饭。小禾告诉她，到了{{7}}，自己还要回家吃饭。不过{{8}}最重要的是认真上课，先把今天的内容学会。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0181",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0248",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0149",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0332",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0494",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0292",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0414",
+          "accepted": [
+            "星期日"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0398",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0181",
+        "hskpdf-1-0248",
+        "hskpdf-1-0149",
+        "hskpdf-1-0332",
+        "hskpdf-1-0494",
+        "hskpdf-1-0292",
+        "hskpdf-1-0414",
+        "hskpdf-1-0398",
+        "hskpdf-1-0448",
+        "hskpdf-1-0242"
+      ],
+      "characterCount": 210
+    },
+    {
+      "id": "hsk1-passage-v1-12",
+      "number": 12,
+      "stage": 3,
+      "title": {
+        "vi": "Tám giờ mười không phải tám rưỡi",
+        "en": "Eight ten is not half past eight"
+      },
+      "text": "今天{{1}}，安安起得很早，想在上课以前先到教室看书。她给小禾打电话，说自己{{2}}八{{3}}十{{4}}就能到。小禾没有听清楚，以为是八点{{5}}，所以还在家里慢慢吃早饭。安安到了教室以后，发现只有老师一个人。她先坐下读课文，等了一会儿才看见小禾进来。小禾知道自己把时间听错了，马上说对不起。安安没有生气，两个人一起看了半个{{6}}的书。上完课，他们在{{7}}一起吃饭，又约好下午继续学习。小禾把时间认真记在手机上，怕自己再次听错。到了{{8}}，他还给安安发了一条消息，告诉她明天一定会早点儿来。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0458",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0321",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0076",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0109",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0010",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0404",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0479",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0373",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0458",
+        "hskpdf-1-0321",
+        "hskpdf-1-0076",
+        "hskpdf-1-0109",
+        "hskpdf-1-0010",
+        "hskpdf-1-0404",
+        "hskpdf-1-0479",
+        "hskpdf-1-0373",
+        "hskpdf-1-0052",
+        "hskpdf-1-0043"
+      ],
+      "characterCount": 205
+    },
+    {
+      "id": "hsk1-passage-v1-13",
+      "number": 13,
+      "stage": 3,
+      "title": {
+        "vi": "Dành thời gian ăn sáng",
+        "en": "Making time for breakfast"
+      },
+      "text": "小禾今天想早点儿到学校，可是昨天晚上{{1}}太晚，早上没有按时醒来。妈妈进房间请他{{2}}，告诉他桌子上已经有早饭了。小禾看了看时间，想拿起书包马上走。妈妈请他先{{3}}一点儿东西，再去学校。桌子上有鸡蛋、面包，还有一杯{{4}}。小禾坐下来，很快吃好了{{5}}。到了学校，他告诉安安自己今天差一点儿迟到。安安说，她晚上十点就{{6}}了，所以每天早上都有时间准备。两个人约好，以后要按时休息，不要每天都太累。中午，他们在学校吃{{7}}；放学以后，小禾回家跟家人一起吃{{8}}，再把第二天要用的东西准备好。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0347",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0287",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0046",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0344",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0457",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0346",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0382",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0372",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0347",
+        "hskpdf-1-0287",
+        "hskpdf-1-0046",
+        "hskpdf-1-0344",
+        "hskpdf-1-0457",
+        "hskpdf-1-0346",
+        "hskpdf-1-0382",
+        "hskpdf-1-0372",
+        "hskpdf-1-0384",
+        "hskpdf-1-0397"
+      ],
+      "characterCount": 205
+    },
+    {
+      "id": "hsk1-passage-v1-14",
+      "number": 14,
+      "stage": 3,
+      "title": {
+        "vi": "Mở trang thứ hai trước",
+        "en": "Opening page two first"
+      },
+      "text": "今天的中文课在楼上的教室。安安走进来以后，把{{1}}放在椅子旁边，再拿出书和{{2}}。小禾坐在她旁边，正在找今天要读的课文。老师进门以后，请大家准备{{3}}，先打开课本第二{{4}}。安安打开书，发现这一页有一篇新的{{5}}，里面写的是几个朋友一起学习的事。老师先读一遍，大家认真听，然后再自己读。小禾遇到一个不会写的字，就在本子上记下来，准备回家练习。第一节课结束的时候，老师说可以{{6}}休息十分钟。小禾以为今天已经{{7}}了，马上想把书放回包里。安安告诉他，后面还有一节课，先不要把{{8}}收起来。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0341",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0023",
+          "accepted": [
+            "笔记本"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0319",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0425",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0201",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0393",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0105",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0200",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0341",
+        "hskpdf-1-0023",
+        "hskpdf-1-0319",
+        "hskpdf-1-0425",
+        "hskpdf-1-0201",
+        "hskpdf-1-0393",
+        "hskpdf-1-0105",
+        "hskpdf-1-0200",
+        "hskpdf-1-0345",
+        "hskpdf-1-0107"
+      ],
+      "characterCount": 209
+    },
+    {
+      "id": "hsk1-passage-v1-15",
+      "number": 15,
+      "stage": 3,
+      "title": {
+        "vi": "Kiểm tra sau khi nghe viết",
+        "en": "Checking after dictation"
+      },
+      "text": "明天有一个小考试，安安今天想把学过的字再看一遍。她坐在教室里，读到一个不{{1}}的地方，就去{{2}}林老师。老师没有直接让她背答案，而是先请她认真看看前后两句话。安安想了一会儿，终于{{3}}那句话是什么意思了。她把这个地方{{4}}在本子上，告诉自己下次不要再写错。小禾准备帮她做一次{{5}}，他读汉字，安安在纸上写。写完以后，两个人一起{{6}}检查。安安发现自己还没有{{7}}其中两个字，于是又练了几次。到了晚上，她给小禾打电话，说自己还{{8}}今天一起学习的内容。小禾请她早点儿休息，明天考试的时候不要太着急。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0246",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0378",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0473",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0166",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0363",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0306",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0168",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0167",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0246",
+        "hskpdf-1-0378",
+        "hskpdf-1-0473",
+        "hskpdf-1-0166",
+        "hskpdf-1-0363",
+        "hskpdf-1-0306",
+        "hskpdf-1-0168",
+        "hskpdf-1-0167",
+        "hskpdf-1-0162",
+        "hskpdf-1-0382"
+      ],
+      "characterCount": 215
+    },
+    {
+      "id": "hsk1-passage-v1-16",
+      "number": 16,
+      "stage": 4,
+      "title": {
+        "vi": "Sắp xếp căn phòng mới",
+        "en": "Arranging a new room"
+      },
+      "text": "小禾搬进了一个新的{{1}}，想请安安来家里看看。安安走到{{2}}，先打电话问他在不在家。小禾打开{{3}}，请她进来。房间里有一张{{4}}和一张桌子，窗边还放着一个小书包。桌子不大，上面只有电脑和几本书。安安觉得这里很安静，读书一定很方便。她看见有一本书掉在{{5}}，就帮小禾拿起来。小禾请她把书{{6}}在桌子右边，自己去给她拿水。两个人又到外面看了看这座楼，楼下有一个商店，{{7}}还有别的房间。小禾说，自己以后就在这里{{8}}，每天可以走路去学校。安安告诉他，放学以后她也可以来这里一起学习。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0101",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0239",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0238",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0052",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0072",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0103",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0219",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0484",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0101",
+        "hskpdf-1-0239",
+        "hskpdf-1-0238",
+        "hskpdf-1-0052",
+        "hskpdf-1-0072",
+        "hskpdf-1-0103",
+        "hskpdf-1-0219",
+        "hskpdf-1-0484",
+        "hskpdf-1-0244",
+        "hskpdf-1-0041"
+      ],
+      "characterCount": 203
+    },
+    {
+      "id": "hsk1-passage-v1-17",
+      "number": 17,
+      "stage": 4,
+      "title": {
+        "vi": "Khi bị mất điện",
+        "en": "When the power goes out"
+      },
+      "text": "今天下午，小禾正在家里写字，房间里突然没有{{1}}了。他想打开{{2}}看看刚才写的内容，可是电脑怎么也不能用。安安告诉他，先不要着急，看看{{3}}还有没有电。小禾拿起手机，发现还能给家人打电话。他把情况说清楚以后，决定先读一会儿纸上的书。安安走到窗边，让房间里亮一些，又请小禾把门{{4}}，外面的声音有一点儿大。过了一会儿，家里又有电了，小禾先{{5}}电脑，把需要的内容看完。他本来还想看{{6}}，安安却说今天的作业还没有写完。就把电视{{7}}了。小禾说，电脑和手机都很{{8}}，不过没有这些东西的时候，也可以认真读书。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0077",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0079",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0339",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0126",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0059",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0080",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0125",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0445",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0077",
+        "hskpdf-1-0079",
+        "hskpdf-1-0339",
+        "hskpdf-1-0126",
+        "hskpdf-1-0059",
+        "hskpdf-1-0080",
+        "hskpdf-1-0125",
+        "hskpdf-1-0445",
+        "hskpdf-1-0428",
+        "hskpdf-1-0242"
+      ],
+      "characterCount": 215
+    },
+    {
+      "id": "hsk1-passage-v1-18",
+      "number": 18,
+      "stage": 4,
+      "title": {
+        "vi": "Tìm chiếc cốc bị thất lạc",
+        "en": "Finding the missing cup"
+      },
+      "text": "安安准备喝水，发现自己的杯子不在桌子{{1}}。她先看看桌子{{2}}，那里只有一个书包，没有杯子。小禾走过来，告诉她刚才自己把杯子拿到门口了。安安去门{{3}}看了看，还是没有找到。她又走回房间{{4}}，从床的前边一直看到{{5}}，终于看见了那个杯子。原来，小禾想给她倒水，后来接到一个电话，就把杯子放在了床旁边。安安拿起杯子，笑着说以后不要把东西到处放。两个人一起把房间看了一遍，桌子{{6}}有椅子，书包的{{7}}有书，窗子{{8}}能看见树。小禾认真记住了这些位置，决定以后用完东西就放回原来的地方。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0314",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0388",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0366",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0213",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0148",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0291",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0214",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0367",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0314",
+        "hskpdf-1-0388",
+        "hskpdf-1-0366",
+        "hskpdf-1-0213",
+        "hskpdf-1-0148",
+        "hskpdf-1-0291",
+        "hskpdf-1-0214",
+        "hskpdf-1-0367",
+        "hskpdf-1-0274",
+        "hskpdf-1-0428"
+      ],
+      "characterCount": 205
+    },
+    {
+      "id": "hsk1-passage-v1-19",
+      "number": 19,
+      "stage": 4,
+      "title": {
+        "vi": "Hẹn gặp ở phía nào của hiệu sách?",
+        "en": "Meeting on the right side"
+      },
+      "text": "小禾和安安约好下午在书店见面。小禾先到了，看见书店门口站着很多人，就给安安打电话。安安问他在门口的{{1}}还是{{2}}，小禾说自己在两家店的{{3}}。安安走过来以后，发现他站的地方很容易找，旁边还有一张小桌子。两个人进了书店，先看看靠门的书，再看看里面的书。安安问：“你想看{{4}}？”小禾说：“我想看{{5}}中文书，那边的书下次再看。”安安觉得这些书有一点儿难，想先看{{6}}有图片的。小禾没有着急，跟她一起走到书架{{7}}，帮她找了一本简单的书。看完以后，他们又回到{{8}}的桌子旁边，互相说说自己读到了什么。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0496",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0447",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0477",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0253",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0467",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0258",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0281",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0464",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0496",
+        "hskpdf-1-0447",
+        "hskpdf-1-0477",
+        "hskpdf-1-0253",
+        "hskpdf-1-0467",
+        "hskpdf-1-0258",
+        "hskpdf-1-0281",
+        "hskpdf-1-0464",
+        "hskpdf-1-0164",
+        "hskpdf-1-0162"
+      ],
+      "characterCount": 212
+    },
+    {
+      "id": "hsk1-passage-v1-20",
+      "number": 20,
+      "stage": 4,
+      "title": {
+        "vi": "Đi theo bản đồ",
+        "en": "Walking with a map"
+      },
+      "text": "学校给每个新学生一张小{{1}}，小禾和安安想照着它在附近走一走。地图上边是{{2}}，下边是南，左边是西，右边是东。小禾先找到学校，再找到东边的书店。安安问，去那个{{3}}应该{{4}}走，小禾说从学校门口一直向东走就能到了。他们走到书店以后，又看看旁边还有什么。书店的{{5}}有几棵树，{{6}}有一个小商店，北边能看见医院。安安把这些{{7}}记在本子上，想下次自己也能找到路。回学校的时候，两个人没有原路走，而是从另一条小路过去。小禾说，第一次去新的地方，先看清楚地图上的{{8}}，再说自己想往哪个方向走。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0073",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0019",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0071",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0459",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0266",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0384",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0070",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0085",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0073",
+        "hskpdf-1-0019",
+        "hskpdf-1-0071",
+        "hskpdf-1-0459",
+        "hskpdf-1-0266",
+        "hskpdf-1-0384",
+        "hskpdf-1-0070",
+        "hskpdf-1-0085",
+        "hskpdf-1-0041",
+        "hskpdf-1-0047"
+      ],
+      "characterCount": 210
+    },
+    {
+      "id": "hsk1-passage-v1-21",
+      "number": 21,
+      "stage": 5,
+      "title": {
+        "vi": "Chuẩn bị một bữa cơm ở nhà",
+        "en": "Preparing a meal at home"
+      },
+      "text": "星期六早上，安安请小禾到家里吃饭。小禾来得很早，一进门就闻到了饭菜的味道。他告诉安安，自己还没有吃早饭，现在有一点儿{{1}}。安安先请他吃一个{{2}}，又给他拿来一杯{{3}}。桌子上还有鸡蛋和{{4}}，两个人一边吃一边说今天要做的事。中午，安安准备做{{5}}，再做一个有肉的菜。小禾想帮忙，就先去洗{{6}}，把它们放在干净的盘子里。吃饭的时候，安安请小禾{{7}}自己做的菜，问他味道怎么样。小禾说很好吃，又吃了一点儿。吃完以后，两个人一起把桌子弄干净。到了下午，小禾觉得{{8}}了，安安就给他倒了一杯水，大家坐下来休息。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0096",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0016",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0274",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0243",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0242",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0345",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0039",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0198",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0096",
+        "hskpdf-1-0016",
+        "hskpdf-1-0274",
+        "hskpdf-1-0243",
+        "hskpdf-1-0242",
+        "hskpdf-1-0345",
+        "hskpdf-1-0039",
+        "hskpdf-1-0198",
+        "hskpdf-1-0107",
+        "hskpdf-1-0225"
+      ],
+      "characterCount": 214
+    },
+    {
+      "id": "hsk1-passage-v1-22",
+      "number": 22,
+      "stage": 5,
+      "title": {
+        "vi": "Gọi món cho hai người",
+        "en": "Ordering a meal for two"
+      },
+      "text": "中午，小禾和安安走进学校旁边的{{1}}。他们今天不想吃太多，就先看看有什么菜。安安说自己想吃一碗{{2}}，小禾想再要一些菜。服务员问他们喝什么，小禾说要两{{3}}水。桌子上已经有两个{{4}}，服务员很快把水倒好了。饭送上来以后，安安觉得这一碗有一点儿多，就分了一{{5}}给小禾。小禾先喝了一{{6}}水，再开始吃饭。他看见安安喜欢的菜就在自己旁边，就请她多吃{{7}}。两个人没有点很多东西，但是都吃得很高兴。最后，小禾把钱{{8}}服务员，安安认真看看有没有忘记拿自己的包。他们决定以后来这里吃饭，也先想清楚需要多少，不要点太多。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0100",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0099",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0017",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0018",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0010",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0202",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0436",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0121",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0100",
+        "hskpdf-1-0099",
+        "hskpdf-1-0017",
+        "hskpdf-1-0018",
+        "hskpdf-1-0010",
+        "hskpdf-1-0202",
+        "hskpdf-1-0436",
+        "hskpdf-1-0121",
+        "hskpdf-1-0162",
+        "hskpdf-1-0359"
+      ],
+      "characterCount": 218
+    },
+    {
+      "id": "hsk1-passage-v1-23",
+      "number": 23,
+      "stage": 5,
+      "title": {
+        "vi": "Mua hai quyển sách",
+        "en": "Buying two books"
+      },
+      "text": "安安和小禾下午到一个新的{{1}}去买东西。里面有很多商店，他们没有马上买衣服，而是先走进一家{{2}}。安安看见一本有很多图片的中文书，觉得很适合自己现在学习。她拿起书，问店员这本书{{3}}钱。店员说要二十五{{4}}，旁边那本更大的要一{{5}}元。小禾觉得大本的书有一点儿{{6}}，想先买小本的。安安打开钱包，发现自己的钱够买两本，还可以给弟弟买一个小本子。店员慢慢说给她听，她才放心地把{{7}}拿出来。小禾没有急着{{8}}，先看了几页内容，确定自己真的喜欢这本书。最后，两个人各自拿到了想要的东西。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0312",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0342",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0095",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0449",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0008",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0127",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0293",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0228",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0312",
+        "hskpdf-1-0342",
+        "hskpdf-1-0095",
+        "hskpdf-1-0449",
+        "hskpdf-1-0008",
+        "hskpdf-1-0127",
+        "hskpdf-1-0293",
+        "hskpdf-1-0228",
+        "hskpdf-1-0395",
+        "hskpdf-1-0347"
+      ],
+      "characterCount": 206
+    },
+    {
+      "id": "hsk1-passage-v1-24",
+      "number": 24,
+      "stage": 5,
+      "title": {
+        "vi": "Tìm lại chiếc túi đựng sách",
+        "en": "Finding a bag of books"
+      },
+      "text": "小禾下课以后，发现自己的{{1}}不见了。包里有几本书，还有一个小{{2}}，他想快点找到。安安请他想一想，包是在什么地方。小禾记得自己刚才在图书馆看书，后来又到门口跟朋友说话。两个人决定先回图书馆{{3}}一找。到了那里，小禾看见桌子旁边放着两个包。一个很{{4}}，一个比较{{5}}。小禾说，自己的包比安安的{{6}}一点儿，但是没有眼前这个大包那么大。安安走到椅子后面，又看见一个很像小禾的包。小禾打开一看，书和钱包都在里面，终于{{7}}了。钱包里的钱没有少，跟早上{{8}}多。小禾很高兴，决定以后离开一个地方以前，一定先看看自己的东西。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0015",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0294",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0461",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0061",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0400",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0115",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0462",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0434",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0015",
+        "hskpdf-1-0294",
+        "hskpdf-1-0461",
+        "hskpdf-1-0061",
+        "hskpdf-1-0400",
+        "hskpdf-1-0115",
+        "hskpdf-1-0462",
+        "hskpdf-1-0434",
+        "hskpdf-1-0303",
+        "hskpdf-1-0212"
+      ],
+      "characterCount": 219
+    },
+    {
+      "id": "hsk1-passage-v1-25",
+      "number": 25,
+      "stage": 5,
+      "title": {
+        "vi": "Thử quần áo trước khi mua",
+        "en": "Trying clothes before buying"
+      },
+      "text": "安安想买一件新的{{1}}，请小禾陪她到商店看看。店里有很多不同的衣服，她一开始不知道应该选哪一件。小禾请她先看自己{{2}}的，再问一问价格。安安拿起一件，觉得颜色很好，就问店员能不能{{3}}一下儿。店员把她带到旁边，让她试好以后再慢慢看。安安{{4}}好衣服，走出来问小禾怎么样。小禾说，衣服穿在她{{5}}很好看，但是也要让她自己觉得舒服。安安又试了另一件，最后还是选了第一件。她{{6}}这件大小正好，价格也不太贵。走出商店的时候，安安问自己是不是真的选好了。小禾笑着说：“你自己{{7}}喜欢就好，我也觉得这件很{{8}}。”",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0427",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0387",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0335",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0051",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0325",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0187",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0491",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0284",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0427",
+        "hskpdf-1-0387",
+        "hskpdf-1-0335",
+        "hskpdf-1-0051",
+        "hskpdf-1-0325",
+        "hskpdf-1-0187",
+        "hskpdf-1-0491",
+        "hskpdf-1-0284",
+        "hskpdf-1-0161",
+        "hskpdf-1-0428"
+      ],
+      "characterCount": 215
+    },
+    {
+      "id": "hsk1-passage-v1-26",
+      "number": 26,
+      "stage": 6,
+      "title": {
+        "vi": "Xuống đúng bến xe",
+        "en": "Getting off at the right stop"
+      },
+      "text": "今天，小禾和安安要坐车去一个不太熟悉的地方。他们先在{{1}}等车，看清楚车上的数字，再看看车开往哪里。三路{{2}}到了以后，安安提醒小禾先准备好{{3}}。两个人慢慢{{4}}，发现里面已经有很多人，没有空的地方可以坐。他们就站在门旁边，不挡着别人走路。过了两站，一些人下去了，安安请小禾先{{5}}，自己坐在他旁边。小禾一直认真听车里报站的声音。安安告诉他，还没有到，不用着急。车快到他们要去的地方时，两个人提前站起来，准备{{6}}。到了外面，他们没有马上过马路，而是先看清楚{{7}}。从车站再{{8}}几分钟，就能找到约好的地方。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0045",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0289",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0043",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0317",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0498",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0391",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0221",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0489",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0045",
+        "hskpdf-1-0289",
+        "hskpdf-1-0043",
+        "hskpdf-1-0317",
+        "hskpdf-1-0498",
+        "hskpdf-1-0391",
+        "hskpdf-1-0221",
+        "hskpdf-1-0489",
+        "hskpdf-1-0041",
+        "hskpdf-1-0345"
+      ],
+      "characterCount": 217
+    },
+    {
+      "id": "hsk1-passage-v1-27",
+      "number": 27,
+      "stage": 6,
+      "title": {
+        "vi": "Đi bộ từ trường đến hiệu sách",
+        "en": "Walking to the bookshop"
+      },
+      "text": "下课以后，安安想去买一本书，问小禾{{1}}学校到书店要走多远。小禾说书店不{{2}}，不用坐车，{{3}}过去就可以了。两个人先走出学校的大门，再沿着旁边的小路向前走。到了{{4}}，安安想直接走过去，小禾请她先等一等，看看路上的车。两个人看清楚以后才过{{5}}，没有一边走一边看手机。过了马路，再走一会儿，就能看见书店的门。书店今天已经{{6}}门了，里面的人不算多。他们走{{7}}书店，先看看放在门口的新书。看了半个小时以后，安安买到了自己想要的书，小禾也记住了这条路。以后有人要{{8}}这里来，他就能把路说清楚了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0054",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0450",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0490",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0222",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0225",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0188",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0182",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0064",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0054",
+        "hskpdf-1-0450",
+        "hskpdf-1-0490",
+        "hskpdf-1-0222",
+        "hskpdf-1-0225",
+        "hskpdf-1-0188",
+        "hskpdf-1-0182",
+        "hskpdf-1-0064",
+        "hskpdf-1-0242",
+        "hskpdf-1-0164"
+      ],
+      "characterCount": 209
+    },
+    {
+      "id": "hsk1-passage-v1-28",
+      "number": 28,
+      "stage": 6,
+      "title": {
+        "vi": "Quay về lấy túi rồi trở lại",
+        "en": "Going back for a bag"
+      },
+      "text": "放学的时候，外面下起了雨。安安和小禾想一起{{1}}回家，因为两个人今天都没有{{2}}。他们走到学校门口，安安才发现自己的包还在教室里。她请小禾先在这里等一等，自己{{3}}拿包。小禾说，拿好以后就快点儿{{4}}，他不会先走。安安又走进教学楼，跑到教室门口。老师看见她，问她怎么又来了。安安说清楚以后，老师请她{{5}}拿东西。她找到包，向老师道谢。从教室{{6}}的时候，雨已经小了一点儿。安安很快{{7}}学校门口，小禾还在那里等她。两个人上了车，把要去的地方告诉司机。到了家里以后，安安又给小禾发消息，说自己已经{{8}}家了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0057",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0189",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0159",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0158",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0183",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0049",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0206",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0156",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0057",
+        "hskpdf-1-0189",
+        "hskpdf-1-0159",
+        "hskpdf-1-0158",
+        "hskpdf-1-0183",
+        "hskpdf-1-0049",
+        "hskpdf-1-0206",
+        "hskpdf-1-0156",
+        "hskpdf-1-0347",
+        "hskpdf-1-0006"
+      ],
+      "characterCount": 217
+    },
+    {
+      "id": "hsk1-passage-v1-29",
+      "number": 29,
+      "stage": 6,
+      "title": {
+        "vi": "Chuẩn bị chuyến đi xa đầu tiên",
+        "en": "Preparing a first long trip"
+      },
+      "text": "安安从来没有去过{{1}}，今年想跟家人一起去{{2}}看看。她先在地图上找到这个城市。老师请她先学会几个简单的问路句子，到了新的地方会比较方便。家人商量以后，决定先坐{{3}}过去，再坐{{4}}去别的城市。安安帮妈妈把{{5}}找出来，认真看看上面的日期和时间。出发那天，他们很早就来到{{6}}，没有到最后一会儿才准备。等飞机的时候，安安打开本子，复习自己学过的中文。她觉得，去一个不熟悉的{{7}}，会说一点儿那里的{{8}}很有帮助。家人告诉她，不会说的时候也不要着急，可以慢慢说，或者请别人再说一遍。安安很期待这次出门，",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0476",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0021",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0107",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0161",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0163",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0162",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0129",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0369",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0476",
+        "hskpdf-1-0021",
+        "hskpdf-1-0107",
+        "hskpdf-1-0161",
+        "hskpdf-1-0163",
+        "hskpdf-1-0162",
+        "hskpdf-1-0129",
+        "hskpdf-1-0369",
+        "hskpdf-1-0016",
+        "hskpdf-1-0385"
+      ],
+      "characterCount": 218
+    },
+    {
+      "id": "hsk1-passage-v1-30",
+      "number": 30,
+      "stage": 6,
+      "title": {
+        "vi": "Dành cuối tuần cho sở thích",
+        "en": "Making time for hobbies"
+      },
+      "text": "星期五下课以后，小禾问安安周末想做什么。安安说，自己平时很忙，想找一点儿时间做喜欢的事。她的{{1}}是唱歌，也喜欢跟朋友一起看{{2}}。小禾说，学校旁边有一家很{{3}}的{{4}}，星期六可以一起去。安安觉得这个安排很好，不过她星期日上午还想去{{5}}借书。小禾正好也有书要还，就说可以陪她一起去。两个人又说起平时怎么休息，小禾最喜欢{{6}}，有时候也会到外面跑一跑。安安喜欢{{7}}，她觉得唱自己喜欢的{{8}}很让人高兴。约好以后，他们把要做的事写在本子上。最后，两个人决定星期六先看电影，星期日再去看书。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0002",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0082",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0442",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0083",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0365",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0060",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0041",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0119",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0002",
+        "hskpdf-1-0082",
+        "hskpdf-1-0442",
+        "hskpdf-1-0083",
+        "hskpdf-1-0365",
+        "hskpdf-1-0060",
+        "hskpdf-1-0041",
+        "hskpdf-1-0119",
+        "hskpdf-1-0429",
+        "hskpdf-1-0274"
+      ],
+      "characterCount": 214
+    },
+    {
+      "id": "hsk1-passage-v1-31",
+      "number": 31,
+      "stage": 7,
+      "title": {
+        "vi": "Một ngày làm việc bận rộn",
+        "en": "A busy working day"
+      },
+      "text": "小禾的爸爸是一名{{1}}，每天早上都要早出门。今天他准备{{2}}的时候，小禾还没有起床。到了公司以后，爸爸先跟大家一起{{3}}，商量今天要做什么。事情很多，所以他{{4}}，没有多少时间看手机。中午吃饭的时候，他才给家里打了一个电话。小禾问他今天几点能回来，他说要等{{5}}以后才知道。下午有一个同事身体不舒服，向公司{{6}}去看医生，爸爸就帮忙做了一点儿事。他回家以后，觉得有一点儿{{7}}。妈妈请他先坐下{{8}}，小禾也把今天在学校的事说给他听。爸爸虽然很忙，但是听见孩子认真学习，还是很高兴。明天放假，爸爸想一起到外面走走。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0123",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0315",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0190",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0230",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0389",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0296",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0211",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0416",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0123",
+        "hskpdf-1-0315",
+        "hskpdf-1-0190",
+        "hskpdf-1-0230",
+        "hskpdf-1-0389",
+        "hskpdf-1-0296",
+        "hskpdf-1-0211",
+        "hskpdf-1-0416",
+        "hskpdf-1-0311",
+        "hskpdf-1-0343"
+      ],
+      "characterCount": 220
+    },
+    {
+      "id": "hsk1-passage-v1-32",
+      "number": 32,
+      "stage": 7,
+      "title": {
+        "vi": "Gọi điện tìm cuốn vở",
+        "en": "A call about a notebook"
+      },
+      "text": "安安回到家，发现自己没有把本子带回来。她想起最后一次用本子是在图书馆，就给小禾{{1}}。小禾还在学校，接到电话以后，认真听她说发生了什么。安安问他有没有{{2}}一本小本子，上面写着自己的名字。小禾走到桌子旁边，终于{{3}}了那个本子。他在电话里{{4}}安安，本子找到了，不用再着急。安安说自己{{5}}在家，想晚一点儿再去拿。小禾请她{{6}}回来，因为自己回家的时候正好会走那条路，可以{{7}}她拿过去。安安很感谢小禾的{{8}}，又请他看看桌子上是不是还有一本书。两个人把东西说清楚以后，约好在门口见面，这才放心地放下电话。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0058",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0194",
+          "accepted": [
+            "看见"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0195",
+          "accepted": [
+            "看到"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0117",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0132",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0033",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0013",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0014",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0058",
+        "hskpdf-1-0194",
+        "hskpdf-1-0195",
+        "hskpdf-1-0117",
+        "hskpdf-1-0132",
+        "hskpdf-1-0033",
+        "hskpdf-1-0013",
+        "hskpdf-1-0014",
+        "hskpdf-1-0099",
+        "hskpdf-1-0274"
+      ],
+      "characterCount": 220
+    },
+    {
+      "id": "hsk1-passage-v1-33",
+      "number": 33,
+      "stage": 7,
+      "title": {
+        "vi": "Hẹn gặp bạn học trên mạng",
+        "en": "Meeting an online study friend"
+      },
+      "text": "安安常常在{{1}}跟一个朋友练习说中文。这个朋友叫阿文，是她的{{2}}。他们住在同一个城市，以前没有见过面。今天阿文说，星期六可以到书店看书，问安安愿不愿意{{3}}去。安安先把这件事{{4}}家人说清楚，又约了小禾同行。家人请她不要到没有人的地方去，也不要随便把家里的事告诉{{5}}。到了星期六，三个人都很早来到书店。阿文见到安安高兴，又问小禾是不是她的{{6}}。安安笑着说不是，大家是一起学习的朋友。书店里的林{{7}}和白{{8}}帮他们找了几本简单的书。看完以后，三个人在门口说了一会儿话，约好下次还来这里一起学习。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0374",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0375",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0437",
+          "accepted": [
+            "一块儿"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0122",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0027",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0262",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0397",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0402",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0374",
+        "hskpdf-1-0375",
+        "hskpdf-1-0437",
+        "hskpdf-1-0122",
+        "hskpdf-1-0027",
+        "hskpdf-1-0262",
+        "hskpdf-1-0397",
+        "hskpdf-1-0402",
+        "hskpdf-1-0242",
+        "hskpdf-1-0225"
+      ],
+      "characterCount": 220
+    },
+    {
+      "id": "hsk1-passage-v1-34",
+      "number": 34,
+      "stage": 7,
+      "title": {
+        "vi": "Trời đổi trong buổi đi chơi",
+        "en": "A change in the weather"
+      },
+      "text": "小禾和安安约好星期日去学校旁边的公园。早上起床的时候，小禾先看看今天的{{1}}，发现外面有一点儿{{2}}，就多穿了一件衣服。安安来到门口，告诉他中午可能会{{3}}，可以带一杯水。两个人一边走一边看路旁边的景色，远处能看见一座小{{4}}，公园门口有很多{{5}}。树下还开着一些{{6}}色的小花，可是过了不久，天上的云越来越多，周围的{{7}}也大了起来。小禾请安安先往门口走，不要等雨下大了再找地方休息。等他们走到车站，外面果然开始{{8}}。两个人坐车回家，没有继续留在公园里。虽然这次没有玩很久，但是他们约好下次天气好的时候再来。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0359",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0212",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0303",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0311",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0343",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0006",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0110",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0395",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0359",
+        "hskpdf-1-0212",
+        "hskpdf-1-0303",
+        "hskpdf-1-0311",
+        "hskpdf-1-0343",
+        "hskpdf-1-0006",
+        "hskpdf-1-0110",
+        "hskpdf-1-0395",
+        "hskpdf-1-0294",
+        "hskpdf-1-0163"
+      ],
+      "characterCount": 219
+    },
+    {
+      "id": "hsk1-passage-v1-35",
+      "number": 35,
+      "stage": 7,
+      "title": {
+        "vi": "Hỏi thăm một người bạn bị ốm",
+        "en": "Checking on an unwell friend"
+      },
+      "text": "安安今天没有来上课，小禾下课后给她打电话。安安说，自己昨天晚上{{1}}不太舒服，已经{{2}}了。她没有一个人到外面乱走，而是请家人陪着到{{3}}去。小禾问她有没有见到{{4}}，安安说已经看过了，现在正在家里休息。小禾请她不用着急写作业，可以先把身体照顾好。下午，小禾把老师今天教的内容记在本子上，准备以后说给安安听。安安很感谢他，告诉他情况{{5}}严重，不过今天还是觉得{{6}}累，不想多说话。小禾就请她早点儿休息，等好了再一起学习。放下电话以后，他去{{7}}{{8}}了手，回到教室继续看书。这些话是语言练习，不是看病的方法。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0326",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0328",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0429",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0428",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0030",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0357",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0386",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0385",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0326",
+        "hskpdf-1-0328",
+        "hskpdf-1-0429",
+        "hskpdf-1-0428",
+        "hskpdf-1-0030",
+        "hskpdf-1-0357",
+        "hskpdf-1-0386",
+        "hskpdf-1-0385",
+        "hskpdf-1-0083",
+        "hskpdf-1-0161"
+      ],
+      "characterCount": 220
+    },
+    {
+      "id": "hsk1-passage-v1-36",
+      "number": 36,
+      "stage": 8,
+      "title": {
+        "vi": "Cùng dọn phòng học",
+        "en": "Tidying the classroom"
+      },
+      "text": "今天下课以后，林老师请大家一起把教室收拾好。安安先把桌子擦了一遍，可是桌子还没有{{1}}，所以不能马上放书。小禾想把旁边的一张桌子拿过来，老师告诉他那张桌子已经{{2}}了，先不要{{3}}。大家把地上的东西放回原处。过了一会儿，安安发现桌子已经很{{4}}，就把几本课本放在上面。老师提醒大家，做事不要太{{5}}，认真一点儿，慢慢{{6}}走，不要跟别人碰在一起。小禾试着做了一个动作，问老师这样对不对。老师看了以后说，现在是{{7}}的，刚才那个地方才有一点儿{{8}}。最后，大家站在门口看了一遍教室，觉得今天一起做了很有用的事。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0111",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0152",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0087",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0112",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0203",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0066",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0092",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0055",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0111",
+        "hskpdf-1-0152",
+        "hskpdf-1-0087",
+        "hskpdf-1-0112",
+        "hskpdf-1-0203",
+        "hskpdf-1-0066",
+        "hskpdf-1-0092",
+        "hskpdf-1-0055",
+        "hskpdf-1-0162",
+        "hskpdf-1-0243"
+      ],
+      "characterCount": 214
+    },
+    {
+      "id": "hsk1-passage-v1-37",
+      "number": 37,
+      "stage": 8,
+      "title": {
+        "vi": "Nhận ra cảm xúc của bạn",
+        "en": "Understanding a friend's feelings"
+      },
+      "text": "小禾今天看见安安一个人坐在教室里，没有跟平时一样说笑。他问她是不是有一点儿{{1}}。安安说不是，自己只是觉得书包太{{2}}，刚才拿上楼的时候有一点儿累。小禾请她先把包放下来，又问里面装着什么{{3}}的东西。安安打开包，里面都是今天准备看的书。她说，有些内容比较{{4}}，自己不太明白，所以{{5}}想应该先看哪一本。小禾看见其中一本书，告诉她自己以前已经看过，可以一起读。听到这句话，安安{{6}}高兴，马上把书拿出来。两个人一起坐下，小禾先读，安安再说自己听懂了什么。读完一页以后，安安终于{{7}}了，说现在比刚才{{8}}多了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0329",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0482",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0483",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0267",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0472",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0108",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0407",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0116",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0329",
+        "hskpdf-1-0482",
+        "hskpdf-1-0483",
+        "hskpdf-1-0267",
+        "hskpdf-1-0472",
+        "hskpdf-1-0108",
+        "hskpdf-1-0407",
+        "hskpdf-1-0116",
+        "hskpdf-1-0266",
+        "hskpdf-1-0043"
+      ],
+      "characterCount": 218
+    },
+    {
+      "id": "hsk1-passage-v1-38",
+      "number": 38,
+      "stage": 8,
+      "title": {
+        "vi": "Sắp xếp một buổi học chung",
+        "en": "Planning a study session"
+      },
+      "text": "安安想找小禾一起学习，先给他发了一条消息，问他明天下午{{1}}不能来。小禾说明天没有别的事，自己也{{2}}把这几天学的字再写一写。他们商量要带什么，安安说她会{{3}}书和本子，小禾只要带好自己的课本就可以了。到了第二天下午，小禾正要出门，发现自己还没有吃饭。他给安安打电话，问是{{4}}吃饭{{5}}先学习。安安请他先把饭吃好，不用着急，自己会在门口{{6}}他。小禾吃好以后，来到学校，告诉安安现在可以开始了。两个人先读课文，再练习写字，最后互相问了几个问题。时间过得很快，小禾说今天先学到这里{{7}}，剩下的内容{{8}}再一起看。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0269",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0399",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0485",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0396",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0133",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0068",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0005",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0392",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0269",
+        "hskpdf-1-0399",
+        "hskpdf-1-0485",
+        "hskpdf-1-0396",
+        "hskpdf-1-0133",
+        "hskpdf-1-0068",
+        "hskpdf-1-0005",
+        "hskpdf-1-0392",
+        "hskpdf-1-0162",
+        "hskpdf-1-0274"
+      ],
+      "characterCount": 219
+    },
+    {
+      "id": "hsk1-passage-v1-39",
+      "number": 39,
+      "stage": 8,
+      "title": {
+        "vi": "Làm sách nhỏ rồi trả sách đã mượn",
+        "en": "Making a booklet and returning a book"
+      },
+      "text": "今天，林老师请大家{{1}}一本自己的中文小书。小禾和安安觉得这个办法很好，就约好{{2}}完成。他们先想清楚写什么，再准备纸和本子。班里的同学也想参加，{{3}}同学负责写字，{{4}}同学负责读给大家听。安安说，自己{{5}}会把几个字写错，所以想请小禾帮忙看看。小禾没有笑她，而是认真看了一遍，说每个人开始学习的时候都会遇到这样的事。大家一边做书，一边学到了新的{{6}}。下课以后，小禾把以前借来的书拿到老师面前，准备{{7}}给他。老师问他这一次{{8}}了什么，他说自己不但学了新的字，也知道了朋友们愿意怎样互相帮助。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0499",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0432",
+          "accepted": [
+            "一起"
+          ]
+        },
+        {
+          "wordId": "hskpdf-1-0441",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0444",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0443",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0474",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0153",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0065",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0499",
+        "hskpdf-1-0432",
+        "hskpdf-1-0441",
+        "hskpdf-1-0444",
+        "hskpdf-1-0443",
+        "hskpdf-1-0474",
+        "hskpdf-1-0153",
+        "hskpdf-1-0065",
+        "hskpdf-1-0107",
+        "hskpdf-1-0231"
+      ],
+      "characterCount": 218
+    },
+    {
+      "id": "hsk1-passage-v1-40",
+      "number": 40,
+      "stage": 8,
+      "title": {
+        "vi": "Đón bạn đến thăm lớp",
+        "en": "Welcoming a friend to class"
+      },
+      "text": "阿文第一次到小禾和安安的学校来玩，三个人把时间约好。星期六早上，小禾先到{{1}}等他，安安留在学校准备书和水。阿文下车后问学校远不远，小禾告诉他走路十{{2}}钟就能到。两个人一边走，一边说起{{3}}在书店见面的事。到了学校，安安先请阿文看看教室，又把自己的中文小书拿出来。阿文觉得里面的字写得很认真，也想试着做一本。中午，三个人一起吃{{4}}，安安问阿文想喝{{5}}还是水。下午，大家先看书，再{{6}}，还说了说各自的学习方法。阿文告诉他们，今天玩得{{7}}，也学到了新的东西。{{8}}，三个人把桌子收拾好，约定下次再一起见面。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-1-0045",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0109",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0318",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0244",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0036",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0041",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0116",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-1-0493",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-1-0045",
+        "hskpdf-1-0109",
+        "hskpdf-1-0318",
+        "hskpdf-1-0244",
+        "hskpdf-1-0036",
+        "hskpdf-1-0041",
+        "hskpdf-1-0116",
+        "hskpdf-1-0493",
+        "hskpdf-1-0423",
+        "hskpdf-1-0386"
+      ],
+      "characterCount": 220
+    }
+  ]
+}

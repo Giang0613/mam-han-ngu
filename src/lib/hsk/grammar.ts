@@ -55,5 +55,41 @@ const rows = `
 9|毋庸置疑 giới hạn phần chắc chắn|数据需要核查，这一点___；但解释仍有争议。|毋庸置疑|以免,倘若,基于|Cụm đánh dấu phần không nghi ngờ trong lập luận. Không mở rộng chắc chắn sang phần解释 vẫn tranh luận.
 9|换言之 diễn giải lại|样本不代表全部人群，___，结论的适用范围有限。|换言之|与此同时,以免,除非|Diễn giải lại hệ quả ý nghĩa từ phát biểu trước; tránh tự thêm một kết luận vượt bằng chứng.
 9|无可厚非…但…|追求效率本来___，但不能忽略公平。|无可厚非|以便,所有,倘若|Có thể chấp nhận mục tiêu效率, đồng thời yêu cầu giới hạn bởi公平. Câu nhượng bộ không phải tán thành vô điều kiện.
+1|吗 vs 呢 trong câu hỏi|我很好，你___？|呢|吗,的,个|呢 dùng để hỏi lại cùng câu hỏi hoặc hỏi “còn … thì sao?”, không tạo câu hỏi có-không như 吗.
+1|谁 hỏi về người|那位老师是___？|谁|哪,几,什么|谁 hỏi về người. Trật tự câu hỏi trong tiếng Trung giữ nguyên như câu kể.
+1|几 và 多少 hỏi số lượng|今天星期___？|几|什么,哪,谁|几 thường hỏi số nhỏ hoặc thứ, ngày; 多少 hỏi số lượng nói chung (thường trên mười).
+1|很 nối tính từ vị ngữ|今天的菜___好吃。|很|是,在,有|Tính từ làm vị ngữ thường đi cùng phó từ mức độ như 很, không dùng 是 để nối.
+2|要 với ý định sắp làm|我明天___去北京学习。|要|过,着,得|要 trước động từ diễn đạt dự định hoặc kế hoạch sắp làm; cũng dùng để gọi món hoặc yêu cầu.
+2|因为…所以… chỉ nhân quả|___今天下雨，所以我们不去了。|因为|虽然,如果,但是|因为 nêu nguyên nhân, 所以 nêu kết quả. Không ghép nhầm 虽然 với 所以.
+2|从…到… chỉ khoảng cách và thời gian|我们___早上八点到十点学习。|从|在,给,比|从…到… nối điểm bắt đầu và kết thúc của thời gian hoặc nơi chốn.
+2|着 chỉ trạng thái đang duy trì|门开___呢，请进吧。|着|了,过,得|Động từ + 着 diễn tả trạng thái đang tồn tại hoặc duy trì.
+3|越…越… chỉ mức độ tăng tiến|雨___下越大，我们快回家吧。|越|更,最,都|越 A 越 B diễn đạt sự biến đổi tăng dần theo thời gian hoặc điều kiện.
+3|不但…而且… bổ sung cùng chiều|他___会说中文，而且写得很快。|不但|虽然,因为,如果|Hai vế thường cùng hướng đánh giá; cùng chủ ngữ thì 不但 đặt sau chủ ngữ.
+3|又…又… hai tính chất song song|这家餐厅的菜___便宜又好吃。|又|再,越,还|Nối hai tính từ hoặc cụm động từ đồng thời tồn tại, không dùng với phủ định.
+3|刚 và 刚才 chỉ việc vừa xảy ra|他___出去买水果，一会儿就回来。|刚|刚才,经常,马上|刚 là phó từ đứng trước động từ; 刚才 là danh từ chỉ thời gian vừa nãy.
+4|只有…才… điều kiện cần|___多听多说，口语才会流利。|只有|只要,虽然,如果|只有 nêu điều kiện bắt buộc để đạt kết quả; đi cùng 才, khác 只要…就….
+4|如果…就… giả định thông thường|___明天不下雨，我们就去爬山。|如果|虽然,既然,因此|如果 mở điều kiện giả định trong tương lai hoặc tình huống chưa xảy ra.
+4|由于…因此… nêu nguyên nhân văn viết|___交通方便，因此来参观的人很多。|由于|即使,无论,与其|由于 mang sắc thái trang trọng hơn 因为, thường đi với 因此 hoặc 所以.
+4|对于 chỉ đối tượng bàn luận|___这个问题，大家有不同的看法。|对于|关于,除了,由于|对于 + đối tượng nêu phạm vi hoặc thái độ hướng tới; có thể đứng trước hoặc sau chủ ngữ.
+5|尽管…还是… trái kỳ vọng thực tế|___准备很充分，现场还是遇到了小问题。|尽管|除非,既然,无论|尽管 nêu tình huống có thật nhưng không ngăn được kết quả ở vế sau.
+5|甚至 nhấn mạnh mức cao hơn|他中文很好，___能看懂专业报告。|甚至|或者,否则,虽然|甚至 đưa ví dụ vượt mức bình thường để làm rõ tính chất đang nói.
+5|不仅如此…甚至… mở rộng tăng cấp|方案节省了时间，___，还降低了错误率。|不仅如此|换言之,归根结底,与之相反|不仅如此 chuyển ý bổ sung thêm lợi ích hoặc mức độ cao hơn cho câu trước.
+5|反而 chỉ kết quả trái ngược|加了太多限制，效率___下降了。|反而|因此,从而,进而|反而 đánh dấu kết quả ngược với điều người nói hoặc người nghe dự đoán.
+6|宁可…也… chọn lựa dứt khoát|我们___放慢进度，也要保证产品安全。|宁可|即使,除非,既然|宁可 chọn phương án chấp nhận trả giá để giữ điều quan trọng hơn ở vế 也.
+6|以便 chỉ mục đích hành động|请把操作步骤写清楚，___新人快速上手。|以便|以免,因此,从而|以便 + mục đích muốn đạt được; phân biệt rõ với 以免 + điều cần tránh.
+6|由此可见 rút ra nhận định từ chứng cứ|两次测试结果一致，___该方案确实有效。|由此可见|与此同时,换言之,退一步说|由此可见 giới thiệu kết luận được suy ra trực tiếp từ dữ kiện vừa nêu.
+6|换句话说 diễn đạt rõ hơn|项目延期了，___，下周才能开始测试。|换句话说|尽管如此,与此同时,无论如何|换句话说 diễn giải lại cùng một ý bằng cách nói cụ thể hơn cho người nghe.
+7|以致 dẫn đến hệ quả ngoài ý muốn|信息传达不够清晰，___多个部门重复工作。|以致|以便,以免,从而|以致 thường nối nguyên nhân với hệ quả bất lợi hoặc ngoài dự kiến.
+7|与其说…倒不如说… hiệu chỉnh nhận định|与其说这是技术限制，___说是流程设计问题。|倒不如|莫不如,总而言之,由此可见|Điều chỉnh cách gọi bản chất vấn đề theo hướng chính xác hơn.
+7|不仅…更… nhấn mạnh lớp ý sâu|公开数据不仅能接受检验，___能促进后续研究。|更|却,而,则|不仅…更… chuyển từ mức độ cơ bản sang tác động quan trọng hơn.
+7|进而 nối bước phát triển tiếp theo|团队先统一标准，___比较不同城市的实践。|进而|反而,尽管,除非|进而 chỉ hành động tiếp nối trên nền tảng của bước trước đã hoàn thành.
+8|退一步说 nhượng bộ để kiểm chứng lập luận|___，即便数据完全准确，这一推论也过于绝对。|退一步说|由此可见,换言之,归根结底|退一步说 tạm giả định nhượng bộ cho phía đối lập nhưng chứng minh lập luận vẫn chưa đứng vững.
+8|以…为前提 nêu điều kiện tiên quyết|任何改革都应___充分调研为前提。|以|由,按,从|以…为前提 chỉ điều kiện nền tảng phải có trước khi triển khai.
+8|莫过于 chọn mức tiêu biểu nhất|评估公共服务时，最容易忽略的___隐性时间成本。|莫过于|莫非是,未必是,无非是|最…莫过于… nêu ví dụ điển hình nhất của tính chất vừa đề cập.
+8|无非是 giới hạn phạm vi nguyên nhân|出现分歧的原因，___目标排序不同。|无非是|莫过于,意味着,取决于|无非是 thu gọn nguyên nhân vào vài điểm cốt lõi, tránh mở rộng suy diễn vô căn cứ.
+9|诚如…所言 dẫn ý rồi giới hạn lại|___前文所言，效率提升可观，但公平维度仍待检验。|诚如|倘若,除非,鉴于|诚如…所言 thừa nhận phần hợp lý trong nguồn trích dẫn trước khi mở phần bổ sung hoặc phản biện.
+9|耐人寻味的是 nêu chi tiết gợi suy nghĩ|___，参与度最高的小组反而提出了最多修改意见。|耐人寻味的是|与此同时,换言之,由此可见|Dẫn ra một nghịch lý hoặc chi tiết đáng phân tích sâu hơn về mặt cơ chế.
+9|相形之下 đối chiếu sau khi đặt cạnh nhau|早期方案注重速度；___，新框架更强调可追溯性。|相形之下|不仅如此,归根结底,充其量|相形之下 đặt hai đối tượng cạnh nhau để làm nổi bật điểm khác biệt chính.
+9|绝非…所能… bác bỏ khái quát quá mức|复杂社会现象的成因，___单一模型所能完整解释。|绝非|诚如,无非,充其量|绝非…所能… phủ định dứt khoát khả năng bao quát của một yếu tố đơn lẻ.
 `.trim();
 export const hskGrammar:HskGrammar[]=rows.split('\n').map(row=>{const [level,focus,sentence,answer,wrong,note]=row.split('|');return {level:Number(level),focus,sentence,answer,wrong:wrong.split(','),note};});

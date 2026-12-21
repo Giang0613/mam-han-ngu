@@ -2,9 +2,20 @@ import ui from './ui.en.json';
 import content from './content.en.json';
 import overrides from './overrides.en.json';
 import reviewed from './reviewed.en.json';
+import sproutCourse from './sprout-course.en.json';
+import sproutHsk2 from './sprout-hsk2-course.en.json';
+import sproutHsk3 from './sprout-hsk3-course.en.json';
+import sproutHsk4 from './sprout-hsk4-course.en.json';
+import sproutHsk5 from './sprout-hsk5-course.en.json';
+import sproutHsk6 from './sprout-hsk6-course.en.json';
+import passageUi from './passage-cloze.en.json';
+import {passageClozeEnglish} from '../hsk/passage-cloze';
+import {hskEnglishExtras} from '../hsk/english-extras';
+import {readingEnglish} from '../reading-data';
+import {pinyinEnglish} from '../pinyin-data';
 import type {Locale} from './types';
 
-const authored:Record<string,string>={...overrides,...reviewed};
+const authored:Record<string,string>={...overrides,...readingEnglish,...pinyinEnglish,...reviewed,...sproutCourse,...sproutHsk2,...sproutHsk3,...sproutHsk4,...sproutHsk5,...sproutHsk6,...passageClozeEnglish,...passageUi,...hskEnglishExtras};
 const catalog:Record<string,string>={...content,...ui,...authored};
 const escape=(s:string)=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 // Wildcards are executable matching rules: use only authored templates, never

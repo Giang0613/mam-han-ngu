@@ -1,0 +1,290 @@
+[
+  {
+    "zh": "可以",
+    "meaning": {
+      "vi": "có thể, được phép",
+      "en": "may; can"
+    },
+    "pinyin": "kě yǐ"
+  },
+  {
+    "zh": "以后",
+    "meaning": {
+      "vi": "sau đó; sau khi",
+      "en": "after; afterward"
+    },
+    "pinyin": "yǐ hòu"
+  },
+  {
+    "zh": "自己",
+    "meaning": {
+      "vi": "bản thân",
+      "en": "oneself"
+    },
+    "pinyin": "zì jǐ"
+  },
+  {
+    "zh": "每天",
+    "meaning": {
+      "vi": "mỗi ngày",
+      "en": "every day"
+    },
+    "pinyin": "měi tiān"
+  },
+  {
+    "zh": "大家",
+    "meaning": {
+      "vi": "mọi người",
+      "en": "everyone"
+    },
+    "pinyin": "dà jiā"
+  },
+  {
+    "zh": "只",
+    "meaning": {
+      "vi": "chỉ",
+      "en": "only"
+    },
+    "pinyin": "zhī"
+  },
+  {
+    "zh": "张",
+    "meaning": {
+      "vi": "lượng từ cho giấy, ảnh, bàn",
+      "en": "measure word for sheets, photos, and tables"
+    },
+    "pinyin": "zhāng"
+  },
+  {
+    "zh": "照片",
+    "meaning": {
+      "vi": "bức ảnh",
+      "en": "photograph"
+    },
+    "pinyin": "zhào piàn"
+  },
+  {
+    "zh": "位",
+    "meaning": {
+      "vi": "lượng từ lịch sự cho người",
+      "en": "polite measure word for people"
+    },
+    "pinyin": "wèi"
+  },
+  {
+    "zh": "台",
+    "meaning": {
+      "vi": "lượng từ cho máy móc",
+      "en": "measure word for machines"
+    },
+    "pinyin": "tái"
+  },
+  {
+    "zh": "已经",
+    "meaning": {
+      "vi": "đã",
+      "en": "already"
+    },
+    "pinyin": "yǐ jīng"
+  },
+  {
+    "zh": "方向",
+    "meaning": {
+      "vi": "phương hướng",
+      "en": "direction"
+    },
+    "pinyin": "fāng xiàng"
+  },
+  {
+    "zh": "北",
+    "meaning": {
+      "vi": "bắc",
+      "en": "north"
+    },
+    "pinyin": "běi"
+  },
+  {
+    "zh": "南",
+    "meaning": {
+      "vi": "nam",
+      "en": "south"
+    },
+    "pinyin": "nán"
+  },
+  {
+    "zh": "年",
+    "meaning": {
+      "vi": "năm",
+      "en": "year"
+    },
+    "pinyin": "nián"
+  },
+  {
+    "zh": "碗",
+    "meaning": {
+      "vi": "bát; lượng từ bát",
+      "en": "bowl; bowlful"
+    },
+    "pinyin": "wǎn"
+  },
+  {
+    "zh": "角",
+    "meaning": {
+      "vi": "hào (1/10 tệ)",
+      "en": "jiao (one tenth of a yuan)"
+    },
+    "pinyin": "jiǎo"
+  },
+  {
+    "zh": "过马路",
+    "meaning": {
+      "vi": "qua đường",
+      "en": "cross a street"
+    },
+    "pinyin": "guò mǎ lù"
+  },
+  {
+    "zh": "小心",
+    "meaning": {
+      "vi": "cẩn thận",
+      "en": "be careful"
+    },
+    "pinyin": "xiǎo xīn"
+  },
+  {
+    "zh": "完",
+    "meaning": {
+      "vi": "xong",
+      "en": "finish"
+    },
+    "pinyin": "wán"
+  },
+  {
+    "zh": "首",
+    "meaning": {
+      "vi": "lượng từ bài hát, thơ",
+      "en": "measure word for songs and poems"
+    },
+    "pinyin": "shǒu"
+  },
+  {
+    "zh": "步",
+    "meaning": {
+      "vi": "bước",
+      "en": "step"
+    },
+    "pinyin": "bù"
+  },
+  {
+    "zh": "跑步",
+    "meaning": {
+      "vi": "chạy bộ",
+      "en": "run; jog"
+    },
+    "pinyin": "pǎo bù"
+  },
+  {
+    "zh": "大声",
+    "meaning": {
+      "vi": "to tiếng",
+      "en": "loudly"
+    },
+    "pinyin": "dà shēng"
+  },
+  {
+    "zh": "方便",
+    "meaning": {
+      "vi": "thuận tiện",
+      "en": "convenient"
+    },
+    "pinyin": "fāng biàn"
+  },
+  {
+    "zh": "同事",
+    "meaning": {
+      "vi": "đồng nghiệp",
+      "en": "colleague"
+    },
+    "pinyin": "tóng shì"
+  },
+  {
+    "zh": "不舒服",
+    "meaning": {
+      "vi": "khó chịu; không khỏe",
+      "en": "uncomfortable; unwell"
+    },
+    "pinyin": "bù shū fú"
+  },
+  {
+    "zh": "轻轻",
+    "meaning": {
+      "vi": "nhẹ nhàng",
+      "en": "gently"
+    },
+    "pinyin": "qīng qīng"
+  },
+  {
+    "zh": "活儿",
+    "meaning": {
+      "vi": "việc làm",
+      "en": "work; task"
+    },
+    "pinyin": "huó ér"
+  },
+  {
+    "zh": "让",
+    "meaning": {
+      "vi": "để; bảo ai làm gì",
+      "en": "let; ask someone to do"
+    },
+    "pinyin": "ràng"
+  },
+  {
+    "zh": "把",
+    "meaning": {
+      "vi": "đưa đồ vật lên trước động từ trong mẫu xử lý",
+      "en": "marker placing an affected object before its action"
+    },
+    "pinyin": "bǎ"
+  },
+  {
+    "zh": "再",
+    "meaning": {
+      "vi": "lại; rồi (việc tiếp theo)",
+      "en": "again; then"
+    },
+    "pinyin": "zài"
+  },
+  {
+    "zh": "每",
+    "meaning": {
+      "vi": "mỗi",
+      "en": "every"
+    },
+    "pinyin": "měi"
+  },
+  {
+    "zh": "可是",
+    "meaning": {
+      "vi": "nhưng",
+      "en": "but"
+    },
+    "pinyin": "kě shì"
+  },
+  {
+    "zh": "介绍",
+    "meaning": {
+      "vi": "giới thiệu",
+      "en": "introduce"
+    },
+    "pinyin": "jiè shào"
+  },
+  {
+    "zh": "清楚",
+    "meaning": {
+      "vi": "rõ ràng",
+      "en": "clear"
+    },
+    "pinyin": "qīng chǔ"
+  }
+]

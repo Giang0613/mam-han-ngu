@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sprout-hsk3-v1-01-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chuyển sang phòng trọ mới gần trường",
+    "prompt": "Nói 6–8 câu kể về một lần dọn phòng hoặc chuyển chỗ ở. Dùng ít nhất bốn từ mới như 搬家、房东、家具、整理、整齐.",
+    "model": "搬完箱子后，两人一起打扫地面，还把零碎的物品分类放好，房间很快显得既宽敞又整齐。 出门倒水时，楼下的保安微笑着提醒安安记好门卡号。安安觉得这片小区环境友好，住在这里一定很开心。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-01-writing",
+    "kind": "writing",
+    "title": "Viết · Chuyển sang phòng trọ mới gần trường",
+    "prompt": "Viết 80–100 chữ Hán mô tả căn phòng mới của bạn hoặc của An An, nêu rõ đồ đạc, môi trường xung quanh và cảm nhận.",
+    "model": "搬完箱子后，两人一起打扫地面，还把零碎的物品分类放好，房间很快显得既宽敞又整齐。 出门倒水时，楼下的保安微笑着提醒安安记好门卡号。安安觉得这片小区环境友好，住在这里一定很开心。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-02-speaking",
+    "kind": "speaking",
+    "title": "Nói · Gia đình, quê hương và giữ liên lạc",
+    "prompt": "Nói 6–8 câu giới thiệu quê hương và gia đình bạn, đồng thời kể bạn thường giữ liên lạc với bố mẹ, người thân thế nào.",
+    "model": "晚饭后，小禾拿出家乡寄来的照片给安安看，讲起全家一起过节时的趣事，两个人的感情又深了一层。 虽然各家亲友和员工家属离得有些远，但只要经常视频问候，彼此的关系就不会淡下来，距离再远也像在身边。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-02-writing",
+    "kind": "writing",
+    "title": "Viết · Gia đình, quê hương và giữ liên lạc",
+    "prompt": "Viết 80–100 chữ Hán về một người bạn thân hoặc người thân ở quê nhà mà bạn hay liên lạc.",
+    "model": "晚饭后，小禾拿出家乡寄来的照片给安安看，讲起全家一起过节时的趣事，两个人的感情又深了一层。 虽然各家亲友和员工家属离得有些远，但只要经常视频问候，彼此的关系就不会淡下来，距离再远也像在身边。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-03-speaking",
+    "kind": "speaking",
+    "title": "Nói · Mua sắm quần áo và thanh toán ở chợ cuối tuần",
+    "prompt": "Nói 6–8 câu kể một lần đi mua quần áo hoặc đồ dùng, dùng các từ như 服装、适合、价格、现金、支付.",
+    "model": "店员见安安仔细挑选，不仅耐心地帮她找尺码，还告诉她买满三件能再便宜二十块。 结账的时候，小禾习惯带着零散现金，而安安直接用手机扫码支付，很快就付完了全款提袋回家。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-03-writing",
+    "kind": "writing",
+    "title": "Viết · Mua sắm quần áo và thanh toán ở chợ cuối tuần",
+    "prompt": "Viết 80–100 chữ Hán kể trải nghiệm chọn đồ và trả tiền ở một cửa hàng quen.",
+    "model": "店员见安安仔细挑选，不仅耐心地帮她找尺码，还告诉她买满三件能再便宜二十块。 结账的时候，小禾习惯带着零散现金，而安安直接用手机扫码支付，很快就付完了全款提袋回家。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-04-speaking",
+    "kind": "speaking",
+    "title": "Nói · Thưởng thức món ngon và chọn đồ uống ít ngọt",
+    "prompt": "Nói 6–8 câu về đồ ăn và thức uống bạn thích, giải thích món nào nhiều dinh dưỡng và cách bạn giảm đường hằng ngày.",
+    "model": "路过对面咖啡馆时，里面飘出阵阵香浓的气味，小禾说周末复习功课时最喜欢点一杯黑咖啡提神。 买东西前，安安总习惯看看食品包装上的配料和日期，她相信吃得健康、注意均衡搭配才让人每天有精神。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-04-writing",
+    "kind": "writing",
+    "title": "Viết · Thưởng thức món ngon và chọn đồ uống ít ngọt",
+    "prompt": "Viết 80–100 chữ Hán về một bữa ăn đơn giản nhưng đủ dinh dưỡng mà bạn từng nấu hoặc ăn cùng bạn bè.",
+    "model": "路过对面咖啡馆时，里面飘出阵阵香浓的气味，小禾说周末复习功课时最喜欢点一杯黑咖啡提神。 买东西前，安安总习惯看看食品包装上的配料和日期，她相信吃得健康、注意均衡搭配才让人每天有精神。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-1-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ngày chủ nhật tiếp đón bạn trong phòng mới",
+    "prompt": "Nói 6–8 câu kết nối các tình huống Chặng 1: kể chuyện chuyển phòng mới, gọi hỏi thăm gia đình và đón bạn bè đến chơi uống trà.",
+    "model": "两个人一边泡着不加糖的热茶，一边算了算这周买菜付出的价钱，发现附近小吃和水果的价格比想象中更实惠。 聊起未来几个月的学习打算，两人互相鼓励要保持规律作息，就算离父母和亲人远一些，也能把每天的日子过得踏实温暖。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-1-writing",
+    "kind": "writing",
+    "title": "Viết · Ngày chủ nhật tiếp đón bạn trong phòng mới",
+    "prompt": "Viết 100–120 chữ Hán kể một buổi cuối tuần mời bạn đến phòng trọ mới, sử dụng ít nhất năm từ đã học trong Chặng 1.",
+    "model": "两个人一边泡着不加糖的热茶，一边算了算这周买菜付出的价钱，发现附近小吃和水果的价格比想象中更实惠。 聊起未来几个月的学习打算，两人互相鼓励要保持规律作息，就算离父母和亲人远一些，也能把每天的日子过得踏实温暖。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-05-speaking",
+    "kind": "speaking",
+    "title": "Nói · Học kỳ mới và phương pháp chuẩn bị bài",
+    "prompt": "Nói 6–8 câu chia sẻ phương pháp học nghe – viết hiệu quả của bạn, dùng các từ 专业、教材、预习、基础、进步.",
+    "model": "周三晚上的辅导课上，林老师耐心地指导几名新同学改写短文，让大家把课文中新学的连接词用到自己的句子里。 安安把老师的修改意见一条一条抄在笔记本末尾，又订好下周听力练习的小计划，心里对新学期充满期待。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-05-writing",
+    "kind": "writing",
+    "title": "Viết · Học kỳ mới và phương pháp chuẩn bị bài",
+    "prompt": "Viết 80–100 chữ Hán nêu mục tiêu và kế hoạch chuẩn bị bài cho một môn học mới.",
+    "model": "周三晚上的辅导课上，林老师耐心地指导几名新同学改写短文，让大家把课文中新学的连接词用到自己的句子里。 安安把老师的修改意见一条一条抄在笔记本末尾，又订好下周听力练习的小计划，心里对新学期充满期待。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-06-speaking",
+    "kind": "speaking",
+    "title": "Nói · Cuộc họp phòng ban và phân công nhiệm vụ",
+    "prompt": "Nói 6–8 câu kể một lần bạn họp nhóm trên lớp hoặc công ty, nêu rõ ai phụ trách phần nào và mọi người phối hợp ra sao.",
+    "model": "合作社里的几名年轻员工与学生骨干坐在一起核对清单，明确每项工作的责任人，并约定下周五以前交初稿。 只要前后两个小组互相配合、步调一致，再繁琐的活动流程也能井井有条地完成，不会耽误正式开幕。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-06-writing",
+    "kind": "writing",
+    "title": "Viết · Cuộc họp phòng ban và phân công nhiệm vụ",
+    "prompt": "Viết 80–100 chữ Hán lập kế hoạch phân công ngắn cho một buổi sinh hoạt câu lạc bộ.",
+    "model": "合作社里的几名年轻员工与学生骨干坐在一起核对清单，明确每项工作的责任人，并约定下周五以前交初稿。 只要前后两个小组互相配合、步调一致，再繁琐的活动流程也能井井有条地完成，不会耽误正式开幕。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-07-speaking",
+    "kind": "speaking",
+    "title": "Nói · Làm thủ tục giấy tờ và gửi email đúng quy trình",
+    "prompt": "Nói 6–8 câu hướng dẫn một người bạn làm thẻ sinh viên hoặc thẻ thư viện bằng các từ 手续、表格、证明、发送、修改.",
+    "model": "安安认真核对表格里的出生年月和宿舍号，发现有一栏写错了几个字母，立刻打开电脑细心修改过来。 办好卡以后，她把回执单号和重要时间记录在日历里，笑说学会按步骤处理日常事务，自己又独立了不少。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-07-writing",
+    "kind": "writing",
+    "title": "Viết · Làm thủ tục giấy tờ và gửi email đúng quy trình",
+    "prompt": "Viết 80–100 chữ Hán kể lại một lần bạn làm thủ tục hoặc gửi tài liệu qua email.",
+    "model": "安安认真核对表格里的出生年月和宿舍号，发现有一栏写错了几个字母，立刻打开电脑细心修改过来。 办好卡以后，她把回执单号和重要时间记录在日历里，笑说学会按步骤处理日常事务，自己又独立了不少。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-08-speaking",
+    "kind": "speaking",
+    "title": "Nói · Vượt qua khó khăn và tổng kết thành quả",
+    "prompt": "Nói 6–8 câu kể về một dự án hoặc kỳ ôn tập khó mà bạn từng kiên trì hoàn thành, dùng các từ 困难、克服、坚持、目标、终于.",
+    "model": "在三个多星期的实践里，同学们坚持每天傍晚碰头讨论十分钟，有分歧就摆出数据慢慢商量，从不轻易放弃。 汇报会圆满结束以后，小禾把修改后的资料打包发给学弟学妹参考，希望大家都能从这次经历里收获成长与信心。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-08-writing",
+    "kind": "writing",
+    "title": "Viết · Vượt qua khó khăn và tổng kết thành quả",
+    "prompt": "Viết 80–100 chữ Hán tổng kết kinh nghiệm từ một lần làm bài tập nhóm hoặc công việc thực tế.",
+    "model": "在三个多星期的实践里，同学们坚持每天傍晚碰头讨论十分钟，有分歧就摆出数据慢慢商量，从不轻易放弃。 汇报会圆满结束以后，小禾把修改后的资料打包发给学弟学妹参考，希望大家都能从这次经历里收获成长与信心。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-2-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hội thảo chia sẻ kinh nghiệm học tập đầu kỳ",
+    "prompt": "Nói 6–8 câu tổng kết chặng đường học tập và làm việc nhóm trong Chặng 2, dùng ít nhất năm từ mới vừa ôn.",
+    "model": "大家配合老师复印了学习手册，把常用手续和例句记在附录里。 周五会议结束时，全班总结：只要不怕困难并逐步克服，每个人都能达到目标。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-2-writing",
+    "kind": "writing",
+    "title": "Viết · Hội thảo chia sẻ kinh nghiệm học tập đầu kỳ",
+    "prompt": "Viết 100–120 chữ Hán kể lại một tuần bận rộn nhưng đạt kết quả tốt nhờ sắp xếp lịch và phối hợp với mọi người.",
+    "model": "大家配合老师复印了学习手册，把常用手续和例句记在附录里。 周五会议结束时，全班总结：只要不怕困难并逐步克服，每个人都能达到目标。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-09-speaking",
+    "kind": "speaking",
+    "title": "Nói · Đặt tour đi Vạn Lý Trường Thành và miền quê",
+    "prompt": "Nói 6–8 câu kể về một chuyến du lịch hoặc kế hoạch đi chơi xa, dùng các từ 路线、订、行李、景色、拍.",
+    "model": "出发前的周末，两人核对了车次和景点开放时间，特意在背包里备好水壶、雨衣和常备零钱。 表哥来玩的三天里游兴很浓，一路赞叹古建筑雄伟，还说下次春暖花开时要带父母再来深度游一次。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-09-writing",
+    "kind": "writing",
+    "title": "Viết · Đặt tour đi Vạn Lý Trường Thành và miền quê",
+    "prompt": "Viết 80–100 chữ Hán giới thiệu một điểm tham quan bạn thích, nêu cách đi lại, cảnh đẹp và điều đáng nhớ.",
+    "model": "出发前的周末，两人核对了车次和景点开放时间，特意在背包里备好水壶、雨衣和常备零钱。 表哥来玩的三天里游兴很浓，一路赞叹古建筑雄伟，还说下次春暖花开时要带父母再来深度游一次。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-10-speaking",
+    "kind": "speaking",
+    "title": "Nói · Rèn luyện thể thao, tinh thần đồng đội và giữ sức khỏe",
+    "prompt": "Nói 6–8 câu về môn thể thao bạn hay tập hoặc một trận thi đấu đáng nhớ, dùng từ 比赛、跑步、教练、团结、赢.",
+    "model": "无论参赛选手最终是否拿到金牌，只要全队团结一致、认真执行平时的训练动作，赛场上的汗水就已经很有价值。 第二天下午，小禾和恢复过来的队友上场奋力拼搏。不管比赛最终是赢还是输，观众席上都响起了长久的掌声。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-10-writing",
+    "kind": "writing",
+    "title": "Viết · Rèn luyện thể thao, tinh thần đồng đội và giữ sức khỏe",
+    "prompt": "Viết 80–100 chữ Hán kể thói quen vận động để giữ sức khỏe và cảm giác khi tập cùng bạn bè.",
+    "model": "无论参赛选手最终是否拿到金牌，只要全队团结一致、认真执行平时的训练动作，赛场上的汗水就已经很有价值。 第二天下午，小禾和恢复过来的队友上场奋力拼搏。不管比赛最终是赢还是输，观众席上都响起了长久的掌声。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-11-speaking",
+    "kind": "speaking",
+    "title": "Nói · Sống xanh, tiết kiệm tài nguyên và gần gũi thiên nhiên",
+    "prompt": "Nói 6–8 câu chia sẻ hai thói quen sống xanh của bạn, dùng từ 环境、保护、节约、浪费、自然.",
+    "model": "在林老师的鼓励下，班里买了几袋小菜种子和花盆，放在宿舍向阳的窗台上观察它们一天天生长变化。 慢慢照顾一株绿苗的过程，让同学们真正体会到土地的可贵，也更珍惜每一顿普通又营养的米饭蔬菜。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-11-writing",
+    "kind": "writing",
+    "title": "Viết · Sống xanh, tiết kiệm tài nguyên và gần gũi thiên nhiên",
+    "prompt": "Viết 80–100 chữ Hán đề xuất một hoạt động bảo vệ môi trường nhỏ tại trường học hoặc khu phố.",
+    "model": "在林老师的鼓励下，班里买了几袋小菜种子和花盆，放在宿舍向阳的窗台上观察它们一天天生长变化。 慢慢照顾一株绿苗的过程，让同学们真正体会到土地的可贵，也更珍惜每一顿普通又营养的米饭蔬菜。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-12-speaking",
+    "kind": "speaking",
+    "title": "Nói · Công nghệ và ứng dụng số giúp học tập thuận tiện hơn",
+    "prompt": "Nói 6–8 câu giới thiệu một ứng dụng hoặc thiết bị công nghệ giúp bạn học ngoại ngữ tốt hơn, dùng từ 科技、功能、应用、显示、方式.",
+    "model": "下午全班参观实验室时，一位年轻的软件工程师用生活化的比喻解释机器原理，告诉大家每一项实用的发明背后都需要耐心打磨。 回宿舍的路上，同学们讨论起创新技术怎么帮助农村医院看片和远程上课，觉得好工具终究是为了服务普通人的生活。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-12-writing",
+    "kind": "writing",
+    "title": "Viết · Công nghệ và ứng dụng số giúp học tập thuận tiện hơn",
+    "prompt": "Viết 80–100 chữ Hán nêu mặt lợi của Internet đối với việc học và một lưu ý để dùng thiết bị hợp lý.",
+    "model": "下午全班参观实验室时，一位年轻的软件工程师用生活化的比喻解释机器原理，告诉大家每一项实用的发明背后都需要耐心打磨。 回宿舍的路上，同学们讨论起创新技术怎么帮助农村医院看片和远程上课，觉得好工具终究是为了服务普通人的生活。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-3-speaking",
+    "kind": "speaking",
+    "title": "Nói · Cuối tuần xanh: dã ngoại lành mạnh cùng công nghệ hữu ích",
+    "prompt": "Nói 6–8 câu kể một buổi đi chơi cuối tuần kết hợp vận động nhẹ, giữ vệ sinh môi trường và dùng bản đồ số.",
+    "model": "周六上午到达山脚，同学们寄放多余行李，迎着阳光欣赏蓝天和美丽的青石小路。 回程路上大家翻看合影作纪念，感到只要坚持运动、保护环境并善用工具，旅途就很充实。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-3-writing",
+    "kind": "writing",
+    "title": "Viết · Cuối tuần xanh: dã ngoại lành mạnh cùng công nghệ hữu ích",
+    "prompt": "Viết 100–120 chữ Hán tổng hợp một chuyến đi ngắn ngoài trời có lồng ghép mẹo bảo vệ thiên nhiên và giữ sức khỏe.",
+    "model": "周六上午到达山脚，同学们寄放多余行李，迎着阳光欣赏蓝天和美丽的青石小路。 回程路上大家翻看合影作纪念，感到只要坚持运动、保护环境并善用工具，旅途就很充实。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-13-speaking",
+    "kind": "speaking",
+    "title": "Nói · Đêm nghệ thuật, sân khấu và làn điệu truyền thống",
+    "prompt": "Nói 6–8 câu kể về một chương trình văn nghệ, hòa nhạc hoặc vở kịch ấn tượng mà bạn từng xem, dùng từ 演出、舞台、歌声、观众、精彩.",
+    "model": "中场休息时，两人看展板上的剧目介绍，发现戏曲把诗歌与神态结合得很好。 走出大门时，安安说这晚对舞台美学印象很深，回去要借戏曲故事集仔细读。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-13-writing",
+    "kind": "writing",
+    "title": "Viết · Đêm nghệ thuật, sân khấu và làn điệu truyền thống",
+    "prompt": "Viết 80–100 chữ Hán giới thiệu một loại hình nghệ thuật truyền thống hoặc hiện đại ở quê hương bạn.",
+    "model": "中场休息时，两人看展板上的剧目介绍，发现戏曲把诗歌与神态结合得很好。 走出大门时，安安说这晚对舞台美学印象很深，回去要借戏曲故事集仔细读。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-14-speaking",
+    "kind": "speaking",
+    "title": "Nói · Đọc bản tin đáng tin cậy và giữ thói quen kiểm chứng",
+    "prompt": "Nói 6–8 câu kể cách bạn theo dõi tin tức hằng ngày và phân biệt tin xác thực, dùng từ 媒体、消息、标题、内容、真实.",
+    "model": "周末阅览室里总有学生安静读新杂志，不少读者还会顺手写几句读书随笔。 晚上回宿舍，两人听电台播放轻音乐，都觉得查清信息来源是必备的好习惯。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-14-writing",
+    "kind": "writing",
+    "title": "Viết · Đọc bản tin đáng tin cậy và giữ thói quen kiểm chứng",
+    "prompt": "Viết 80–100 chữ Hán tóm tắt một bản tin hay bài báo hữu ích bạn từng đọc và nêu lý do bạn tin cậy nguồn đó.",
+    "model": "周末阅览室里总有学生安静读新杂志，不少读者还会顺手写几句读书随笔。 晚上回宿舍，两人听电台播放轻音乐，都觉得查清信息来源是必备的好习惯。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-15-speaking",
+    "kind": "speaking",
+    "title": "Nói · Giữ tâm lý vững vàng và trao đổi quan điểm khách quan",
+    "prompt": "Nói 6–8 câu kể một lần bạn vượt qua cảm giác hồi hộp hoặc trao đổi nhẹ nhàng khi bất đồng quan điểm, dùng từ 紧张、理解、同意、反对、客观.",
+    "model": "安安回想这段经历，觉得遇上坦诚的朋友真幸运，心里充满安稳的幸福。 汇报那天，她深吸一口气讲完五分钟，台下师生微笑鼓掌，赞她从容又清晰。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-15-writing",
+    "kind": "writing",
+    "title": "Viết · Giữ tâm lý vững vàng và trao đổi quan điểm khách quan",
+    "prompt": "Viết 80–100 chữ Hán dùng mẫu 在我看来 để chia sẻ quan điểm về cách giữ tâm lý bình tĩnh trước kỳ thi.",
+    "model": "安安回想这段经历，觉得遇上坦诚的朋友真幸运，心里充满安稳的幸福。 汇报那天，她深吸一口气讲完五分钟，台下师生微笑鼓掌，赞她从容又清晰。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-16-speaking",
+    "kind": "speaking",
+    "title": "Nói · Trải nghiệm tình nguyện và ước mơ tương lai",
+    "prompt": "Nói 6–8 câu chia sẻ trải nghiệm phục vụ cộng đồng hoặc một điểm bạn tự hào đã trưởng thành, nêu rõ ước mơ tương lai.",
+    "model": "在服务台忙碌两天后，两人在引路与翻译中体会到微笑交流的温暖力量。 展会落幕时大家在广场合影：不管将来去哪座城市，都要记住今天的初心。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-16-writing",
+    "kind": "writing",
+    "title": "Viết · Trải nghiệm tình nguyện và ước mơ tương lai",
+    "prompt": "Viết 80–100 chữ Hán nhìn lại điểm mạnh, điểm cần sửa của bản thân và dự định học tập tiếp theo.",
+    "model": "在服务台忙碌两天后，两人在引路与翻译中体会到微笑交流的温暖力量。 展会落幕时大家在广场合影：不管将来去哪座城市，都要记住今天的初心。",
+    "minimum": 80,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-4-speaking",
+    "kind": "speaking",
+    "title": "Nói · Nhìn lại trọn chặng: văn hóa, góc nhìn và ước mơ mới",
+    "prompt": "Nói 6–8 câu tổng kết những điều tâm đắc nhất sau 16 bài học HSK 3 và kế hoạch học tiếng Trung tiếp theo của bạn.",
+    "model": "林老师总结说：学外语不只是记生词，更是用乐观与理解走近另一种文化。 走出教室时，两人约定继续多读报刊。面对将来，安安不再紧张，心里充满力量。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk3-v1-review-4-writing",
+    "kind": "writing",
+    "title": "Viết · Nhìn lại trọn chặng: văn hóa, góc nhìn và ước mơ mới",
+    "prompt": "Viết 100–120 chữ Hán nêu cảm nhận về một kỷ niệm văn hóa hoặc giao lưu bạn đã trải qua khi học tiếng Trung.",
+    "model": "林老师总结说：学外语不只是记生词，更是用乐观与理解走近另一种文化。 走出教室时，两人约定继续多读报刊。面对将来，安安不再紧张，心里充满力量。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  }
+]

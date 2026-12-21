@@ -1,4 +1,7 @@
-import {mandarinAudio,mandarinAudioRevision} from '@/lib/server/mandarin-audio';
+import {mandarinAudio,MANDARIN_AUDIO_REVISION,MANDARIN_AUDIO_CONTENT_TYPE,MANDARIN_AUDIO_CLIENT_RATE} from '@/lib/server/mandarin-audio';
+import {sqlite} from '@/db';
+import {reservePublicUsage} from '@/lib/server/study-guards';
+import {StudyError} from '@/lib/server/study-error';
 import {validSpeechReading} from '@/lib/speech-reading';
 export const runtime='nodejs';
 export async function GET(request:Request){
@@ -9,6 +12,6 @@ export async function GET(request:Request){
  if(!text||text.length>2400||!/[\p{Script=Han}]/u.test(text)||!/^[\p{Script=Han}\d\s，。！？、；：…“”‘’（）％%·]+$/u.test(text))return Response.json({error:'Văn bản đọc không hợp lệ.'},{status:400});
  const reading=params.get('py')||'';
  if(reading.length>12000||!validSpeechReading(text,reading))return Response.json({error:'Pinyin chưa khớp với chữ Hán.'},{status:400});
- try{const audio=await mandarinAudio(text,rate,reading);return new Response(new Uint8Array(audio),{headers:{'Content-Type':'audio/wav','Cache-Control':'private, max-age=86400','X-Audio-Revision':mandarinAudioRevision(text,reading),'X-Content-Type-Options':'nosniff'}});}
- catch{return Response.json({error:'Chưa tạo được giọng mẫu. Hãy kiểm tra kết nối mạng và thử lại.'},{status:503,headers:{'Cache-Control':'no-store'}});}
+ try{reservePublicUsage(sqlite,request,'audio');const audio=await mandarinAudio(text,rate,reading);return new Response(new Uint8Array(audio),{headers:{'Content-Type':MANDARIN_AUDIO_CONTENT_TYPE,'X-Audio-Playback-Rate':String(MANDARIN_AUDIO_CLIENT_RATE?rate:1),'Cache-Control':'private, max-age=86400','X-Audio-Revision':MANDARIN_AUDIO_REVISION,'X-Content-Type-Options':'nosniff'}});}
+ catch(error){if(error instanceof StudyError)return Response.json({error:error.message},{status:error.status,headers:{'Cache-Control':'no-store'}});return Response.json({error:'Chưa tạo được giọng mẫu. Hãy kiểm tra kết nối mạng và thử lại.'},{status:503,headers:{'Cache-Control':'no-store'}});}
 }

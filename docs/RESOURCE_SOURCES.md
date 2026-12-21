@@ -1,51 +1,37 @@
-# Supplied learning resources
+# Learning resource scope
 
-**Experimental preview · Bản thử nghiệm.** Content and features are still being
-refined. The project owner requested publication of all supplied project learning
-materials, with personal data excluded.
+**Experimental preview · Bản thử nghiệm.**
 
-**Cre:Thompson HSK 3.0**
+## Retained resources
 
-This credit applies to the supplied HSK 3.0 teaching materials. Original rights
-remain with their respective creators; attribution does not relicense books,
-scans, definitions, examples, translations, answers, or recordings under MIT.
-No additional open-content license was identified in the local source metadata.
+The independent vocabulary corpus contains 11,715 records in 812 lessons.
+CGE and Mandarin Bean references remain in data/hsk-vocabulary-sources.json.
+App levels 7–9 are study subdivisions of the shared advanced source band.
+Dictionary, handwriting, foundation lessons, grammar and Shadowing remain available.
 
-## Included materials
+## Withdrawn book content
 
-- 11,715 vocabulary records organized into all 812 vocabulary lessons.
-- 3 byte-identical supplied HSK 1 PDFs: textbook, workbook, and writing book.
-- 3 publisher reference PDFs with extracted text and minimal source metadata,
-  included under `public/hsk1-materials/reference` so answer verification works
-  from a fresh clone without a private cache. Their hashes are checked against
-  `data/hsk1-materials/editorial/answer-key-audit.json`.
-- All 298 page images, OCR sidecars, reading data, translations, editorial
-  corrections, audio associations, answer keys, and layouts.
-- 272 web learning parts across 15 lessons and a review section.
-- 93 textbook recordings and 491 workbook clips. The existing preference to hide
-  recording 01-1 from study playback is preserved; its source file remains archived.
-- Import, compilation, audit, and verification tools, with model license notices.
+At the owner's request, the supplied HSK 1 book content was removed from this
+development checkout on 2026-10-27: PDF books and publisher references, page images,
+OCR, book lessons, translations, answer keys, textbook/workbook recordings and
+book-specific processing tools. The old book pages, API and static media URLs
+return 404. The source exporter excludes these paths if they are reintroduced.
+Learner answers and progress already in private storage are preserved.
 
-Vocabulary retains CGE and Mandarin Bean source references in
-`data/hsk-vocabulary-sources.json`. Advanced source band 7–9 is subdivided for
-app learning paths; this does not establish separate official exam lists.
-
-The book catalogs are published as `data/materials.en.json` and
-`data/materials-overrides.en.json`. Their former local filenames used the word
-private to distinguish book content; they contain course translations rather than
-learner progress. English translations may be editorial drafts.
-
-Original PDF/audio hashes are retained in `data/hsk1-materials/manifest.json`;
-`EXPORT-MANIFEST.json` records the hash of every published source/resource file.
-Use `/hsk/1/materials` for the web lessons, `/hsk/1/audio` for standalone listening,
-and `/hsk/1/vocabulary` through `/hsk/9/vocabulary` for vocabulary lessons.
+Vocabulary example translations use data/i18n-private.en.json locally and
+data/vocabulary-examples.en.json in source exports; these no longer include
+book-only translation entries. Other content retains its separate license notices.
 
 ## Handwriting stroke data
 
-The practice library includes 3,039 distinct Hanzi from the supplied vocabulary.
-Stroke JSON files are unmodified from [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data)
-2.0.1, with its Arphic Public License retained. Vocabulary groups are not an
-official character syllabus. See [handwriting provenance and checks](HANDWRITING.md).
+The practice library covers 14,382 dictionary characters: 14,333 animated and 49
+with a freehand reference pad, in separate simplified/traditional views.
+Sources include Hanzi Writer Data, AnimCJK, GlyphWiki component geometry,
+Han Ideographs Stroke Order and Rime Stroke under their separate data licenses.
+Of the animated records, 4,550 are automatically composed references that need
+editorial review; they are not independently certified Chinese stroke models.
+Eleven numeric/iteration symbols remain
+explicitly unavailable. See [handwriting provenance and checks](HANDWRITING.md).
 
 ## Private and generated files excluded
 

@@ -15,7 +15,8 @@ type Options = {
 // The Python protocol processes one line at a time. Keep the backlog in Node
 // so queued jobs can expire without leaving more work in the Python stdin pipe.
 export class MandarinWorker {
-  readonly revision = 'bounded-fifo-v1';
+  // Restart a live development worker after the speech runtime/clip upgrade.
+  readonly revision = 'bounded-fifo-v3';
   child: ChildProcessWithoutNullStreams | null = null;
   private active: Task | null = null;
   private waiting: Task[] = [];

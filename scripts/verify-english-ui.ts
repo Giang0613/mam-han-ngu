@@ -5,12 +5,12 @@ import ts from 'typescript';
 import {translate} from '../src/lib/i18n/translate';
 import {countText,dueText,reviewTitle,goalRemaining,streakText} from '../src/lib/i18n/counts';
 import {hskModules} from '../src/lib/hsk/catalog';
-import {scenarios} from '../src/lib/course';
+import {scenarios} from '../src/lib/conversation-scenarios';
 
 // Unlike the older coverage check, include ordinary acute/grave accents.
 // Khó, Bài, and Chính xác were previously missed because these accents also
 // occur in pinyin. Keep the authored phonetic fixtures explicit and unchanged.
-const phonetics=new Set(['xuéxí','mā','má','mǎ','mà','hǎo ma','xué shēng','yín háng','xué · learn','a o e i u ü ai ei ao ou an en ang eng ong ia ie iao iu ian in iang ing iong ua uo uai ui uan un uang ueng üe üan ün']);
+const phonetics=new Set(['xuéxí','mā','má','mǎ','mà','hàn','hǎo ma','xué shēng','yín háng','xué · learn','a o e i u ü ai ei ao ou an en ang eng ong ia ie iao iu ian in iang ing iong ua uo uai ui uan un uang ueng üe üan ün']);
 const missing:string[]=[];let strings=0;
 function walk(dir:string){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
  const file=path.join(dir,entry.name);if(entry.isDirectory()){walk(file);continue;}
@@ -44,6 +44,6 @@ for(const n of [0,1,2,11]){
 }
 const forbidden=/Editor Collections|Lian said|magnetic quantity|dancing|Han with|dot - dot|_Other Organiser|Synchronising folder/;
 for(const unit of hskModules)for(const source of [unit.title,unit.goal,...unit.method,...unit.mistakes])assert.ok(!forbidden.test(translate(source,'en')),unit.id+': '+source);
-assert.deepEqual(scenarios.map(s=>translate(s.title,'en')),['Meeting for the first time','A cup of tea, please','Directions to the station','Lunch with a friend','Changing your travel plans','Sharing your point of view']);
-for(const scenario of scenarios)for(const source of [scenario.goal,scenario.place,...scenario.turns.map(turn=>turn.vi)])assert.ok(!/[đĐăĂâÂêÊôÔơƠưƯ\u1ea0-\u1ef9]/u.test(translate(source,'en')),source);
+assert.deepEqual(scenarios.slice(0,6).map(s=>s.titleEn),['Meeting for the first time','A cup of tea, please','Directions to the station','Lunch with a friend','Changing your travel plans','Sharing your point of view']);
+for(const scenario of scenarios)for(const source of [scenario.titleEn,scenario.goalEn,scenario.placeEn,...scenario.turns.map(turn=>turn.en)])assert.ok(!/[đĐăĂâÂêÊôÔơƠưƯ\u1ea0-\u1ef9]/u.test(source),source);
 console.log(JSON.stringify({uiStrings:strings,hskUnits:hskModules.length,checks:'UI literal coverage including acute accents, reviewed template precedence, singular/plural counts, reading preservation, and corrected practice guidance passed'}));

@@ -1,32 +1,32 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import {bookAudioTracks,playableBookAudio} from '../src/lib/hsk/book-audio';
 
-assert.equal(bookAudioTracks.length,584);
-assert.equal(bookAudioTracks.filter(a=>a.collection==='textbook').length,93);
-assert.equal(bookAudioTracks.filter(a=>a.collection==='workbook').length,491);
-assert.equal(new Set(bookAudioTracks.map(a=>a.id)).size,584);
-assert.equal(new Set(bookAudioTracks.map(a=>a.url)).size,584);
-assert.equal(playableBookAudio.length,583);
-assert.ok(!playableBookAudio.some(a=>a.id==='01-1'));
-for(const track of bookAudioTracks){
- assert.ok(track.lesson>=1&&track.lesson<=16,track.id);
- assert.match(track.url,/^\/hsk1-materials\/(?:audio|workbook-audio)\/[a-zA-Z0-9-]+\.mp3$/);
- const file=path.join('public',track.url.slice(1));
- const bytes=fs.readFileSync(file);
- assert.ok(bytes.length>1000&&bytes.length<100_000_000,file);
- assert.ok(bytes.subarray(0,3).toString()==='ID3'||(bytes[0]===255&&(bytes[1]&224)===224),'Not an MP3 header: '+file);
- if(track.collection==='workbook')assert.ok(track.duration!>0,track.id);
+// A hidden navigation link is insufficient: book files and readers must be gone.
+for(const file of [
+ 'public/hsk1-materials','data/hsk1-materials',
+ 'src/app/hsk/[level]/materials','src/app/hsk/[level]/audio',
+ 'src/app/api/hsk/materials','src/components/study/Hsk1Materials.tsx',
+ 'src/components/study/BookAudioLibrary.tsx','src/lib/hsk/materials-catalog.ts',
+ 'src/lib/hsk/material-answer-keys.json','src/lib/hsk/book-audio.ts',
+])assert.ok(!fs.existsSync(file),'Withdrawn book content remains: '+file);
+
+const words=JSON.parse(fs.readFileSync('data/hsk-vocabulary.json','utf8'));
+const lessons=JSON.parse(fs.readFileSync('data/hsk-vocabulary-lessons.json','utf8'));
+assert.equal(words.length,11715);
+assert.equal(lessons.length,812);
+for(const file of ['src/lib/hsk/catalog.ts','src/lib/hsk/grammar.ts','src/lib/course.ts',
+ 'src/components/study/Flashcards.tsx','src/components/study/Writing.tsx',
+ 'data/cedict.json','public/hanzi/LICENSE.txt','public/fonts/OFL-Manrope.txt',
+ 'CREDITS.md','THIRD_PARTY_NOTICES.md'])assert.ok(fs.existsSync(file),file);
+const landing=fs.readFileSync('src/components/study/Hsk.tsx','utf8');
+assert.ok(!landing.includes('/hsk/1/materials')&&!landing.includes('/hsk/1/audio')&&!landing.includes('HAS_IMPORTED_MATERIALS'));
+const knownBookKeys=['Chào Xiaoyu!','Tôi tên là Lý Văn','Hẹn gặp ở sân bay Đại Hưng!',
+ '15 bài học · 93 bản thu','Mở bài học HSK 1'];
+for(const directory of ['src/lib/i18n','data'])for(const name of fs.readdirSync(directory)){
+ if(!name.endsWith('.en.json'))continue;
+ const catalog=JSON.parse(fs.readFileSync(path.join(directory,name),'utf8'));
+ for(const key of knownBookKeys)assert.ok(!(key in catalog),'Book translation remains: '+key);
 }
-const manifest=JSON.parse(fs.readFileSync('EXPORT-MANIFEST.json','utf8'));
-const exported=new Set<string>(manifest.files.map((file:{path:string})=>file.path));
-for(const track of bookAudioTracks)assert.ok(exported.has('public'+track.url));
-for(const file of ['textbook.pdf','workbook.pdf','writing.pdf'])assert.ok(exported.has('public/hsk1-materials/'+file));
-assert.equal([...exported].filter(file=>file.startsWith('public/hsk1-materials/pages/')&&file.endsWith('.webp')).length,298);
-assert.ok(exported.has('src/lib/hsk/material-answer-keys.json'));
-assert.ok(exported.has('src/components/study/Hsk1Materials.tsx'));
-assert.match(fs.readFileSync('README.md','utf8'),/Cre:Thompson HSK 3\.0/);
-assert.match(fs.readFileSync('README.md','utf8'),/Experimental preview/);
-assert.doesNotMatch(fs.readFileSync('src/app/layout.tsx','utf8'),/ExperimentalNotice/);
-console.log(JSON.stringify({audioFiles:584,playable:583,checks:'unique audio URLs, actual MP3 files, expected counts, archived recording preference, included PDFs/book images/answers with personal-data exclusion, and GitHub-only experimental notice passed'}));
+console.log(JSON.stringify({vocabulary:words.length,lessons:lessons.length,
+ checks:'book readers, static media, answer keys and book-only translations removed; independent resources and license notices retained'}));

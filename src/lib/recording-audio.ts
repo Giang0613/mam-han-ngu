@@ -4,10 +4,11 @@ export const speechConstraints:MediaTrackConstraints={channelCount:{ideal:1},sam
 export function stopSpeechMicrophone(stream:MediaStream|null|undefined){
  for(const track of stream?.getTracks()||[])releaseSpeechResources(()=>track.stop());
 }
-export async function requestSpeechMicrophone(media:Pick<MediaDevices,'getUserMedia'>=navigator.mediaDevices){
+export async function requestSpeechMicrophone(media:Pick<MediaDevices,'getUserMedia'>=navigator.mediaDevices,deviceId=''){
  if(!media?.getUserMedia)throw Error('Trình duyệt chưa hỗ trợ micro. Bạn vẫn có thể nghe câu mẫu.');
- try{return await media.getUserMedia({audio:speechConstraints});}
- catch(e){if(e instanceof Error&&e.name==='OverconstrainedError')return media.getUserMedia({audio:true});throw e;}
+ const device=deviceId?{deviceId:{exact:deviceId}}:{};
+ try{return await media.getUserMedia({audio:{...speechConstraints,...device}});}
+ catch(e){if(e instanceof Error&&e.name==='OverconstrainedError')return media.getUserMedia({audio:deviceId?device:true});throw e;}
 }
 export function createSpeechRecorder(stream:MediaStream,Recorder:typeof MediaRecorder=MediaRecorder){
  const mimeType=['audio/webm;codecs=opus','audio/ogg;codecs=opus','audio/mp4'].find(type=>Recorder.isTypeSupported?.(type));

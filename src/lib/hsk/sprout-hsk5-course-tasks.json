@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sprout-hsk5-v1-01-speaking",
+    "kind": "speaking",
+    "title": "Nói · An toàn nhà cửa và ý thức phòng cháy",
+    "prompt": "Kể về một thói quen kiểm tra an toàn điện hoặc phòng cháy ở nhà bạn, có dùng từ 柜子, 火灾 và 彼此.",
+    "model": "近年来，家庭防火与社区安全培训在物业工作中的比重明显提高。 居民本人定期检查电器和柜子周围，邻里彼此守望，才能减少火灾发生。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-01-writing",
+    "kind": "writing",
+    "title": "Viết · An toàn nhà cửa và ý thức phòng cháy",
+    "prompt": "Viết một đoạn văn ngắn (tối thiểu 120 chữ Hán) chia sẻ cách phòng tránh hỏa hoạn và nâng cao ý thức an toàn trong khu dân cư.",
+    "model": "近年来，家庭防火与社区安全培训在物业工作中的比重明显提高。 居民本人定期检查电器和柜子周围，邻里彼此守望，才能减少火灾发生。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-02-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chăm sóc sức khỏe và phòng trị bệnh tật",
+    "prompt": "Chia sẻ một kinh nghiệm giữ gìn sức khỏe của bản thân, sử dụng các từ 当前, 保养 và 毕竟.",
+    "model": "面对当前紧张的工作节奏，每天适度运动，必要时吃一颗维生素，有助于保养身体。 科学的防治方法能帮我们远离病毒，毕竟拥有健康的身体才能从容应对每一天。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-02-writing",
+    "kind": "writing",
+    "title": "Viết · Chăm sóc sức khỏe và phòng trị bệnh tật",
+    "prompt": "Viết một đoạn văn (tối thiểu 120 chữ Hán) bàn về tầm quan trọng của việc phòng bệnh hơn chữa bệnh trong nhịp sống hiện đại.",
+    "model": "面对当前紧张的工作节奏，每天适度运动，必要时吃一颗维生素，有助于保养身体。 科学的防治方法能帮我们远离病毒，毕竟拥有健康的身体才能从容应对每一天。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-03-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ẩm thực đường phố và thói quen ăn uống",
+    "prompt": "Miêu tả một quán ăn bạn yêu thích và thói quen ăn uống lành mạnh của bạn bằng các từ 餐馆, 饮料 và 饮食.",
+    "model": "如今的餐饮行业越来越重视健康搭配，许多餐馆在提供烤肉的同时，也会准备鲜梨和茶饮。 便捷的街区不仅带来生活便利，也让人们在聚餐时能享受更丰富的饮食体验。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-03-writing",
+    "kind": "writing",
+    "title": "Viết · Ẩm thực đường phố và thói quen ăn uống",
+    "prompt": "Viết một đoạn văn (tối thiểu 120 chữ Hán) kể về một buổi đi ăn cùng bạn bè và cách lựa chọn món ăn cân bằng dinh dưỡng.",
+    "model": "如今的餐饮行业越来越重视健康搭配，许多餐馆在提供烤肉的同时，也会准备鲜梨和茶饮。 便捷的街区不仅带来生活便利，也让人们在聚餐时能享受更丰富的饮食体验。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-04-speaking",
+    "kind": "speaking",
+    "title": "Nói · Thiên nhiên, thời tiết và bảo vệ môi trường",
+    "prompt": "Kể về một nơi thiên nhiên đẹp bạn từng đến và cách bảo vệ môi trường ở đó, dùng từ 河岸, 气象 và 天然气.",
+    "model": "准确的气象预报能帮山区和河岸居民提前防范台风、地震等自然灾害。 推广天然气让乡村天更蓝、水更清，也让绿色农产品走进更多家庭。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-04-writing",
+    "kind": "writing",
+    "title": "Viết · Thiên nhiên, thời tiết và bảo vệ môi trường",
+    "prompt": "Viết một đoạn văn (tối thiểu 120 chữ Hán) về mối liên hệ giữa việc sử dụng năng lượng sạch, phòng chống thiên tai và bảo vệ môi trường nông thôn.",
+    "model": "准确的气象预报能帮山区和河岸居民提前防范台风、地震等自然灾害。 推广天然气让乡村天更蓝、水更清，也让绿色农产品走进更多家庭。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-1-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập Chặng 1: Môi trường sống, sức khỏe và nhịp sống hiện đại",
+    "prompt": "Tổng kết 3 thói quen giúp cuộc sống hiện đại vừa an toàn, khỏe mạnh vừa thân thiện với môi trường.",
+    "model": "无论是预防火灾和台风灾害，还是调节饮食、保养身体，好习惯都起着关键作用。 当我们既关心身边的安全细节，又爱护自然环境，现代生活就会更加从容美好。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-1-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập Chặng 1: Môi trường sống, sức khỏe và nhịp sống hiện đại",
+    "prompt": "Viết một bài ngắn (tối thiểu 160 chữ Hán) kết hợp chủ đề an toàn nhà ở, giữ gìn sức khỏe, ăn uống lành mạnh và bảo vệ thiên nhiên.",
+    "model": "无论是预防火灾和台风灾害，还是调节饮食、保养身体，好习惯都起着关键作用。 当我们既关心身边的安全细节，又爱护自然环境，现代生活就会更加从容美好。",
+    "minimum": 160,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-05-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chi phí, vốn và triển vọng thương mại",
+    "prompt": "Hãy đóng vai chủ dự án khởi nghiệp, nói 4–5 câu giải thích cách cân bằng chi phí, tiền đặt cọc và lợi nhuận.",
+    "model": "听说业内一家文化基金很欣赏他们的环保包装方案，还准备联合发行联名纪念册。 团队算清了各项成本与合理售价后，终于安心签下第一批订单，准备迎接新市场。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-05-writing",
+    "kind": "writing",
+    "title": "Viết · Chi phí, vốn và triển vọng thương mại",
+    "prompt": "Viết một đoạn văn tối thiểu 120 chữ Hán trình bày kế hoạch kiểm soát chi phí và vốn cho một cửa hàng nhỏ.",
+    "model": "听说业内一家文化基金很欣赏他们的环保包装方案，还准备联合发行联名纪念册。 团队算清了各项成本与合理售价后，终于安心签下第一批订单，准备迎接新市场。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-06-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tổ chức công việc và trách nhiệm nghề nghiệp",
+    "prompt": "Hãy kể lại trong 4–5 câu trải nghiệm chuẩn bị và tổ chức một hoạt động tập thể mà bạn từng tham gia.",
+    "model": "第二天早晨，安安站在讲台前反复朗读开场白，仔细核对每张桌上的发言稿和设备清单。 活动当天秩序井然，嘉宾与居民一致好评，安安也通过这场实战赢得了大家的信任。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-06-writing",
+    "kind": "writing",
+    "title": "Viết · Tổ chức công việc và trách nhiệm nghề nghiệp",
+    "prompt": "Viết một đoạn văn tối thiểu 120 chữ Hán về cách sắp xếp công việc và giữ tinh thần trách nhiệm khi thiếu nhân sự.",
+    "model": "第二天早晨，安安站在讲台前反复朗读开场白，仔细核对每张桌上的发言稿和设备清单。 活动当天秩序井然，嘉宾与居民一致好评，安安也通过这场实战赢得了大家的信任。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-07-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hội chợ văn hóa, hàng xóm và người dùng",
+    "prompt": "Hãy nói 4–5 câu giới thiệu một hội chợ hoặc sự kiện cộng đồng mà bạn và hàng xóm từng tham gia.",
+    "model": "回到家后，阿文立刻更新了自己的旅行博客，记录下博览会上那些充满人间温情的瞬间。 没过多久，评论区就挤满了热心网友的留言，大家纷纷相约明年再去逛展。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-07-writing",
+    "kind": "writing",
+    "title": "Viết · Hội chợ văn hóa, hàng xóm và người dùng",
+    "prompt": "Viết một bài đăng blog tối thiểu 120 chữ Hán kể lại một buổi tham quan triển lãm thú vị và phản hồi của mọi người.",
+    "model": "回到家后，阿文立刻更新了自己的旅行博客，记录下博览会上那些充满人间温情的瞬间。 没过多久，评论区就挤满了热心网友的留言，大家纷纷相约明年再去逛展。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-08-speaking",
+    "kind": "speaking",
+    "title": "Nói · Học thuật, chi tiêu và tích lũy vốn quý",
+    "prompt": "Hãy nói 4–5 câu về một môn học khó mà bạn từng chọn và cách bạn cân bằng thời gian học với chi tiêu.",
+    "model": "安安在笔记本上认真记下老师的话，把每月花销和学习计划分成两栏仔细对照。 渐渐地，他的专业成绩见涨，还把整理好的课堂笔记当成自己最宝贵的精神资产。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-08-writing",
+    "kind": "writing",
+    "title": "Viết · Học thuật, chi tiêu và tích lũy vốn quý",
+    "prompt": "Viết một đoạn văn tối thiểu 120 chữ Hán chia sẻ quan điểm của bạn về tri thức như một loại tài sản dài hạn.",
+    "model": "安安在笔记本上认真记下老师的话，把每月花销和学习计划分成两栏仔细对照。 渐渐地，他的专业成绩见涨，还把整理好的课堂笔记当成自己最宝贵的精神资产。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-2-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tổng kết chặng 2: Kinh tế, tổ chức và hợp tác",
+    "prompt": "Hãy tổng kết bằng 5–6 câu về một dự án nhóm bạn từng làm: chi phí, phân công tổ chức, khó khăn và bài học rút ra.",
+    "model": "晚上回到书桌前，小禾把展会的前景分析写成博客，与更多关心行业的人交流。 这场跨界合作让大家明白，扎实做事是赢得信任的前提，也能带来长远的价值回报。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-2-writing",
+    "kind": "writing",
+    "title": "Viết · Tổng kết chặng 2: Kinh tế, tổ chức và hợp tác",
+    "prompt": "Viết một bài báo cáo ngắn tối thiểu 160 chữ Hán tổng kết quá trình tổ chức một sự kiện hoặc dự án kinh doanh nhỏ.",
+    "model": "晚上回到书桌前，小禾把展会的前景分析写成博客，与更多关心行业的人交流。 这场跨界合作让大家明白，扎实做事是赢得信任的前提，也能带来长远的价值回报。",
+    "minimum": 160,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-09-speaking",
+    "kind": "speaking",
+    "title": "Nói · Xuất bản số, truyền thông và thiết bị công nghệ",
+    "prompt": "Kể lại một lần thiết bị hoặc phần mềm của bạn gặp sự cố sát hạn chót và cách bạn liên lạc, xử lý vấn đề trong 4-5 câu.",
+    "model": "面对出版前的突发状况，团队迅速沟通并升级硬件与软件，及时化解了不利局面。 传统印刷工艺与数字频道相辅相成，让读者能随时查询最新电子版内容。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-09-writing",
+    "kind": "writing",
+    "title": "Viết · Xuất bản số, truyền thông và thiết bị công nghệ",
+    "prompt": "Viết đoạn văn khoảng 120 chữ Hán so sánh trải nghiệm đọc bản in truyền thống và bản điện tử hiện đại.",
+    "model": "面对出版前的突发状况，团队迅速沟通并升级硬件与软件，及时化解了不利局面。 传统印刷工艺与数字频道相辅相成，让读者能随时查询最新电子版内容。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-10-speaking",
+    "kind": "speaking",
+    "title": "Nói · Phân tích dữ liệu, đề tài nghiên cứu và tư duy logic",
+    "prompt": "Chia sẻ cách bạn lập kế hoạch và phân nhỏ một đề tài học tập hoặc công việc phức tạp để đánh giá tiến độ.",
+    "model": "在研究所的年度评估中，小禾学会了先分解任务再分析数据，逻辑比从前严谨多了。 科学课题从来不易，既要靠完整的数据库支撑，也绝不能掺杂过多主观猜测。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-10-writing",
+    "kind": "writing",
+    "title": "Viết · Phân tích dữ liệu, đề tài nghiên cứu và tư duy logic",
+    "prompt": "Viết đoạn văn khoảng 120 chữ Hán bàn về tầm quan trọng của tư duy logic và dữ liệu khách quan khi đánh giá một vấn đề.",
+    "model": "在研究所的年度评估中，小禾学会了先分解任务再分析数据，逻辑比从前严谨多了。 科学课题从来不易，既要靠完整的数据库支撑，也绝不能掺杂过多主观猜测。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-11-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ứng phó sự cố, cập nhật hệ thống và thay đổi",
+    "prompt": "Kể lại cách bạn từng tự tay sửa một món đồ hoặc ứng phó với thay đổi kế hoạch đột xuất trong 4-5 câu.",
+    "model": "面对设备更新和供应变动带来的困扰，安安不再慌张，而是冷静地动手排除干扰。 看似大胆的更换举动背后，其实是对细节的反复确认，最终才把难题顺利搞好。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-11-writing",
+    "kind": "writing",
+    "title": "Viết · Ứng phó sự cố, cập nhật hệ thống và thay đổi",
+    "prompt": "Viết đoạn văn khoảng 120 chữ Hán kể về một lần bạn mạnh dạn thay đổi cách làm để giải quyết rắc rối kỹ thuật hoặc công việc.",
+    "model": "面对设备更新和供应变动带来的困扰，安安不再慌张，而是冷静地动手排除干扰。 看似大胆的更换举动背后，其实是对细节的反复确认，最终才把难题顺利搞好。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-12-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tư duy phản biện, quy tắc và đánh giá thông tin",
+    "prompt": "Nêu quan điểm của bạn về việc dùng công cụ tạo nội dung tự động và cách kiểm chứng tin tức trong 4-5 câu.",
+    "model": "小禾笑着摆手说不敢当，随即握紧手中的笔，又针对几处令人为难的细节展开讨论。 技术不时更新换代，但只要坚持以独立思考为主，就不会被虚假信息损害判断力。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-12-writing",
+    "kind": "writing",
+    "title": "Viết · Tư duy phản biện, quy tắc và đánh giá thông tin",
+    "prompt": "Viết đoạn văn khoảng 120 chữ Hán trình bày thói quen giúp bạn đánh giá độ tin cậy của thông tin trên mạng xã hội.",
+    "model": "小禾笑着摆手说不敢当，随即握紧手中的笔，又针对几处令人为难的细节展开讨论。 技术不时更新换代，但只要坚持以独立思考为主，就不会被虚假信息损害判断力。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-3-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập Chặng 3: Truyền thông, công nghệ và tư duy phản biện",
+    "prompt": "Tổng kết một dự án nhóm hoặc nghiên cứu mà bạn tự hào, nêu rõ cách phân tích số liệu, xử lý sự cố và kiểm chứng thông tin.",
+    "model": "面对技术工具生成的海量信息，编辑们不时核对数据库，坚持以客观查证为主，绝不凭主观下结论。 只要保持大胆探索又严谨求证的态度，无论环境如何变动，团队都能顺利应对各种新挑战。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-3-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập Chặng 3: Truyền thông, công nghệ và tư duy phản biện",
+    "prompt": "Viết đoạn văn khoảng 160 chữ Hán trình bày cách kết hợp công nghệ mới và tư duy phản biện để tạo ra sản phẩm truyền thông hoặc học tập chất lượng.",
+    "model": "面对技术工具生成的海量信息，编辑们不时核对数据库，坚持以客观查证为主，绝不凭主观下结论。 只要保持大胆探索又严谨求证的态度，无论环境如何变动，团队都能顺利应对各种新挑战。",
+    "minimum": 160,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-13-speaking",
+    "kind": "speaking",
+    "title": "Nói · Nghệ thuật bảo tàng và tinh thần thể thao",
+    "prompt": "Kể trong một phút về một lần bạn tham quan bảo tàng hoặc tham gia một cuộc thi thể thao đáng nhớ.",
+    "model": "无论是走进安静的博物馆感受艺术气息，还是在赛场上拼搏到底，青年人都需要保持热爱与自律。 文化涵养让心灵更丰富，规律运动让体魄更强健，两者结合才能带来真正平衡而充实的生活。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-13-writing",
+    "kind": "writing",
+    "title": "Viết · Nghệ thuật bảo tàng và tinh thần thể thao",
+    "prompt": "Viết đoạn văn tối thiểu 120 chữ Hán chia sẻ cảm nhận của bạn về sự kết hợp giữa thưởng thức nghệ thuật và rèn luyện thể thao.",
+    "model": "无论是走进安静的博物馆感受艺术气息，还是在赛场上拼搏到底，青年人都需要保持热爱与自律。 文化涵养让心灵更丰富，规律运动让体魄更强健，两者结合才能带来真正平衡而充实的生活。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-14-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hành trình nông thôn và nguyên tắc an toàn đường dài",
+    "prompt": "Mô tả trong một phút một chuyến đi về vùng quê hoặc một lưu ý an toàn khi tự lái xe đường dài.",
+    "model": "深入乡村旅行能让人看到城市以外的生活节奏，但安全永远是每一次出发的前提。 提前了解路况并尊重当地秩序，哪怕路途再远，也能收获安心而难忘的回忆。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-14-writing",
+    "kind": "writing",
+    "title": "Viết · Hành trình nông thôn và nguyên tắc an toàn đường dài",
+    "prompt": "Viết đoạn văn tối thiểu 120 chữ Hán kể về trải nghiệm di chuyển đến một vùng đất mới và điều bạn chuẩn bị để chuyến đi an toàn.",
+    "model": "深入乡村旅行能让人看到城市以外的生活节奏，但安全永远是每一次出发的前提。 提前了解路况并尊重当地秩序，哪怕路途再远，也能收获安心而难忘的回忆。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-15-speaking",
+    "kind": "speaking",
+    "title": "Nói · Pháp luật, cộng đồng và sự công bằng xã hội",
+    "prompt": "Trình bày trong một phút vai trò của pháp luật và tinh thần cộng đồng trong việc bảo vệ quyền lợi người dân.",
+    "model": "健全的法规需要每一位国民共同维护，任何试图绕开底线的行为最终都会承担代价。 当社区充满信任与公平，人们在面对困难时也就多了一份底气和温暖。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-15-writing",
+    "kind": "writing",
+    "title": "Viết · Pháp luật, cộng đồng và sự công bằng xã hội",
+    "prompt": "Viết đoạn văn tối thiểu 120 chữ Hán bàn về tầm quan trọng của việc hiểu biết pháp luật và giữ sự công bằng trong đời sống.",
+    "model": "健全的法规需要每一位国民共同维护，任何试图绕开底线的行为最终都会承担代价。 当社区充满信任与公平，人们在面对困难时也就多了一份底气和温暖。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-16-speaking",
+    "kind": "speaking",
+    "title": "Nói · Sự sẻ chia, chủ động và thái độ sống tích cực",
+    "prompt": "Kể trong một phút một lần bạn an ủi người thân hoặc chủ động xử lý tình huống bất ngờ thay vì phàn nàn.",
+    "model": "人这一辈难免经历低谷，朋友一句真诚的安慰往往比长篇大道理更有力量。 少一分埋怨，多一分行动，我们就能把被动的局面变成成长的起点。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-16-writing",
+    "kind": "writing",
+    "title": "Viết · Sự sẻ chia, chủ động và thái độ sống tích cực",
+    "prompt": "Viết đoạn văn tối thiểu 120 chữ Hán trình bày suy nghĩ về thái độ sống chủ động và cách báo đáp công ơn của thế hệ đi trước.",
+    "model": "人这一辈难免经历低谷，朋友一句真诚的安慰往往比长篇大道理更有力量。 少一分埋怨，多一分行动，我们就能把被动的局面变成成长的起点。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-4-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập chặng 4: Văn hóa, hành trình và trách nhiệm công dân",
+    "prompt": "Tổng kết trong hơn một phút những bài học tâm đắc nhất của bạn ở chặng 4 về nghệ thuật, du lịch, pháp luật và cách đối nhân xử thế.",
+    "model": "从文化艺术的熏陶到乡村旅行的见闻，每一次出发都在拓宽我们对世界与他人的理解。 当个人修养与法治意识同行，我们不仅能保护自己，也能把温暖与安慰传递给身边每个人。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk5-v1-review-4-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập chặng 4: Văn hóa, hành trình và trách nhiệm công dân",
+    "prompt": "Viết bài văn ngắn tối thiểu 160 chữ Hán liên kết trải nghiệm văn hóa, an toàn đi lại và tinh thần sống có trách nhiệm trong xã hội hiện đại.",
+    "model": "从文化艺术的熏陶到乡村旅行的见闻，每一次出发都在拓宽我们对世界与他人的理解。 当个人修养与法治意识同行，我们不仅能保护自己，也能把温暖与安慰传递给身边每个人。",
+    "minimum": 160,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  }
+]

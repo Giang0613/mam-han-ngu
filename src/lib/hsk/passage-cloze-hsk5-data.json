@@ -1,0 +1,691 @@
+{
+  "revision": "sprout-hsk5-passages-20261211-v1",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "scope": "Original contextual reading practice based on the core HSK 5 lexicon; not an official exam bank.",
+  "passages": [
+    {
+      "id": "hsk5-passage-v1-01",
+      "number": 1,
+      "stage": 1,
+      "title": {
+        "vi": "Diễn tập an toàn phòng cháy ở khu dân cư",
+        "en": "Fire Safety Drill in the Residential Area"
+      },
+      "text": "周六上午，小禾所在的小区举办了一场{{1}}演习。专家讲完逃生要点后，大家明白了一旦发生{{2}}必须保持冷静。回到家，小禾马上排查安全隐患：她先检查了{{3}}里的电源插座，接着打开靠墙的大{{4}}，把容易着火的旧纸箱搬走。临出门前，她还特意去厨房确认关紧了{{5}}阀门。想到独居在{{6}}的王奶奶平时很少看手机通知，小禾便写了一张简短的{{7}}贴在奶奶门上，提醒她注意用火用电安全。通过这次活动，邻居们不仅学到了实用技能，也在互帮互助中增进了{{8}}的信任。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0837",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0352",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0796",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0305",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0761",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0273",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0038",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0028",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0028",
+        "hskpdf-5-0038",
+        "hskpdf-5-0273",
+        "hskpdf-5-0305",
+        "hskpdf-5-0352",
+        "hskpdf-5-0388",
+        "hskpdf-5-0761",
+        "hskpdf-5-0796",
+        "hskpdf-5-0837",
+        "hskpdf-5-0905"
+      ],
+      "characterCount": 196
+    },
+    {
+      "id": "hsk5-passage-v1-02",
+      "number": 2,
+      "stage": 1,
+      "title": {
+        "vi": "Giữ gìn sức khỏe giữa nhịp sống bận rộn",
+        "en": "Caring for Health Amid a Busy Modern Pace"
+      },
+      "text": "在{{1}}快节奏的都市生活中，许多上班族经常加班，忽略了规律的{{2}}和锻炼。最近，阿文总觉得肩颈僵硬，背部的{{3}}也隐隐作痛，只好去医院挂号。医生仔细询问并作出{{4}}后，为他开了几服温和调理的{{5}}，同时叮嘱他平时要注重{{6}}身体，每工作一小时就起来伸展一下。阿文认真点点头，人们再怎么忙于事业也不能透支体力，{{7}}健康才是幸福生活的基础。如今，他按时休息，每天还吃一个清甜的{{8}}润肺，整个人精神多了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0184",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0906",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0356",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0987",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-1025",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0014",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0031",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0462",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0014",
+        "hskpdf-5-0031",
+        "hskpdf-5-0075",
+        "hskpdf-5-0184",
+        "hskpdf-5-0356",
+        "hskpdf-5-0435",
+        "hskpdf-5-0462",
+        "hskpdf-5-0906",
+        "hskpdf-5-0987",
+        "hskpdf-5-1025"
+      ],
+      "characterCount": 174
+    },
+    {
+      "id": "hsk5-passage-v1-03",
+      "number": 3,
+      "stage": 1,
+      "title": {
+        "vi": "Phòng tránh thiên tai và bảo vệ nông sản vùng núi",
+        "en": "Disaster Prevention and Farm Produce Protection in Mountain Areas"
+      },
+      "text": "今年秋天，安安随调研团队走进一座地势较高的{{1}}，了解当地的农业发展。村长介绍说，以前大家最怕夏秋季节的恶劣天气，当地{{2}}部门一旦发布预警，村民就得忙着加固房屋。因为来自海上的{{3}}常常带来持续暴雨，容易在山坡一带引发滑坡等自然{{4}}，导致农户辛苦种植的各类{{5}}受损严重。这几年情况大不相同了：村里新修了宽阔的公路，对外运输变得十分{{6}}；农技站还派专家手把手教大家如何科学{{7}}病虫害，并建起了一排排透明的{{8}}温室大棚，让乡亲们的收入越来越稳定。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0643",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0578",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0739",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0951",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0532",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0037",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0234",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0044",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0037",
+        "hskpdf-5-0040",
+        "hskpdf-5-0044",
+        "hskpdf-5-0154",
+        "hskpdf-5-0234",
+        "hskpdf-5-0532",
+        "hskpdf-5-0578",
+        "hskpdf-5-0643",
+        "hskpdf-5-0739",
+        "hskpdf-5-0951"
+      ],
+      "characterCount": 204
+    },
+    {
+      "id": "hsk5-passage-v1-04",
+      "number": 4,
+      "stage": 2,
+      "title": {
+        "vi": "Khởi nghiệp kinh doanh và bài toán chi phí",
+        "en": "Starting a Business and Cost Management"
+      },
+      "text": "两年前，阿文创办了一家环保包装企业。创业初期资金不足，他向银行申请了一笔创业{{1}}。为了在竞争中站稳脚跟，团队严格控制材料和人工{{2}}，确保合理的{{3}}空间。阿文一直强调，过硬的品质是赢得市场认可的{{4}}，绝不能偷工减料。他们定期听取普通{{5}}的意见，不断优化设计。凭借良好口碑，公司逐步拓展了国际{{6}}往来。如今团队对行业未来的发展{{7}}十分看好，即使近期原料有所波动，大家也决定暂时不给产品{{8}}，把实惠留给老客户。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0176",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0103",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0469",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0586",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0838",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0497",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0585",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0977",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0103",
+        "hskpdf-5-0176",
+        "hskpdf-5-0469",
+        "hskpdf-5-0497",
+        "hskpdf-5-0585",
+        "hskpdf-5-0586",
+        "hskpdf-5-0705",
+        "hskpdf-5-0838",
+        "hskpdf-5-0848",
+        "hskpdf-5-0977"
+      ],
+      "characterCount": 185
+    },
+    {
+      "id": "hsk5-passage-v1-05",
+      "number": 5,
+      "stage": 2,
+      "title": {
+        "vi": "Phối hợp tổ chức hội chợ triển lãm chuyên ngành",
+        "en": "Coordinating a Professional Trade Exposition"
+      },
+      "text": "今年五月，一场由本地行业协会{{1}}、多家科技公司协办的国际创新{{2}}在市中心拉开帷幕。小禾所在的部门负责{{3}}三十名青年志愿者维持现场秩序。为了做好接待，小禾提前梳理了各个展区的{{4}}流程，并制作成手册发给大家。虽然他在团队里担任的{{5}}并不算高，但工作起来格外认真，每位志愿者都必须通过他的岗前{{6}}才能正式上岗。展期连续五天，任务繁重，每当晚上闭馆后感到疲惫时，{{7}}总是围坐在一起总结经验、互相鼓励。这场盛会圆满落幕，也充分{{8}}了年轻团队高效的协作能力。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-1033",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0046",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-1067",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0881",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-1009",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0431",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0162",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0378",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0046",
+        "hskpdf-5-0140",
+        "hskpdf-5-0162",
+        "hskpdf-5-0378",
+        "hskpdf-5-0431",
+        "hskpdf-5-0868",
+        "hskpdf-5-0881",
+        "hskpdf-5-1009",
+        "hskpdf-5-1033",
+        "hskpdf-5-1067"
+      ],
+      "characterCount": 208
+    },
+    {
+      "id": "hsk5-passage-v1-06",
+      "number": 6,
+      "stage": 2,
+      "title": {
+        "vi": "Nghiên cứu học thuật và quản lý chi tiêu cá nhân",
+        "en": "Academic Research and Personal Expense Management"
+      },
+      "text": "进入大学后，安安发现不同{{1}}之间的交叉研究越来越重要。于是，除了本专业外，她还决定{{2}}一门公共政策课程。每周四下午，学院都会邀请知名{{3}}前来做专题报告。老师常提醒大家，分析社会议题要多看数据，保持客观公正的{{4}}，不要轻易下结论。安安意识到自己在统计学方面基础比较{{5}}，便主动去图书馆借书补课。与此同时，她还养成了记账的好习惯，仔细规划每月房租与生活{{6}}，把省下来的零花钱存进银行。一年下来，她不仅攒下了一笔可观的{{7}}，也觉得这段充实的求学经历格外{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0863",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0862",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0865",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0468",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0049",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-1003",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0148",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0981",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0045",
+        "hskpdf-5-0049",
+        "hskpdf-5-0148",
+        "hskpdf-5-0468",
+        "hskpdf-5-0762",
+        "hskpdf-5-0862",
+        "hskpdf-5-0863",
+        "hskpdf-5-0865",
+        "hskpdf-5-0981",
+        "hskpdf-5-1003"
+      ],
+      "characterCount": 206
+    },
+    {
+      "id": "hsk5-passage-v1-07",
+      "number": 7,
+      "stage": 3,
+      "title": {
+        "vi": "Chuyển đổi số trong biên tập và xuất bản sách",
+        "en": "Digital Transformation in Book Editing and Publishing"
+      },
+      "text": "林老师在一家文化公司担任资深{{1}}，从事文字工作已有十多年。他见证了图书{{2}}行业近年来的巨大变化：过去大家习惯捧着纸质书细读，如今越来越多上班族喜欢在手机上阅读{{3}}，纸质书的首批{{4}}数量也相应有所调整。为了适应读者的新习惯，林老师的团队开发了配套的读书应用，不仅支持按关键词快速{{5}}资料，还在每篇文章下方开通了留言区，方便作者与读者直接{{6}}交流。此外，公司还开设了专门的有声书{{7}}，每周定时{{8}}优质音频节目，让传统好书在数字时代焕发出新的活力。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0035",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0122",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0204",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0907",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0086",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0288",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0556",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0278",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0035",
+        "hskpdf-5-0053",
+        "hskpdf-5-0086",
+        "hskpdf-5-0122",
+        "hskpdf-5-0203",
+        "hskpdf-5-0204",
+        "hskpdf-5-0278",
+        "hskpdf-5-0288",
+        "hskpdf-5-0556",
+        "hskpdf-5-0907"
+      ],
+      "characterCount": 207
+    },
+    {
+      "id": "hsk5-passage-v1-08",
+      "number": 8,
+      "stage": 3,
+      "title": {
+        "vi": "Khắc phục sự cố phần mềm và nâng cấp thiết bị",
+        "en": "Troubleshooting Software and Upgrading Devices"
+      },
+      "text": "周三下午，小禾电脑上的绘图{{1}}突然卡顿，打开设计图要等半天。同事检测后，确认并非内部{{2}}损坏，而是系统垃圾文件过多。不过，小禾那台用了五年的笔记本确实该维护了：自带{{3}}的续航时间只剩半小时，连放在桌上的无线{{4}}也按键失灵。下班后，小禾买来新配件，先{{5}}下电源插头，小心拧开背面螺丝，自己完成了旧零件的{{6}}。他笑着说，以前总把修电脑想得很神秘，其实亲自{{7}}尝试并不算难。第二天，他还给组里新人做了一次操作{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0635",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0910",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0202",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0710",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0005",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0277",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0208",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0689",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0005",
+        "hskpdf-5-0061",
+        "hskpdf-5-0202",
+        "hskpdf-5-0208",
+        "hskpdf-5-0277",
+        "hskpdf-5-0527",
+        "hskpdf-5-0635",
+        "hskpdf-5-0689",
+        "hskpdf-5-0710",
+        "hskpdf-5-0910"
+      ],
+      "characterCount": 183
+    },
+    {
+      "id": "hsk5-passage-v1-09",
+      "number": 9,
+      "stage": 3,
+      "title": {
+        "vi": "Tư duy phản biện và đánh giá dữ liệu khách quan",
+        "en": "Critical Thinking and Objective Data Evaluation"
+      },
+      "text": "林老师所在的政策{{1}}最近承接了一项城市绿化调研。这个{{2}}看似简单，实际涉及气候、土壤和居民习惯等多个方面。在讨论会上，林老师要求团队先收集三年来的真实数据，再深入{{3}}问题背后的原因。他强调，写调研报告必须讲究严密的{{4}}，绝不能带着个人的{{5}}偏见去挑拣案例。此外，团队还参考了空气质量与绿地面积等核心{{6}}，对不同街道的改造方案作出科学{{7}}。林老师常说，如果只凭表面印象就下结论，结果{{8}}失之偏颇，只有用事实说话，建议才能真正帮到城市规划。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0875",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0445",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0241",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0487",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-1035",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-1013",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0563",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0062",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0062",
+        "hskpdf-5-0241",
+        "hskpdf-5-0279",
+        "hskpdf-5-0419",
+        "hskpdf-5-0445",
+        "hskpdf-5-0487",
+        "hskpdf-5-0563",
+        "hskpdf-5-0875",
+        "hskpdf-5-1013",
+        "hskpdf-5-1035"
+      ],
+      "characterCount": 201
+    },
+    {
+      "id": "hsk5-passage-v1-10",
+      "number": 10,
+      "stage": 4,
+      "title": {
+        "vi": "Trải nghiệm bảo tàng, thư pháp và nghệ thuật truyền thống",
+        "en": "Experiencing Museums, Calligraphy and Traditional Arts"
+      },
+      "text": "周末，安安和朋友去江南古城深度游。他们第一站就走进了当地的历史{{1}}。展厅里静静陈列着许多古代名家的{{2}}真迹，每一笔墨迹都苍劲有力；旁边的电子屏还能点播朗诵古典{{3}}的音频，让人仿佛穿越时空。下午，他们在古戏台看了一场地方传统{{4}}。台上演员穿着精致的戏服，生动地{{5}}着百年前的历史人物，唱腔婉转悠扬；到了尾声，台下观众也跟着一起哼唱起熟悉的民间{{6}}。散场后，安安特地去后台{{7}}了年过七旬的老艺人。她感叹，一次用心的文化之旅，收获的感动{{8}}于拍几张风景照。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0048",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0703",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0680",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0812",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0009",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0272",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0007",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0067",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0007",
+        "hskpdf-5-0009",
+        "hskpdf-5-0048",
+        "hskpdf-5-0067",
+        "hskpdf-5-0074",
+        "hskpdf-5-0272",
+        "hskpdf-5-0680",
+        "hskpdf-5-0703",
+        "hskpdf-5-0812",
+        "hskpdf-5-0930"
+      ],
+      "characterCount": 207
+    },
+    {
+      "id": "hsk5-passage-v1-11",
+      "number": 11,
+      "stage": 4,
+      "title": {
+        "vi": "Du lịch làng quê ven sông và quy tắc an toàn đường thủy",
+        "en": "Riverside Village Travel and Safety Rules"
+      },
+      "text": "假期里，阿文租车去风景秀丽的江边{{1}}住两天。办手续时，工作人员仔细核对了他的{{2}}，并提醒山路弯多，一定要专心{{3}}汽车，不要分心看手机。一路上坡道连绵，阿文始终保持低速平稳{{4}}。快到古镇时，路边竖着牌子，写着核心路段{{5}}随意鸣笛或占道停车，管理员也礼貌地请每位{{6}}把车停进停车场。停好车，阿文沿着石板路走到老渡船{{7}}边，只见清澈的江水拍打着木桩，浪花在阳光下{{8}}地翻滚，令他心情舒畅。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0824",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0373",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0372",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0851",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0066",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0100",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0489",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0065",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0001",
+        "hskpdf-5-0021",
+        "hskpdf-5-0065",
+        "hskpdf-5-0066",
+        "hskpdf-5-0100",
+        "hskpdf-5-0372",
+        "hskpdf-5-0373",
+        "hskpdf-5-0489",
+        "hskpdf-5-0824",
+        "hskpdf-5-0851"
+      ],
+      "characterCount": 173
+    },
+    {
+      "id": "hsk5-passage-v1-12",
+      "number": 12,
+      "stage": 4,
+      "title": {
+        "vi": "Tinh thần công bằng trong giải thể thao cộng đồng",
+        "en": "Fair Play in the Community Sports Competition"
+      },
+      "text": "金秋十月，小禾居住的{{1}}举办了邻里运动会，许多居民热情报名参加各项体育{{2}}。在热闹的羽毛球赛场上，经验丰富的林老师担任主{{3}}，每次判罚都严谨客观、十分{{4}}，赢得了阵阵掌声。经过几轮激烈比拼，小禾和搭档默契配合，最终夺得了双打{{5}}。颁奖仪式后，现场还举行了普法讲座，向大家普及安全出行与公共秩序相关的法律{{6}}。主讲人提醒居民，遇到纠纷时要冷静沟通并{{7}}维护自身权益，任何{{8}}乱纪、破坏公共环境的行为都必须承担责任。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-5-0658",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0412",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0072",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0284",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0298",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0230",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0884",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-5-0785",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-5-0017",
+        "hskpdf-5-0072",
+        "hskpdf-5-0230",
+        "hskpdf-5-0284",
+        "hskpdf-5-0298",
+        "hskpdf-5-0412",
+        "hskpdf-5-0658",
+        "hskpdf-5-0785",
+        "hskpdf-5-0884",
+        "hskpdf-5-0923"
+      ],
+      "characterCount": 188
+    }
+  ]
+}

@@ -31,14 +31,14 @@ export function dictionarySearch(q:string,page=0,limit=24,filters:{level?:number
  const match=(w:DictionaryEntry)=>{
   let index=normalized.get(w.id);
   if(!index){index={py:pinyinKey(w.pinyin),meaning:plain(w.meaning+' '+(dictionaryEnglish(w)?.meaning||w.meaningEn||''))};normalized.set(w.id,index);}
-  return w.hanzi.includes(q)||w.traditional?.includes(q)||w.aliases?.some(s=>s.includes(q))||index.py.includes(key)||index.meaning.includes(viKey);
+  return w.hanzi.includes(q)||w.aliases?.some(s=>s.includes(q))||index.py.includes(key)||index.meaning.includes(viKey);
  };
  const scope=filters.scope||'all',level=filters.level;
  const levelWords=v.entries.filter(w=>!level||(level===79?w.sourceLevel==='7-9':w.level===level));
  const hsk=filters.topic?levelWords.filter(w=>w.topic===filters.topic):levelWords;
  const pool:DictionaryEntry[]=level||filters.topic||scope==='hsk'?hsk:scope==='course'?courseDictionary:scope==='cedict'?dictionary():[...courseDictionary,...hsk,...dictionary()];
  const results=q?pool.filter(match):pool;
- if(q){const rank=(w:DictionaryEntry)=>w.hanzi===q||w.traditional===q?10:pinyinKey(w.pinyin)===key?8:w.hanzi.startsWith(q)?6:2;
+ if(q){const rank=(w:DictionaryEntry)=>w.hanzi===q?10:pinyinKey(w.pinyin)===key?8:w.hanzi.startsWith(q)?6:2;
   results.sort((a,b)=>rank(b)-rank(a)||(a.language==='vi'?0:1)-(b.language==='vi'?0:1));}
  const topics=[...new Set(levelWords.map(w=>w.topic))].map(id=>({id,title:levelWords.find(w=>w.topic===id)!.topicTitle}));
  return {results:results.slice(page*limit,(page+1)*limit),total:results.length,corpus:dictionary().length,courseWords:courseDictionary.length,hskWords:v.entries.length,page,hasMore:(page+1)*limit<results.length,

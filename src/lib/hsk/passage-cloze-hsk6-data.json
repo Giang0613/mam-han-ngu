@@ -1,0 +1,691 @@
+{
+  "revision": "sprout-hsk6-passages-20261211-v1",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "scope": "Original contextual reading practice based on the core HSK 6 lexicon; not an official exam bank.",
+  "passages": [
+    {
+      "id": "hsk6-passage-v1-01",
+      "number": 1,
+      "stage": 1,
+      "title": {
+        "vi": "Cải tạo khu dân cư cũ và nâng cao chất lượng sống",
+        "en": "Upgrading old neighborhoods for better urban living"
+      },
+      "text": "今春，市中心的老旧小区启动了综合改造。经过多方协调与数月施工，墙皮脱落的好几{{1}}旧楼重做了保温层，昏暗狭窄的{{2}}也粉刷一新，装上了感应灯。社区中心还举办了环保{{3}}展览，介绍节水器具与适老家具。设计师说，新座椅选用的{{4}}既防水又耐用，十分适合户外。改造后的院落不仅布局{{5}}大方，连阳台护栏也焊接得十分{{6}}。物业还在地下室增设了{{7}}电源，以防夏季突发停电。如今，居民在{{8}}等日常起居方面都倍感便利。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0316",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0860",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0633",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0100",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0899",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0822",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0042",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1539",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0032",
+        "hskpdf-6-0042",
+        "hskpdf-6-0100",
+        "hskpdf-6-0316",
+        "hskpdf-6-0633",
+        "hskpdf-6-0822",
+        "hskpdf-6-0860",
+        "hskpdf-6-0879",
+        "hskpdf-6-0899",
+        "hskpdf-6-1539"
+      ],
+      "characterCount": 180
+    },
+    {
+      "id": "hsk6-passage-v1-02",
+      "number": 2,
+      "stage": 1,
+      "title": {
+        "vi": "Phòng ngừa dịch bệnh và thói quen chăm sóc sức khỏe đô thị",
+        "en": "Disease prevention and urban health habits"
+      },
+      "text": "冬春交替时气温起伏大，正是呼吸道{{1}}的高发期。疾控中心专家提醒广大市民，勤洗手、常通风能有效减少{{2}}在室内的传播。若出现高热或胸闷症状，{{3}}应及时前往医院就诊，切勿盲目自行用药拖延。在门诊室，医生通过影像检查{{4}}部是否出现炎症，再叮嘱病人按时{{5}}对症药物。大多数轻症者静养两周后都能顺利{{6}}。此外，社区卫生站还普及日常{{7}}常识，建议大家恢复期清淡饮食、多喝温热米汤，以逐步改善{{8}}并增强身体抵抗力。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0204",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1409",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0580",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0382",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0404",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0774",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0023",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1192",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0023",
+        "hskpdf-6-0204",
+        "hskpdf-6-0382",
+        "hskpdf-6-0404",
+        "hskpdf-6-0519",
+        "hskpdf-6-0580",
+        "hskpdf-6-0774",
+        "hskpdf-6-0962",
+        "hskpdf-6-1192",
+        "hskpdf-6-1409"
+      ],
+      "characterCount": 182
+    },
+    {
+      "id": "hsk6-passage-v1-03",
+      "number": 3,
+      "stage": 1,
+      "title": {
+        "vi": "Bảo vệ hệ sinh thái ven biển và ứng phó thiên tai",
+        "en": "Protecting coastal ecosystems and responding to floods"
+      },
+      "text": "近年来，我国{{1}}城市的经济与滨海旅游业发展迅速。每逢假期，各大海滨景区总是{{2}}，游客络绎不绝。然而，早年的过度开发使绵长的{{3}}线面临侵蚀风险。学者呼吁，地方建设必须把修复近海{{4}}系统放在首位。去年台风过境时，强降雨曾引发城区内涝与{{5}}，周边低洼的大片{{6}}也遭到淹没。灾后，{{7}}部门联合水利机构发布了治理方案。如今，当地海边新建的{{8}}也响应号召，主动向住客推广节水与垃圾分类。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-1504",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1097",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0518",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1173",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0551",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0962",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0490",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0921",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0129",
+        "hskpdf-6-0490",
+        "hskpdf-6-0518",
+        "hskpdf-6-0551",
+        "hskpdf-6-0669",
+        "hskpdf-6-0921",
+        "hskpdf-6-0962",
+        "hskpdf-6-1097",
+        "hskpdf-6-1173",
+        "hskpdf-6-1504"
+      ],
+      "characterCount": 172
+    },
+    {
+      "id": "hsk6-passage-v1-04",
+      "number": 4,
+      "stage": 2,
+      "title": {
+        "vi": "Quản lý tài chính cá nhân và lựa chọn đầu tư hợp lý",
+        "en": "Personal finance and balanced investment choices"
+      },
+      "text": "工作三年后，不少像小禾一样的年轻{{1}}开始认真规划个人资产。上周末，小禾参加了一场家庭{{2}}普及讲座。讲师建议先留足应急资金，再把部分结余存入银行作为定期{{3}}。普通存款的年化{{4}}虽不算高，但胜在风险极低且安全稳定。相比之下，若把积蓄盲目投入{{5}}市场，一旦遇到价格连续{{6}}的情况，普通人往往难以承受压力。对于年轻人关心的城市{{7}}走势，讲师提醒切忌盲目借贷。只有分散配置资产，才能获得稳健的长期理想{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0007",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0831",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0198",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0842",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0477",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0307",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0373",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1211",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0007",
+        "hskpdf-6-0198",
+        "hskpdf-6-0307",
+        "hskpdf-6-0360",
+        "hskpdf-6-0373",
+        "hskpdf-6-0477",
+        "hskpdf-6-0831",
+        "hskpdf-6-0842",
+        "hskpdf-6-1211",
+        "hskpdf-6-1388"
+      ],
+      "characterCount": 181
+    },
+    {
+      "id": "hsk6-passage-v1-05",
+      "number": 5,
+      "stage": 2,
+      "title": {
+        "vi": "Quản trị doanh nghiệp, nhân sự và chiến lược định giá",
+        "en": "Corporate management, staffing and pricing strategy"
+      },
+      "text": "这家智能制造企业共有两百多名{{1}}，分布在五个部门。入职培训时，公司首先明确了各岗位的{{2}}与考核标准。负责核对账目与报税的资深{{3}}林老师工作严谨，他在例会上汇报了本季度的{{4}}收支报表。管理层随后发现，主力产品的市场{{5}}明显偏高，影响了销量。如今消费者选购商品时，愈发看重{{6}}与售后保障。在调研了多家{{7}}的销售策略后，公司决定优化成本并适当让利，合作方也十分{{8}}企业明年的增长潜力。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-1703",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1704",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0803",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0098",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0311",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1478",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1311",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0770",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0098",
+        "hskpdf-6-0311",
+        "hskpdf-6-0523",
+        "hskpdf-6-0770",
+        "hskpdf-6-0803",
+        "hskpdf-6-1017",
+        "hskpdf-6-1311",
+        "hskpdf-6-1478",
+        "hskpdf-6-1703",
+        "hskpdf-6-1704"
+      ],
+      "characterCount": 176
+    },
+    {
+      "id": "hsk6-passage-v1-06",
+      "number": 6,
+      "stage": 2,
+      "title": {
+        "vi": "Phân tích chính sách công bằng mô hình dữ liệu",
+        "en": "Analyzing public policy with analytical models"
+      },
+      "text": "宏观经济{{1}}的每次调整，都会对产业链产生深远影响。近期，多位资深经济学学者在论坛上逐条{{2}}新出台的扶持措施，其中针对外贸企业的出口{{3}}简化流程最受关注。为科学评估成效，研究团队构建了多套预测{{4}}，并在不同国际贸易增长{{5}}下反复推演税收收入与就业率的变化。依托跨部门信息高速{{6}}平台，各地数据得以实时精准汇总至分析中心。在随后的专题{{7}}会上，代表们认为，制定决策应始终秉持兼顾效率与公平的长远{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-1688",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0694",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1342",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0935",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0638",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0206",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1511",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0833",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0005",
+        "hskpdf-6-0206",
+        "hskpdf-6-0638",
+        "hskpdf-6-0694",
+        "hskpdf-6-0751",
+        "hskpdf-6-0833",
+        "hskpdf-6-0935",
+        "hskpdf-6-1342",
+        "hskpdf-6-1511",
+        "hskpdf-6-1688"
+      ],
+      "characterCount": 185
+    },
+    {
+      "id": "hsk6-passage-v1-07",
+      "number": 7,
+      "stage": 3,
+      "title": {
+        "vi": "Năng lượng sạch và trí tuệ nhân tạo trong kỹ thuật",
+        "en": "Clean energy and artificial intelligence in engineering"
+      },
+      "text": "加快绿色低碳{{1}}转型，已成为全球科技界的共同目标。近年来，西北地区的风电与光伏{{2}}基地规模不断扩大。不过，自然气候变化多端，如何高效{{3}}高峰时段富余的电量，仍是工程界亟待突破的难题。为此，科研人员引入{{4}}算法，精准预测未来几日的风速与日照。巡检无人机也会定期巡线，实时{{5}}高压线路的温度，保障东部城市的{{6}}供应平稳。在变电站内，耐高温的智能{{7}}手臂已能代替人工检修，这些{{8}}成果正改变工业面貌。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0954",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0351",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0196",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1094",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0651",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0301",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0611",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0437",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0029",
+        "hskpdf-6-0196",
+        "hskpdf-6-0301",
+        "hskpdf-6-0351",
+        "hskpdf-6-0437",
+        "hskpdf-6-0593",
+        "hskpdf-6-0611",
+        "hskpdf-6-0651",
+        "hskpdf-6-0954",
+        "hskpdf-6-1094"
+      ],
+      "characterCount": 184
+    },
+    {
+      "id": "hsk6-passage-v1-08",
+      "number": 8,
+      "stage": 3,
+      "title": {
+        "vi": "Truyền thông mới và đổi mới nội dung trong thời đại số",
+        "en": "New media and creative publishing in the digital age"
+      },
+      "text": "随着传播方式不断演变，过去人们依赖纸质{{1}}获取时事新闻，如今各类{{2}}平台则凭借即时互动迅速崛起。在赛事现场，记者只需借助无线{{3}}设备，几分钟内就能把高清视频传回编辑部。毕业后，阿文和伙伴共同{{4}}了一家科普内容工作室。他们把晦涩的物理原理拍成富有{{5}}的微视频，在镜头调度与叙事{{6}}上反复打磨。去年，工作室的纪录片被高校选为教学{{7}}。阿文希望通过扎实积累，将团队{{8}}成受众信赖的文化品牌。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0029",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1464",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1307",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0213",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0215",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0626",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0002",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0242",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0002",
+        "hskpdf-6-0029",
+        "hskpdf-6-0119",
+        "hskpdf-6-0213",
+        "hskpdf-6-0215",
+        "hskpdf-6-0242",
+        "hskpdf-6-0479",
+        "hskpdf-6-0626",
+        "hskpdf-6-1307",
+        "hskpdf-6-1464"
+      ],
+      "characterCount": 179
+    },
+    {
+      "id": "hsk6-passage-v1-09",
+      "number": 9,
+      "stage": 3,
+      "title": {
+        "vi": "Phương pháp học tập đại học và tinh thần nghiên cứu",
+        "en": "University study methods and research mentorship"
+      },
+      "text": "小禾目前在南方一所高校{{1}}环境工程专业。两年来，他深刻体会到{{2}}教育更强调独立思辨与科研实践。本学期，学院新{{3}}了一门“前沿材料与社会伦理”研讨课。这门课虽不是本专业的{{4}}学分，却吸引了全校各院系的学生。他的{{5}}林教授经常提醒大家，撰写论文综述时可以广泛{{6}}前人的研究思路，但必须恪守诚信，绝不能图省事直接{{7}}别人的结论。在老师影响下，小禾始终保持谦逊{{8}}的态度，进步飞快。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0734",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0432",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0764",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0053",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0279",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0697",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0140",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0536",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0053",
+        "hskpdf-6-0140",
+        "hskpdf-6-0279",
+        "hskpdf-6-0432",
+        "hskpdf-6-0536",
+        "hskpdf-6-0697",
+        "hskpdf-6-0734",
+        "hskpdf-6-0764",
+        "hskpdf-6-0780",
+        "hskpdf-6-0939"
+      ],
+      "characterCount": 170
+    },
+    {
+      "id": "hsk6-passage-v1-10",
+      "number": 10,
+      "stage": 4,
+      "title": {
+        "vi": "Bảo tồn di sản văn hóa và truyền nghề thủ công",
+        "en": "Preserving cultural heritage and traditional crafts"
+      },
+      "text": "珍贵的文化{{1}}是民族记忆的重要载体。走进省立历史博物馆，观众不仅能欣赏到精心修复的青铜器与精美瓷器等古代{{2}}，还能在工坊里观摩老艺人演示几近失传的木雕{{3}}。在书画展厅内，淡雅的古代山水{{4}}吸引众人驻足，画旁往往题有格律工整的古典{{5}}，诗画相映成趣。每逢周末，馆外戏台还会上演韵味十足的地方{{6}}经典选段。这些传统{{7}}至今仍在民间代代相传，而每件{{8}}级珍品都在诉说着跨越千年的文明故事。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-1544",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1391",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0627",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0590",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1176",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1411",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1404",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0508",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0021",
+        "hskpdf-6-0508",
+        "hskpdf-6-0590",
+        "hskpdf-6-0627",
+        "hskpdf-6-0878",
+        "hskpdf-6-1176",
+        "hskpdf-6-1391",
+        "hskpdf-6-1404",
+        "hskpdf-6-1411",
+        "hskpdf-6-1544"
+      ],
+      "characterCount": 179
+    },
+    {
+      "id": "hsk6-passage-v1-11",
+      "number": 11,
+      "stage": 4,
+      "title": {
+        "vi": "Sức khỏe tâm lý, sự sẻ chia và vượt qua lo âu",
+        "en": "Mental well-being, empathy and overcoming anxiety"
+      },
+      "text": "在快节奏的都市生活中，面临学业与职场压力的年轻人容易产生紧张与{{1}}情绪。研究表明，长期心理负担若得不到疏导，不仅影响睡眠，还会损害{{2}}健康。同样值得关注的是社区里的独居老人，他们因缺乏陪伴常感到{{3}}。为此，街道组织青年志愿者每周陪老人聊天散步，送上贴心的问候与{{4}}。令人欣慰的是，越来越多居民{{5}}参与公益行动。在大家的陪伴下，安安逐渐{{6}}了自我怀疑，满怀期待地{{7}}着社区阅读角开放，领队也成了大家心中的{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0673",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-1163",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0625",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0489",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0827",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0012",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0971",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0020",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0012",
+        "hskpdf-6-0020",
+        "hskpdf-6-0253",
+        "hskpdf-6-0489",
+        "hskpdf-6-0602",
+        "hskpdf-6-0625",
+        "hskpdf-6-0673",
+        "hskpdf-6-0827",
+        "hskpdf-6-0971",
+        "hskpdf-6-1163"
+      ],
+      "characterCount": 187
+    },
+    {
+      "id": "hsk6-passage-v1-12",
+      "number": 12,
+      "stage": 4,
+      "title": {
+        "vi": "Lập luận học thuật về thói quen đọc trong kỷ nguyên số",
+        "en": "Formal argumentation on reading habits in the digital era"
+      },
+      "text": "纸质书会否被电子阅读取代，一直是出版界争论的{{1}}。{{2}}着智能手机的普及，快速浏览短讯的读者明显增多。调查显示，能每周读完一部专著的成年人比例下降了八个{{3}}。电子文献虽有便于检索的多个数字化{{4}}，但学者在论文中指出，碎片化阅读似乎{{5}}着人类深度思考能力的减弱。因此，制定阅读策略必须立足本国{{6}}与文化差异。完善公共图书馆网络，既能为青少年{{7}}平等获取知识的权利，也能避免青春在无意义的刷屏中{{8}}浪费。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-6-0671",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0018",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0010",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0017",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0004",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0512",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0026",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-6-0006",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-6-0004",
+        "hskpdf-6-0006",
+        "hskpdf-6-0010",
+        "hskpdf-6-0017",
+        "hskpdf-6-0018",
+        "hskpdf-6-0026",
+        "hskpdf-6-0512",
+        "hskpdf-6-0671",
+        "hskpdf-6-0934",
+        "hskpdf-6-1284"
+      ],
+      "characterCount": 186
+    }
+  ]
+}

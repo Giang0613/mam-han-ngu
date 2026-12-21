@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sprout-hsk6-v1-01-speaking",
+    "kind": "speaking",
+    "title": "Nói · Không gian sống và cải tạo đô thị",
+    "prompt": "Hãy mô tả trong khoảng một phút một khu nhà ở hoặc homestay được cải tạo gần nơi bạn sống, sử dụng ít nhất bốn từ như 栋, 楼道, 材质, 家居, 备用.",
+    "model": "如今城市更新不仅重视高大场馆的建设，也让家家户户身边的老楼道变得整洁明亮。 无论是长住的居民还是短途旅客，都能在安全耐用的生活环境里感受温暖与便利。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-01-writing",
+    "kind": "writing",
+    "title": "Viết · Không gian sống và cải tạo đô thị",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ nhận xét về vai trò của tiêu chuẩn vật liệu và chỉnh trang hành lang khu dân cư trong nâng cao chất lượng sống đô thị.",
+    "model": "如今城市更新不仅重视高大场馆的建设，也让家家户户身边的老楼道变得整洁明亮。 无论是长住的居民还是短途旅客，都能在安全耐用的生活环境里感受温暖与便利。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-02-speaking",
+    "kind": "speaking",
+    "title": "Nói · Y tế cộng đồng và phục hồi sức khỏe",
+    "prompt": "Đóng vai bác sĩ và bệnh nhân để trao đổi cách phòng tránh bệnh truyền nhiễm và giữ gìn sức khỏe hằng ngày, dùng các từ 保健, 传染病, 血液, 康复.",
+    "model": "如今社区医院不仅注重日常保健指导，连候诊大厅的设计也兼顾实用与美观。 科学监测与规律作息相结合，正帮助越来越多人把健康管理融入平凡的每一天。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-02-writing",
+    "kind": "writing",
+    "title": "Viết · Y tế cộng đồng và phục hồi sức khỏe",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ về tầm quan trọng của khám sức khỏe định kỳ và hệ thống y tế cộng đồng đối với người dân thành thị.",
+    "model": "如今社区医院不仅注重日常保健指导，连候诊大厅的设计也兼顾实用与美观。 科学监测与规律作息相结合，正帮助越来越多人把健康管理融入平凡的每一天。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-03-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ẩm thực cân bằng và an toàn thực phẩm",
+    "prompt": "Chia sẻ thói quen ăn uống lành mạnh của bạn trong dịp lễ truyền thống, sử dụng các từ 套餐, 食欲, 汤圆, 粽子, 饮用水.",
+    "model": "谈到人们的衣食住行，饮食安全与营养均衡始终是决定生活幸福感的重要基础。 保留传统节令风味的同时减少油腻与负担，正成为越来越多家庭的餐桌新选择。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-03-writing",
+    "kind": "writing",
+    "title": "Viết · Ẩm thực cân bằng và an toàn thực phẩm",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ bàn về cách cân bằng giữa thưởng thức ẩm thực truyền thống và bảo đảm an toàn, dinh dưỡng trong đời sống hiện đại.",
+    "model": "谈到人们的衣食住行，饮食安全与营养均衡始终是决定生活幸福感的重要基础。 保留传统节令风味的同时减少油腻与负担，正成为越来越多家庭的餐桌新选择。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-04-speaking",
+    "kind": "speaking",
+    "title": "Nói · Sinh thái ven biển và bảo vệ thiên nhiên",
+    "prompt": "Tóm tắt một phóng sự ngắn về bảo vệ sinh thái vùng biển và du lịch có trách nhiệm, sử dụng các từ 沿海, 生态, 海岸, 洪水, 农田.",
+    "model": "护林员在巡查时还发现几只母鸟正带领幼鸟觅食，说明当地自然环境正在稳步恢复。 如何在开发旅游与守护湿地之间找到平衡，已成为许多海滨城市共同面对的课题。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-04-writing",
+    "kind": "writing",
+    "title": "Viết · Sinh thái ven biển và bảo vệ thiên nhiên",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ đề xuất giải pháp cân bằng giữa phát triển du lịch biển và bảo vệ hệ sinh thái tự nhiên.",
+    "model": "护林员在巡查时还发现几只母鸟正带领幼鸟觅食，说明当地自然环境正在稳步恢复。 如何在开发旅游与守护湿地之间找到平衡，已成为许多海滨城市共同面对的课题。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-1-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập chặng 1: Đời sống đô thị, sức khỏe và sinh thái",
+    "prompt": "Thực hiện một bài trình bày ngắn kết nối bốn chủ đề nhà ở, sức khỏe, ẩm thực và môi trường tại thành phố bạn đang sống.",
+    "model": "无论居住条件如何升级，衣食住行始终离不开自然资源的支撑与科学的公共管理。 当城市发展兼顾安全便利与生态平衡，人们便能在日常生活中收获长久的安心。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-1-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập chặng 1: Đời sống đô thị, sức khỏe và sinh thái",
+    "prompt": "Viết một bài luận ngắn tối thiểu 200 chữ phân tích mối liên hệ giữa chất lượng không gian sống, chăm sóc sức khỏe, ẩm thực lành mạnh và bảo vệ sinh thái.",
+    "model": "无论居住条件如何升级，衣食住行始终离不开自然资源的支撑与科学的公共管理。 当城市发展兼顾安全便利与生态平衡，人们便能在日常生活中收获长久的安心。",
+    "minimum": 200,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-05-speaking",
+    "kind": "speaking",
+    "title": "Nói · Vượt qua mùa đông tài chính",
+    "prompt": "Hãy nói khoảng 1 phút về cách bạn cân bằng giữa tiết kiệm, tiêu dùng hợp lý và bảo vệ tài sản khi thị trường biến động.",
+    "model": "在经济下行周期里，无论家庭还是企业，都必须重新审视自己的资产配置与风险承受能力。 只有守住现金储备、理性评估消费与投资，才能在市场波动中保护好长期积累的财富。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-05-writing",
+    "kind": "writing",
+    "title": "Viết · Vượt qua mùa đông tài chính",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ Hán phân tích vì sao doanh nghiệp và cá nhân cần chú trọng dòng tiền và lợi nhuận ròng trong giai đoạn kinh tế khó khăn.",
+    "model": "在经济下行周期里，无论家庭还是企业，都必须重新审视自己的资产配置与风险承受能力。 只有守住现金储备、理性评估消费与投资，才能在市场波动中保护好长期积累的财富。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-06-speaking",
+    "kind": "speaking",
+    "title": "Nói · Vị thế mới nơi công sở",
+    "prompt": "Hãy chia sẻ quan điểm của bạn trong 1 phút về những kỹ năng giúp nhân viên văn phòng giữ được lợi thế khi thị trường việc làm cạnh tranh gay gắt.",
+    "model": "面对职业市场的结构性调整，焦虑并不能解决问题，持续更新技能才是应对变化的关键。 只要把眼前的本职工作做深做透，即便行业节奏加快，职场人依然能够找到清晰的成长路径。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-06-writing",
+    "kind": "writing",
+    "title": "Viết · Vị thế mới nơi công sở",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ Hán bàn về cách người đi làm nên đối mặt với sự thay đổi của ngành nghề và tìm kiếm cơ hội phát triển mới.",
+    "model": "面对职业市场的结构性调整，焦虑并不能解决问题，持续更新技能才是应对变化的关键。 只要把眼前的本职工作做深做透，即便行业节奏加快，职场人依然能够找到清晰的成长路径。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-07-speaking",
+    "kind": "speaking",
+    "title": "Nói · Thể chế, pháp luật và trật tự công",
+    "prompt": "Hãy trình bày trong khoảng 1 phút vì sao tính minh bạch và quy định pháp luật rõ ràng lại quan trọng đối với đời sống người dân.",
+    "model": "历史经验反复证明，稳定的社会秩序既离不开明确的法律边界，也离不开公共政策的理性制定。 只有把权力关进制度的笼子里，才能让公平正义落到实处，避免冲突不断升级。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-07-writing",
+    "kind": "writing",
+    "title": "Viết · Thể chế, pháp luật và trật tự công",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ Hán nêu suy nghĩ của bạn về vai trò của chính sách công hợp lý và sự giám sát minh bạch trong xã hội hiện đại.",
+    "model": "历史经验反复证明，稳定的社会秩序既离不开明确的法律边界，也离不开公共政策的理性制定。 只有把权力关进制度的笼子里，才能让公平正义落到实处，避免冲突不断升级。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-08-speaking",
+    "kind": "speaking",
+    "title": "Nói · Giải mã mô hình và đầu tư thông minh",
+    "prompt": "Hãy nói trong 1 phút về những tiêu chí bạn quan tâm nhất khi đánh giá độ hiệu quả (性价比) của một khóa học hoặc khoản đầu tư.",
+    "model": "成熟的投资者从不迷信单一的暴利神话，而是通过多维度数据模型来平衡风险与长期回报。 学会把税务规划、理性储蓄与日常预算结合起来，才能让每一分资金发挥出更大的价值。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-08-writing",
+    "kind": "writing",
+    "title": "Viết · Giải mã mô hình và đầu tư thông minh",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ Hán trình bày quan điểm về cách kết hợp giữa kế hoạch thuế, đánh giá rủi ro và tư duy đầu tư dài hạn.",
+    "model": "成熟的投资者从不迷信单一的暴利神话，而是通过多维度数据模型来平衡风险与长期回报。 学会把税务规划、理性储蓄与日常预算结合起来，才能让每一分资金发挥出更大的价值。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-2-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập chặng 2: Tư duy tài chính, quản trị và chính sách",
+    "prompt": "Hãy tóm tắt trong 90 giây một mối liên hệ giữa chính sách vĩ mô, định hướng nghề nghiệp và quản lý tài chính cá nhân.",
+    "model": "从个人的理财与职业规划，到宏观的制度与产业调整，都需要清晰的逻辑。 保持独立思考、遵守规则边界并持续积累专业能力，才能在复杂多变的环境中行稳致远。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-2-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập chặng 2: Tư duy tài chính, quản trị và chính sách",
+    "prompt": "Viết một bài nghị luận ngắn tối thiểu 200 chữ Hán liên kết chủ đề quản trị tài chính, phát triển nghề nghiệp và tư duy phân tích dữ liệu trong bối cảnh hiện đại.",
+    "model": "从个人的理财与职业规划，到宏观的制度与产业调整，都需要清晰的逻辑。 保持独立思考、遵守规则边界并持续积累专业能力，才能在复杂多变的环境中行稳致远。",
+    "minimum": 200,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-09-speaking",
+    "kind": "speaking",
+    "title": "Nói · Triển lãm công nghệ và truyền thông mới",
+    "prompt": "Kể lại một lần bạn tham quan triển lãm công nghệ hoặc đọc một tin tức mới về năng lượng sạch và trí tuệ nhân tạo.",
+    "model": "在现代科技馆里，数字元素正在重新连接传统报刊与新媒体平台。 无论是高效发电还是智能通讯，技术创新都在让生活更加便捷绿色。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-09-writing",
+    "kind": "writing",
+    "title": "Viết · Triển lãm công nghệ và truyền thông mới",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ về cách truyền thông mới và công nghệ cao thay đổi thói quen đọc tin của giới trẻ.",
+    "model": "在现代科技馆里，数字元素正在重新连接传统报刊与新媒体平台。 无论是高效发电还是智能通讯，技术创新都在让生活更加便捷绿色。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-10-speaking",
+    "kind": "speaking",
+    "title": "Nói · Khóa học mới và phương pháp học tập",
+    "prompt": "Chia sẻ về một môn học bắt buộc hoặc khóa học tự chọn ấn tượng nhất mà bạn từng theo học và cách bạn ôn tập.",
+    "model": "如今不少高校甚至把科幻文学引入课堂，引导学生思考科技伦理与社会发展。 独立思考与跨界借鉴，比盲目补习更能帮助学生应对真实世界的挑战。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-10-writing",
+    "kind": "writing",
+    "title": "Viết · Khóa học mới và phương pháp học tập",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ bàn về giá trị của việc tham khảo các ví dụ thực tế thay vì chỉ học thuộc lý thuyết.",
+    "model": "如今不少高校甚至把科幻文学引入课堂，引导学生思考科技伦理与社会发展。 独立思考与跨界借鉴，比盲目补习更能帮助学生应对真实世界的挑战。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-11-speaking",
+    "kind": "speaking",
+    "title": "Nói · Gia đình, thầy cô và sự gắn kết thế hệ",
+    "prompt": "Kể về một người thân hoặc giảng viên hướng dẫn đã ảnh hưởng tích cực đến cách bạn học tập và đối nhân xử thế.",
+    "model": "从家庭亲属到师长导师，每代人都在用自己的方式传承语言与故事。 尊重差异并关爱他人，正是传统智慧留给后人的宝贵礼物。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-11-writing",
+    "kind": "writing",
+    "title": "Viết · Gia đình, thầy cô và sự gắn kết thế hệ",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ về ý nghĩa của việc giữ gìn tiếng mẹ đẻ và gắn kết giữa các thế hệ trong gia đình.",
+    "model": "从家庭亲属到师长导师，每代人都在用自己的方式传承语言与故事。 尊重差异并关爱他人，正是传统智慧留给后人的宝贵礼物。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-12-speaking",
+    "kind": "speaking",
+    "title": "Nói · Xưởng sáng tạo và hành trình gây dựng thương hiệu",
+    "prompt": "Hãy tưởng tượng bạn thành lập một xưởng hoặc dự án sáng tạo nhỏ: bạn sẽ tạo dựng sản phẩm gì và quản lý nguồn lực ra sao?",
+    "model": "把创意摆在核心位置，用心保管每一份信任，团队才能持续产出优质作品。 无论事业是否已经富裕，保持学习热情与耐心，才不会耽误长远发展。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-12-writing",
+    "kind": "writing",
+    "title": "Viết · Xưởng sáng tạo và hành trình gây dựng thương hiệu",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ về điều kiện giúp một tập thể giữ vững sức sáng tạo và không làm chậm tiến độ công việc.",
+    "model": "把创意摆在核心位置，用心保管每一份信任，团队才能持续产出优质作品。 无论事业是否已经富裕，保持学习热情与耐心，才不会耽误长远发展。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-3-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập chặng 3: Tri thức, kết nối và sáng tạo",
+    "prompt": "Trình bày ngắn gọn cách bạn kết hợp một công cụ công nghệ mới với kiến thức văn hóa hoặc gia đình để tạo ra một sản phẩm hữu ích.",
+    "model": "当高新技术与人文关怀相遇，传统元素与现代创意便能共同服务后人。 保持好学精神，善用科技技巧，就能在变化快速的时代把生活过得更加充实。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-3-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập chặng 3: Tri thức, kết nối và sáng tạo",
+    "prompt": "Viết một bài luận ngắn tối thiểu 200 chữ tổng kết mối liên hệ giữa đổi mới công nghệ, giáo dục đại học và trách nhiệm đối với cộng đồng.",
+    "model": "当高新技术与人文关怀相遇，传统元素与现代创意便能共同服务后人。 保持好学精神，善用科技技巧，就能在变化快速的时代把生活过得更加充实。",
+    "minimum": 200,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-13-speaking",
+    "kind": "speaking",
+    "title": "Nói · Di sản văn hóa và sức sống thể thao",
+    "prompt": "Hãy giới thiệu một loại hình nghệ thuật truyền thống hoặc môn thể thao bạn yêu thích trong khoảng một phút, sử dụng cấu trúc 无论……还是……都…….",
+    "model": "展厅将古代文物、书画技艺与当代青年风貌融为一体，使原本静默的史料变得亲切生动。 无论是球场上的汗水，还是戏台上的唱腔，都是这代人共同守护的文化印记。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-13-writing",
+    "kind": "writing",
+    "title": "Viết · Di sản văn hóa và sức sống thể thao",
+    "prompt": "Viết một đoạn văn ngắn tối thiểu 150 chữ Hán bàn về cách kết hợp di sản văn hóa với hoạt động của giới trẻ hiện nay.",
+    "model": "展厅将古代文物、书画技艺与当代青年风貌融为一体，使原本静默的史料变得亲切生动。 无论是球场上的汗水，还是戏台上的唱腔，都是这代人共同守护的文化印记。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-14-speaking",
+    "kind": "speaking",
+    "title": "Nói · Thấu hiểu cảm xúc và chăm sóc thân tâm",
+    "prompt": "Chia sẻ cách bạn vượt qua áp lực hoặc nỗi cô đơn khi học tập xa nhà, lồng ghép các từ 焦虑, 身心 và 关爱.",
+    "model": "面对压力与挫折时，一味愤怒或逃避往往无济于事，唯有坦然接纳情绪才能慢慢走出低谷。 当人们乐于向身边人传递关爱，彼此之间便会生出盼望，让疲惫的心灵重新获得力量。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-14-writing",
+    "kind": "writing",
+    "title": "Viết · Thấu hiểu cảm xúc và chăm sóc thân tâm",
+    "prompt": "Viết một bài nghị luận ngắn ít nhất 150 chữ Hán về tầm quan trọng của sức khỏe tinh thần và sự đồng cảm trong cuộc sống hiện đại.",
+    "model": "面对压力与挫折时，一味愤怒或逃避往往无济于事，唯有坦然接纳情绪才能慢慢走出低谷。 当人们乐于向身边人传递关爱，彼此之间便会生出盼望，让疲惫的心灵重新获得力量。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-15-speaking",
+    "kind": "speaking",
+    "title": "Nói · Giao thông đa phương thức và du lịch quốc tế",
+    "prompt": "Hãy giới thiệu phương án di chuyển thuận tiện và thân thiện cho người cao tuổi khi đi du lịch, dùng cấu trúc 既要……也要…….",
+    "model": "合理的交通布局既要顾及旅客的观光体验，也要科学疏导各类车辆与水路运力。 只有完善无障碍设施并优化接驳路线，不同群体才能安心踏上远行之旅。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-15-writing",
+    "kind": "writing",
+    "title": "Viết · Giao thông đa phương thức và du lịch quốc tế",
+    "prompt": "Viết một đoạn văn tối thiểu 150 chữ Hán trình bày quan điểm về cách cân bằng phát triển du lịch và bảo vệ hạ tầng giao thông địa phương.",
+    "model": "合理的交通布局既要顾及旅客的观光体验，也要科学疏导各类车辆与水路运力。 只有完善无障碍设施并优化接驳路线，不同群体才能安心踏上远行之旅。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-16-speaking",
+    "kind": "speaking",
+    "title": "Nói · Lập luận dữ liệu, trách nhiệm doanh nghiệp và đối thoại lý tính",
+    "prompt": "Hãy trình bày ngắn gọn quan điểm về trách nhiệm bảo hành và cách xử lý khiếu nại của doanh nghiệp, sử dụng 唯有……才能…….",
+    "model": "数据变化揭示着市场转向，唯有诚意整改与制度约束并行，企业才能赢得长久口碑。 理性沟通能够化解多数消费纠纷，相反，情绪化的对抗只会让原本可解的难题雪上加霜。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-16-writing",
+    "kind": "writing",
+    "title": "Viết · Lập luận dữ liệu, trách nhiệm doanh nghiệp và đối thoại lý tính",
+    "prompt": "Viết một bài lập luận học thuật tối thiểu 150 chữ Hán phân tích vì sao đối thoại lý tính giúp giải quyết mâu thuẫn hiệu quả hơn thái độ cực đoan.",
+    "model": "数据变化揭示着市场转向，唯有诚意整改与制度约束并行，企业才能赢得长久口碑。 理性沟通能够化解多数消费纠纷，相反，情绪化的对抗只会让原本可解的难题雪上加霜。",
+    "minimum": 150,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-4-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập Chặng 4: Di sản, tâm lý và tư duy lập luận",
+    "prompt": "Hãy tóm tắt mối liên hệ giữa bảo tồn văn hóa, chăm sóc sức khỏe tinh thần và văn minh giao thông trong khoảng hai phút.",
+    "model": "从心理疏导到遗产保护与公共秩序建设，每个细节都体现着现代社会的温度。 当人们乐于互助并珍视文化根脉时，前行的脚步自然会更加坚定而从容。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk6-v1-review-4-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập Chặng 4: Di sản, tâm lý và tư duy lập luận",
+    "prompt": "Viết một bài nghị luận hoàn chỉnh tối thiểu 200 chữ Hán kết hợp ít nhất sáu từ khóa của Chặng 4 về chủ đề xây dựng xã hội nhân văn và bền vững.",
+    "model": "从心理疏导到遗产保护与公共秩序建设，每个细节都体现着现代社会的温度。 当人们乐于互助并珍视文化根脉时，前行的脚步自然会更加坚定而从容。",
+    "minimum": 200,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  }
+]

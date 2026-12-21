@@ -1,0 +1,118 @@
+{
+  "id": "weather-2013",
+  "title": "Thời tiết · Chuẩn bị đón bão",
+  "titleEn": "Weather · Preparing for a typhoon",
+  "zhTitle": "台风来了",
+  "description": "Nghe dự báo thời tiết và luyện cách nói về kế hoạch trước cơn bão.",
+  "descriptionEn": "Follow a weather forecast and practice talking about plans before a typhoon.",
+  "level": "intermediate",
+  "category": "nature",
+  "topic": "Thời tiết",
+  "topicEn": "Weather",
+  "video": "/shadowing/weather.mp4",
+  "poster": "/shadowing/weather.jpg",
+  "captions": "/shadowing/weather.zh.vtt",
+  "duration": 40.064,
+  "source": {
+    "title": "台湾准备迎战强台风",
+    "author": "Voice of America / VOA Chinese",
+    "url": "https://commons.wikimedia.org/wiki/File:台湾准备迎战强台风.webm",
+    "originalUrl": "https://www.youtube.com/watch?v=sS2WYBl6OvE",
+    "license": "Public domain · VOA",
+    "licenseUrl": "https://www.voanews.com/p/5338.html",
+    "published": "2013-07-12",
+    "reviewed": "2019-01-14"
+  },
+  "cues": [
+    {
+      "id": "weather-01",
+      "start": 0.05,
+      "end": 4.94,
+      "zh": "继续我们再看看，在台湾目前正在准备要迎接一场强台风。",
+      "py": "jì xù wǒ men zài kàn kàn， zài tái wān mù qián zhèng zài zhǔn bèi yào yíng jiē yī chǎng qiáng tái fēng。",
+      "vi": "Tiếp tục, hãy xem tình hình Đài Loan: hiện nơi đây đang chuẩn bị đón một cơn bão mạnh.",
+      "en": "Next, let us look at Taiwan, which is preparing for a powerful typhoon."
+    },
+    {
+      "id": "weather-02",
+      "start": 5.01,
+      "end": 9.04,
+      "zh": "预计这场强台风在星期五要袭击台湾岛的北部。",
+      "py": "yù jì zhè chǎng qiáng tái fēng zài xīng qī wǔ yào xí jī tái wān dǎo de běi bù。",
+      "vi": "Cơn bão mạnh này được dự báo sẽ đổ bộ vào phía bắc đảo Đài Loan vào thứ Sáu.",
+      "en": "The powerful typhoon is expected to strike northern Taiwan on Friday."
+    },
+    {
+      "id": "weather-03",
+      "start": 9.33,
+      "end": 13.94,
+      "zh": "气象预报说，台风苏力将在星期五晚上和星期六的早晨，",
+      "py": "qì xiàng yù bào shuō， tái fēng sū lì jiāng zài xīng qī wǔ wǎn shàng hé xīng qī liù de zǎo chén，",
+      "vi": "Dự báo thời tiết cho biết, vào tối thứ Sáu và sáng thứ Bảy, bão Soulik sẽ…",
+      "en": "The weather forecast says that on Friday night and Saturday morning, Typhoon Soulik will…"
+    },
+    {
+      "id": "weather-04",
+      "start": 14.13,
+      "end": 16.4,
+      "zh": "影响台湾东部和北部海域。",
+      "py": "yǐng xiǎng tái wān dōng bù hé běi bù hǎi yù。",
+      "vi": "…ảnh hưởng đến vùng biển phía đông và phía bắc Đài Loan.",
+      "en": "…affect the waters east and north of Taiwan."
+    },
+    {
+      "id": "weather-05",
+      "start": 16.61,
+      "end": 20.3,
+      "zh": "台湾官员说，商店和学校都将停业停课，",
+      "py": "tái wān guān yuán shuō， shāng diàn hé xué xiào dōu jiāng tíng yè tíng kè，",
+      "vi": "Các quan chức Đài Loan cho biết cửa hàng sẽ đóng cửa và trường học sẽ cho học sinh nghỉ,",
+      "en": "Taiwanese officials say shops and schools will close,"
+    },
+    {
+      "id": "weather-06",
+      "start": 20.45,
+      "end": 23.35,
+      "zh": "不过金融市场将照常营业。",
+      "py": "bù guò jīn róng shì chǎng jiāng zhào cháng yíng yè。",
+      "vi": "nhưng thị trường tài chính vẫn sẽ hoạt động bình thường.",
+      "en": "but financial markets will operate as usual."
+    },
+    {
+      "id": "weather-07",
+      "start": 23.35,
+      "end": 28.56,
+      "zh": "台湾的中华航空公司和总部在香港的国泰航空都警告，",
+      "py": "tái wān de zhōng huá háng kōng gōng sī hé zǒng bù zài xiāng gǎng de guó tài háng kōng dōu jǐng gào，",
+      "vi": "Hãng China Airlines của Đài Loan và Cathay Pacific có trụ sở tại Hồng Kông đều cảnh báo rằng",
+      "en": "Taiwan's China Airlines and Hong Kong-based Cathay Pacific both warn that"
+    },
+    {
+      "id": "weather-08",
+      "start": 28.73,
+      "end": 31.3,
+      "zh": "他们将会有大批的航班被取消。",
+      "py": "tā men jiāng huì yǒu dà pī de háng bān bèi qǔ xiāo。",
+      "vi": "nhiều chuyến bay của họ sẽ bị hủy.",
+      "en": "many of their flights will be cancelled."
+    },
+    {
+      "id": "weather-09",
+      "start": 31.57,
+      "end": 34,
+      "zh": "预计台风苏力将会穿过台湾海峡，",
+      "py": "yù jì tái fēng sū lì jiāng huì chuān guò tái wān hǎi xiá，",
+      "vi": "Bão Soulik được dự báo sẽ đi qua eo biển Đài Loan,",
+      "en": "Typhoon Soulik is expected to cross the Taiwan Strait,"
+    },
+    {
+      "id": "weather-10",
+      "start": 34.19,
+      "end": 39.43,
+      "zh": "在星期六在中国大陆的福建，还有浙江两省来登陆。",
+      "py": "zài xīng qī liù zài zhōng guó dà lù de fú jiàn， hái yǒu zhè jiāng liǎng shěng lái dēng lù。",
+      "vi": "rồi đổ bộ vào hai tỉnh Phúc Kiến và Chiết Giang của Trung Quốc đại lục vào thứ Bảy.",
+      "en": "then make landfall in Fujian and Zhejiang provinces in mainland China on Saturday."
+    }
+  ]
+}

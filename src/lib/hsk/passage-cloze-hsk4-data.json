@@ -1,0 +1,691 @@
+{
+  "revision": "sprout-hsk4-passages-20261211-v1",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "scope": "Original contextual reading practice based on the core HSK 4 lexicon; not an official exam bank.",
+  "passages": [
+    {
+      "id": "hsk4-passage-v1-01",
+      "number": 1,
+      "stage": 1,
+      "title": {
+        "vi": "Dọn vào căn hộ mới giữa phố",
+        "en": "Moving Into a New City Apartment"
+      },
+      "text": "星期六上午，小禾搬完最后两个箱子，终于正式{{1}}了新公寓。虽然屋子不大，但清晨的阳光照进宽敞的{{2}}，显得温暖又舒适。整理时，她发现阳台的一扇{{3}}有点松动，便联系楼下物业。不到一刻钟，管理员就带师傅{{4}}检查，修好了问题，还把备用{{5}}交给了她。午饭后，小禾去超市买了牙刷、{{6}}和洗衣液。路过二楼时，她看见小区设有免费的{{7}}，以后下班就能去锻炼。回家后，小禾写好作息{{8}}，希望生活更有规律。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0625",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0434",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0096",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0632",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0860",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0841",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0353",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0659",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0096",
+        "hskpdf-4-0132",
+        "hskpdf-4-0353",
+        "hskpdf-4-0434",
+        "hskpdf-4-0541",
+        "hskpdf-4-0625",
+        "hskpdf-4-0632",
+        "hskpdf-4-0659",
+        "hskpdf-4-0841",
+        "hskpdf-4-0860"
+      ],
+      "characterCount": 171
+    },
+    {
+      "id": "hsk4-passage-v1-02",
+      "number": 2,
+      "stage": 1,
+      "title": {
+        "vi": "Hương vị món ăn và lời hẹn cuối tuần",
+        "en": "Flavors of a Homemade Meal"
+      },
+      "text": "周末下午，阿文来安安家做客，安安决定亲自进{{1}}做几道家常菜。洗好青菜后，她一边翻炒一边调味，却不小心多放了一勺{{2}}。菜端上桌，阿文尝了一口，笑着说今天这盘青菜好像有点太{{3}}了，还是配米饭吃正好。安安有些不好意思，阿文却安慰她第一次下厨能做成这样已经很不错，很有当{{4}}的潜力。接着，阿文从锅里端出几个刚蒸好的白{{5}}，松软又香甜。晚饭后，安安打开一罐清香的{{6}}泡了两杯热茶，桌上还摆着洗净的紫{{7}}。两人一边喝茶一边聊天，约定下周再叫上小禾一起{{8}}，多试几道新菜。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0093",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0844",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0796",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0094",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0495",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0068",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0559",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0414",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0068",
+        "hskpdf-4-0093",
+        "hskpdf-4-0094",
+        "hskpdf-4-0115",
+        "hskpdf-4-0414",
+        "hskpdf-4-0495",
+        "hskpdf-4-0559",
+        "hskpdf-4-0796",
+        "hskpdf-4-0844",
+        "hskpdf-4-0916"
+      ],
+      "characterCount": 205
+    },
+    {
+      "id": "hsk4-passage-v1-03",
+      "number": 3,
+      "stage": 1,
+      "title": {
+        "vi": "Lần khám sức khỏe định kỳ mùa thu",
+        "en": "An Autumn Health Checkup"
+      },
+      "text": "十月到了，单位组织员工参加年度{{1}}。星期三早上七点半，阿文{{2}}来到社区医院门诊楼。推开门一看，一楼{{3}}里已经有不少人拿着表格在排队等候。穿着浅蓝色制服的{{4}}微笑着引导大家先登记，再去量身高和血压。轮到阿文时，医生先帮他测了{{5}}，结果一切正常，没有发烧。阿文告诉医生，前两天晚上吹了冷风，喉咙有点干，白天偶尔会{{6}}。好在昨晚睡了一觉，原本轻微{{7}}的不适感已经消退了。医生检查后让他不必担心，只叮嘱这几天多喝温水，暂时别吃太{{8}}的食物，好好休息就会恢复。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0732",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0977",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0128",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0300",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0733",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0428",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0751",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0449",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0128",
+        "hskpdf-4-0300",
+        "hskpdf-4-0428",
+        "hskpdf-4-0449",
+        "hskpdf-4-0499",
+        "hskpdf-4-0732",
+        "hskpdf-4-0733",
+        "hskpdf-4-0751",
+        "hskpdf-4-0852",
+        "hskpdf-4-0977"
+      ],
+      "characterCount": 202
+    },
+    {
+      "id": "hsk4-passage-v1-04",
+      "number": 4,
+      "stage": 2,
+      "title": {
+        "vi": "Hướng tới học bổng cao học cùng giáo sư",
+        "en": "Preparing for Graduate Study and a Scholarship"
+      },
+      "text": "转眼到了大四下学期，小禾很快就要从大学{{1}}了。为了继续深造，她决定报考本校的{{2}}。备考期间，林{{3}}每周都在办公室指导她的论文。老师认为她的文章有想法，但在长句和{{4}}细节上还要更严谨。于是，小禾每晚都在图书馆做{{5}}理解练习，提高读长文章的速度。做完题，她会对照参考{{6}}，把生词记下来。周末，她常约安安用中文聊天，锻炼{{7}}表达。最终，小禾不仅顺利通过考试，还获得了学校的一等{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0029",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0847",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0375",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0898",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0909",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0113",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0440",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0361",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0029",
+        "hskpdf-4-0113",
+        "hskpdf-4-0157",
+        "hskpdf-4-0279",
+        "hskpdf-4-0361",
+        "hskpdf-4-0375",
+        "hskpdf-4-0440",
+        "hskpdf-4-0847",
+        "hskpdf-4-0898",
+        "hskpdf-4-0909"
+      ],
+      "characterCount": 170
+    },
+    {
+      "id": "hsk4-passage-v1-05",
+      "number": 5,
+      "stage": 2,
+      "title": {
+        "vi": "Buổi phỏng vấn và ngày đầu đi làm văn phòng",
+        "en": "Job Interview and First Weeks at the Office"
+      },
+      "text": "春天到了，一家贸易公司在网上发布了{{1}}启事，寻找熟悉中越双语的人才。阿文投出简历，三天后便收到通知参加现场{{2}}。部门{{3}}认真看了他的作品集，很快决定录用他。入职后，阿文主要负责商务合同的书面{{4}}，并协助联系客户。虽然大家每天都在同一间明亮的写字楼里{{5}}，但各自任务都不少。月底赶项目时，同事常一起留下来{{6}}一两个小时。交材料前，阿文总会重新{{7}}一遍数据，确保无误。季度末项目上线，公司还给团队发了丰厚的{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0923",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0510",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0216",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0189",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0010",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0334",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0067",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0360",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0010",
+        "hskpdf-4-0067",
+        "hskpdf-4-0146",
+        "hskpdf-4-0189",
+        "hskpdf-4-0216",
+        "hskpdf-4-0286",
+        "hskpdf-4-0334",
+        "hskpdf-4-0360",
+        "hskpdf-4-0510",
+        "hskpdf-4-0923"
+      ],
+      "characterCount": 186
+    },
+    {
+      "id": "hsk4-passage-v1-06",
+      "number": 6,
+      "stage": 2,
+      "title": {
+        "vi": "Xử lý sự cố giao hàng và giữ chữ tín",
+        "en": "Handling a Delivery Mix-Up With Courtesy"
+      },
+      "text": "周末商场换季{{1}}，许多冬装都有七折优惠。安安看中一件保暖外套，打算买来送给朋友，便立刻决定{{2}}。不过合适尺码刚好缺货，店员请她留下收货{{3}}，答应第二天直接寄到家里。店员笑着说，拿大箱子挤公交实在{{4}}，快递上门更省力。不料第二天送货时，快递员看错了楼号，客服知道后马上致电诚恳地{{5}}，并安排骑手改送。半小时后，骑手送来衣服，外面还套着防水{{6}}。安安用现金付运费时，骑手数出{{7}}找给她。收到礼物后，两人的{{8}}变得更深了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0121",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0261",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0156",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0044",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0144",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0133",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0478",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0890",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0044",
+        "hskpdf-4-0121",
+        "hskpdf-4-0133",
+        "hskpdf-4-0144",
+        "hskpdf-4-0151",
+        "hskpdf-4-0156",
+        "hskpdf-4-0261",
+        "hskpdf-4-0478",
+        "hskpdf-4-0890",
+        "hskpdf-4-0984"
+      ],
+      "characterCount": 186
+    },
+    {
+      "id": "hsk4-passage-v1-07",
+      "number": 7,
+      "stage": 3,
+      "title": {
+        "vi": "Chuyển tuyến kịp giờ đến khu thắng cảnh",
+        "en": "Catching the Transfer to the Scenic Area"
+      },
+      "text": "中秋假期第一天，小禾和朋友坐{{1}}去山城旅游。列车上午十点到站，出站后她们还要在西广场{{2}}旅游专线前往山脚。没想到节日出行的人太多，主干道果然发生了{{3}}。看着手机地图，小禾{{4}}前面还要再等二十分钟。好在司机绕开拥堵路段，顺利把大家送到公园南门{{5}}。门口站着一位举着红旗的{{6}}，正热情介绍游览路线。登上山顶，湖水与秋叶连成一片，这里的{{7}}比照片还要迷人。尽管早上有小波折，这天依然过得充实又{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0166",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0306",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0169",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0263",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0623",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0138",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0205",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0895",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0138",
+        "hskpdf-4-0166",
+        "hskpdf-4-0169",
+        "hskpdf-4-0205",
+        "hskpdf-4-0241",
+        "hskpdf-4-0263",
+        "hskpdf-4-0306",
+        "hskpdf-4-0576",
+        "hskpdf-4-0623",
+        "hskpdf-4-0895"
+      ],
+      "characterCount": 179
+    },
+    {
+      "id": "hsk4-passage-v1-08",
+      "number": 8,
+      "stage": 3,
+      "title": {
+        "vi": "Vượt qua nỗi lo trước giờ lên sân khấu",
+        "en": "Overcoming Nerves Before Taking the Stage"
+      },
+      "text": "这几天，安安一直为一件事{{1}}：星期五她要代表班级参加中文演讲比赛。一想到台下那么多观众，她就紧张得睡不好，甚至想干脆{{2}}这次机会。林老师看出她的顾虑，课后耐心听她试讲，并不断{{3}}她相信自己。老师还教她上台前深呼吸几次，让紧绷的肩膀慢慢{{4}}下来。另外，老师提醒她别在最后一天临时改稿子，{{5}}反而容易忘词。比赛那天，安安走上讲台，露出{{6}}的微笑。她讲的中越友谊故事十分{{7}}，赢得热烈掌声。听到获奖消息时，安安{{8}}得说不出话来。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0191",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0197",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0265",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0198",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0206",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0983",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0230",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0322",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0076",
+        "hskpdf-4-0191",
+        "hskpdf-4-0197",
+        "hskpdf-4-0198",
+        "hskpdf-4-0206",
+        "hskpdf-4-0230",
+        "hskpdf-4-0265",
+        "hskpdf-4-0322",
+        "hskpdf-4-0685",
+        "hskpdf-4-0983"
+      ],
+      "characterCount": 190
+    },
+    {
+      "id": "hsk4-passage-v1-09",
+      "number": 9,
+      "stage": 3,
+      "title": {
+        "vi": "Sự giúp đỡ lịch sự trên phố đông",
+        "en": "A Courteous Helping Hand Downtown"
+      },
+      "text": "星期天下午，阿文去繁华的{{1}}书店买几本词典。那天正好有文化市集，商业街上人来人往，气氛格外{{2}}。走过两条宽阔的{{3}}时，他看见前面一位提菜篮的老人掉了钱包。阿文立刻捡起钱包快步跑去，在红绿灯前{{4}}了那位老人。他走到老人身边轻声说：“不好意思{{5}}您，这是您刚才落下的钱包。”老人接过包，连声夸赞阿文热心又有{{6}}。老人有点{{7}}地说，刚才只顾着找路口，没注意包掉在地上。道别后，阿文感到彼此的体谅与{{8}}，让城市更加温暖。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0674",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0609",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0379",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0231",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0118",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0462",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0019",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0989",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0019",
+        "hskpdf-4-0118",
+        "hskpdf-4-0207",
+        "hskpdf-4-0231",
+        "hskpdf-4-0379",
+        "hskpdf-4-0462",
+        "hskpdf-4-0609",
+        "hskpdf-4-0674",
+        "hskpdf-4-0842",
+        "hskpdf-4-0989"
+      ],
+      "characterCount": 184
+    },
+    {
+      "id": "hsk4-passage-v1-10",
+      "number": 10,
+      "stage": 4,
+      "title": {
+        "vi": "Đêm nhạc ở nhà hát và ký ức tuổi thơ",
+        "en": "A Concert at the Theater and Childhood Memories"
+      },
+      "text": "星期五晚上，小禾陪林老师来到市中心的音乐{{1}}看演出。舞台中央放着一架黑色三角{{2}}，柔和的灯光洒在琴键上。下半场，年轻的演奏家弹了一{{3}}轻快的乐曲，立刻吸引了全场观众。熟悉的旋律让小禾想起自己的{{4}}时光，那时她每天放学都要练琴。她笑着对老师说，小时候自己性格有些{{5}}，第一次登台前还紧张得躲在后台。幸好当时的老师总在课后热情地{{6}}她的进步，才让她坚持下来。演出结束时掌声不断，大家都称赞这场演奏实在太{{7}}了。小禾也决定，{{8}}每周都要抽空重新练琴。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0418",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0235",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0681",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0746",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0284",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0037",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0013",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0102",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0013",
+        "hskpdf-4-0037",
+        "hskpdf-4-0102",
+        "hskpdf-4-0235",
+        "hskpdf-4-0284",
+        "hskpdf-4-0289",
+        "hskpdf-4-0418",
+        "hskpdf-4-0491",
+        "hskpdf-4-0681",
+        "hskpdf-4-0746"
+      ],
+      "characterCount": 202
+    },
+    {
+      "id": "hsk4-passage-v1-11",
+      "number": 11,
+      "stage": 4,
+      "title": {
+        "vi": "Nghiên cứu bảo vệ rừng và nguồn nước",
+        "en": "Researching Forest and River Protection"
+      },
+      "text": "寒假期间，阿文加入了一个环保小组，专门{{1}}城市周边的生态问题。他们先去郊外考察了一片茂密的{{2}}，发现山坡上的树木长得十分整齐。小组成员记录道，当地种了许多耐旱的本土{{3}}，有效减少了水土流失。接着，大家沿着一条长长的{{4}}边采样，检测水质变化。结果发现，几家老厂排出的废水给下游带来了轻微{{5}}。回到学校，阿文把照片和调查{{6}}整理成册，写出社区建议书。他在报告里强调，除了市民要在{{7}}场所爱护环境，严格执行环保{{8}}才是保护绿水青山的根本方法。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0846",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0628",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0949",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0355",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0780",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0978",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0252",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0188",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0080",
+        "hskpdf-4-0088",
+        "hskpdf-4-0188",
+        "hskpdf-4-0252",
+        "hskpdf-4-0355",
+        "hskpdf-4-0628",
+        "hskpdf-4-0780",
+        "hskpdf-4-0846",
+        "hskpdf-4-0949",
+        "hskpdf-4-0978"
+      ],
+      "characterCount": 198
+    },
+    {
+      "id": "hsk4-passage-v1-12",
+      "number": 12,
+      "stage": 4,
+      "title": {
+        "vi": "Giải bóng bàn cộng đồng và bài học tỉ mỉ",
+        "en": "A Community Table Tennis Match and Staying Careful"
+      },
+      "text": "周末清晨，社区中心的{{1}}旁聚集了不少热爱运动的居民。今天这里要举行一场友好的{{2}}交流赛，球桌旁摆好了球拍。小禾和安安一起报名{{3}}，想在双打项目里检验训练成果。比赛才打到第二局，两人的额头上就冒出了细密的{{4}}。休息时，安安接过毛巾轻轻{{5}}了擦脸，听小禾分析对手打法。前两局她们因为接球太{{6}}丢了几分，差点被拉开差距。小禾提醒道：“越到{{7}}时刻越要冷静，看准球再出手。”随后她们稳扎稳打反超了比分，也明白{{8}}面对什么挑战，细心与合作都很重要。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-4-0065",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0556",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0063",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0288",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0059",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0106",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0269",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-4-0053",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-4-0021",
+        "hskpdf-4-0053",
+        "hskpdf-4-0059",
+        "hskpdf-4-0063",
+        "hskpdf-4-0065",
+        "hskpdf-4-0106",
+        "hskpdf-4-0109",
+        "hskpdf-4-0269",
+        "hskpdf-4-0288",
+        "hskpdf-4-0556"
+      ],
+      "characterCount": 197
+    }
+  ]
+}

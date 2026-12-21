@@ -1,0 +1,1375 @@
+{
+  "revision": "sprout-hsk2-passages-20261210-v1",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "scope": "Original contextual reading practice based on the retained HSK 2 lexicon; not an official exam bank.",
+  "passages": [
+    {
+      "id": "hsk2-passage-v1-01",
+      "number": 1,
+      "stage": 1,
+      "title": {
+        "vi": "Gặp lại bạn mới đầu học kỳ",
+        "en": "Reconnecting at the start of term"
+      },
+      "text": "新的一年开始了，今天是学校{{1}}的第一天。教室里来了几位新同学，安安也是一名{{2}}。小禾先开口问好，说安安{{3}}越南，一直努力学说{{4}}。课间的时候，大家互相介绍自己的名字，都希望能多{{5}}。班里的中国同学非常{{6}}，主动帮安安找到靠窗的{{7}}，还带她熟悉校园。小禾对她说：“{{8}}你来到我们班，以后有什么问题可以随时问大家。”听了这句话，安安觉得这里像家里一样温暖。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0312",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0362",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0335",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0425",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0270",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0461",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0769",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0238",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0223",
+        "hskpdf-2-0238",
+        "hskpdf-2-0270",
+        "hskpdf-2-0312",
+        "hskpdf-2-0335",
+        "hskpdf-2-0362",
+        "hskpdf-2-0425",
+        "hskpdf-2-0461",
+        "hskpdf-2-0733",
+        "hskpdf-2-0769"
+      ],
+      "characterCount": 159
+    },
+    {
+      "id": "hsk2-passage-v1-02",
+      "number": 2,
+      "stage": 1,
+      "title": {
+        "vi": "Chuẩn bị vở ghi và tra từ mới",
+        "en": "Preparing notebooks and checking new words"
+      },
+      "text": "早上八点，林老师走进教室，小禾马上打开蓝色的新{{1}}准备记笔记。老师先在{{2}}上写下今天要学的十个{{3}}，然后带着全班一起读。安安发现有两个字声调不太一样，立刻用红笔把它们的{{4}}记下来。遇到不会用的词，小禾教她先{{5}}手里的纸质{{6}}，再看例句怎么说。上课时大家认真{{7}}，想到问题就积极{{8}}发言，老师也耐心解答。下课前，两个人都觉得今天的重点已经清楚多了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0022",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0223",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0478",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0138",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0053",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0082",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0536",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0305",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0022",
+        "hskpdf-2-0053",
+        "hskpdf-2-0082",
+        "hskpdf-2-0138",
+        "hskpdf-2-0165",
+        "hskpdf-2-0223",
+        "hskpdf-2-0305",
+        "hskpdf-2-0478",
+        "hskpdf-2-0536",
+        "hskpdf-2-0609"
+      ],
+      "characterCount": 158
+    },
+    {
+      "id": "hsk2-passage-v1-03",
+      "number": 3,
+      "stage": 1,
+      "title": {
+        "vi": "Ôn tập cùng nhóm trước bài kiểm tra",
+        "en": "Reviewing in a study group"
+      },
+      "text": "星期五下午，老师把全班分成四个学习{{1}}，一起准备下周的小测验。小禾和安安先把这周的{{2}}本拿出来，一道题一道题地慢慢{{3}}。刚开始安安担心记不住新词，小禾就分享了自己平时的记忆{{4}}：先大声朗读，再用新词造短句。两个人写完练习后，又互相{{5}}错字，看到写错的地方立刻用铅笔{{6}}过来。他们相信，只要每天这样练习，口语和写作水平一定会慢慢{{7}}，考试时也会更有{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0607",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0766",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0170",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0159",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0261",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0172",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0528",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0620",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0159",
+        "hskpdf-2-0170",
+        "hskpdf-2-0172",
+        "hskpdf-2-0261",
+        "hskpdf-2-0317",
+        "hskpdf-2-0528",
+        "hskpdf-2-0607",
+        "hskpdf-2-0620",
+        "hskpdf-2-0766",
+        "hskpdf-2-0769"
+      ],
+      "characterCount": 159
+    },
+    {
+      "id": "hsk2-passage-v1-04",
+      "number": 4,
+      "stage": 2,
+      "title": {
+        "vi": "Nhịp sinh hoạt mỗi ngày của An An",
+        "en": "Anan’s daily routine"
+      },
+      "text": "安安{{1}}的作息时间非常规律，从不熬夜。每天{{2}}六点半，她听见闹钟响就马上起床，到公园跑二十分钟步。回到宿舍后，她喝一杯热牛奶，吃一点简单的{{3}}，再去教室上课。中午下课以后，她总会安排短暂的{{4}}，大约休息三十{{5}}，下午听课就更有精神。傍晚和室友一起吃完{{6}}，她会在桌前背十个新词，这是她来到这里以后养成的学习{{7}}。到了{{8}}十点半，房间熄灯，她很快就安心睡着了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0421",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0707",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0706",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0580",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0166",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0562",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0586",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0645",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0166",
+        "hskpdf-2-0257",
+        "hskpdf-2-0346",
+        "hskpdf-2-0421",
+        "hskpdf-2-0562",
+        "hskpdf-2-0580",
+        "hskpdf-2-0586",
+        "hskpdf-2-0645",
+        "hskpdf-2-0706",
+        "hskpdf-2-0707"
+      ],
+      "characterCount": 160
+    },
+    {
+      "id": "hsk2-passage-v1-05",
+      "number": 5,
+      "stage": 2,
+      "title": {
+        "vi": "Gửi quà nhỏ cho cả gia đình",
+        "en": "Sending small gifts home to the family"
+      },
+      "text": "这个{{1}}没有课，安安和小禾一起去街上逛了逛。安安很久没回老家了，心里十分想念自己的{{2}}，所以想挑几份合适的{{3}}寄回去。她先给爱散步的爸爸买了一块简单耐看的{{4}}，又给妈妈选了一条暖和的红围巾，希望父母知道她在外地也一直{{5}}着家里。她把东西仔细包好，托回家的朋友{{6}}爸爸妈妈。三天后父母来电话说已经{{7}}东西了，还笑说打开盒子时特别{{8}}，叮嘱她一定要照顾好身体。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0743",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0257",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0346",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0497",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0201",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0508",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0495",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0176",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0176",
+        "hskpdf-2-0201",
+        "hskpdf-2-0257",
+        "hskpdf-2-0346",
+        "hskpdf-2-0495",
+        "hskpdf-2-0497",
+        "hskpdf-2-0502",
+        "hskpdf-2-0508",
+        "hskpdf-2-0580",
+        "hskpdf-2-0743"
+      ],
+      "characterCount": 165
+    },
+    {
+      "id": "hsk2-passage-v1-06",
+      "number": 6,
+      "stage": 2,
+      "title": {
+        "vi": "Tâm trạng khi nhớ lại chuyện cũ",
+        "en": "Moods and looking back on old memories"
+      },
+      "text": "{{1}}天气总是阴沉沉的，安安昨天考试有一道大题没写完，晚上觉得有些{{2}}。坐在窗口看雨时，她忽然{{3}}自己{{4}}刚学骑自行车那会儿。那时候她摔倒过好几次，哥哥每天都在旁边细心地{{5}}她，摔疼了也鼓励她站起来。朋友的小禾知道她心烦，特意送来一杯热茶，也给了她很多学习上的{{6}}，还让家里人不要{{7}}。和朋友聊完以后，安安慢慢笑了起来，整个人的{{8}}一下子好了很多。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0763",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0393",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0598",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0604",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0718",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0012",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0163",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0614",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0012",
+        "hskpdf-2-0163",
+        "hskpdf-2-0393",
+        "hskpdf-2-0497",
+        "hskpdf-2-0598",
+        "hskpdf-2-0604",
+        "hskpdf-2-0614",
+        "hskpdf-2-0706",
+        "hskpdf-2-0718",
+        "hskpdf-2-0763"
+      ],
+      "characterCount": 159
+    },
+    {
+      "id": "hsk2-passage-v1-07",
+      "number": 7,
+      "stage": 3,
+      "title": {
+        "vi": "Xem phòng trọ gần trường học",
+        "en": "Viewing a rented flat near school"
+      },
+      "text": "为了上学走得更近一些，安安打算在学校北门附近{{1}}一间小房子。周末小禾陪她去看房，房子的{{2}}里种着两棵绿树，显得很整洁。从红色的{{3}}走进来，房间在二{{4}}，窗户正对着一条安静的小路，街{{5}}就是买菜的小市场，生活十分方便。安安进门试了试墙上的电{{6}}开关，白天的光线本来就不错，晚上室内肯定也一样{{7}}。阳台旁边还放着一台新{{8}}，不用自己再买大件，她当场就决定签合同。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0758",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0695",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0095",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0052",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0147",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0119",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0357",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0587",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0052",
+        "hskpdf-2-0095",
+        "hskpdf-2-0119",
+        "hskpdf-2-0147",
+        "hskpdf-2-0333",
+        "hskpdf-2-0357",
+        "hskpdf-2-0414",
+        "hskpdf-2-0587",
+        "hskpdf-2-0695",
+        "hskpdf-2-0758"
+      ],
+      "characterCount": 160
+    },
+    {
+      "id": "hsk2-passage-v1-08",
+      "number": 8,
+      "stage": 3,
+      "title": {
+        "vi": "Bữa cơm tự nấu mời bạn cùng lớp",
+        "en": "Cooking a meal for classmates"
+      },
+      "text": "安安搬进新住处后的第一个星期天，决定自己{{1}}，叫小禾和另外两位朋友过来吃午饭。一早她就去附近的{{2}}买回新鲜青菜、鸡蛋和两斤大{{3}}。回到小厨房里，小禾帮着洗菜切菜，安安负责掌勺{{4}}，很快做好了番茄炒蛋和红烧鱼。上菜前，小禾把干净的{{5}}和{{6}}摆在木桌上。几个年轻人一边吃一边聊天，都夸安安手艺好，每道菜的{{7}}都很地道，大家吃完都说吃得特别{{8}}，约好下个月再聚。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0443",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0060",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0376",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0772",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0564",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0333",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0573",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0013",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0013",
+        "hskpdf-2-0060",
+        "hskpdf-2-0333",
+        "hskpdf-2-0376",
+        "hskpdf-2-0443",
+        "hskpdf-2-0564",
+        "hskpdf-2-0573",
+        "hskpdf-2-0587",
+        "hskpdf-2-0612",
+        "hskpdf-2-0772"
+      ],
+      "characterCount": 159
+    },
+    {
+      "id": "hsk2-passage-v1-09",
+      "number": 9,
+      "stage": 3,
+      "title": {
+        "vi": "Chọn áo khoác và giày cho mùa mới",
+        "en": "Picking out a coat and shoes"
+      },
+      "text": "天气慢慢变冷了，小禾陪安安去商场买一件厚一点的长{{1}}和一双舒服的运动{{2}}。这家店里摆着好几种{{3}}风格的款式，有明亮的{{4}}，也有安静耐看的深{{5}}。安安试穿了好几件，发现那件深色的大小最{{6}}，袖子长短刚好，穿在身上也特别{{7}}，走路一点不累。店员告诉她们今天正好做活动，这套衣服比平时还要{{8}}不少，安安高兴地用手机付了钱，准备明天穿去上课。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0099",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0612",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0041",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0241",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0337",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0220",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0439",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0414",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0041",
+        "hskpdf-2-0099",
+        "hskpdf-2-0220",
+        "hskpdf-2-0241",
+        "hskpdf-2-0337",
+        "hskpdf-2-0414",
+        "hskpdf-2-0439",
+        "hskpdf-2-0564",
+        "hskpdf-2-0612",
+        "hskpdf-2-0772"
+      ],
+      "characterCount": 151
+    },
+    {
+      "id": "hsk2-passage-v1-10",
+      "number": 10,
+      "stage": 4,
+      "title": {
+        "vi": "Đón tàu điện ngầm vào trung tâm",
+        "en": "Taking the subway downtown"
+      },
+      "text": "星期六早上，安安要去市中心的美术馆参观。新修好的{{1}}{{2}}学校只有五分钟路，从宿舍走过去十分省力。她刷卡坐上二号线，在东门{{3}}走出来，街边正好停着开往博物馆方向的3路{{4}}。因为今天周末，早上的城市{{5}}有点繁忙，路口有不少骑车人和等待过马路的{{6}}。安安没有急着往前赶，而是提醒自己过马路一定要{{7}}观察左右车辆，毕竟出门在外{{8}}第一。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0126",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0344",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0070",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0188",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0271",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0624",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0606",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0005",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0005",
+        "hskpdf-2-0070",
+        "hskpdf-2-0126",
+        "hskpdf-2-0188",
+        "hskpdf-2-0271",
+        "hskpdf-2-0344",
+        "hskpdf-2-0405",
+        "hskpdf-2-0606",
+        "hskpdf-2-0624",
+        "hskpdf-2-0698"
+      ],
+      "characterCount": 151
+    },
+    {
+      "id": "hsk2-passage-v1-11",
+      "number": 11,
+      "stage": 4,
+      "title": {
+        "vi": "Một sáng mùa thu dạo công viên",
+        "en": "An autumn morning walk in the park"
+      },
+      "text": "十月中旬正是{{1}}最舒服的季节。今天难得是个大{{2}}，天空中只有几片淡淡的白云，阳光照在身上暖暖的。微风轻轻地{{3}}过树梢，午后的空气显得既干净又{{4}}。小禾和安安带了热水、水果和面包，早早走进家旁边的{{5}}。不少老人正在绿油油的{{6}}上练太极，孩子们在清澈的{{7}}边看小鱼游来游去。小禾拿起相机，帮安安在落满黄叶的小路上开心{{8}}，留下了许多好看的纪念照片。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0445",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0442",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0078",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0355",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0194",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0051",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0229",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0720",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0051",
+        "hskpdf-2-0078",
+        "hskpdf-2-0194",
+        "hskpdf-2-0229",
+        "hskpdf-2-0230",
+        "hskpdf-2-0355",
+        "hskpdf-2-0442",
+        "hskpdf-2-0445",
+        "hskpdf-2-0506",
+        "hskpdf-2-0720"
+      ],
+      "characterCount": 156
+    },
+    {
+      "id": "hsk2-passage-v1-12",
+      "number": 12,
+      "stage": 4,
+      "title": {
+        "vi": "Chuyến đi biển và đêm ngắm sao",
+        "en": "A trip to the seaside"
+      },
+      "text": "今年{{1}}放假的时候，小禾和几名好朋友约好星期五一早{{2}}，坐火车去南方的海滨小城{{3}}三天。他们订的小房间就在{{4}}，推开窗就能听见海浪的声音。虽然一路上的{{5}}不少，但是到了傍晚沙滩渐渐安静下来，潮湿的{{6}}里带着一点淡淡的海风味道。夜幕降临以后，大家坐在石头上看天上的{{7}}和弯弯的{{8}}，一边唱歌一边计划着明天清晨早起看日出的路线。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0592",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0068",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0369",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0211",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0682",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0327",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0622",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0698",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0068",
+        "hskpdf-2-0211",
+        "hskpdf-2-0327",
+        "hskpdf-2-0369",
+        "hskpdf-2-0540",
+        "hskpdf-2-0587",
+        "hskpdf-2-0592",
+        "hskpdf-2-0622",
+        "hskpdf-2-0682",
+        "hskpdf-2-0698"
+      ],
+      "characterCount": 151
+    },
+    {
+      "id": "hsk2-passage-v1-13",
+      "number": 13,
+      "stage": 5,
+      "title": {
+        "vi": "Trận bóng rổ cuối tuần ở sân trường",
+        "en": "Weekend basketball at the campus court"
+      },
+      "text": "星期天上午九点，学校{{1}}上热闹极了，外语系和中文系的{{2}}要举行一场友谊赛。小禾平时特别喜欢打{{3}}，这次也作为队员报名{{4}}。他提前半小时到场热身，仔细绑好了新买的白色{{5}}的鞋带。看台上的安安和同学们不停挥手喊“{{6}}”，声音响遍了半个球场。虽然两队最后只是平局，但大家都认为经常出来做体育{{7}}非常有用，既放松了心情，又让身体保持{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0531",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0448",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0338",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0049",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0449",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0255",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0702",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0265",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0049",
+        "hskpdf-2-0255",
+        "hskpdf-2-0265",
+        "hskpdf-2-0338",
+        "hskpdf-2-0448",
+        "hskpdf-2-0449",
+        "hskpdf-2-0531",
+        "hskpdf-2-0640",
+        "hskpdf-2-0673",
+        "hskpdf-2-0702"
+      ],
+      "characterCount": 151
+    },
+    {
+      "id": "hsk2-passage-v1-14",
+      "number": 14,
+      "stage": 5,
+      "title": {
+        "vi": "Khám bệnh và nghỉ ngơi đúng cách",
+        "en": "Visiting the doctor and resting up"
+      },
+      "text": "昨天夜里忽然刮起大风，小禾没盖好被子，今天一早起来觉得嗓子发干，脑袋也隐隐作{{1}}，全身没有力气，非常{{2}}。安安赶紧陪他去校医院看完病，又去街角的{{3}}拿了消炎的{{4}}和一瓶止咳糖浆。医生说问题不算重，按时吃药以后{{5}}早点卧床休息，晚上先别用冷水{{6}}。喝了热水、躺了大半天以后，小禾晚上觉得喉咙{{7}}多了，第二天早上体温就已经恢复{{8}}，可以安心回到教室听课。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0524",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0395",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0640",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0641",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0675",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0588",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0499",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0725",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0338",
+        "hskpdf-2-0395",
+        "hskpdf-2-0499",
+        "hskpdf-2-0524",
+        "hskpdf-2-0588",
+        "hskpdf-2-0640",
+        "hskpdf-2-0641",
+        "hskpdf-2-0672",
+        "hskpdf-2-0675",
+        "hskpdf-2-0725"
+      ],
+      "characterCount": 158
+    },
+    {
+      "id": "hsk2-passage-v1-15",
+      "number": 15,
+      "stage": 5,
+      "title": {
+        "vi": "Đợt thực tập đầu tiên ở công ty",
+        "en": "First internship at an office"
+      },
+      "text": "放寒假前的两周，安安得到一次去文化出版{{1}}学习的机会。在这家{{2}}的三楼，她有了一张属于自己的小书桌，干净明亮的{{3}}里总是响着轻轻的键盘声。旁边的{{4}}很热心，手把手教她怎么整理图书资料。第一天开晨会，部门{{5}}向她介绍了本月的新书出版{{6}}，并请她帮忙用电脑{{7}}几份校对表格。两周结束拿到第一笔补贴时，她用新办的{{8}}给家里买了一份小礼物，心里满是成就感。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0485",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0193",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0010",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0547",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0300",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0252",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0088",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0674",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0010",
+        "hskpdf-2-0088",
+        "hskpdf-2-0193",
+        "hskpdf-2-0252",
+        "hskpdf-2-0300",
+        "hskpdf-2-0449",
+        "hskpdf-2-0485",
+        "hskpdf-2-0547",
+        "hskpdf-2-0563",
+        "hskpdf-2-0674"
+      ],
+      "characterCount": 163
+    },
+    {
+      "id": "hsk2-passage-v1-16",
+      "number": 16,
+      "stage": 6,
+      "title": {
+        "vi": "Bàn bạc cách sắp xếp buổi sinh hoạt chung",
+        "en": "Discussing how to organize a class event"
+      },
+      "text": "这周末班级要办一个中越文化分享会，有很多小{{1}}需要提前安排。星期三下午课后，小禾、安安和几个班委留下来一起{{2}}。大家坐在长桌前轮流提出{{3}}：小禾{{4}}先准备几首简单的歌最容易带动气氛，而有的同学觉得准备照片和食物太花时间，主要{{5}}是本周作业比较多。最后大家想出一个好{{6}}，把准备任务分给三个小组，还考虑了教室座位和音响的{{7}}，{{8}}讨论非常顺利，半小时就定好了完整计划。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0493",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0470",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0665",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0465",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0692",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0009",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0535",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0291",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0009",
+        "hskpdf-2-0291",
+        "hskpdf-2-0465",
+        "hskpdf-2-0470",
+        "hskpdf-2-0493",
+        "hskpdf-2-0535",
+        "hskpdf-2-0641",
+        "hskpdf-2-0665",
+        "hskpdf-2-0674",
+        "hskpdf-2-0692"
+      ],
+      "characterCount": 169
+    },
+    {
+      "id": "hsk2-passage-v1-17",
+      "number": 17,
+      "stage": 6,
+      "title": {
+        "vi": "Luyện nói hằng ngày giúp tự tin hơn",
+        "en": "Daily practice brings steady improvement"
+      },
+      "text": "{{1}}刚来中国的时候安安只听得懂几个常用词，{{2}}她每天都主动用中文问路、点菜，从不害怕说错。老师经常告诉她，学习语言{{3}}不怕开口，每天{{4}}坚持读一小段对话，口语就会{{5}}流利。过了两个月，一次小组演讲上她的发音相当{{6}}，连林老师都点头表扬。安安自己也惊喜地{{7}}，现在不仅能跟朋友聊上二十分钟，当初定下的“三个月不用翻译独立看菜单”的目标也终于{{8}}了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0510",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0105",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0731",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0663",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0700",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0030",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0155",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0486",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0030",
+        "hskpdf-2-0105",
+        "hskpdf-2-0126",
+        "hskpdf-2-0155",
+        "hskpdf-2-0236",
+        "hskpdf-2-0486",
+        "hskpdf-2-0510",
+        "hskpdf-2-0663",
+        "hskpdf-2-0700",
+        "hskpdf-2-0731"
+      ],
+      "characterCount": 158
+    },
+    {
+      "id": "hsk2-passage-v1-18",
+      "number": 18,
+      "stage": 6,
+      "title": {
+        "vi": "Tìm ra nguyên nhân để thay đổi thói quen",
+        "en": "Finding the reason behind a habit"
+      },
+      "text": "小禾最近上课老是打哈欠，{{1}}晚上总在床上看手机到凌晨，{{2}}白天怎么喝咖啡还是觉得困。安安提醒他之后，他自己一算时间，才明白{{3}}睡前以为只刷十来分钟，实际常常不知不觉过去了一个小时。他{{4}}决定试着把手机放在书桌外面，从今晚起彻底{{5}}这个习惯。一个星期以后他真切感受到早睡的{{6}}：不仅上课精神饱满，白天的学习效率也没再受睡眠不足的{{7}}。小禾笑说，早睡早起才让生活{{8}}规律起来。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0667",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0513",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0691",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0228",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0173",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0214",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0679",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0724",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0047",
+        "hskpdf-2-0173",
+        "hskpdf-2-0214",
+        "hskpdf-2-0228",
+        "hskpdf-2-0338",
+        "hskpdf-2-0513",
+        "hskpdf-2-0667",
+        "hskpdf-2-0679",
+        "hskpdf-2-0691",
+        "hskpdf-2-0724"
+      ],
+      "characterCount": 172
+    },
+    {
+      "id": "hsk2-passage-v1-19",
+      "number": 19,
+      "stage": 7,
+      "title": {
+        "vi": "Tin nhắn nhắc giờ hẹn trên điện thoại",
+        "en": "A text reminder about an appointment"
+      },
+      "text": "星期四下午两点，林老师有事改到三楼开会，提前用手机给全班群{{1}}了一条{{2}}，通知大家教室换到402。可是小禾当时正好走进地下车库，手机{{3}}非常差，直到两点半才收到这条临时{{4}}。等他急忙赶到二楼原教室时，门外只剩安静的走廊，没有一点上课的{{5}}。因为已经{{6}}老师两点半做小组汇报，他觉得很{{7}}，正急得不知道{{8}}，安安刚好下楼找他，两个人在五分钟内跑上了四楼。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0154",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0141",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0618",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0545",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0480",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0085",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0036",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0709",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0036",
+        "hskpdf-2-0085",
+        "hskpdf-2-0141",
+        "hskpdf-2-0154",
+        "hskpdf-2-0377",
+        "hskpdf-2-0462",
+        "hskpdf-2-0480",
+        "hskpdf-2-0545",
+        "hskpdf-2-0618",
+        "hskpdf-2-0709"
+      ],
+      "characterCount": 160
+    },
+    {
+      "id": "hsk2-passage-v1-20",
+      "number": 20,
+      "stage": 7,
+      "title": {
+        "vi": "Hỏi đường ra quảng trường trung tâm",
+        "en": "Asking directions to the central square"
+      },
+      "text": "周日午后，安安一个人去城市西边逛书店，走出小巷却迷失了方向，只好向路边卖花的老奶奶{{1}}：“请问，人民{{2}}和城市艺术{{3}}怎么走呀？”老奶奶指着前方笑着回答：“你一直{{4}}北走两个路口，看到有人买票{{5}}的那家电影院就到了。”没想到安安在路口转弯时，刚好{{6}}刚买完笔记本的小禾。两位老奶奶说话的耐心{{7}}让安安记在心里，她觉得这座城市里的{{8}}总是很愿意帮陌生人指路。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0577",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0203",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0738",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0569",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0408",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0412",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0519",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0463",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0141",
+        "hskpdf-2-0203",
+        "hskpdf-2-0301",
+        "hskpdf-2-0408",
+        "hskpdf-2-0412",
+        "hskpdf-2-0463",
+        "hskpdf-2-0519",
+        "hskpdf-2-0569",
+        "hskpdf-2-0577",
+        "hskpdf-2-0738"
+      ],
+      "characterCount": 160
+    },
+    {
+      "id": "hsk2-passage-v1-21",
+      "number": 21,
+      "stage": 7,
+      "title": {
+        "vi": "Giữ trật tự và tiết kiệm đồ dùng",
+        "en": "Speaking considerately and saving supplies"
+      },
+      "text": "在学校图书馆的自习室里，大家看书时很少互相{{1}}，更不会{{2}}吵闹，就算要借一支笔也只是俯下身子{{3}}问一句“能用一下吗”。昨天一个小男孩不小心把水杯碰{{4}}了，水全{{5}}在地上，旁边几名学生马上帮忙拿纸擦干。老师常说，平时顺手关灯和{{6}}纸张，看似是一件很小的日常{{7}}，但这样做其实非常环保，对每位来这里安静自习的同学也更{{8}}，公共环境正需要大家共同维护。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0267",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0097",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0603",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0129",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0109",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0482",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0625",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0192",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0097",
+        "hskpdf-2-0109",
+        "hskpdf-2-0129",
+        "hskpdf-2-0168",
+        "hskpdf-2-0192",
+        "hskpdf-2-0267",
+        "hskpdf-2-0482",
+        "hskpdf-2-0574",
+        "hskpdf-2-0603",
+        "hskpdf-2-0625"
+      ],
+      "characterCount": 155
+    },
+    {
+      "id": "hsk2-passage-v1-22",
+      "number": 22,
+      "stage": 8,
+      "title": {
+        "vi": "Chuyến đi taxi về khách sạn yên tĩnh",
+        "en": "A taxi ride back to a quiet hotel"
+      },
+      "text": "安安的姐姐难得放假来看她，下高铁时天色已经暗下来，姐妹俩在出站口叫了一辆{{1}}，直接把行李送到校门对面的{{2}}办入住。那地方离教学楼很近，出门坐车非常{{3}}，夜里街上也很{{4}}，一点儿不吵。安安先带姐姐去拐角一家老{{5}}吃热气腾腾的白菜猪肉{{6}}。虽然晚饭点店里坐得{{7}}当当的，但大家聊得很开心，连姐姐都感叹中文菜名{{8}}长，幸好有妹妹慢慢点菜。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0076",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0302",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0157",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0004",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0128",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0274",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0373",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0686",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0004",
+        "hskpdf-2-0076",
+        "hskpdf-2-0128",
+        "hskpdf-2-0157",
+        "hskpdf-2-0274",
+        "hskpdf-2-0292",
+        "hskpdf-2-0302",
+        "hskpdf-2-0373",
+        "hskpdf-2-0611",
+        "hskpdf-2-0686"
+      ],
+      "characterCount": 153
+    },
+    {
+      "id": "hsk2-passage-v1-23",
+      "number": 23,
+      "stage": 8,
+      "title": {
+        "vi": "Kể chuyện vui trước khi chia tay khóa học",
+        "en": "Sharing a funny story before parting"
+      },
+      "text": "这个学期转眼就要结束了，在最后一节口语课上，林老师请每位同学上台{{1}}两分钟小故事。安安鼓起勇气讲了一个自己刚来时听错声调的{{2}}，把“买鞋”说成了“买血”，她的中文已经越来越{{3}}，逗得全班同学哈哈大笑。下台前她还记得把上次从教室{{4}}走的那本词典礼貌地{{5}}小禾。林老师站在黑板前高兴地{{6}}，说安安的进步{{7}}了大家的一致表扬。课后同学们互相写下祝福，约定明年暑假后再回来，不会真的{{8}}这个温暖的小集体。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0266",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0611",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0364",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0292",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0269",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0127",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0498",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0345",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0076",
+        "hskpdf-2-0127",
+        "hskpdf-2-0266",
+        "hskpdf-2-0269",
+        "hskpdf-2-0274",
+        "hskpdf-2-0292",
+        "hskpdf-2-0345",
+        "hskpdf-2-0364",
+        "hskpdf-2-0498",
+        "hskpdf-2-0611"
+      ],
+      "characterCount": 180
+    },
+    {
+      "id": "hsk2-passage-v1-24",
+      "number": 24,
+      "stage": 8,
+      "title": {
+        "vi": "Nhìn lại chặng đường học tiếng Trung",
+        "en": "Looking back at the learning journey"
+      },
+      "text": "在异国他乡学习半年，安安渐渐适应了这里快节奏的校园{{1}}。回头翻看几个月前写满笔记的课本，每天早起朗读的{{2}}虽然有点辛苦，但结果{{3}}充实又有收获。她慢慢总结出自己记汉字的{{4}}：把几个结构相近的{{5}}字放在一起比较，读起来既省力又不容易混。这学期的每场考试和汇报演出都进行得非常{{6}}。站在校门口，小禾笑着对她说：“下学期{{7}}一起准备中级班吧，{{8}}有不懂的词，我们随时再讨论。”",
+      "blanks": [
+        {
+          "wordId": "hskpdf-2-0479",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0467",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0688",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0523",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0057",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0504",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0704",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-2-0468",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-2-0057",
+        "hskpdf-2-0302",
+        "hskpdf-2-0467",
+        "hskpdf-2-0468",
+        "hskpdf-2-0479",
+        "hskpdf-2-0504",
+        "hskpdf-2-0523",
+        "hskpdf-2-0633",
+        "hskpdf-2-0688",
+        "hskpdf-2-0704"
+      ],
+      "characterCount": 168
+    }
+  ]
+}

@@ -9,20 +9,17 @@ the top bar.
 
 ![Mandarin Sprout home screen with its miniature Chinese study garden](../docs/images/study-garden.png)
 
-**Cre:Thompson HSK 3.0** — credit for the supplied HSK 3.0 teaching materials.
 See [credits](../CREDITS.md) and [resource provenance](../docs/RESOURCE_SOURCES.md).
 
 ## What you can study
 
 - 48 foundation lessons, 189 foundation vocabulary items, and 120 grammar patterns.
 - An additional 11,715 imported vocabulary records organized into 812 lessons across app levels 1–9.
-- Full supplied HSK 1 materials: 3 original books, 3 publisher reference PDFs, 298 page images, OCR/translations,
-  272 web learning parts, answer keys, and book-processing tools. Open `/hsk/1/materials`.
-- 93 textbook recordings and 491 workbook listening clips; open `/hsk/1/audio`.
 - HSK practice paths, contextual reading, and conversation practice.
 - Spaced repetition with SM-2 scheduling and saved progress.
-- Handwriting practice for 3,039 distinct Hanzi from the vocabulary corpus, with
-  search, vocabulary-band/stroke filters, word examples and local stroke data.
+- Handwriting data for 14,382 dictionary characters: 14,333 animated and 49
+  with a freehand reference pad, separate simplified/traditional views, search,
+  vocabulary-band/stroke filters, word examples and local stroke data.
   See [handwriting sources and checks](HANDWRITING.md).
 - A 125,208-entry CC-CEDICT dictionary.
 - English and Vietnamese interfaces, plus downloadable English text lessons.
@@ -33,10 +30,7 @@ translations include drafts that need editorial review. The course is not an
 official HSK syllabus or certified as equivalent to an HSK exam. Offline results
 do not sync to server progress.
 
-All maintained application source and supplied course resources are included. The
-code's MIT license does not relicense third-party books, scans, translations,
-answer keys, recordings, dictionary data, or fonts; original rights and notices
-remain applicable. See [third-party notices](../THIRD_PARTY_NOTICES.md).
+Application source and independent learning resources are included. Supplied HSK 1 book pages, exercises, answer keys, translations, recordings and book-processing tools have been withdrawn from this checkout. Other data and libraries retain their original rights; see [third-party notices](../THIRD_PARTY_NOTICES.md).
 
 Learner databases, personal recordings, credentials, filled environment files,
 caches, installed dependencies, generated builds, and downloaded model runtimes
@@ -54,8 +48,7 @@ npm run dev -- --hostname 127.0.0.1 --port 3000
 ```
 
 Open http://127.0.0.1:3000. Keep the same hostname when returning to your learner profile. Original lessons are under `/curriculum/1`; imported
-vocabulary lessons are under `/hsk/1/vocabulary` through `/hsk/9/vocabulary`. Book
-audio is under `/hsk/1/audio`. The full source and supplied resources occupy approximately 490 MiB before Git compression.
+vocabulary lessons are under `/hsk/1/vocabulary` through `/hsk/9/vocabulary`.
 Progress is stored in a local SQLite database. No API key is needed for foundation
 lessons, dictionary lookup, review, reading, or handwriting.
 
@@ -77,10 +70,6 @@ npm run test:english-ui
 npm run test:dictionary-format
 npm run test:vocabulary
 npm run test:resources
-npm run test:hsk-materials
-npm run test:hsk-native
-npm run test:hsk-answer-grading
-npm run test:source
 npm run build
 npm run start -- --hostname 127.0.0.1 --port 3000
 ```

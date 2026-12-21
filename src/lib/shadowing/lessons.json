@@ -1,0 +1,668 @@
+[
+  {
+    "id": "panda-food",
+    "title": "Gấu trúc thích ăn gì?",
+    "titleEn": "What does a panda like to eat?",
+    "zhTitle": "熊猫喜欢吃什么？",
+    "description": "Nghe người chăm sóc kể về măng, tre và táo.",
+    "descriptionEn": "Hear a keeper talk about bamboo shoots, bamboo and apples.",
+    "level": "beginner",
+    "category": "nature",
+    "topic": "Thiên nhiên",
+    "topicEn": "Nature",
+    "video": "/shadowing/panda-food.mp4",
+    "poster": "/shadowing/panda-food.jpg",
+    "captions": "/shadowing/panda-food.zh.vtt",
+    "duration": 10.55,
+    "source": {
+      "title": "2018年12月27日 海归大熊猫“明浜”庆祝生日 吃冰“蛋糕”撸串",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2018%E5%B9%B412%E6%9C%8827%E6%97%A5_%E6%B5%B7%E5%BD%92%E5%A4%A7%E7%86%8A%E7%8C%AB%E2%80%9C%E6%98%8E%E6%B5%9C%E2%80%9D%E5%BA%86%E7%A5%9D%E7%94%9F%E6%97%A5_%E5%90%83%E5%86%B0%E2%80%9C%E8%9B%8B%E7%B3%95%E2%80%9D%E6%92%B8%E4%B8%B2.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=bKsh7At7DkY",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "published": "2018-12-27",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 52.15,
+        "end": 62.7
+      }
+    },
+    "cues": [
+      {
+        "id": "panda-food-01",
+        "start": 0.26,
+        "end": 3.48,
+        "zh": "它可会吃了。",
+        "py": "tā kě huì chī le。",
+        "vi": "Nó biết chọn đồ ăn lắm.",
+        "en": "It really knows what it likes to eat."
+      },
+      {
+        "id": "panda-food-02",
+        "start": 3.48,
+        "end": 5.64,
+        "zh": "有竹笋的时候，",
+        "py": "yǒu zhú sǔn de shí hou，",
+        "vi": "Khi có măng,",
+        "en": "When there are bamboo shoots,"
+      },
+      {
+        "id": "panda-food-03",
+        "start": 5.68,
+        "end": 7.32,
+        "zh": "绝对不吃竹子。",
+        "py": "jué duì bù chī zhú zi。",
+        "vi": "nó nhất quyết không ăn tre.",
+        "en": "it will not eat bamboo."
+      },
+      {
+        "id": "panda-food-04",
+        "start": 8.04,
+        "end": 10.22,
+        "zh": "有苹果的时候，啥都不吃。",
+        "py": "yǒu píng guǒ de shí hou， shá dōu bù chī。",
+        "vi": "Khi có táo thì nó chẳng ăn món nào khác.",
+        "en": "When there are apples, it will not eat anything else."
+      }
+    ]
+  },
+  {
+    "id": "campus-thanks",
+    "title": "Một lời cảm ơn ở trường",
+    "titleEn": "A thank-you on campus",
+    "zhTitle": "像回家一样",
+    "description": "Luyện lời cảm ơn và cách diễn tả cảm giác như ở nhà.",
+    "descriptionEn": "Practice thanking someone and describing the feeling of being at home.",
+    "level": "beginner",
+    "category": "daily-life",
+    "topic": "Đời sống",
+    "topicEn": "Daily life",
+    "video": "/shadowing/campus-thanks.mp4",
+    "poster": "/shadowing/campus-thanks.jpg",
+    "captions": "/shadowing/campus-thanks.zh.vtt",
+    "duration": 6.75,
+    "source": {
+      "title": "2020年9月4日 青海土族姑娘回到武汉开学 期盼新疆室友早日返校",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B49%E6%9C%884%E6%97%A5_%E9%9D%92%E6%B5%B7%E5%9C%9F%E6%97%8F%E5%A7%91%E5%A8%98%E5%9B%9E%E5%88%B0%E6%AD%A6%E6%B1%89%E5%BC%80%E5%AD%A6_%E6%9C%9F%E7%9B%BC%E6%96%B0%E7%96%86%E5%AE%A4%E5%8F%8B%E6%97%A9%E6%97%A5%E8%BF%94%E6%A0%A1.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=U1N9p00-qJc",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "published": "2020-06-21",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 58.3,
+        "end": 65.05
+      }
+    },
+    "cues": [
+      {
+        "id": "campus-thanks-01",
+        "start": 0.22,
+        "end": 2.6,
+        "zh": "就特别感谢他们。",
+        "py": "jiù tè bié gǎn xiè tā men。",
+        "vi": "Tôi rất biết ơn mọi người.",
+        "en": "I am really grateful to them."
+      },
+      {
+        "id": "campus-thanks-02",
+        "start": 3.66,
+        "end": 6.42,
+        "zh": "就像是一种回家的感觉。",
+        "py": "jiù xiàng shì yì zhǒng huí jiā de gǎn jué。",
+        "vi": "Cảm giác như được về nhà vậy.",
+        "en": "It feels like coming home."
+      }
+    ]
+  },
+  {
+    "id": "bookshop-hours",
+    "title": "Giờ mở cửa hiệu sách",
+    "titleEn": "When does the bookshop open?",
+    "zhTitle": "书店几点开门？",
+    "description": "Nghe giờ mở cửa trong tuần và cuối tuần.",
+    "descriptionEn": "Listen for the bookshop's weekday and weekend opening hours.",
+    "level": "beginner",
+    "category": "daily-life",
+    "topic": "Đời sống",
+    "topicEn": "Daily life",
+    "video": "/shadowing/bookshop-hours.mp4",
+    "poster": "/shadowing/bookshop-hours.jpg",
+    "captions": "/shadowing/bookshop-hours.zh.vtt",
+    "duration": 5.34,
+    "source": {
+      "title": "2021年7月17日 女青年自办百里洲公益书店：以书香点亮“精神之灯”",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2021%E5%B9%B47%E6%9C%8817%E6%97%A5_%E5%A5%B3%E9%9D%92%E5%B9%B4%E8%87%AA%E5%8A%9E%E7%99%BE%E9%87%8C%E6%B4%B2%E5%85%AC%E7%9B%8A%E4%B9%A6%E5%BA%97%EF%BC%9A%E4%BB%A5%E4%B9%A6%E9%A6%99%E7%82%B9%E4%BA%AE%E2%80%9C%E7%B2%BE%E7%A5%9E%E4%B9%8B%E7%81%AF%E2%80%9D.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=KlWy35krSk4",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "published": "2021-07-17",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 57.55,
+        "end": 62.89
+      }
+    },
+    "cues": [
+      {
+        "id": "bookshop-hours-01",
+        "start": 0.15,
+        "end": 1.25,
+        "zh": "书店每天都开放。",
+        "py": "shū diàn měi tiān dōu kāi fàng。",
+        "vi": "Hiệu sách mở cửa mỗi ngày.",
+        "en": "The bookshop opens every day."
+      },
+      {
+        "id": "bookshop-hours-02",
+        "start": 1.35,
+        "end": 3.71,
+        "zh": "工作日从早上九点到晚上六点。",
+        "py": "gōng zuò rì cóng zǎo shàng jiǔ diǎn dào wǎn shàng liù diǎn。",
+        "vi": "Ngày thường mở từ chín giờ sáng đến sáu giờ tối.",
+        "en": "On weekdays, it opens from nine in the morning to six in the evening."
+      },
+      {
+        "id": "bookshop-hours-03",
+        "start": 3.79,
+        "end": 5.34,
+        "zh": "周末延长到晚上九点。",
+        "py": "zhōu mò yán cháng dào wǎn shàng jiǔ diǎn。",
+        "vi": "Cuối tuần mở muộn hơn, đến chín giờ tối.",
+        "en": "At weekends, the hours extend until nine in the evening."
+      }
+    ]
+  },
+  {
+    "id": "coffee-making",
+    "title": "Pha một ly cà phê",
+    "titleEn": "Making a cup of coffee",
+    "zhTitle": "一杯咖啡的制作",
+    "description": "Theo dõi các bước pha cà phê và luyện các từ chỉ trình tự.",
+    "descriptionEn": "Follow the steps for making coffee and practice sequence words.",
+    "level": "intermediate",
+    "category": "daily-life",
+    "topic": "Đời sống",
+    "topicEn": "Daily life",
+    "video": "/shadowing/coffee-making.mp4",
+    "poster": "/shadowing/coffee-making.jpg",
+    "captions": "/shadowing/coffee-making.zh.vtt",
+    "duration": 10.7,
+    "source": {
+      "title": "2020年8月15日 同仁堂跨界卖咖啡 老字号引来新青年",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B48%E6%9C%8815%E6%97%A5_%E5%90%8C%E4%BB%81%E5%A0%82%E8%B7%A8%E7%95%8C%E5%8D%96%E5%92%96%E5%95%A1_%E8%80%81%E5%AD%97%E5%8F%B7%E5%BC%95%E6%9D%A5%E6%96%B0%E9%9D%92%E5%B9%B4.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=pwAQoAAPt38",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "published": "2020-08-15",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 28.15,
+        "end": 38.85
+      }
+    },
+    "cues": [
+      {
+        "id": "coffee-making-01",
+        "start": 0.19,
+        "end": 2.89,
+        "zh": "吧台内，咖啡师正忙于工作。",
+        "py": "bā tái nèi， kā fēi shī zhèng máng yú gōng zuò。",
+        "vi": "Bên trong quầy, nhân viên pha chế đang bận làm việc.",
+        "en": "Behind the counter, the barista is busy at work."
+      },
+      {
+        "id": "coffee-making-02",
+        "start": 3.15,
+        "end": 5.35,
+        "zh": "甘草汁打底后，混入咖啡。",
+        "py": "gān cǎo zhī dǎ dǐ hòu， hùn rù kā fēi。",
+        "vi": "Cho nước cam thảo vào làm nền rồi thêm cà phê.",
+        "en": "After adding licorice juice as a base, the coffee is mixed in."
+      },
+      {
+        "id": "coffee-making-03",
+        "start": 5.63,
+        "end": 7.61,
+        "zh": "再倒入打发好的牛奶并拉花，",
+        "py": "zài dǎo rù dǎ fā hǎo de niú nǎi bìng lā huā，",
+        "vi": "Tiếp theo rót sữa đã đánh bọt và tạo hình trên mặt ly,",
+        "en": "Then frothed milk is poured in and latte art is made,"
+      },
+      {
+        "id": "coffee-making-04",
+        "start": 7.91,
+        "end": 10.59,
+        "zh": "一杯清热甘草拿铁便做成了。",
+        "py": "yì bēi qīng rè gān cǎo ná tiě biàn zuò chéng le。",
+        "vi": "vậy là hoàn thành một ly latte cam thảo mang tên Thanh Nhiệt.",
+        "en": "completing a licorice latte called Qingre."
+      }
+    ]
+  },
+  {
+    "id": "welcome-school",
+    "title": "Chào đón ngày tựu trường",
+    "titleEn": "A welcome for the new school year",
+    "zhTitle": "欢迎回到学校",
+    "description": "Nghe một thầy giáo kể về việc tương tác cùng học sinh.",
+    "descriptionEn": "Hear a teacher describe interacting with pupils at a school welcome event.",
+    "level": "intermediate",
+    "category": "daily-life",
+    "topic": "Đời sống",
+    "topicEn": "Daily life",
+    "video": "/shadowing/welcome-school.mp4",
+    "poster": "/shadowing/welcome-school.jpg",
+    "captions": "/shadowing/welcome-school.zh.vtt",
+    "duration": 11.9,
+    "source": {
+      "title": "2020年9月2日 小学老师开学典礼扮变形金刚：助新生融入学校生活",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B49%E6%9C%882%E6%97%A5_%E5%B0%8F%E5%AD%A6%E8%80%81%E5%B8%88%E5%BC%80%E5%AD%A6%E5%85%B8%E7%A4%BC%E6%89%AE%E5%8F%98%E5%BD%A2%E9%87%91%E5%88%9A%EF%BC%9A%E5%8A%A9%E6%96%B0%E7%94%9F%E8%9E%8D%E5%85%A5%E5%AD%A6%E6%A0%A1%E7%94%9F%E6%B4%BB.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=4_MK6Tjf4pA",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "published": "2020-09-02",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 45.5,
+        "end": 57.4
+      }
+    },
+    "cues": [
+      {
+        "id": "welcome-school-01",
+        "start": 0.28,
+        "end": 2.9,
+        "zh": "但是当孩子们欢呼起来，",
+        "py": "dàn shì dāng hái zi men huān hū qǐ lái，",
+        "vi": "Nhưng khi các em bắt đầu reo hò,",
+        "en": "But when the children start cheering,"
+      },
+      {
+        "id": "welcome-school-02",
+        "start": 2.9,
+        "end": 4.7,
+        "zh": "当我跟孩子们去互动起来的时候，",
+        "py": "dāng wǒ gēn hái zi men qù hù dòng qǐ lái de shí hou，",
+        "vi": "khi tôi bắt đầu tương tác cùng các em,",
+        "en": "when I start interacting with them,"
+      },
+      {
+        "id": "welcome-school-03",
+        "start": 5.14,
+        "end": 9.28,
+        "zh": "我就觉得自己其实应该去为当时的效果，",
+        "py": "wǒ jiù jué de zì jǐ qí shí yīng gāi qù wèi dāng shí de xiào guǒ，",
+        "vi": "tôi thấy mình nên cố gắng vì hiệu quả của buổi biểu diễn,",
+        "en": "I feel that I should put in the effort for the performance,"
+      },
+      {
+        "id": "welcome-school-04",
+        "start": 9.28,
+        "end": 11.66,
+        "zh": "为全校的这么多的孩子去拼一把。",
+        "py": "wèi quán xiào de zhè me duō de hái zi qù pīn yì bǎ。",
+        "vi": "và vì rất nhiều học sinh trong trường.",
+        "en": "and give it my all for all the children at the school."
+      }
+    ]
+  },
+  {
+    "id": "robot-hands",
+    "title": "Robot làm được những gì?",
+    "titleEn": "What can a robot do?",
+    "zhTitle": "机器人会做什么？",
+    "description": "Luyện các động từ kéo rèm, mô phỏng lái xe và chơi oẳn tù tì.",
+    "descriptionEn": "Practice verbs for drawing curtains, simulating driving and playing rock-paper-scissors.",
+    "level": "intermediate",
+    "category": "science",
+    "topic": "Khoa học & công nghệ",
+    "topicEn": "Science & technology",
+    "video": "/shadowing/robot-hands.mp4",
+    "poster": "/shadowing/robot-hands.jpg",
+    "captions": "/shadowing/robot-hands.zh.vtt",
+    "duration": 26,
+    "source": {
+      "title": "2019年11月5日 会猜拳、会拥抱！第二届进博会机器人“玩”出新花样",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2019%E5%B9%B411%E6%9C%885%E6%97%A5_%E4%BC%9A%E7%8C%9C%E6%8B%B3%E3%80%81%E4%BC%9A%E6%8B%A5%E6%8A%B1%EF%BC%81%E7%AC%AC%E4%BA%8C%E5%B1%8A%E8%BF%9B%E5%8D%9A%E4%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E2%80%9C%E7%8E%A9%E2%80%9D%E5%87%BA%E6%96%B0%E8%8A%B1%E6%A0%B7.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=UPqNWZpsxhY",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "published": "2019-11-05",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 30.1,
+        "end": 56.1
+      }
+    },
+    "cues": [
+      {
+        "id": "robot-hands-01",
+        "start": 0.25,
+        "end": 4.29,
+        "zh": "这次我们主要展示的是，一个是仿人五指手。",
+        "py": "zhè cì wǒ men zhǔ yào zhǎn shì de shì， yí gè shì fǎng rén wǔ zhǐ shǒu。",
+        "vi": "Lần này, một sản phẩm chính chúng tôi trưng bày là bàn tay năm ngón mô phỏng tay người.",
+        "en": "One of the main things we are showing is a five-fingered robotic hand."
+      },
+      {
+        "id": "robot-hands-02",
+        "start": 4.29,
+        "end": 7.23,
+        "zh": "它模拟人手去拉窗帘，去做推拉窗帘。",
+        "py": "tā mó nǐ rén shǒu qù lā chuāng lián， qù zuò tuī lā chuāng lián。",
+        "vi": "Nó mô phỏng bàn tay người để kéo, đóng mở rèm cửa.",
+        "en": "It imitates a human hand to draw the curtains open and closed."
+      },
+      {
+        "id": "robot-hands-03",
+        "start": 7.23,
+        "end": 10.17,
+        "zh": "另外一个是做模拟驾驶。",
+        "py": "lìng wài yí gè shì zuò mó nǐ jià shǐ。",
+        "vi": "Một việc khác là mô phỏng lái xe.",
+        "en": "Another task is simulated driving."
+      },
+      {
+        "id": "robot-hands-04",
+        "start": 10.17,
+        "end": 15.19,
+        "zh": "它几乎是能够胜任所有人手去做的一些动作。",
+        "py": "tā jī hū shì néng gòu shèng rèn suǒ yǒu rén shǒu qù zuò de yì xiē dòng zuò。",
+        "vi": "Nó có thể thực hiện gần như mọi động tác mà bàn tay người làm được.",
+        "en": "It can perform almost all the actions a human hand can do."
+      },
+      {
+        "id": "robot-hands-05",
+        "start": 15.19,
+        "end": 19.03,
+        "zh": "所以今年我们除了说它做一些展示之外，",
+        "py": "suǒ yǐ jīn nián wǒ men chú le shuō tā zuò yì xiē zhǎn shì zhī wài，",
+        "vi": "Vì vậy, năm nay ngoài phần trưng bày,",
+        "en": "So this year, in addition to the demonstrations,"
+      },
+      {
+        "id": "robot-hands-06",
+        "start": 19.03,
+        "end": 21.39,
+        "zh": "其实我们也设置了一个互动的功能。",
+        "py": "qí shí wǒ men yě shè zhì le yí gè hù dòng de gōng néng。",
+        "vi": "chúng tôi còn thêm một chức năng tương tác.",
+        "en": "we have also added an interactive feature."
+      },
+      {
+        "id": "robot-hands-07",
+        "start": 21.39,
+        "end": 25.79,
+        "zh": "其实就是跟我们的机械手可以做这个猜拳。",
+        "py": "qí shí jiù shì gēn wǒ men de jī xiè shǒu kě yǐ zuò zhè ge cāi quán。",
+        "vi": "Đó là chơi oẳn tù tì với bàn tay robot của chúng tôi.",
+        "en": "You can play rock-paper-scissors with our robotic hand."
+      }
+    ]
+  },
+  {
+    "id": "parents-school",
+    "title": "Tâm trạng ngày đi học lại",
+    "titleEn": "The excitement of going back to school",
+    "zhTitle": "开学的心情",
+    "description": "Nghe một phụ huynh kể về buổi sáng con trở lại trường.",
+    "descriptionEn": "Hear a parent talk about the morning their child returns to school.",
+    "level": "intermediate",
+    "category": "daily-life",
+    "topic": "Đời sống",
+    "topicEn": "Daily life",
+    "video": "/shadowing/parents-school.mp4",
+    "poster": "/shadowing/parents-school.jpg",
+    "captions": "/shadowing/parents-school.zh.vtt",
+    "duration": 10.4,
+    "source": {
+      "title": "2020年9月8日 北京幼儿园迎开学 家长：既不舍又激动",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B49%E6%9C%888%E6%97%A5_%E5%8C%97%E4%BA%AC%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%BF%8E%E5%BC%80%E5%AD%A6_%E5%AE%B6%E9%95%BF%EF%BC%9A%E6%97%A2%E4%B8%8D%E8%88%8D%E5%8F%88%E6%BF%80%E5%8A%A8.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=SYRn-ojnhVI",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "published": "2020-09-07",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 37.65,
+        "end": 48.05
+      }
+    },
+    "cues": [
+      {
+        "id": "parents-school-01",
+        "start": 0.23,
+        "end": 1.65,
+        "zh": "早上也是，",
+        "py": "zǎo shàng yě shì，",
+        "vi": "Sáng nay cũng vậy,",
+        "en": "This morning as well,"
+      },
+      {
+        "id": "parents-school-02",
+        "start": 1.65,
+        "end": 4.89,
+        "zh": "孩子就从来没有说这么痛快地起床了。",
+        "py": "hái zi jiù cóng lái méi yǒu shuō zhè me tòng kuài dì qǐ chuáng le。",
+        "vi": "con chưa bao giờ dậy nhanh nhẹn, thoải mái như thế.",
+        "en": "the child has never got out of bed so readily."
+      },
+      {
+        "id": "parents-school-03",
+        "start": 4.89,
+        "end": 7.59,
+        "zh": "然后我也是，就特别兴奋。",
+        "py": "rán hòu wǒ yě shì， jiù tè bié xīng fèn。",
+        "vi": "Còn tôi cũng rất hào hứng.",
+        "en": "And I am really excited too."
+      },
+      {
+        "id": "parents-school-04",
+        "start": 7.59,
+        "end": 10.37,
+        "zh": "就盼着这个，就这个时刻。",
+        "py": "jiù pàn zhe zhè ge， jiù zhè ge shí kè。",
+        "vi": "Tôi cứ mong đến đúng khoảnh khắc này.",
+        "en": "I have been looking forward to this very moment."
+      }
+    ]
+  },
+  {
+    "id": "paper-new-year",
+    "title": "Kể chuyện năm mới bằng nghệ thuật cắt giấy",
+    "titleEn": "Telling New Year stories through paper-cutting",
+    "zhTitle": "剪纸里的中国年",
+    "description": "Luyện lời dẫn về nghệ thuật dân gian và phong tục đón năm mới.",
+    "descriptionEn": "Practice a report about folk art and Lunar New Year traditions.",
+    "level": "advanced",
+    "category": "culture",
+    "topic": "Văn hóa",
+    "topicEn": "Culture",
+    "video": "/shadowing/paper-new-year.mp4",
+    "poster": "/shadowing/paper-new-year.jpg",
+    "captions": "/shadowing/paper-new-year.zh.vtt",
+    "duration": 35.3,
+    "source": {
+      "title": "2021年2月13日 当剪纸遇见动画：向世界讲述中国“年”故事",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:2021%E5%B9%B42%E6%9C%8813%E6%97%A5_%E5%BD%93%E5%89%AA%E7%BA%B8%E9%81%87%E8%A7%81%E5%8A%A8%E7%94%BB%EF%BC%9A%E5%90%91%E4%B8%96%E7%95%8C%E8%AE%B2%E8%BF%B0%E4%B8%AD%E5%9B%BD%E2%80%9C%E5%B9%B4%E2%80%9D%E6%95%85%E4%BA%8B.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=SV_qKKW2NFk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "published": "2021-02-13",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 0.5,
+        "end": 35.8
+      }
+    },
+    "cues": [
+      {
+        "id": "paper-new-year-01",
+        "start": 0.32,
+        "end": 2.54,
+        "zh": "正值新春佳节之际，",
+        "py": "zhèng zhí xīn chūn jiā jié zhī jì，",
+        "vi": "Nhân dịp đón xuân năm mới,",
+        "en": "During the Lunar New Year festivities,"
+      },
+      {
+        "id": "paper-new-year-02",
+        "start": 2.84,
+        "end": 7.22,
+        "zh": "一部以中国年故事为背景的剪纸动画《过年》，",
+        "py": "yí bù yǐ zhōng guó nián gù shì wèi bèi jǐng de jiǎn zhǐ dòng huà 《 guò nián 》，",
+        "vi": "bộ phim hoạt hình cắt giấy Đón Tết, lấy bối cảnh những câu chuyện về năm mới Trung Quốc,",
+        "en": "a paper-cut animation called Celebrating New Year, based on Chinese New Year stories,"
+      },
+      {
+        "id": "paper-new-year-03",
+        "start": 7.62,
+        "end": 12.84,
+        "zh": "在二〇二一年欢乐春节全球启动仪式上大放异彩。",
+        "py": "zài èr líng èr yī nián huān lè chūn jié quán qiú qǐ dòng yí shì shàng dà fàng yì cǎi。",
+        "vi": "đã gây ấn tượng tại lễ khởi động sự kiện Xuân Vui Toàn Cầu năm 2021.",
+        "en": "stood out at the global launch of the 2021 Happy Chinese New Year event."
+      },
+      {
+        "id": "paper-new-year-04",
+        "start": 13.38,
+        "end": 15.56,
+        "zh": "剪纸动画短片《过年》，",
+        "py": "jiǎn zhǐ dòng huà duǎn piàn 《 guò nián 》，",
+        "vi": "Phim ngắn hoạt hình cắt giấy Đón Tết",
+        "en": "The short paper-cut animation Celebrating New Year"
+      },
+      {
+        "id": "paper-new-year-05",
+        "start": 15.92,
+        "end": 21.38,
+        "zh": "选用了来自宁夏的国家级非物质文化遗产代表性传承人，",
+        "py": "xuǎn yòng le lái zì níng xià de guó jiā jí fēi wù zhì wén huà yí chǎn dài biǎo xìng chuán chéng rén，",
+        "vi": "sử dụng tác phẩm của một nghệ nhân ở Ninh Hạ, người đại diện gìn giữ di sản văn hóa phi vật thể cấp quốc gia,",
+        "en": "uses work by a representative bearer of national intangible cultural heritage from Ningxia,"
+      },
+      {
+        "id": "paper-new-year-06",
+        "start": 21.72,
+        "end": 23.36,
+        "zh": "伏兆娥的剪纸素材。",
+        "py": "fú zhào é de jiǎn zhǐ sù cái。",
+        "vi": "là nghệ nhân cắt giấy Phục Triệu Nga.",
+        "en": "the paper-cut artist Fu Zhao'e."
+      },
+      {
+        "id": "paper-new-year-07",
+        "start": 23.36,
+        "end": 28.22,
+        "zh": "以创新手法将剪纸与二维动画相结合，",
+        "py": "yǐ chuàng xīn shǒu fǎ jiāng jiǎn zhǐ yǔ èr wéi dòng huà xiāng jié hé，",
+        "vi": "Tác phẩm kết hợp nghệ thuật cắt giấy với hoạt hình hai chiều bằng phương pháp mới,",
+        "en": "It creatively combines paper-cutting with two-dimensional animation,"
+      },
+      {
+        "id": "paper-new-year-08",
+        "start": 28.22,
+        "end": 32.38,
+        "zh": "展现了中国春节辞旧迎新、感恩祝福，",
+        "py": "zhǎn xiàn le zhōng guó chūn jié cí jiù yíng xīn、 gǎn ēn zhù fú，",
+        "vi": "thể hiện việc tiễn năm cũ đón năm mới, lòng biết ơn và những lời chúc trong Tết Trung Quốc,",
+        "en": "expressing the New Year themes of bidding farewell to the old, welcoming the new, gratitude and good wishes,"
+      },
+      {
+        "id": "paper-new-year-09",
+        "start": 32.76,
+        "end": 35.1,
+        "zh": "团圆和谐的文化内涵。",
+        "py": "tuán yuán hé xié de wén huà nèi hán。",
+        "vi": "cùng ý nghĩa văn hóa của đoàn viên và hòa thuận.",
+        "en": "as well as the cultural values of reunion and harmony."
+      }
+    ]
+  },
+  {
+    "id": "world-cup-story",
+    "title": "Một câu chuyện bên sân World Cup",
+    "titleEn": "A story beside the World Cup pitch",
+    "zhTitle": "世界杯的小故事",
+    "description": "Theo dõi lời kể về một nhà hàng và một bạn nhỏ bước ra sân đấu.",
+    "descriptionEn": "Follow a story about a restaurant and a young match escort at the World Cup.",
+    "level": "advanced",
+    "category": "sports",
+    "topic": "Thể thao",
+    "topicEn": "Sports",
+    "video": "/shadowing/world-cup-story.mp4",
+    "poster": "/shadowing/world-cup-story.jpg",
+    "captions": "/shadowing/world-cup-story.zh.vtt",
+    "duration": 11.98,
+    "source": {
+      "title": "【卡塔尔世界杯】世界杯上的中国小球童：爱足球，更爱乒乓球",
+      "author": "中国新闻网 / China News Service",
+      "url": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E5%8D%A1%E5%A1%94%E5%B0%94%E4%B8%96%E7%95%8C%E6%9D%AF%E3%80%91%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%B0%8F%E7%90%83%E7%AB%A5%EF%BC%9A%E7%88%B1%E8%B6%B3%E7%90%83%EF%BC%8C%E6%9B%B4%E7%88%B1%E4%B9%92%E4%B9%93%E7%90%83.webm",
+      "originalUrl": "https://www.youtube.com/watch?v=ZJxzJFA4-tk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "published": "2022-12-12",
+      "reviewed": "2026-10-24",
+      "excerpt": {
+        "start": 0,
+        "end": 11.98
+      }
+    },
+    "cues": [
+      {
+        "id": "world-cup-story-01",
+        "start": 0,
+        "end": 1.78,
+        "zh": "在卡塔尔首都多哈，",
+        "py": "zài kǎ tǎ ěr shǒu dū duō hā，",
+        "vi": "Tại Doha, thủ đô Qatar,",
+        "en": "In Doha, the capital of Qatar,"
+      },
+      {
+        "id": "world-cup-story-02",
+        "start": 2.14,
+        "end": 4.9,
+        "zh": "老上海算得上当地比较有名的中餐馆。",
+        "py": "lǎo shàng hǎi suàn dé shàng dàng dì bǐ jiào yǒu míng de zhōng cān guǎn。",
+        "vi": "Lão Thượng Hải là một nhà hàng Trung Quốc khá nổi tiếng trong vùng.",
+        "en": "Old Shanghai is a fairly well-known local Chinese restaurant."
+      },
+      {
+        "id": "world-cup-story-03",
+        "start": 5.3,
+        "end": 7.04,
+        "zh": "最近，老上海又火了。",
+        "py": "zuì jìn， lǎo shàng hǎi yòu huǒ le。",
+        "vi": "Gần đây, Lão Thượng Hải lại được chú ý.",
+        "en": "Recently, Old Shanghai has been in the spotlight again."
+      },
+      {
+        "id": "world-cup-story-04",
+        "start": 7.28,
+        "end": 9.16,
+        "zh": "但这次火与餐馆无关，",
+        "py": "dàn zhè cì huǒ yǔ cān guǎn wú guān，",
+        "vi": "Nhưng lần này sự nổi tiếng không liên quan đến nhà hàng,",
+        "en": "But this time the attention has nothing to do with the restaurant,"
+      },
+      {
+        "id": "world-cup-story-05",
+        "start": 9.46,
+        "end": 11.92,
+        "zh": "而是小主人站上了世界杯的赛场。",
+        "py": "ér shì xiǎo zhǔ rén zhàn shàng le shì jiè bēi de sài chǎng。",
+        "vi": "mà vì cậu chủ nhỏ đã bước ra sân World Cup.",
+        "en": "it is because its young host has stepped onto the World Cup pitch."
+      }
+    ]
+  }
+]

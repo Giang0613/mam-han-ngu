@@ -26,6 +26,11 @@ The active speaking, audio, dictionary, handwriting, study and review components
 remain in use. The four retired routes had no callers outside the removed
 prototype and the API regression check.
 
+The new `/flashcards` learning library reads public vocabulary through
+`GET /api/flashcards/catalog`. It uses the existing `/api/study` save/review
+operations and `study_cards` storage, without reactivating the retired mutation
+routes or creating a second scheduler. See [flashcards](FLASHCARDS.md).
+
 ## Existing databases
 
 Removing an ORM definition does not delete a database table. The compatibility

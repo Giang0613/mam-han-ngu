@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "sprout-hsk1-v1-01-speaking",
+    "kind": "speaking",
+    "title": "Nói · Lời chào bên tấm thẻ tên",
+    "prompt": "Chào một người bạn rồi chào thầy cô; nói tên và hỏi lại tên họ.",
+    "model": "我叫安安，小禾是我认识的人。 我不是林老师，我也不是小禾。 你叫什么名字呢？",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-01-writing",
+    "kind": "writing",
+    "title": "Viết · Lời chào bên tấm thẻ tên",
+    "prompt": "Viết ba câu: tên bạn, một câu hỏi tên và một câu phủ định danh tính.",
+    "model": "我叫安安，小禾是我认识的人。 我不是林老师，我也不是小禾。 你叫什么名字呢？",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-02-speaking",
+    "kind": "speaking",
+    "title": "Nói · Một nhóm bạn trong lớp",
+    "prompt": "Giới thiệu hai người bạn; dùng 他, 她, 我们 và một câu có 都.",
+    "model": "今天，小禾介绍安安和阿文认识。 小雨和安安是女生，她们是朋友。 你们是我的朋友，他们也是我的朋友。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-02-writing",
+    "kind": "writing",
+    "title": "Viết · Một nhóm bạn trong lớp",
+    "prompt": "Viết một đoạn bốn câu giới thiệu nhóm bạn; dùng 和 và 也.",
+    "model": "今天，小禾介绍安安和阿文认识。 小雨和安安是女生，她们是朋友。 你们是我的朋友，他们也是我的朋友。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-03-speaking",
+    "kind": "speaking",
+    "title": "Nói · Một chiếc ghế và lời cảm ơn",
+    "prompt": "Đóng hai vai: mời bạn vào ngồi, nhận lời cảm ơn rồi đáp lời xin lỗi.",
+    "model": "安安说：“再见！”小禾说：“明天再见。” 我说“谢谢”，你说“不客气”；我说“对不起”，你说“没关系”。 没听见的时候，请再说。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-03-writing",
+    "kind": "writing",
+    "title": "Viết · Một chiếc ghế và lời cảm ơn",
+    "prompt": "Viết một hội thoại bốn lượt có 请问, 请坐, 谢谢 và 不客气.",
+    "model": "安安说：“再见！”小禾说：“明天再见。” 我说“谢谢”，你说“不客气”；我说“对不起”，你说“没关系”。 没听见的时候，请再说。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-04-speaking",
+    "kind": "speaking",
+    "title": "Nói · Đồ vật nào là của ai?",
+    "prompt": "Chọn ba đồ vật; hỏi và trả lời chúng là gì, của ai, ở đâu.",
+    "model": "安安有本子，小禾没有安安的本子。 安安问：“林老师在哪里？”小禾说：“在那儿。” 小禾在这儿，林老师在那儿。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-04-writing",
+    "kind": "writing",
+    "title": "Viết · Đồ vật nào là của ai?",
+    "prompt": "Viết bốn câu về đồ vật của bạn, gồm một câu có 有 và một câu có 没有.",
+    "model": "安安有本子，小禾没有安安的本子。 安安问：“林老师在哪里？”小禾说：“在那儿。” 小禾在这儿，林老师在那儿。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-05-speaking",
+    "kind": "speaking",
+    "title": "Nói · Bảng chữ đầu tiên của nhóm",
+    "prompt": "Nói hai việc bạn biết làm bằng tiếng Trung và một việc bạn đang học.",
+    "model": "这是中文课。安安看汉字，小禾读汉字。 看、听、说、读、写，我们一起学。 林老师教安安写字，安安学写“小”和“人”。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-05-writing",
+    "kind": "writing",
+    "title": "Viết · Bảng chữ đầu tiên của nhóm",
+    "prompt": "Viết bốn câu về lớp học: địa điểm, người dạy, việc bạn biết làm và việc bạn cần học.",
+    "model": "这是中文课。安安看汉字，小禾读汉字。 看、听、说、读、写，我们一起学。 林老师教安安写字，安安学写“小”和“人”。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-06-speaking",
+    "kind": "speaking",
+    "title": "Nói · Những con số trên bàn",
+    "prompt": "Đọc các số 0–10 rồi đếm ba nhóm đồ vật quanh bạn.",
+    "model": "安安写下十个数，从一写到十。 小禾又写了一个“零”。 一、二、三、四、五、六、七、八、九、十，大家一起读。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-06-writing",
+    "kind": "writing",
+    "title": "Viết · Những con số trên bàn",
+    "prompt": "Viết các số 0–10 bằng chữ Hán và ba câu đếm đồ vật.",
+    "model": "安安写下十个数，从一写到十。 小禾又写了一个“零”。 一、二、三、四、五、六、七、八、九、十，大家一起读。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-07-speaking",
+    "kind": "speaking",
+    "title": "Nói · Đi tìm đúng lớp",
+    "prompt": "Nói tên cấp học, lớp và số hiệu của bạn hoặc một hồ sơ giả định.",
+    "model": "学院的教学楼在学校里。 安安拿着一本书，走到二班门口。 班、年级和学生号，都写在本子上。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-07-writing",
+    "kind": "writing",
+    "title": "Viết · Đi tìm đúng lớp",
+    "prompt": "Viết bốn câu giới thiệu một người học và cuốn sách đầu tiên của họ.",
+    "model": "学院的教学楼在学校里。 安安拿着一本书，走到二班门口。 班、年级和学生号，都写在本子上。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-08-speaking",
+    "kind": "speaking",
+    "title": "Nói · Một bức ảnh của gia đình",
+    "prompt": "Giới thiệu ít nhất bốn người trong gia đình; nói ai lớn tuổi hơn hay nhỏ tuổi hơn bạn.",
+    "model": "照片里的爸爸是爷爷的儿子。 姐姐是妈妈的女儿，我是弟弟的哥哥。 我们爱自己的家。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-08-writing",
+    "kind": "writing",
+    "title": "Viết · Một bức ảnh của gia đình",
+    "prompt": "Viết năm câu chú thích cho một bức ảnh gia đình thật hoặc tưởng tượng.",
+    "model": "照片里的爸爸是爷爷的儿子。 姐姐是妈妈的女儿，我是弟弟的哥哥。 我们爱自己的家。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-09-speaking",
+    "kind": "speaking",
+    "title": "Nói · Những người ở sân chơi",
+    "prompt": "Miêu tả ba nhóm người ở một nơi công cộng, không nêu thông tin riêng tư.",
+    "model": "这位老人不觉得自己老，每天都和孩子们一起走。 男、女这两个字，安安都会写。 小孩儿和大人都喜欢这个地方。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-09-writing",
+    "kind": "writing",
+    "title": "Viết · Những người ở sân chơi",
+    "prompt": "Viết bốn câu về người trong một bức tranh: trẻ em, học sinh, người lớn và người cao tuổi.",
+    "model": "这位老人不觉得自己老，每天都和孩子们一起走。 男、女这两个字，安安都会写。 小孩儿和大人都喜欢这个地方。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-10-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tấm lịch sinh nhật mới",
+    "prompt": "Nói sinh nhật và tuổi của một nhân vật; dùng 今年, 去年 và 明年.",
+    "model": "安安在新的日期表上写五月八日。 生日的时候，朋友们送书，也送花。 小禾说：“明年我们还一起过生日。”",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-10-writing",
+    "kind": "writing",
+    "title": "Viết · Tấm lịch sinh nhật mới",
+    "prompt": "Viết bốn câu cho tấm lịch của bạn: ngày sinh nhật, tuổi và một món quà định tặng.",
+    "model": "安安在新的日期表上写五月八日。 生日的时候，朋友们送书，也送花。 小禾说：“明年我们还一起过生日。”",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-11-speaking",
+    "kind": "speaking",
+    "title": "Nói · Nói rõ lịch một tuần",
+    "prompt": "Lập một lịch ba ngày và hỏi bạn có thời gian vào ngày nào.",
+    "model": "从星期三到星期五，我们有三天时间。 星期天，小禾去看家人。日历上写的是星期日。 每个星期，我们都有一起学习的时候。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-11-writing",
+    "kind": "writing",
+    "title": "Viết · Nói rõ lịch một tuần",
+    "prompt": "Viết năm câu về hôm kia, hôm qua, hôm nay, ngày mai và ngày kia.",
+    "model": "从星期三到星期五，我们有三天时间。 星期天，小禾去看家人。日历上写的是星期日。 每个星期，我们都有一起学习的时候。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-12-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chiếc đồng hồ và một buổi học",
+    "prompt": "Nói giờ học, giờ nghỉ và mỗi hoạt động kéo dài bao lâu.",
+    "model": "白天，教学楼里有很多人；晚上，人少一些。 安安在这儿学习半年了，她会看中文时间表。 八点半不是八点十分，半个小时是三十分。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-12-writing",
+    "kind": "writing",
+    "title": "Viết · Chiếc đồng hồ và một buổi học",
+    "prompt": "Viết một thời gian biểu bốn dòng từ sáng đến tối; ghi ít nhất hai giờ cụ thể.",
+    "model": "白天，教学楼里有很多人；晚上，人少一些。 安安在这儿学习半年了，她会看中文时间表。 八点半不是八点十分，半个小时是三十分。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-13-speaking",
+    "kind": "speaking",
+    "title": "Nói · Buổi sáng không vội",
+    "prompt": "Kể buổi sáng của bạn trong 30 giây; dùng ít nhất một câu 先…再….",
+    "model": "安安晚上十点睡，小禾十点半睡觉。 睡觉前，两个人不再喝茶，只喝一点儿水。 早饭、午饭和晚饭，都要好好吃。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-13-writing",
+    "kind": "writing",
+    "title": "Viết · Buổi sáng không vội",
+    "prompt": "Viết năm câu từ lúc dậy đến lúc ngủ, có đủ ba bữa ăn.",
+    "model": "安安晚上十点睡，小禾十点半睡觉。 睡觉前，两个人不再喝茶，只喝一点儿水。 早饭、午饭和晚饭，都要好好吃。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-14-speaking",
+    "kind": "speaking",
+    "title": "Nói · Cuốn vở ở trang thứ hai",
+    "prompt": "Hướng dẫn một bạn lấy sách, mở đúng trang, đọc bài rồi cất vào cặp.",
+    "model": "安安每天走路上学，书包里有一本课本和两个本子。 这节课的课文不长，小禾先听老师读。 下课不是放学：下午还有一节课。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-14-writing",
+    "kind": "writing",
+    "title": "Viết · Cuốn vở ở trang thứ hai",
+    "prompt": "Viết bốn dòng ghi chú về một tiết học, phân biệt 下课 và 放学.",
+    "model": "安安每天走路上学，书包里有一本课本和两个本子。 这节课的课文不长，小禾先听老师读。 下课不是放学：下午还有一节课。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-15-speaking",
+    "kind": "speaking",
+    "title": "Nói · Nhớ từ bằng một câu",
+    "prompt": "Nói với giáo viên một điều bạn chưa hiểu, rồi nhắc lại lời giải thích bằng câu ngắn.",
+    "model": "安安记得今天学过的字，可是忘了一个字怎么写。 小禾说：“别忘记回去再看本子。” 听写以后，安安认真看自己的回答。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-15-writing",
+    "kind": "writing",
+    "title": "Viết · Nhớ từ bằng một câu",
+    "prompt": "Viết bốn câu về cách bạn ôn bài; dùng 记得, 记住 và 忘记.",
+    "model": "安安记得今天学过的字，可是忘了一个字怎么写。 小禾说：“别忘记回去再看本子。” 听写以后，安安认真看自己的回答。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-16-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ba vị trí trong căn phòng mới",
+    "prompt": "Miêu tả một phòng bằng năm câu, có cửa, bàn, giường và một đồ vật của bạn.",
+    "model": "今天小禾在家，安安来到他家门口。 小禾把书放在桌子上，不放在地上。 家里的楼下有桌子，楼上有床。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-16-writing",
+    "kind": "writing",
+    "title": "Viết · Ba vị trí trong căn phòng mới",
+    "prompt": "Viết một tin nhắn chỉ cho bạn biết sách nằm ở đâu trong nhà.",
+    "model": "今天小禾在家，安安来到他家门口。 小禾把书放在桌子上，不放在地上。 家里的楼下有桌子，楼上有床。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-17-speaking",
+    "kind": "speaking",
+    "title": "Nói · Khi căn phòng mất điện",
+    "prompt": "Nhờ bạn bật một thiết bị, tắt thiết bị khác và đóng cửa.",
+    "model": "小禾关上门，安安打开书。 电话在桌子上，手机在包里。 有电的时候，电脑和电视机都能用。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-17-writing",
+    "kind": "writing",
+    "title": "Viết · Khi căn phòng mất điện",
+    "prompt": "Viết bốn câu hướng dẫn dùng căn phòng, nêu vị trí và cách bật/tắt thiết bị.",
+    "model": "小禾关上门，安安打开书。 电话在桌子上，手机在包里。 有电的时候，电脑和电视机都能用。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-18-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chiếc cốc không biến mất",
+    "prompt": "Giấu một đồ vật rồi hướng dẫn bạn tìm bằng ít nhất bốn từ vị trí.",
+    "model": "安安从门外走到房间里，看到床后的杯子。 她先看前边，再看后边，最后找到杯子。 “桌子”和“杯子”后面的“子”读轻声。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-18-writing",
+    "kind": "writing",
+    "title": "Viết · Chiếc cốc không biến mất",
+    "prompt": "Viết năm câu miêu tả phòng, dùng các cặp 里/外, 上/下 và 前/后.",
+    "model": "安安从门外走到房间里，看到床后的杯子。 她先看前边，再看后边，最后找到杯子。 “桌子”和“杯子”后面的“子”读轻声。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-19-speaking",
+    "kind": "speaking",
+    "title": "Nói · Gặp nhau ở cửa nào?",
+    "prompt": "Chỉ cho bạn vị trí ba cửa hàng theo cùng một hướng nhìn, rồi chọn một nhóm sách.",
+    "model": "小禾先向左看，再向右看。 两家店的中间有一个门，门旁边有桌子。 “中”在“中间”里，也表示居中的位置。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-19-writing",
+    "kind": "writing",
+    "title": "Viết · Gặp nhau ở cửa nào?",
+    "prompt": "Viết một tin nhắn hẹn gặp có 左边, 右边, 中间 và 旁边.",
+    "model": "小禾先向左看，再向右看。 两家店的中间有一个门，门旁边有桌子。 “中”在“中间”里，也表示居中的位置。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-20-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tấm bản đồ của một khu phố",
+    "prompt": "Vẽ một bản đồ nhỏ, ghi rõ hướng bắc rồi chỉ bốn địa điểm bằng tiếng Trung.",
+    "model": "这块地不大，东边和西边都有路。 安安记住这个地点，再看地图找别的地方。 这张地图的方向已经说清楚，换一张地图时还要先看方向。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-20-writing",
+    "kind": "writing",
+    "title": "Viết · Tấm bản đồ của một khu phố",
+    "prompt": "Viết hướng dẫn ba bước để bạn đi từ trường tới một địa điểm trên bản đồ.",
+    "model": "这块地不大，东边和西边都有路。 安安记住这个地点，再看地图找别的地方。 这张地图的方向已经说清楚，换一张地图时还要先看方向。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-21-speaking",
+    "kind": "speaking",
+    "title": "Nói · Bữa sáng ở nhà An An",
+    "prompt": "Giới thiệu bữa sáng của bạn bằng 4 câu; nói một món muốn nếm.",
+    "model": "安安家有水果，也有茶。 早上，小禾吃面包和鸡蛋，喝牛奶。 包子很好吃，小禾还想吃一个。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-21-writing",
+    "kind": "writing",
+    "title": "Viết · Bữa sáng ở nhà An An",
+    "prompt": "Viết thực đơn sáng, trưa, tối; mỗi bữa có một câu dùng 吃 hoặc 喝.",
+    "model": "安安家有水果，也有茶。 早上，小禾吃面包和鸡蛋，喝牛奶。 包子很好吃，小禾还想吃一个。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-22-speaking",
+    "kind": "speaking",
+    "title": "Nói · Gọi một bữa vừa đủ",
+    "prompt": "Đóng vai khách gọi một phần cơm, một ít rau và hai cốc nước; đổi vai trả lời.",
+    "model": "两个人在饭店吃饭，不要太多。 安安给小禾一半饭，小禾给安安一杯水。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-22-writing",
+    "kind": "writing",
+    "title": "Viết · Gọi một bữa vừa đủ",
+    "prompt": "Viết 4 câu gọi món cho hai người; có 一半, 一点儿 và 给.",
+    "model": "两个人在饭店吃饭，不要太多。 安安给小禾一半饭，小禾给安安一杯水。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-23-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hai mươi lăm đồng ở hiệu sách",
+    "prompt": "Hỏi giá ba món với bạn học, một giá dùng 元, một giá dùng 块 và 毛.",
+    "model": "买东西先问多少钱，再看自己有多少钱。 元和块在这里说的是同样多的钱；毛是口语说法。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-23-writing",
+    "kind": "writing",
+    "title": "Viết · Hai mươi lăm đồng ở hiệu sách",
+    "prompt": "Viết đoạn mua sách 6 lượt; tách câu hỏi giá và câu hỏi số quyển.",
+    "model": "买东西先问多少钱，再看自己有多少钱。 元和块在这里说的是同样多的钱；毛是口语说法。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-24-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tìm lại chiếc ví nhỏ",
+    "prompt": "Mô tả chiếc túi tưởng tượng bằng 大/小 và 高; so sánh hai món với 比.",
+    "model": "小禾拿到钱包，钱包又在包里了。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-24-writing",
+    "kind": "writing",
+    "title": "Viết · Tìm lại chiếc ví nhỏ",
+    "prompt": "Viết thông báo tìm ví 4 câu: hình dáng, vị trí cuối, lời nhờ và kết quả.",
+    "model": "小禾拿到钱包，钱包又在包里了。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-25-speaking",
+    "kind": "speaking",
+    "title": "Nói · Thử chiếc áo mình thích",
+    "prompt": "So sánh hai bộ đồ, nói bạn thích bộ nào nhất và đưa một lý do.",
+    "model": "安安先试，再买。小禾说好看，安安也很喜欢。 安安试好衣服，先看钱包，再买衣服。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-25-writing",
+    "kind": "writing",
+    "title": "Viết · Thử chiếc áo mình thích",
+    "prompt": "Viết 5 lượt mua áo dùng 试, 穿, 觉得 và 最; giá cả phải nhất quán.",
+    "model": "安安先试，再买。小禾说好看，安安也很喜欢。 安安试好衣服，先看钱包，再买衣服。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-26-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chọn đúng xe, xuống đúng trạm",
+    "prompt": "Hướng dẫn bạn từ trạm tới lúc xuống xe bằng 4 câu.",
+    "model": "三路汽车到了，两个朋友先上车，后坐下。 他们看车票，也看车站的名字。 下车后，他们走到书店门口。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-26-writing",
+    "kind": "writing",
+    "title": "Viết · Chọn đúng xe, xuống đúng trạm",
+    "prompt": "Viết hành trình xe tuyến ba, có 车票, 车上, 坐下 và 下车.",
+    "model": "三路汽车到了，两个朋友先上车，后坐下。 他们看车票，也看车站的名字。 下车后，他们走到书店门口。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-27-speaking",
+    "kind": "speaking",
+    "title": "Nói · Đi bộ từ trường đến hiệu sách",
+    "prompt": "Chỉ đường từ lớp đến một nơi gần trường; nhắc chờ an toàn ở giao lộ.",
+    "model": "老师来学校，学生去书店。 路上不要看手机。小禾和安安走到路口，先等一等。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-27-writing",
+    "kind": "writing",
+    "title": "Viết · Đi bộ từ trường đến hiệu sách",
+    "prompt": "Vẽ sơ đồ 2 điểm rồi viết 4 câu dùng 从、到、进、出.",
+    "model": "老师来学校，学生去书店。 路上不要看手机。小禾和安安走到路口，先等一等。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-28-speaking",
+    "kind": "speaking",
+    "title": "Nói · Về nhà hay quay lại lớp?",
+    "prompt": "Đóng hai vai, một người đợi ở cửa và một người quay lại lấy đồ; dùng 来/去 đúng điểm nhìn.",
+    "model": "安安回到教室，老师说：“进来吧。” 安安拿好包来到门口。小禾说：“你回来了，我们回家吧。”",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-28-writing",
+    "kind": "writing",
+    "title": "Viết · Về nhà hay quay lại lớp?",
+    "prompt": "Viết 6 câu kể chuyến về nhà, có 打车、回到、进来、出来.",
+    "model": "安安回到教室，老师说：“进来吧。” 安安拿好包来到门口。小禾说：“你回来了，我们回家吧。”",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-29-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chuyến đi đầu tiên đến Bắc Kinh",
+    "prompt": "Giới thiệu chuyến đi tưởng tượng: quốc gia, thành phố, phương tiện và hai loại vé cần phân biệt.",
+    "model": "飞机飞到北京。机场不是火车站，机票也不是门票。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-29-writing",
+    "kind": "writing",
+    "title": "Viết · Chuyến đi đầu tiên đến Bắc Kinh",
+    "prompt": "Viết kế hoạch 5 câu cho chuyến Bắc Kinh; không trình bày đây là hướng dẫn thủ tục thực tế.",
+    "model": "飞机飞到北京。机场不是火车站，机票也不是门票。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-30-speaking",
+    "kind": "speaking",
+    "title": "Nói · Cuối tuần làm gì cùng nhau?",
+    "prompt": "Nêu hai sở thích, hỏi sở thích của bạn và thống nhất hoạt động cuối tuần.",
+    "model": "球很好玩儿；小禾喜欢打球，安安喜欢唱歌。 小禾说：“你唱歌的时候，我不跑，我听。”",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-30-writing",
+    "kind": "writing",
+    "title": "Viết · Cuối tuần làm gì cùng nhau?",
+    "prompt": "Viết lời mời 5 câu, có 电影、图书馆、唱歌 và một thời gian cụ thể.",
+    "model": "球很好玩儿；小禾喜欢打球，安安喜欢唱歌。 小禾说：“你唱歌的时候，我不跑，我听。”",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-31-speaking",
+    "kind": "speaking",
+    "title": "Nói · Một ngày làm việc của bố",
+    "prompt": "Đóng vai xin nghỉ vì có việc, rồi kể một lịch làm việc sáng–chiều.",
+    "model": "上班的时候，爸爸干活儿；下班的时候，爸爸回家。 小禾说：“爸爸累了，请先休息。”",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-31-writing",
+    "kind": "writing",
+    "title": "Viết · Một ngày làm việc của bố",
+    "prompt": "Viết 5 câu về ngày làm việc giả định; phân biệt 请假 và 放假.",
+    "model": "上班的时候，爸爸干活儿；下班的时候，爸爸回家。 小禾说：“爸爸累了，请先休息。”",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-32-speaking",
+    "kind": "speaking",
+    "title": "Nói · Gọi điện tìm bạn ở thư viện",
+    "prompt": "Gọi điện nhờ lấy hai món đồ, xác nhận đã nghe và hẹn địa điểm.",
+    "model": "小禾说：“我在电话里听到你的话了。等一下儿见。” 安安打好电话，在门口等小禾。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-32-writing",
+    "kind": "writing",
+    "title": "Viết · Gọi điện tìm bạn ở thư viện",
+    "prompt": "Viết 6 lượt gọi điện; dùng 听见 hoặc 听到, 看见 hoặc 看到, và 不用.",
+    "model": "小禾说：“我在电话里听到你的话了。等一下儿见。” 安安打好电话，在门口等小禾。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-33-speaking",
+    "kind": "speaking",
+    "title": "Nói · Gặp người bạn quen qua mạng",
+    "prompt": "Giới thiệu một người bạn giả định và rủ cùng học ở hiệu sách; không dùng thông tin riêng thật.",
+    "model": "安安上网学中文，也跟别的人一起看书。 别人的名字要问清楚；见网友，先跟家人说，在人多的地方见。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-33-writing",
+    "kind": "writing",
+    "title": "Viết · Gặp người bạn quen qua mạng",
+    "prompt": "Viết 5 câu về bạn học trực tuyến, có 跟、一起、上网 và 别人.",
+    "model": "安安上网学中文，也跟别的人一起看书。 别人的名字要问清楚；见网友，先跟家人说，在人多的地方见。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-34-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ra ngoài khi trời đổi",
+    "prompt": "Nói ba thông tin thời tiết và đề xuất một hoạt động phù hợp.",
+    "model": "天冷的时候穿好衣服，天热的时候喝水。 安安在山这一边等车，不站在树下等雨停。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-34-writing",
+    "kind": "writing",
+    "title": "Viết · Ra ngoài khi trời đổi",
+    "prompt": "Viết nhật ký thời tiết 4 câu dùng 冷、热、风、雨; chỉ mô tả điều quan sát được.",
+    "model": "天冷的时候穿好衣服，天热的时候喝水。 安安在山这一边等车，不站在树下等雨停。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-35-speaking",
+    "kind": "speaking",
+    "title": "Nói · Khi bạn không khỏe",
+    "prompt": "Đóng vai hỏi thăm và mô tả một khó chịu giả định; hỏi vị trí nhà vệ sinh.",
+    "model": "病人在医院等医生。小禾帮安安拿包。 这是语言练习，不是看病的方法。生病要找医生。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-35-writing",
+    "kind": "writing",
+    "title": "Viết · Khi bạn không khỏe",
+    "prompt": "Viết 5 lượt ở bệnh viện, có 身体、生病、医生 và 看病.",
+    "model": "病人在医院等医生。小禾帮安安拿包。 这是语言练习，不是看病的方法。生病要找医生。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-36-speaking",
+    "kind": "speaking",
+    "title": "Nói · Cùng dọn phòng học",
+    "prompt": "Hướng dẫn bạn dọn bàn bằng 4 câu; đọc đúng 干净 và 慢慢地走.",
+    "model": "小禾轻轻地放下书，安安慢慢地动手。 他们站着看桌子：桌子干了，地上也干净了。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-36-writing",
+    "kind": "writing",
+    "title": "Viết · Cùng dọn phòng học",
+    "prompt": "Viết 5 câu kiểm tra phòng: sạch/chưa khô, đồ hỏng, đúng/sai và cách di chuyển.",
+    "model": "小禾轻轻地放下书，安安慢慢地动手。 他们站着看桌子：桌子干了，地上也干净了。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-37-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hiểu cảm xúc của bạn",
+    "prompt": "Nói bạn đang làm gì, cảm thấy thế nào và từng làm gì liên quan.",
+    "model": "小禾帮安安拿包，安安笑了。 正上课的时候，大家不大声说笑；下课了再一起看书。 下课以后，他们走过马路，一起回家。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-37-writing",
+    "kind": "writing",
+    "title": "Viết · Hiểu cảm xúc của bạn",
+    "prompt": "Viết 5 câu về một việc khó và sự giúp đỡ; dùng 难、重要、正在 và 高兴.",
+    "model": "小禾帮安安拿包，安安笑了。 正上课的时候，大家不大声说笑；下课了再一起看书。 下课以后，他们走过马路，一起回家。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-38-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hẹn lần sau cho rõ ràng",
+    "prompt": "Rủ bạn học, hỏi có đến được không, chọn việc làm trước và xác nhận lần sau.",
+    "model": "两个人先准备，再见面。能来的时候先说清楚。 安安说：“下次还是在这里见吧。”",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-38-writing",
+    "kind": "writing",
+    "title": "Viết · Hẹn lần sau cho rõ ràng",
+    "prompt": "Viết tin hẹn 5 câu dùng 想、能、准备、先 và 下次.",
+    "model": "两个人先准备，再见面。能来的时候先说清楚。 安安说：“下次还是在这里见吧。”",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-39-speaking",
+    "kind": "speaking",
+    "title": "Nói · Làm cùng nhau và trả lại sách",
+    "prompt": "Nói 6 câu về việc nhóm, có một lời nhờ và một câu trả lại sách; đọc huán/hái khác nhau.",
+    "model": "大家一块儿做书，也一块儿学知识。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-39-writing",
+    "kind": "writing",
+    "title": "Viết · Làm cùng nhau và trả lại sách",
+    "prompt": "Viết đoạn 6 câu có 有的、有些、有时候、一次、得到 và 还给.",
+    "model": "大家一块儿做书，也一块儿学知识。",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-40-speaking",
+    "kind": "speaking",
+    "title": "Nói · Một ngày đón người bạn mới",
+    "prompt": "Thuyết trình 1–2 phút về ngày đón bạn: chào hỏi, giờ hẹn, đường đi, ăn uống, sở thích và việc cuối; tự thu và nghe lại.",
+    "model": "上次只有小禾和安安，这次还有阿文。 最后，阿文说：“今天很好玩儿，下次我还来！”",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-40-writing",
+    "kind": "writing",
+    "title": "Viết · Một ngày đón người bạn mới",
+    "prompt": "Viết kế hoạch 8–10 câu cho một ngày đón bạn, dùng ít nhất 15 từ từ các chặng khác nhau; tự kiểm tra giờ và đường đi.",
+    "model": "上次只有小禾和安安，这次还有阿文。 最后，阿文说：“今天很好玩儿，下次我还来！”",
+    "minimum": 20,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-1-speaking",
+    "kind": "speaking",
+    "title": "Nói · Một bạn mới ở cửa lớp",
+    "prompt": "Viết và nói đoạn chào người mới, xác định hai đồ vật của hai người khác nhau.",
+    "model": "两个朋友来学校学中文。 老师教汉字，学生认真听。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-1-writing",
+    "kind": "writing",
+    "title": "Viết · Một bạn mới ở cửa lớp",
+    "prompt": "Viết và nói đoạn chào người mới, xác định hai đồ vật của hai người khác nhau.",
+    "model": "两个朋友来学校学中文。 老师教汉字，学生认真听。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-2-speaking",
+    "kind": "speaking",
+    "title": "Nói · Sinh nhật trong ảnh gia đình",
+    "prompt": "Giới thiệu một ảnh gia đình giả định và ngày sinh nhật, giữ các tuổi nhất quán.",
+    "model": "去年安安十七岁，今年十八岁。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-2-writing",
+    "kind": "writing",
+    "title": "Viết · Sinh nhật trong ảnh gia đình",
+    "prompt": "Giới thiệu một ảnh gia đình giả định và ngày sinh nhật, giữ các tuổi nhất quán.",
+    "model": "去年安安十七岁，今年十八岁。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-3-speaking",
+    "kind": "speaking",
+    "title": "Nói · Nhắc nhau chuẩn bị kiểm tra",
+    "prompt": "Lập lịch một buổi ôn, kể giờ bắt đầu/kết thúc và cách xử lý chữ chưa nhớ.",
+    "model": "三点半，两个人开始学习。 安安先听再写。不会写的字，她问老师。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-3-writing",
+    "kind": "writing",
+    "title": "Viết · Nhắc nhau chuẩn bị kiểm tra",
+    "prompt": "Lập lịch một buổi ôn, kể giờ bắt đầu/kết thúc và cách xử lý chữ chưa nhớ.",
+    "model": "三点半，两个人开始学习。 安安先听再写。不会写的字，她问老师。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-4-speaking",
+    "kind": "speaking",
+    "title": "Nói · Dẫn bạn tới căn phòng mới",
+    "prompt": "Vẽ sơ đồ khu phố và phòng ở, nói 6 câu chỉ vị trí rồi nhờ bạn vẽ lại.",
+    "model": "安安来到小禾家，先把手机放在桌子上。 房间里有电视和电脑，书在床旁边。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-4-writing",
+    "kind": "writing",
+    "title": "Viết · Dẫn bạn tới căn phòng mới",
+    "prompt": "Vẽ sơ đồ khu phố và phòng ở, nói 6 câu chỉ vị trí rồi nhờ bạn vẽ lại.",
+    "model": "安安来到小禾家，先把手机放在桌子上。 房间里有电视和电脑，书在床旁边。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-5-speaking",
+    "kind": "speaking",
+    "title": "Nói · Mua vừa đủ cho bữa gặp mặt",
+    "prompt": "Viết danh sách mua cho hai người có số lượng và giá, rồi diễn đoạn mua hàng.",
+    "model": "安安觉得包子好吃，小禾觉得面包好吃。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-5-writing",
+    "kind": "writing",
+    "title": "Viết · Mua vừa đủ cho bữa gặp mặt",
+    "prompt": "Viết danh sách mua cho hai người có số lượng và giá, rồi diễn đoạn mua hàng.",
+    "model": "安安觉得包子好吃，小禾觉得面包好吃。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-6-speaking",
+    "kind": "speaking",
+    "title": "Nói · Một cuối tuần có hai chặng",
+    "prompt": "Thiết kế lịch cuối tuần hai điểm đến: giờ, đường, vé, hoạt động và cách về nhà.",
+    "model": "他们喜欢看电影，也喜欢一起看书。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-6-writing",
+    "kind": "writing",
+    "title": "Viết · Một cuối tuần có hai chặng",
+    "prompt": "Thiết kế lịch cuối tuần hai điểm đến: giờ, đường, vé, hoạt động và cách về nhà.",
+    "model": "他们喜欢看电影，也喜欢一起看书。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-7-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hỏi thăm bạn trong ngày mưa",
+    "prompt": "Diễn cuộc gọi hỏi thăm bạn, nhắc đúng thời tiết, lý do xin nghỉ và lời hẹn gọi lại.",
+    "model": "小禾告诉同事，安安今天请假。 两个人下班后再打电话，不让安安太累。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-7-writing",
+    "kind": "writing",
+    "title": "Viết · Hỏi thăm bạn trong ngày mưa",
+    "prompt": "Diễn cuộc gọi hỏi thăm bạn, nhắc đúng thời tiết, lý do xin nghỉ và lời hẹn gọi lại.",
+    "model": "小禾告诉同事，安安今天请假。 两个人下班后再打电话，不让安安太累。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-8-speaking",
+    "kind": "speaking",
+    "title": "Nói · Trình bày ngày học của cả nhóm",
+    "prompt": "Tự tạo một buổi gặp tiếng Trung: nói 1–2 phút, viết 8–10 câu, dùng từ từ cả 8 chặng và ghi lại ba điều còn nhầm.",
+    "model": "大家非常高兴，也记得下次还要一起学。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk1-v1-review-8-writing",
+    "kind": "writing",
+    "title": "Viết · Trình bày ngày học của cả nhóm",
+    "prompt": "Tự tạo một buổi gặp tiếng Trung: nói 1–2 phút, viết 8–10 câu, dùng từ từ cả 8 chặng và ghi lại ba điều còn nhầm.",
+    "model": "大家非常高兴，也记得下次还要一起学。",
+    "minimum": 40,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  }
+]

@@ -1,13 +1,13 @@
-# Mầm Hán Ngữ — bản cộng đồng đầy đủ
+# Mầm Hán Ngữ — bản cộng đồng
 
 **Bản thử nghiệm / Experimental preview.**
 
-**Cre:Thompson HSK 3.0**
+Xem [README](../README.md) để cài đặt. Dự án giữ kho 11.715 mục từ, 812 bài từ vựng,
+flashcard, ngữ pháp, lộ trình HSK, từ điển, luyện viết và Shadowing.
 
-Xem [README](../README.md) để cài đặt. Bản này có toàn bộ mã nguồn và học liệu
-được cung cấp trong dự án: 11.715 mục từ, 812 bài từ vựng, 3 PDF sách, 3 PDF đáp án/bản chép của nhà xuất bản, 298 trang sách,
-OCR/bản dịch/đáp án, bài học trên web, 93 bản thu sách và 491 đoạn audio bài tập.
+Nội dung sách HSK 1 đã được gỡ khỏi bản nguồn đang phát triển: trang sách,
+PDF, bài đọc, bài tập, đáp án, bản dịch, audio và công cụ xử lý sách.
+Các tệp này không còn được phục vụ qua web hoặc đưa vào bản xuất nguồn tiếp theo.
 
-Dữ liệu học cá nhân, bản ghi âm cá nhân, khóa API, cấu hình riêng, lịch sử Git
-cá nhân và các thư mục cài đặt/cache/build không được công khai. Giấy phép MIT
-của mã nguồn không cấp lại quyền đối với học liệu bên thứ ba.
+Dữ liệu học cá nhân, bản ghi âm, khóa API và cấu hình riêng được giữ ngoài bản xuất.
+Các dữ liệu và thư viện còn lại giữ giấy phép riêng; xem [thông báo](../THIRD_PARTY_NOTICES.md).

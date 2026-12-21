@@ -1,0 +1,38 @@
+[
+  {
+    "id": "animcjk-hans",
+    "repo": "parsimonhi/animCJK",
+    "revision": "3e1253b341cc7be14c3540bb3c045e6163557777",
+    "file": "graphicsZhHans.txt",
+    "cache": "animcjk-graphicsZhHans.txt",
+    "license": "Arphic Public License",
+    "sha256": "0018c3604846ceddebab2275386f31da57c16b045d164f6b803318cf211b952c"
+  },
+  {
+    "id": "animcjk-hant",
+    "repo": "parsimonhi/animCJK",
+    "revision": "3e1253b341cc7be14c3540bb3c045e6163557777",
+    "file": "graphicsZhHant.txt",
+    "cache": "animcjk-graphicsZhHant.txt",
+    "license": "Arphic Public License",
+    "sha256": "678ef6bcf28bef54275eeb961c65a86e84c25be2d6a04d05d4fe3da7b0632e70"
+  },
+  {
+    "id": "stroke-order",
+    "repo": "takushun-wu/han-ideographs-stroke-order",
+    "revision": "3a512aacd613ea6246ff1257d7faa7b4d2c616c5",
+    "file": "order.tsv",
+    "cache": "stroke-order-order.tsv",
+    "license": "CC0-1.0",
+    "sha256": "82ace270fb45b6198e6fdc2e9baf97d1710dd340420bad9e04976bab952a0609"
+  },
+  {
+    "id": "rime-stroke",
+    "repo": "rime/rime-stroke",
+    "revision": "1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+    "file": "stroke.dict.yaml",
+    "cache": "rime-stroke.dict.yaml",
+    "license": "LGPL-3.0",
+    "sha256": "b3e93dce89c185f45c3d6e189b86b3a8626913352cc85e1094c786579a665791"
+  }
+]

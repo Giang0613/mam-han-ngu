@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "hello",
+    "title": "Lần đầu gặp mặt",
+    "titleEn": "Meeting for the first time",
+    "place": "Ở lớp tiếng Trung",
+    "placeEn": "In a Chinese class",
+    "icon": "人",
+    "level": 1,
+    "goal": "Chào hỏi, nói tên và quốc tịch.",
+    "goalEn": "Greet someone and introduce your name and nationality.",
+    "turns": [
+      {
+        "zh": "你好！你叫什么名字？",
+        "py": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+        "vi": "Chào bạn! Bạn tên là gì?",
+        "en": "Hello! What is your name?",
+        "hint": "我叫小明。"
+      },
+      {
+        "zh": "很高兴认识你！你是哪国人？",
+        "py": "Hěn gāoxìng rènshi nǐ! Nǐ shì nǎ guó rén?",
+        "vi": "Rất vui được biết bạn! Bạn là người nước nào?",
+        "en": "Nice to meet you! Which country are you from?",
+        "hint": "我是越南人。"
+      },
+      {
+        "zh": "你为什么学习中文？",
+        "py": "Nǐ wèishénme xuéxí Zhōngwén?",
+        "vi": "Vì sao bạn học tiếng Trung?",
+        "en": "Why are you learning Chinese?",
+        "hint": "因为我喜欢中文。"
+      },
+      {
+        "zh": "你学习中文多长时间了？",
+        "py": "Nǐ xuéxí Zhōngwén duō cháng shíjiān le?",
+        "vi": "Bạn học tiếng Trung bao lâu rồi?",
+        "en": "How long have you been studying Chinese?",
+        "hint": "我学习中文两个月了。"
+      },
+      {
+        "zh": "你觉得中文的声调难不难？",
+        "py": "Nǐ juéde Zhōngwén de shēngdiào nán bu nán?",
+        "vi": "Bạn thấy thanh điệu tiếng Trung có khó không?",
+        "en": "Do you think Chinese tones are difficult?",
+        "hint": "有点难，但是很有意思。"
+      },
+      {
+        "zh": "今天很高兴和你聊天，明天见！",
+        "py": "Jīntiān hěn gāoxìng hé nǐ liáotiān, míngtiān jiàn!",
+        "vi": "Hôm nay rất vui được trò chuyện với bạn, mai gặp nhé!",
+        "en": "It was great chatting with you today, see you tomorrow!",
+        "hint": "明天见！"
+      }
+    ]
+  },
+  {
+    "id": "cafe",
+    "title": "Một ly trà, cảm ơn!",
+    "titleEn": "A cup of tea, please",
+    "place": "Quán cà phê",
+    "placeEn": "Café",
+    "icon": "茶",
+    "level": 2,
+    "goal": "Gọi đồ uống, chọn kích cỡ và hỏi giá.",
+    "goalEn": "Order a drink, choose a size, and ask the price.",
+    "turns": [
+      {
+        "zh": "欢迎！你想喝什么？",
+        "py": "Huānyíng! Nǐ xiǎng hē shénme?",
+        "vi": "Chào mừng! Bạn muốn uống gì?",
+        "en": "Welcome! What would you like to drink?",
+        "hint": "我想喝一杯茶。"
+      },
+      {
+        "zh": "你要热的还是冷的？",
+        "py": "Nǐ yào rè de háishi lěng de?",
+        "vi": "Bạn muốn nóng hay lạnh?",
+        "en": "Would you like it hot or cold?",
+        "hint": "我要热的。"
+      },
+      {
+        "zh": "好的，还需要什么？",
+        "py": "Hǎo de, hái xūyào shénme?",
+        "vi": "Được rồi, bạn cần gì nữa?",
+        "en": "All right. Would you like anything else?",
+        "hint": "不用了，谢谢。多少钱？"
+      },
+      {
+        "zh": "小杯十五元，大杯二十元。你要哪一种？",
+        "py": "Xiǎobēi shíwǔ yuán, dàbēi èrshí yuán. Nǐ yào nǎ yì zhǒng?",
+        "vi": "Ly nhỏ 15 tệ, ly lớn 20 tệ. Bạn lấy loại nào?",
+        "en": "A small cup is fifteen yuan and a large is twenty. Which size would you like?",
+        "hint": "我要一杯大的。"
+      },
+      {
+        "zh": "好的，一共二十元。你用现金还是手机付款？",
+        "py": "Hǎo de, yígòng èrshí yuán. Nǐ yòng xiànjīn háishi shǒujī fùkuǎn?",
+        "vi": "Vâng, tổng cộng 20 tệ. Bạn trả tiền mặt hay điện thoại?",
+        "en": "Okay, that is twenty yuan in total. Will you pay with cash or your phone?",
+        "hint": "我用手机付款。"
+      },
+      {
+        "zh": "请扫一下这里的二维码，茶很快就好。请稍等！",
+        "py": "Qǐng sǎo yíxià zhèlǐ de èrwéimǎ, chá hěn kuài jiù hǎo. Qǐng shāoděng!",
+        "vi": "Vui lòng quét mã QR ở đây, trà sẽ có ngay. Xin đợi một chút!",
+        "en": "Please scan the QR code here; your tea will be ready soon. Just a moment!",
+        "hint": "没问题，我等一下。"
+      }
+    ]
+  },
+  {
+    "id": "directions",
+    "title": "Đường đến nhà ga",
+    "titleEn": "Directions to the station",
+    "place": "Trong thành phố",
+    "placeEn": "Around town",
+    "icon": "路",
+    "level": 3,
+    "goal": "Hỏi vị trí và thời gian di chuyển.",
+    "goalEn": "Ask for directions and find out how long the journey takes.",
+    "turns": [
+      {
+        "zh": "你好，需要帮忙吗？",
+        "py": "Nǐ hǎo, xūyào bāngmáng ma?",
+        "vi": "Chào bạn, cần giúp gì không?",
+        "en": "Hello. Do you need any help?",
+        "hint": "请问，车站在哪里？"
+      },
+      {
+        "zh": "车站在前面。你想走路去吗？",
+        "py": "Chēzhàn zài qiánmiàn. Nǐ xiǎng zǒu lù qù ma?",
+        "vi": "Ga ở phía trước. Bạn muốn đi bộ đến đó à?",
+        "en": "The station is up ahead. Would you like to walk there?",
+        "hint": "对，走路要多长时间？"
+      },
+      {
+        "zh": "大概十分钟。",
+        "py": "Dàgài shí fēnzhōng.",
+        "vi": "Khoảng mười phút.",
+        "en": "About ten minutes.",
+        "hint": "谢谢你的帮助！"
+      },
+      {
+        "zh": "往前走两个路口，然后往右拐就到了。",
+        "py": "Wǎng qián zǒu liǎng gè lùkǒu, ránhòu wǎng yòu guǎi jiù dào le.",
+        "vi": "Đi thẳng hai ngã tư, sau đó rẽ phải là tới.",
+        "en": "Walk straight ahead for two intersections, then turn right and you will be there.",
+        "hint": "明白，往前两个路口再右拐，对吗？"
+      },
+      {
+        "zh": "对的，车站旁边还有一家书店，很好找。",
+        "py": "Duì de, chēzhàn pángbiān hái yǒu yì jiā shūdiàn, hěn hǎo zhǎo.",
+        "vi": "Đúng rồi, bên cạnh nhà ga còn có một hiệu sách, rất dễ tìm.",
+        "en": "Yes, and there is a bookstore next to the station, so it is very easy to spot.",
+        "hint": "太好了，不会走错的。"
+      },
+      {
+        "zh": "不客气，路上注意安全！",
+        "py": "Bú kèqi, lùshang zhùyì ānquán!",
+        "vi": "Không có gì, đi đường cẩn thận nhé!",
+        "en": "You are welcome, have a safe walk!",
+        "hint": "好的，你也很热心，再见！"
+      }
+    ]
+  },
+  {
+    "id": "restaurant",
+    "title": "Bữa trưa cùng bạn",
+    "titleEn": "Lunch with a friend",
+    "place": "Nhà hàng",
+    "placeEn": "Restaurant",
+    "icon": "饭",
+    "level": 3,
+    "goal": "Gọi món, điều chỉnh khẩu vị, thanh toán.",
+    "goalEn": "Order food, explain your preferences, and pay the bill.",
+    "turns": [
+      {
+        "zh": "请问，你想吃什么？",
+        "py": "Qǐngwèn, nǐ xiǎng chī shénme?",
+        "vi": "Xin hỏi, bạn muốn ăn gì?",
+        "en": "What would you like to eat?",
+        "hint": "我要一碗面条。"
+      },
+      {
+        "zh": "你能吃辣吗？",
+        "py": "Nǐ néng chī là ma?",
+        "vi": "Bạn ăn cay được không?",
+        "en": "Can you eat spicy food?",
+        "hint": "请少放一点儿辣椒。"
+      },
+      {
+        "zh": "好的，请稍等。",
+        "py": "Hǎo de, qǐng shāo děng.",
+        "vi": "Được, xin đợi một chút.",
+        "en": "All right. Please wait a moment.",
+        "hint": "谢谢。请问，可以用手机付款吗？"
+      },
+      {
+        "zh": "可以，我们的面都是现做的，您要喝点什么吗？",
+        "py": "Kěyǐ, wǒmen de miàn dōu shì xiàn zuò de, nín yào hē diǎn shénme ma?",
+        "vi": "Được ạ, mì của quán đều nấu mới, bạn có muốn uống gì không?",
+        "en": "Yes, you can. Our noodles are freshly made; would you like anything to drink?",
+        "hint": "给我一杯热茶，谢谢。"
+      },
+      {
+        "zh": "您的面条和热茶来了，请慢用！",
+        "py": "Nín de miàntiáo hé rèchá lái le, qǐng màn yòng!",
+        "vi": "Mì và trà nóng của bạn đến rồi đây, chúc bạn ngon miệng!",
+        "en": "Here are your noodles and hot tea. Please enjoy!",
+        "hint": "看起来真香，谢谢！"
+      },
+      {
+        "zh": "吃完了在门口扫码结账就行，祝您用餐愉快！",
+        "py": "Chī wán le zài ménkǒu sǎomǎ jiézhàng jiù xíng, zhù nín yòngcān yúkuài!",
+        "vi": "Ăn xong chỉ cần quét mã thanh toán ở cửa là được, chúc bạn dùng bữa vui vẻ!",
+        "en": "Just scan the code by the entrance when you finish. Enjoy your meal!",
+        "hint": "好的，面条很好吃，下次再来。"
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "title": "Thay đổi chuyến đi",
+    "titleEn": "Changing your travel plans",
+    "place": "Quầy vé",
+    "placeEn": "Ticket counter",
+    "icon": "旅",
+    "level": 5,
+    "goal": "Giải thích lý do và hỏi phương án mới.",
+    "goalEn": "Explain why your plans have changed and ask about alternatives.",
+    "turns": [
+      {
+        "zh": "您好，有什么可以帮您？",
+        "py": "Nín hǎo, yǒu shénme kěyǐ bāng nín?",
+        "vi": "Xin chào, tôi có thể giúp gì?",
+        "en": "Hello. How can I help you?",
+        "hint": "因为计划变了，所以我想改签。"
+      },
+      {
+        "zh": "您想改到什么时候？",
+        "py": "Nín xiǎng gǎi dào shénme shíhou?",
+        "vi": "Bạn muốn đổi sang khi nào?",
+        "en": "When would you like to change it to?",
+        "hint": "我想改到明天上午。"
+      },
+      {
+        "zh": "需要支付差价，可以吗？",
+        "py": "Xūyào zhīfù chājià, kěyǐ ma?",
+        "vi": "Cần trả khoản chênh lệch, được không?",
+        "en": "You will need to pay the fare difference. Is that all right?",
+        "hint": "可以，请问需要多少钱？"
+      },
+      {
+        "zh": "明天上午那趟车比原来的票价贵八十元，您需要靠窗的座位吗？",
+        "py": "Míngtiān shàngwǔ nà tàng chē bǐ yuánlái de piàojià guì bāshí yuán, nín xūyào kàochuāng de zuòwèi ma?",
+        "vi": "Chuyến sáng mai đắt hơn giá vé cũ 80 tệ, bạn có cần ghế gần cửa sổ không?",
+        "en": "Tomorrow morning's train costs eighty yuan more than the original fare. Would you like a window seat?",
+        "hint": "如果有靠窗的，就帮我选靠窗吧。"
+      },
+      {
+        "zh": "好的，已经帮您选好了靠窗的座位，这是新的电子车票信息。",
+        "py": "Hǎo de, yǐjīng bāng nín xuǎn hǎo le kàochuāng de zuòwèi, zhè shì xīn de diànzǐ chēpiào xìnxī.",
+        "vi": "Vâng, đã chọn giúp bạn ghế cạnh cửa sổ, đây là thông tin vé điện tử mới.",
+        "en": "Done! I have reserved a window seat for you, and here is your updated e-ticket information.",
+        "hint": "我收到了，明天需要提前多久到车站？"
+      },
+      {
+        "zh": "建议提前三十分钟到站取票或者直接刷身份证进站，祝您旅途顺利！",
+        "py": "Jiànyì tíqián sānshí fēnzhōng dào zhàn qǔpiào huòzhě zhíjiē shuā shēnfènzhèng jìnzhàn, zhù nín lǚtú shùnlì!",
+        "vi": "Bạn nên đến ga trước 30 phút để lấy vé hoặc quét thẳng giấy tờ vào cổng, chúc bạn chuyến đi thuận lợi!",
+        "en": "We recommend arriving thirty minutes early to pick up your ticket or scan your ID directly. Have a smooth journey!",
+        "hint": "谢谢您的耐心帮助！"
+      }
+    ]
+  },
+  {
+    "id": "opinion",
+    "title": "Nêu quan điểm của bạn",
+    "titleEn": "Sharing your point of view",
+    "place": "Buổi thảo luận",
+    "placeEn": "Discussion",
+    "icon": "思",
+    "level": 7,
+    "goal": "Đưa quan điểm, lý do và giải pháp.",
+    "goalEn": "Share your view, give reasons, and suggest a solution.",
+    "turns": [
+      {
+        "zh": "你觉得每天学习很重要吗？",
+        "py": "Nǐ juéde měitiān xuéxí hěn zhòngyào ma?",
+        "vi": "Bạn thấy việc học mỗi ngày có quan trọng không?",
+        "en": "Do you think studying every day is important?",
+        "hint": "对我来说，每天学习很重要。"
+      },
+      {
+        "zh": "如果工作很忙，你会怎么办？",
+        "py": "Rúguǒ gōngzuò hěn máng, nǐ huì zěnme bàn?",
+        "vi": "Nếu công việc bận, bạn sẽ làm thế nào?",
+        "en": "What would you do if you were busy with work?",
+        "hint": "即使很忙，我也会学十分钟。"
+      },
+      {
+        "zh": "你想给其他学习者什么建议？",
+        "py": "Nǐ xiǎng gěi qítā xuéxízhě shénme jiànyì?",
+        "vi": "Bạn muốn khuyên người học khác điều gì?",
+        "en": "What advice would you give other learners?",
+        "hint": "与其担心，不如现在开始。"
+      },
+      {
+        "zh": "很多人坚持两周就放弃了，你觉得最常见的原因是什么？",
+        "py": "Hěn duō rén jiānchí liǎng zhōu jiù fàngqì le, nǐ juéde zuì chángjiàn de yuányīn shì shénme?",
+        "vi": "Nhiều người kiên trì được hai tuần rồi bỏ cuộc, bạn nghĩ nguyên nhân phổ biến nhất là gì?",
+        "en": "Many people give up after two weeks. What do you think is the most common reason?",
+        "hint": "主要是初期目标定得过高，加上短期看不到明显进步就容易失去动力。"
+      },
+      {
+        "zh": "除了每天记词汇和语法，你认为怎样才能把语言真正用起来？",
+        "py": "Chúle měitiān jì cíhuì hé yǔfǎ, nǐ rènwéi zěnyàng cái néng bǎ yǔyán zhēnzhèng yòng qǐlái?",
+        "vi": "Ngoài việc học từ vựng và ngữ pháp mỗi ngày, bạn thấy làm sao để thực sự sử dụng được ngôn ngữ?",
+        "en": "Besides memorizing vocabulary and grammar daily, how do you think learners can actually put the language to use?",
+        "hint": "要主动创造输出机会，哪怕每天用中文写三句话日记或者复述一篇短文。"
+      },
+      {
+        "zh": "如果用一句话概括你理想的学习状态，你会怎么表达？",
+        "py": "Rúguǒ yòng yí jù huà gàikuò nǐ lǐxiǎng de xuéxí zhuàngtài, nǐ huì zěnme biǎodá?",
+        "vi": "Nếu tóm gọn trạng thái học tập lý tưởng của bạn bằng một câu, bạn sẽ diễn đạt thế nào?",
+        "en": "If you could sum up your ideal learning mindset in one sentence, how would you put it?",
+        "hint": "保持稳定节奏，既允许自己犯错，也坚持每天向前迈一小步。"
+      }
+    ]
+  },
+  {
+    "id": "classroom",
+    "title": "Làm quen bạn cùng lớp",
+    "titleEn": "Getting to know a classmate",
+    "place": "Lớp học",
+    "placeEn": "Classroom",
+    "icon": "学",
+    "level": 1,
+    "goal": "Hỏi về đồ dùng và rủ bạn cùng học.",
+    "goalEn": "Ask about school supplies and invite a classmate to study.",
+    "turns": [
+      {
+        "zh": "这是你的书吗？",
+        "py": "Zhè shì nǐ de shū ma?",
+        "vi": "Đây là sách của bạn à?",
+        "en": "Is this your book?",
+        "hint": "是的，这是我的书。"
+      },
+      {
+        "zh": "你有笔吗？",
+        "py": "Nǐ yǒu bǐ ma?",
+        "vi": "Bạn có bút không?",
+        "en": "Do you have a pen?",
+        "hint": "我有两支笔。"
+      },
+      {
+        "zh": "我可以借一支吗？",
+        "py": "Wǒ kěyǐ jiè yī zhī ma?",
+        "vi": "Mình mượn một chiếc được không?",
+        "en": "May I borrow one?",
+        "hint": "可以，给你。"
+      },
+      {
+        "zh": "下课后，你想和我一起学习吗？",
+        "py": "Xiàkè hòu, nǐ xiǎng hé wǒ yīqǐ xuéxí ma?",
+        "vi": "Sau giờ học, bạn muốn học cùng mình không?",
+        "en": "Would you like to study with me after class?",
+        "hint": "好啊，我们一起学习吧。"
+      },
+      {
+        "zh": "我们在图书馆学习，好吗？",
+        "py": "Wǒmen zài túshūguǎn xuéxí, hǎo ma?",
+        "vi": "Chúng ta học ở thư viện nhé?",
+        "en": "Shall we study at the library?",
+        "hint": "好啊，图书馆很安静。"
+      },
+      {
+        "zh": "下午三点在图书馆门口见，行吗？",
+        "py": "Xiàwǔ sān diǎn zài túshūguǎn ménkǒu jiàn, xíng ma?",
+        "vi": "Ba giờ chiều gặp ở cổng thư viện được không?",
+        "en": "How about meeting at the library entrance at three this afternoon?",
+        "hint": "行，我三点到。"
+      }
+    ]
+  },
+  {
+    "id": "family",
+    "title": "Kể về gia đình",
+    "titleEn": "Talking about family",
+    "place": "Trò chuyện với bạn",
+    "placeEn": "Chatting with a friend",
+    "icon": "家",
+    "level": 1,
+    "goal": "Giới thiệu người thân và hoạt động gia đình.",
+    "goalEn": "Introduce family members and describe a family activity.",
+    "turns": [
+      {
+        "zh": "你家有几口人？",
+        "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+        "vi": "Gia đình bạn có mấy người?",
+        "en": "How many people are in your family?",
+        "hint": "我家有四口人。"
+      },
+      {
+        "zh": "你有兄弟姐妹吗？",
+        "py": "Nǐ yǒu xiōngdì jiěmèi ma?",
+        "vi": "Bạn có anh chị em không?",
+        "en": "Do you have any siblings?",
+        "hint": "我有一个姐姐。"
+      },
+      {
+        "zh": "你姐姐做什么工作？",
+        "py": "Nǐ jiějie zuò shénme gōngzuò?",
+        "vi": "Chị bạn làm nghề gì?",
+        "en": "What does your older sister do?",
+        "hint": "她是老师。"
+      },
+      {
+        "zh": "你们周末喜欢做什么？",
+        "py": "Nǐmen zhōumò xǐhuan zuò shénme?",
+        "vi": "Gia đình bạn thích làm gì vào cuối tuần?",
+        "en": "What does your family like doing at weekends?",
+        "hint": "我们喜欢一起做饭。"
+      },
+      {
+        "zh": "你爸爸妈妈住在哪里？",
+        "py": "Nǐ bàba māma zhù zài nǎlǐ?",
+        "vi": "Bố mẹ bạn sống ở đâu?",
+        "en": "Where do your parents live?",
+        "hint": "他们住在河内。"
+      },
+      {
+        "zh": "你常给家里打电话吗？",
+        "py": "Nǐ cháng gěi jiālǐ dǎ diànhuà ma?",
+        "vi": "Bạn có hay gọi điện về nhà không?",
+        "en": "Do you often call your family?",
+        "hint": "我每个星期天都给妈妈打电话。"
+      }
+    ]
+  },
+  {
+    "id": "daily-routine",
+    "title": "Một ngày của bạn",
+    "titleEn": "Your daily routine",
+    "place": "Cuộc sống hằng ngày",
+    "placeEn": "Everyday life",
+    "icon": "日",
+    "level": 1,
+    "goal": "Nói giờ giấc và kể các việc thường làm.",
+    "goalEn": "Tell the time and describe everyday activities.",
+    "turns": [
+      {
+        "zh": "你每天几点起床？",
+        "py": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+        "vi": "Mỗi ngày bạn thức dậy lúc mấy giờ?",
+        "en": "What time do you get up each day?",
+        "hint": "我每天七点起床。"
+      },
+      {
+        "zh": "你早上吃什么？",
+        "py": "Nǐ zǎoshang chī shénme?",
+        "vi": "Buổi sáng bạn ăn gì?",
+        "en": "What do you eat in the morning?",
+        "hint": "我吃面包，喝牛奶。"
+      },
+      {
+        "zh": "你几点开始学习？",
+        "py": "Nǐ jǐ diǎn kāishǐ xuéxí?",
+        "vi": "Bạn bắt đầu học lúc mấy giờ?",
+        "en": "What time do you start studying?",
+        "hint": "我八点开始学习。"
+      },
+      {
+        "zh": "晚上你喜欢做什么？",
+        "py": "Wǎnshang nǐ xǐhuan zuò shénme?",
+        "vi": "Buổi tối bạn thích làm gì?",
+        "en": "What do you like doing in the evening?",
+        "hint": "我喜欢听音乐。"
+      },
+      {
+        "zh": "你每天晚上几点睡觉？",
+        "py": "Nǐ měitiān wǎnshang jǐ diǎn shuìjiào?",
+        "vi": "Mỗi tối bạn đi ngủ lúc mấy giờ?",
+        "en": "What time do you go to sleep every night?",
+        "hint": "我十一点睡觉。"
+      },
+      {
+        "zh": "星期天早上你也早起吗？",
+        "py": "Xīngqītiān zǎoshang nǐ yě zǎo qǐ ma?",
+        "vi": "Sáng Chủ nhật bạn cũng dậy sớm chứ?",
+        "en": "Do you wake up early on Sunday mornings too?",
+        "hint": "不，星期天我想多睡一个小时。"
+      }
+    ]
+  },
+  {
+    "id": "bubble-tea",
+    "title": "Đặt trà sữa theo ý thích",
+    "titleEn": "Ordering your favorite bubble tea",
+    "place": "Tiệm trà sữa",
+    "placeEn": "Bubble tea shop",
+    "icon": "杯",
+    "level": 2,
+    "goal": "Chọn vị, độ ngọt, lượng đá và topping.",
+    "goalEn": "Choose a flavor, sweetness, ice level and topping.",
+    "turns": [
+      {
+        "zh": "你好，想点什么？",
+        "py": "Nǐ hǎo, xiǎng diǎn shénme?",
+        "vi": "Chào bạn, bạn muốn gọi gì?",
+        "en": "Hello, what would you like to order?",
+        "hint": "我想要一杯奶茶。"
+      },
+      {
+        "zh": "你要几分糖？",
+        "py": "Nǐ yào jǐ fēn táng?",
+        "vi": "Bạn muốn mức đường bao nhiêu?",
+        "en": "How sweet would you like it?",
+        "hint": "三分糖，谢谢。"
+      },
+      {
+        "zh": "冰块要正常还是少一点？",
+        "py": "Bīngkuài yào zhèngcháng háishi shǎo yīdiǎn?",
+        "vi": "Bạn muốn lượng đá bình thường hay ít hơn?",
+        "en": "Regular ice or less ice?",
+        "hint": "少冰就好。"
+      },
+      {
+        "zh": "需要加珍珠吗？",
+        "py": "Xūyào jiā zhēnzhū ma?",
+        "vi": "Bạn có muốn thêm trân châu không?",
+        "en": "Would you like tapioca pearls?",
+        "hint": "要，请加一份珍珠。"
+      },
+      {
+        "zh": "请问在这里喝还是带走？",
+        "py": "Qǐngwèn zài zhèlǐ hē háishi dàizǒu?",
+        "vi": "Xin hỏi bạn uống tại đây hay mang đi?",
+        "en": "Will you drink it here or take it to go?",
+        "hint": "我带走，谢谢。"
+      },
+      {
+        "zh": "这是您的号码，做好了我们叫您。",
+        "py": "Zhè shì nín de hàomǎ, zuò hǎo le wǒmen jiào nín.",
+        "vi": "Đây là số của bạn, làm xong chúng tôi sẽ gọi bạn.",
+        "en": "Here is your order number; we will call you when it is ready.",
+        "hint": "太好了，我在旁边等。"
+      }
+    ]
+  },
+  {
+    "id": "clothes",
+    "title": "Thử và chọn quần áo",
+    "titleEn": "Trying on clothes",
+    "place": "Cửa hàng quần áo",
+    "placeEn": "Clothing shop",
+    "icon": "衣",
+    "level": 2,
+    "goal": "Chọn màu, hỏi cỡ và yêu cầu thử đồ.",
+    "goalEn": "Choose a color, ask for a size and try something on.",
+    "turns": [
+      {
+        "zh": "你想看看什么？",
+        "py": "Nǐ xiǎng kànkan shénme?",
+        "vi": "Bạn muốn xem món đồ nào?",
+        "en": "What would you like to look at?",
+        "hint": "我想看看外套。"
+      },
+      {
+        "zh": "你喜欢什么颜色？",
+        "py": "Nǐ xǐhuan shénme yánsè?",
+        "vi": "Bạn thích màu gì?",
+        "en": "What color do you like?",
+        "hint": "我喜欢黑色的。"
+      },
+      {
+        "zh": "这件怎么样？要试一下吗？",
+        "py": "Zhè jiàn zěnmeyàng? Yào shì yīxià ma?",
+        "vi": "Chiếc này thế nào? Bạn muốn thử không?",
+        "en": "How about this one? Would you like to try it on?",
+        "hint": "好的，试衣间在哪里？"
+      },
+      {
+        "zh": "大小合适吗？",
+        "py": "Dàxiǎo héshì ma?",
+        "vi": "Kích cỡ có vừa không?",
+        "en": "Does it fit?",
+        "hint": "有点小，有大一点的吗？"
+      },
+      {
+        "zh": "有的，请试试这件大一号的。",
+        "py": "Yǒu de, qǐng shìshi zhè jiàn dà yī hào de.",
+        "vi": "Có ạ, mời bạn thử chiếc cỡ lớn hơn một size này.",
+        "en": "Yes, please try this one in a size larger.",
+        "hint": "这件刚好合适！"
+      },
+      {
+        "zh": "这件今天打八折，你要买吗？",
+        "py": "Zhè jiàn jīntiān dǎ bā zhé, nǐ yào mǎi ma?",
+        "vi": "Chiếc này hôm nay giảm 20%, bạn có muốn mua không?",
+        "en": "This one is twenty percent off today; would you like to buy it?",
+        "hint": "要，请帮我包起来吧。"
+      }
+    ]
+  },
+  {
+    "id": "supermarket",
+    "title": "Mua trái cây ở siêu thị",
+    "titleEn": "Buying fruit at the supermarket",
+    "place": "Quầy trái cây",
+    "placeEn": "Fruit counter",
+    "icon": "果",
+    "level": 2,
+    "goal": "Hỏi giá, chọn số lượng và từ chối lịch sự.",
+    "goalEn": "Ask the price, choose a quantity and politely decline extras.",
+    "turns": [
+      {
+        "zh": "你想买什么水果？",
+        "py": "Nǐ xiǎng mǎi shénme shuǐguǒ?",
+        "vi": "Bạn muốn mua loại trái cây nào?",
+        "en": "What fruit would you like to buy?",
+        "hint": "我想买苹果。"
+      },
+      {
+        "zh": "你要多少？",
+        "py": "Nǐ yào duōshao?",
+        "vi": "Bạn muốn mua bao nhiêu?",
+        "en": "How much would you like?",
+        "hint": "请给我一公斤。多少钱？"
+      },
+      {
+        "zh": "一共二十元，还要别的吗？",
+        "py": "Yīgòng èrshí yuán, hái yào bié de ma?",
+        "vi": "Tổng cộng hai mươi tệ, bạn cần gì khác không?",
+        "en": "Twenty yuan in total. Anything else?",
+        "hint": "不用了，谢谢。"
+      },
+      {
+        "zh": "需要袋子吗？",
+        "py": "Xūyào dàizi ma?",
+        "vi": "Bạn có cần túi không?",
+        "en": "Do you need a bag?",
+        "hint": "不用，我带了袋子。"
+      },
+      {
+        "zh": "我们今天刚到了新鲜的香蕉，要不要看看？",
+        "py": "Wǒmen jīntiān gāng dào le xīnxiān de xiāngjiāo, yào bu yào kànkan?",
+        "vi": "Hôm nay chúng tôi mới về chuối tươi, bạn có muốn xem không?",
+        "en": "We just got fresh bananas today; would you like to take a look?",
+        "hint": "好啊，香蕉多少钱一公斤？"
+      },
+      {
+        "zh": "香蕉一公斤十元，这是您的小票，欢迎再来！",
+        "py": "Xiāngjiāo yì gōngjīn shí yuán, zhè shì nín de xiǎopiào, huānyíng zài lái!",
+        "vi": "Chuối 10 tệ một cân, đây là hóa đơn của bạn, hẹn gặp lại!",
+        "en": "Bananas are ten yuan per kilo. Here is your receipt, welcome back anytime!",
+        "hint": "谢谢，再见！"
+      }
+    ]
+  },
+  {
+    "id": "weekend",
+    "title": "Hẹn bạn cuối tuần",
+    "titleEn": "Making weekend plans",
+    "place": "Nhắn tin với bạn",
+    "placeEn": "Messaging a friend",
+    "icon": "友",
+    "level": 3,
+    "goal": "Đề xuất hoạt động, chốt giờ và đổi kế hoạch.",
+    "goalEn": "Suggest an activity, agree on a time and make a backup plan.",
+    "turns": [
+      {
+        "zh": "这个周末你有空吗？",
+        "py": "Zhège zhōumò nǐ yǒu kòng ma?",
+        "vi": "Cuối tuần này bạn có rảnh không?",
+        "en": "Are you free this weekend?",
+        "hint": "有空，你有什么计划？"
+      },
+      {
+        "zh": "我们去公园骑车，怎么样？",
+        "py": "Wǒmen qù gōngyuán qí chē, zěnmeyàng?",
+        "vi": "Mình đi đạp xe ở công viên nhé?",
+        "en": "How about going cycling in the park?",
+        "hint": "好主意，我很久没骑车了。"
+      },
+      {
+        "zh": "星期六上午九点见，可以吗？",
+        "py": "Xīngqīliù shàngwǔ jiǔ diǎn jiàn, kěyǐ ma?",
+        "vi": "Gặp nhau lúc chín giờ sáng thứ Bảy được không?",
+        "en": "Can we meet at nine on Saturday morning?",
+        "hint": "可以，在公园门口见。"
+      },
+      {
+        "zh": "如果下雨，我们做什么？",
+        "py": "Rúguǒ xià yǔ, wǒmen zuò shénme?",
+        "vi": "Nếu trời mưa thì mình làm gì?",
+        "en": "What shall we do if it rains?",
+        "hint": "那就去看电影吧。"
+      },
+      {
+        "zh": "附近新开了一家电影院，你想看什么片子？",
+        "py": "Fùjìn xīn kāi le yì jiā diànyǐngyuàn, nǐ xiǎng kàn shénme piānzi?",
+        "vi": "Gần đây mới mở một rạp chiếu phim, bạn muốn xem phim gì?",
+        "en": "A new cinema just opened nearby. What kind of movie would you like to watch?",
+        "hint": "我想看一部轻松的喜剧片。"
+      },
+      {
+        "zh": "太棒了，我周五晚上先在网上查一下场次。",
+        "py": "Tài bàng le, wǒ zhōuwǔ wǎnshang xiān zài wǎngshang chá yíxià chǎngcì.",
+        "vi": "Tuyệt quá, tối thứ Sáu mình xem trước lịch chiếu trên mạng nhé.",
+        "en": "Awesome, I will check the showtimes online on Friday evening.",
+        "hint": "好，查好以后发消息给我。"
+      }
+    ]
+  },
+  {
+    "id": "taxi",
+    "title": "Đi xe đến điểm hẹn",
+    "titleEn": "Taking a taxi to a meeting point",
+    "place": "Trên taxi",
+    "placeEn": "In a taxi",
+    "icon": "车",
+    "level": 3,
+    "goal": "Nói điểm đến, hỏi thời gian và chỗ xuống xe.",
+    "goalEn": "Give a destination, ask about travel time and choose a drop-off point.",
+    "turns": [
+      {
+        "zh": "你好，你要去哪里？",
+        "py": "Nǐ hǎo, nǐ yào qù nǎlǐ?",
+        "vi": "Chào bạn, bạn muốn đi đâu?",
+        "en": "Hello, where would you like to go?",
+        "hint": "请送我去市中心的电影院。"
+      },
+      {
+        "zh": "是地铁站旁边的那家吗？",
+        "py": "Shì dìtiězhàn pángbiān de nà jiā ma?",
+        "vi": "Có phải rạp cạnh ga tàu điện ngầm không?",
+        "en": "The one next to the subway station?",
+        "hint": "对，就是那家。大概要多久？"
+      },
+      {
+        "zh": "大概二十分钟。你赶时间吗？",
+        "py": "Dàgài èrshí fēnzhōng. Nǐ gǎn shíjiān ma?",
+        "vi": "Khoảng hai mươi phút. Bạn có đang vội không?",
+        "en": "About twenty minutes. Are you in a hurry?",
+        "hint": "不太赶，安全第一。"
+      },
+      {
+        "zh": "前面可以停车，要在这里下吗？",
+        "py": "Qiánmiàn kěyǐ tíng chē, yào zài zhèlǐ xià ma?",
+        "vi": "Phía trước có thể dừng xe, bạn xuống ở đây nhé?",
+        "en": "I can stop ahead. Would you like to get out here?",
+        "hint": "好的，在这里下，谢谢。"
+      },
+      {
+        "zh": "车费一共三十二元，请别忘了拿好随身物品。",
+        "py": "Chēfèi yígòng sānshí èr yuán, qǐng bié wàng le ná hǎo suíshēn wùpǐn.",
+        "vi": "Tiền xe tổng cộng 32 tệ, xin đừng quên mang theo đồ cá nhân.",
+        "en": "The fare is thirty-two yuan in total. Please remember to take all your belongings.",
+        "hint": "手机和包都在我手里了。"
+      },
+      {
+        "zh": "已经确认扣款了，祝您玩得开心！",
+        "py": "Yǐjīng quèrèn kòukuǎn le, zhù nín wán de kāixīn!",
+        "vi": "Đã xác nhận trừ tiền rồi, chúc bạn đi chơi vui vẻ!",
+        "en": "The payment is confirmed. Have a wonderful time!",
+        "hint": "辛苦了，开车慢点！"
+      }
+    ]
+  },
+  {
+    "id": "campus-club",
+    "title": "Tham gia câu lạc bộ",
+    "titleEn": "Joining a student club",
+    "place": "Ngày hội câu lạc bộ",
+    "placeEn": "Student club fair",
+    "icon": "团",
+    "level": 4,
+    "goal": "Hỏi nội dung hoạt động, lịch sinh hoạt và cách đăng ký.",
+    "goalEn": "Ask about activities, meeting times and how to sign up.",
+    "turns": [
+      {
+        "zh": "你对我们的摄影社感兴趣吗？",
+        "py": "Nǐ duì wǒmen de shèyǐngshè gǎn xìngqù ma?",
+        "vi": "Bạn có hứng thú với câu lạc bộ nhiếp ảnh của mình không?",
+        "en": "Are you interested in our photography club?",
+        "hint": "感兴趣，不过我刚开始学拍照。"
+      },
+      {
+        "zh": "没关系，我们欢迎新手。你想学什么？",
+        "py": "Méi guānxi, wǒmen huānyíng xīnshǒu. Nǐ xiǎng xué shénme?",
+        "vi": "Không sao, bọn mình chào đón người mới. Bạn muốn học gì?",
+        "en": "That's fine, beginners are welcome. What would you like to learn?",
+        "hint": "我想学怎么拍好人像。"
+      },
+      {
+        "zh": "我们周三晚上有活动，你方便吗？",
+        "py": "Wǒmen zhōusān wǎnshang yǒu huódòng, nǐ fāngbiàn ma?",
+        "vi": "Tối thứ Tư có buổi sinh hoạt, bạn tham gia được không?",
+        "en": "We meet on Wednesday evenings. Does that work for you?",
+        "hint": "方便，需要自带相机吗？"
+      },
+      {
+        "zh": "用手机也可以。你现在要报名吗？",
+        "py": "Yòng shǒujī yě kěyǐ. Nǐ xiànzài yào bàomíng ma?",
+        "vi": "Dùng điện thoại cũng được. Bạn muốn đăng ký bây giờ không?",
+        "en": "A phone is fine too. Would you like to sign up now?",
+        "hint": "要，请问在哪里报名？"
+      },
+      {
+        "zh": "扫描这张海报上的二维码，填一下姓名和联系方式就行。",
+        "py": "Sǎomiáo zhè zhāng hǎibào shàng de èrwéimǎ, tián yíxià xìngmíng hé liánxì fāngshì jiù xíng.",
+        "vi": "Quét mã QR trên tấm áp phích này, điền họ tên và thông tin liên hệ là được.",
+        "en": "Just scan the QR code on this poster and fill in your name and contact details.",
+        "hint": "我填好了，需要交社团费吗？"
+      },
+      {
+        "zh": "第一次体验免费，周三晚上记得带好充电宝来活动室。",
+        "py": "Dì yī cì tǐyàn miǎnfèi, zhōusān wǎnshang jìde dài hǎo chōngdiànbǎo lái huódòngshì.",
+        "vi": "Buổi trải nghiệm đầu tiên miễn phí, tối thứ Tư nhớ mang sạc dự phòng tới phòng sinh hoạt nhé.",
+        "en": "The first session is free. Remember to bring a power bank to the activity room on Wednesday night.",
+        "hint": "没问题，周三晚上见！"
+      }
+    ]
+  },
+  {
+    "id": "cinema",
+    "title": "Chọn phim và mua vé",
+    "titleEn": "Choosing a movie and buying tickets",
+    "place": "Quầy vé rạp phim",
+    "placeEn": "Cinema ticket counter",
+    "icon": "影",
+    "level": 4,
+    "goal": "Chọn suất chiếu, hỏi phụ đề và vị trí ghế.",
+    "goalEn": "Choose a screening, ask about subtitles and select seats.",
+    "turns": [
+      {
+        "zh": "你们想看哪一场？",
+        "py": "Nǐmen xiǎng kàn nǎ yī chǎng?",
+        "vi": "Các bạn muốn xem suất nào?",
+        "en": "Which screening would you like?",
+        "hint": "晚上七点的那场还有票吗？"
+      },
+      {
+        "zh": "还有票，需要几张？",
+        "py": "Hái yǒu piào, xūyào jǐ zhāng?",
+        "vi": "Vẫn còn vé, các bạn cần mấy vé?",
+        "en": "There are tickets left. How many do you need?",
+        "hint": "两张。请问有中文字幕吗？"
+      },
+      {
+        "zh": "有的。你们想坐前面还是后面？",
+        "py": "Yǒu de. Nǐmen xiǎng zuò qiánmiàn háishi hòumiàn?",
+        "vi": "Có nhé. Các bạn muốn ngồi phía trước hay phía sau?",
+        "en": "Yes. Would you prefer seats near the front or the back?",
+        "hint": "后面一点，最好坐在一起。"
+      },
+      {
+        "zh": "这两个座位可以吗？",
+        "py": "Zhè liǎng ge zuòwèi kěyǐ ma?",
+        "vi": "Hai chỗ này được không?",
+        "en": "Would these two seats work?",
+        "hint": "可以，就要这两个，谢谢。"
+      },
+      {
+        "zh": "你们需要买爆米花或者饮料吗？今晚套餐有优惠。",
+        "py": "Nǐmen xūyào mǎi bàomǐhuā huòzhě yǐnliào ma? Jīnwǎn tàocān yǒu yōuhuì.",
+        "vi": "Các bạn có cần mua bỏng ngô hay đồ uống không? Tối nay combo đang có ưu đãi.",
+        "en": "Would you like any popcorn or drinks? Combos are discounted tonight.",
+        "hint": "来两瓶矿泉水就好了。"
+      },
+      {
+        "zh": "这是电影票和收据，三号厅在二楼右手边，电影七点准时开始。",
+        "py": "Zhè shì diànyǐngpiào hé shōujù, sānhàotīng zài èrlóu yòushǒubiān, diànyǐng qī diǎn zhǔnshí kāishǐ.",
+        "vi": "Đây là vé xem phim và hóa đơn, phòng chiếu số 3 ở bên tay phải tầng 2, phim bắt đầu đúng 7 giờ.",
+        "en": "Here are your tickets and receipt. Hall Three is on the second floor to your right, starting promptly at seven.",
+        "hint": "好的，我们现在就过去。"
+      }
+    ]
+  },
+  {
+    "id": "gaming",
+    "title": "Rủ bạn chơi game",
+    "titleEn": "Inviting a friend to play games",
+    "place": "Nhóm bạn chơi game",
+    "placeEn": "Gaming with friends",
+    "icon": "游",
+    "level": 4,
+    "goal": "Hẹn giờ chơi, phối hợp cùng đội và đặt giờ nghỉ.",
+    "goalEn": "Arrange a gaming session, coordinate with teammates and agree on a stopping time.",
+    "turns": [
+      {
+        "zh": "今晚要不要一起玩游戏？",
+        "py": "Jīnwǎn yào bu yào yīqǐ wán yóuxì?",
+        "vi": "Tối nay chơi game cùng nhau không?",
+        "en": "Want to play games together tonight?",
+        "hint": "好啊，不过我要先写完作业。"
+      },
+      {
+        "zh": "那八点上线，可以吗？",
+        "py": "Nà bā diǎn shàngxiàn, kěyǐ ma?",
+        "vi": "Vậy tám giờ lên chơi nhé?",
+        "en": "Shall we get online at eight?",
+        "hint": "可以，到时候叫我。"
+      },
+      {
+        "zh": "这次我们怎么分工？",
+        "py": "Zhè cì wǒmen zěnme fēngōng?",
+        "vi": "Lần này mình phân công thế nào?",
+        "en": "How should we split our roles this time?",
+        "hint": "我负责支援，你来带队吧。"
+      },
+      {
+        "zh": "明天还有课，我们玩到几点？",
+        "py": "Míngtiān hái yǒu kè, wǒmen wán dào jǐ diǎn?",
+        "vi": "Mai còn có lớp, mình chơi đến mấy giờ?",
+        "en": "We have class tomorrow. What time should we stop?",
+        "hint": "十点就下线，早点休息。"
+      },
+      {
+        "zh": "语音频道我已经打开了，你进来了吗？",
+        "py": "Yǔyīn píndào wǒ yǐjīng dǎkāi le, nǐ jìnlái le ma?",
+        "vi": "Mình mở kênh thoại rồi đấy, bạn vào chưa?",
+        "en": "I have opened the voice channel already. Are you in?",
+        "hint": "进来了，声音很清楚，可以开始吗？"
+      },
+      {
+        "zh": "准备好了，这一局我们先稳住节奏，注意配合！",
+        "py": "Zhǔnbèi hǎo le, zhè yì jú wǒmen xiān wěnzhù jiézòu, zhùyì pèihé!",
+        "vi": "Sẵn sàng rồi, ván này mình giữ nhịp ổn định trước, chú ý phối hợp nhé!",
+        "en": "Ready! Let us keep a steady pace this round and watch our teamwork!",
+        "hint": "收到，出发吧！"
+      }
+    ]
+  },
+  {
+    "id": "food-delivery",
+    "title": "Hỏi về đơn giao đồ ăn",
+    "titleEn": "Checking a food delivery",
+    "place": "Ứng dụng đặt đồ ăn",
+    "placeEn": "Food delivery app",
+    "icon": "餐",
+    "level": 4,
+    "goal": "Hỏi tình trạng đơn và thống nhất nơi nhận đồ.",
+    "goalEn": "Check an order and agree on where to collect it.",
+    "turns": [
+      {
+        "zh": "你好，请问有什么可以帮你？",
+        "py": "Nǐ hǎo, qǐngwèn yǒu shénme kěyǐ bāng nǐ?",
+        "vi": "Chào bạn, mình có thể hỗ trợ gì?",
+        "en": "Hello, how can I help?",
+        "hint": "我想问一下外卖到哪里了。"
+      },
+      {
+        "zh": "骑手已经到楼下了，你方便下来吗？",
+        "py": "Qíshǒu yǐjīng dào lóuxià le, nǐ fāngbiàn xiàlái ma?",
+        "vi": "Người giao đã tới dưới tòa nhà, bạn xuống nhận được không?",
+        "en": "The courier is downstairs. Can you come down?",
+        "hint": "可以，我马上下来。"
+      },
+      {
+        "zh": "你想在哪个门口取餐？",
+        "py": "Nǐ xiǎng zài nǎ ge ménkǒu qǔ cān?",
+        "vi": "Bạn muốn nhận đồ ở cửa nào?",
+        "en": "Which entrance would you like to collect it at?",
+        "hint": "请在东门等我一下。"
+      },
+      {
+        "zh": "好的，到了以后怎么联系你？",
+        "py": "Hǎo de, dào le yǐhòu zěnme liánxì nǐ?",
+        "vi": "Được rồi, tới nơi thì liên hệ bạn thế nào?",
+        "en": "Okay, how should I contact you when I arrive?",
+        "hint": "在平台上给我发消息就好。"
+      },
+      {
+        "zh": "外卖已经放在东门取餐柜的第三格里了，密码发到你手机上了。",
+        "py": "Wàimài yǐjīng fàng zài dōngmén qǔcānguì de dì sān gé lǐ le, mìmǎ fā dào nǐ shǒujī shàng le.",
+        "vi": "Đồ ăn đã đặt trong ngăn thứ 3 của tủ nhận hàng cổng Đông, mật khẩu đã gửi về điện thoại bạn.",
+        "en": "Your delivery is in compartment three of the east gate locker; the PIN has been sent to your phone.",
+        "hint": "我拿到了，请问餐具在袋子里吗？"
+      },
+      {
+        "zh": "餐具和纸巾都在袋子最上面，如果有什么问题随时在订单页找我。",
+        "py": "Cānjù hé zhǐjīn dōu zài dàizi zuì shàngmiàn, rúguǒ yǒu shénme wèntí suíshí zài dìngdānyè zhǎo wǒ.",
+        "vi": "Bộ đồ ăn và khăn giấy đều ở trên cùng của túi, có vấn đề gì cứ nhắn mình trên trang đơn hàng nhé.",
+        "en": "Cutlery and napkins are right at the top of the bag. Message me on the order page anytime if there is an issue.",
+        "hint": "都齐全了，辛苦了！"
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "title": "Nhận phòng khách sạn",
+    "titleEn": "Checking into a hotel",
+    "place": "Quầy lễ tân",
+    "placeEn": "Hotel reception",
+    "icon": "宿",
+    "level": 5,
+    "goal": "Xác nhận đặt phòng, hỏi dịch vụ và giờ trả phòng.",
+    "goalEn": "Confirm a reservation and ask about services and check-out time.",
+    "turns": [
+      {
+        "zh": "晚上好，请问你有预订吗？",
+        "py": "Wǎnshang hǎo, qǐngwèn nǐ yǒu yùdìng ma?",
+        "vi": "Chào buổi tối, bạn có đặt phòng trước không?",
+        "en": "Good evening. Do you have a reservation?",
+        "hint": "有，我订了两晚的双人房。"
+      },
+      {
+        "zh": "找到了。你对房间有什么要求吗？",
+        "py": "Zhǎodào le. Nǐ duì fángjiān yǒu shénme yāoqiú ma?",
+        "vi": "Mình tìm thấy rồi. Bạn có yêu cầu gì về phòng không?",
+        "en": "I've found it. Do you have any room preferences?",
+        "hint": "如果可以，我想要安静一点的房间。"
+      },
+      {
+        "zh": "好的，还有什么想了解的吗？",
+        "py": "Hǎo de, hái yǒu shénme xiǎng liǎojiě de ma?",
+        "vi": "Được nhé, bạn còn muốn hỏi gì không?",
+        "en": "Certainly. Is there anything else you'd like to know?",
+        "hint": "请问早餐在哪里吃，几点开始？"
+      },
+      {
+        "zh": "早餐在二楼，七点开始。你还需要什么？",
+        "py": "Zǎocān zài èr lóu, qī diǎn kāishǐ. Nǐ hái xūyào shénme?",
+        "vi": "Ăn sáng ở tầng hai, bắt đầu lúc bảy giờ. Bạn còn cần gì nữa không?",
+        "en": "Breakfast is on the second floor from seven. Anything else?",
+        "hint": "我还想问一下，最晚几点退房？"
+      },
+      {
+        "zh": "正常退房时间是中午十二点，如果您需要寄存行李，前台是免费的。",
+        "py": "Zhèngcháng tuìfáng shíjiān shì zhōngwǔ shíèr diǎn, rúguǒ nín xūyào jìcún xíngli, qiántái shì miǎnfèi de.",
+        "vi": "Giờ trả phòng tiêu chuẩn là 12 giờ trưa, nếu bạn cần gửi hành lý thì quầy lễ tân hỗ trợ miễn phí.",
+        "en": "Standard check-out is at noon, and luggage storage at the front desk is free if you need it.",
+        "hint": "太周到了！房间的无线网络密码是多少？"
+      },
+      {
+        "zh": "密码写在房卡套背面，电梯就在大厅左侧，祝您入住愉快！",
+        "py": "Mìmǎ xiě zài fángkǎtào bèimiàn, diàntī jiù zài dàtīng zuǒcè, zhù nín rùzhù yúkuài!",
+        "vi": "Mật khẩu viết ở mặt sau bìa thẻ phòng, thang máy ở phía bên trái sảnh, chúc bạn nghỉ ngơi thoải mái!",
+        "en": "The password is printed on the back of your keycard sleeve, and the elevator is to the left of the lobby. Enjoy your stay!",
+        "hint": "明白了，非常感谢！"
+      }
+    ]
+  },
+  {
+    "id": "online-return",
+    "title": "Đổi hàng mua trên mạng",
+    "titleEn": "Exchanging an online purchase",
+    "place": "Chăm sóc khách hàng",
+    "placeEn": "Customer support",
+    "icon": "换",
+    "level": 5,
+    "goal": "Mô tả vấn đề và hỏi quy trình đổi hàng.",
+    "goalEn": "Describe a problem and ask how to exchange an item.",
+    "turns": [
+      {
+        "zh": "你好，你收到的商品有什么问题？",
+        "py": "Nǐ hǎo, nǐ shōudào de shāngpǐn yǒu shénme wèntí?",
+        "vi": "Chào bạn, món hàng bạn nhận có vấn đề gì?",
+        "en": "Hello, what's wrong with the item you received?",
+        "hint": "鞋子太小了，我想换大一码。"
+      },
+      {
+        "zh": "鞋子穿过吗？包装还在吗？",
+        "py": "Xiézi chuān guo ma? Bāozhuāng hái zài ma?",
+        "vi": "Giày đã đi chưa? Bạn còn giữ bao bì không?",
+        "en": "Have the shoes been worn? Do you still have the packaging?",
+        "hint": "只在家试了一下，包装都在。"
+      },
+      {
+        "zh": "你想换什么尺码和颜色？",
+        "py": "Nǐ xiǎng huàn shénme chǐmǎ hé yánsè?",
+        "vi": "Bạn muốn đổi sang cỡ và màu nào?",
+        "en": "What size and color would you like instead?",
+        "hint": "颜色不变，换成四十码。"
+      },
+      {
+        "zh": "我先帮你查库存，还有别的问题吗？",
+        "py": "Wǒ xiān bāng nǐ chá kùcún, hái yǒu bié de wèntí ma?",
+        "vi": "Mình sẽ kiểm tra tồn kho trước, bạn còn câu hỏi nào không?",
+        "en": "I'll check the stock first. Do you have any other questions?",
+        "hint": "有，请问换货的运费怎么算？"
+      },
+      {
+        "zh": "因为是尺码不合适，只要吊牌完好，这次换货我们承担来回运费。",
+        "py": "Yīnwèi shì chǐmǎ bù héshì, zhǐyào diàopái wánhǎo, zhè cì huànhuò wǒmen chéngdān láihuí yùnfèi.",
+        "vi": "Vì lý do không vừa size, chỉ cần tem mác còn nguyên vẹn, lần đổi này chúng tôi chịu phí vận chuyển hai chiều.",
+        "en": "Since it is a sizing issue and the tags are intact, we will cover round-trip shipping for this exchange.",
+        "hint": "太好了！那四十码有现货吗？"
+      },
+      {
+        "zh": "四十码还有货，请你在订单里点击申请换货，快递员明天会上门取件。",
+        "py": "Sìshí mǎ hái yǒu huò, qǐng nǐ zài dìngdān lǐ diǎnjī shēnqǐng huànhuò, kuàidìyuán míngtiān huì shàngmén qǔjiàn.",
+        "vi": "Size 40 vẫn còn hàng, bạn hãy bấm đăng ký đổi hàng trong đơn nhé, shipper sẽ đến lấy hàng vào ngày mai.",
+        "en": "Size forty is in stock. Please tap request exchange on your order, and a courier will pick it up tomorrow.",
+        "hint": "我已经提交申请了，明天等快递联系。"
+      }
+    ]
+  },
+  {
+    "id": "appointment",
+    "title": "Đặt lịch hẹn tại phòng khám",
+    "titleEn": "Booking a clinic appointment",
+    "place": "Quầy đặt lịch",
+    "placeEn": "Appointment desk",
+    "icon": "约",
+    "level": 5,
+    "goal": "Đặt giờ hẹn và xác nhận thông tin cần hỏi.",
+    "goalEn": "Arrange an appointment and confirm practical details.",
+    "turns": [
+      {
+        "zh": "你好，你想预约什么时候？",
+        "py": "Nǐ hǎo, nǐ xiǎng yùyuē shénme shíhou?",
+        "vi": "Chào bạn, bạn muốn đặt hẹn lúc nào?",
+        "en": "Hello, when would you like an appointment?",
+        "hint": "请问明天下午还有空位吗？"
+      },
+      {
+        "zh": "三点还有一个空位，你方便吗？",
+        "py": "Sān diǎn hái yǒu yī ge kòngwèi, nǐ fāngbiàn ma?",
+        "vi": "Ba giờ còn một chỗ, bạn sắp xếp được không?",
+        "en": "There's a slot at three. Does that work for you?",
+        "hint": "方便，请帮我预约三点。"
+      },
+      {
+        "zh": "你以前来过我们这里吗？",
+        "py": "Nǐ yǐqián lái guo wǒmen zhèlǐ ma?",
+        "vi": "Trước đây bạn đã từng đến chỗ mình chưa?",
+        "en": "Have you visited us before?",
+        "hint": "没有，这是第一次。需要带什么？"
+      },
+      {
+        "zh": "我会把相关信息发给你。需要再确认地址吗？",
+        "py": "Wǒ huì bǎ xiāngguān xìnxī fā gěi nǐ. Xūyào zài quèrèn dìzhǐ ma?",
+        "vi": "Mình sẽ gửi các thông tin liên quan. Bạn cần xác nhận lại địa chỉ không?",
+        "en": "I'll send you the relevant information. Would you like to confirm the address?",
+        "hint": "需要，请把地址也发给我，谢谢。"
+      },
+      {
+        "zh": "地址已经通过短信发过去了，我们建议您明天提前十五分钟过来填写初诊表。",
+        "py": "Dìzhǐ yǐjīng tōngguò duǎnxìn fā guòqù le, wǒmen jiànyì nín míngtiān tíqián shíwǔ fēnzhōng guòlái tiánxiě chūzhěnbiǎo.",
+        "vi": "Địa chỉ đã được gửi qua tin nhắn rồi, ngày mai bạn nên đến trước 15 phút để điền phiếu khám lần đầu nhé.",
+        "en": "I have texted you the address. We recommend arriving fifteen minutes early tomorrow to complete the intake form.",
+        "hint": "好的，请问诊所附近方便停车吗？"
+      },
+      {
+        "zh": "楼下就有地下停车场，看诊结束后可以在前台领两小时免费停车券。",
+        "py": "Lóuxià jiù yǒu dìxià tíngchēchǎng, kànzhěn jiéshù hòu kěyǐ zài qiántái lǐng liǎng xiǎoshí miǎnfèi tíngchēquàn.",
+        "vi": "Ngay dưới tòa nhà có hầm gửi xe, sau khi khám xong bạn có thể nhận phiếu gửi xe miễn phí 2 tiếng tại quầy lễ tân.",
+        "en": "There is underground parking right below us, and you can pick up a two-hour free parking voucher at reception afterward.",
+        "hint": "太方便了，明天下午两点四十五见。"
+      }
+    ]
+  },
+  {
+    "id": "internship",
+    "title": "Phỏng vấn thực tập",
+    "titleEn": "An internship interview",
+    "place": "Buổi phỏng vấn",
+    "placeEn": "Job interview",
+    "icon": "职",
+    "level": 6,
+    "goal": "Giới thiệu kinh nghiệm, cách giải quyết khó khăn và lịch làm việc.",
+    "goalEn": "Describe your experience, problem-solving approach and availability.",
+    "turns": [
+      {
+        "zh": "请简单介绍一下你自己。",
+        "py": "Qǐng jiǎndān jièshào yīxià nǐ zìjǐ.",
+        "vi": "Bạn hãy giới thiệu ngắn gọn về bản thân.",
+        "en": "Please briefly introduce yourself.",
+        "hint": "我正在学习市场营销，想申请这份实习。"
+      },
+      {
+        "zh": "你以前参加过什么项目？",
+        "py": "Nǐ yǐqián cānjiā guo shénme xiàngmù?",
+        "vi": "Trước đây bạn từng tham gia dự án nào?",
+        "en": "What projects have you worked on?",
+        "hint": "我和同学一起运营过校园活动账号。"
+      },
+      {
+        "zh": "遇到不熟悉的任务时，你会怎么办？",
+        "py": "Yùdào bù shúxī de rènwu shí, nǐ huì zěnme bàn?",
+        "vi": "Khi gặp nhiệm vụ chưa quen, bạn sẽ xử lý thế nào?",
+        "en": "What would you do with an unfamiliar task?",
+        "hint": "我会先了解要求，再查资料，必要时请教同事。"
+      },
+      {
+        "zh": "你每周可以工作几天？",
+        "py": "Nǐ měi zhōu kěyǐ gōngzuò jǐ tiān?",
+        "vi": "Mỗi tuần bạn có thể làm việc mấy ngày?",
+        "en": "How many days a week could you work?",
+        "hint": "每周三天，我可以提前提供课程表。"
+      },
+      {
+        "zh": "如果实习期间遇到期中考试，你的时间可以怎么协调？",
+        "py": "Rúguǒ shíxí qījiān yùdào qīzhōng kǎoshì, nǐ de shíjiān kěyǐ zěnme xiétiáo?",
+        "vi": "Nếu trong thời gian thực tập gặp kỳ thi giữa kỳ, bạn có thể sắp xếp thời gian thế nào?",
+        "en": "If midterm exams come up during the internship, how would you coordinate your schedule?",
+        "hint": "我会提前两周和导师沟通，合理安排调班并保证交接清楚。"
+      },
+      {
+        "zh": "对于这份实习的工作内容，你还有什么想了解的问题吗？",
+        "py": "Duìyú zhè fèn shíxí de gōngzuò nèiróng, nǐ hái yǒu shénme xiǎng liǎojiě de wèntí ma?",
+        "vi": "Về nội dung công việc của vị trí thực tập này, bạn còn câu hỏi nào muốn tìm hiểu thêm không?",
+        "en": "Do you have any questions you would like to ask about the responsibilities of this internship?",
+        "hint": "我想了解一下团队平时是如何复盘内容效果的。"
+      }
+    ]
+  },
+  {
+    "id": "team-project",
+    "title": "Làm dự án cùng nhóm",
+    "titleEn": "Planning a group project",
+    "place": "Cuộc họp nhóm",
+    "placeEn": "Team meeting",
+    "icon": "组",
+    "level": 6,
+    "goal": "Phân công, thống nhất hạn và báo sớm trở ngại.",
+    "goalEn": "Assign tasks, agree on deadlines and raise obstacles early.",
+    "turns": [
+      {
+        "zh": "这次展示，我们先怎么分工？",
+        "py": "Zhè cì zhǎnshì, wǒmen xiān zěnme fēngōng?",
+        "vi": "Bài thuyết trình lần này mình phân công trước thế nào?",
+        "en": "How should we divide the work for this presentation?",
+        "hint": "我负责收集资料，你们准备案例，可以吗？"
+      },
+      {
+        "zh": "可以。初稿什么时候完成比较合适？",
+        "py": "Kěyǐ. Chūgǎo shénme shíhou wánchéng bǐjiào héshì?",
+        "vi": "Được. Khi nào nên hoàn thành bản nháp?",
+        "en": "Sure. When should we finish the first draft?",
+        "hint": "周四晚上之前完成，周五一起修改。"
+      },
+      {
+        "zh": "如果有人来不及完成，应该怎么办？",
+        "py": "Rúguǒ yǒu rén lái bu jí wánchéng, yīnggāi zěnme bàn?",
+        "vi": "Nếu có người không kịp hoàn thành thì nên làm gì?",
+        "en": "What should we do if someone can't finish on time?",
+        "hint": "尽早在群里说明情况，大家一起调整。"
+      },
+      {
+        "zh": "最后怎么检查内容是否一致？",
+        "py": "Zuìhòu zěnme jiǎnchá nèiróng shìfǒu yīzhì?",
+        "vi": "Cuối cùng mình kiểm tra nội dung có thống nhất thế nào?",
+        "en": "How can we check that the final content is consistent?",
+        "hint": "先统一格式，再一起完整地练习一遍。"
+      },
+      {
+        "zh": "演示当天如果电脑临时出问题，我们怎么准备备用方案？",
+        "py": "Yǎnshì dàngtiān rúguǒ diànnǎo línshí chū wèntí, wǒmen zěnme zhǔnbèi bèiyòng fāng'àn?",
+        "vi": "Hôm thuyết trình nếu máy tính đột ngột gặp trục trặc, chúng ta chuẩn bị phương án dự phòng thế nào?",
+        "en": "What backup plan should we prepare in case a laptop has issues on presentation day?",
+        "hint": "把文件同时存到云盘和随身盘里，而且两台电脑都先试放一次。"
+      },
+      {
+        "zh": "老师提问的环节由谁来主答，大家怎么补充？",
+        "py": "Lǎoshī tíwèn de huánjié yóu shéi lái zhǔdá, dàjiā zěnme bǔchōng?",
+        "vi": "Phần giảng viên đặt câu hỏi sẽ do ai trả lời chính, mọi người bổ sung ra sao?",
+        "en": "Who should take the lead during Q&A with the instructor, and how should the rest chime in?",
+        "hint": "谁负责那一部分就先由谁回答，需要数据时其他人再简短补充。"
+      }
+    ]
+  },
+  {
+    "id": "apartment",
+    "title": "Hỏi thuê căn hộ",
+    "titleEn": "Asking about an apartment",
+    "place": "Buổi xem nhà",
+    "placeEn": "Apartment viewing",
+    "icon": "房",
+    "level": 6,
+    "goal": "Hỏi điều kiện căn hộ và chi phí trước khi quyết định.",
+    "goalEn": "Ask about the apartment and clarify costs before deciding.",
+    "turns": [
+      {
+        "zh": "你对房子最看重什么？",
+        "py": "Nǐ duì fángzi zuì kànzhòng shénme?",
+        "vi": "Khi chọn nhà, bạn coi trọng điều gì nhất?",
+        "en": "What matters most to you in an apartment?",
+        "hint": "我最看重交通方便和晚上安静。"
+      },
+      {
+        "zh": "这里离地铁站很近，你还想了解什么？",
+        "py": "Zhèlǐ lí dìtiězhàn hěn jìn, nǐ hái xiǎng liǎojiě shénme?",
+        "vi": "Ở đây gần ga tàu điện ngầm, bạn còn muốn hỏi gì?",
+        "en": "It's close to the subway. What else would you like to know?",
+        "hint": "房租包含哪些费用？水电费怎么付？"
+      },
+      {
+        "zh": "我可以把费用明细发给你。你打算住多久？",
+        "py": "Wǒ kěyǐ bǎ fèiyòng míngxì fā gěi nǐ. Nǐ dǎsuàn zhù duō jiǔ?",
+        "vi": "Mình có thể gửi bảng chi phí. Bạn định ở bao lâu?",
+        "en": "I can send you a cost breakdown. How long do you plan to stay?",
+        "hint": "大约一年，不过我想先看清楚各项条件。"
+      },
+      {
+        "zh": "没问题，你还需要再看看房间吗？",
+        "py": "Méi wèntí, nǐ hái xūyào zài kànkan fángjiān ma?",
+        "vi": "Không vấn đề gì, bạn cần xem lại phòng không?",
+        "en": "Of course. Would you like another look around?",
+        "hint": "需要，我想检查一下窗户和家具。"
+      },
+      {
+        "zh": "屋里家电都在保修期内，如果以后设备坏了可以直接联系我维修。押金和付款方式你倾向哪种？",
+        "py": "Wūlǐ jiādiàn dōu zài bǎoxiūqī nèi, rúguǒ yǐhòu shèbèi huài le kěyǐ zhíjiē liánxì wǒ wéixiū. Yājīn hé fùkuǎn fāngshì nǐ qīngxiàng nǎ zhǒng?",
+        "vi": "Thiết bị gia dụng trong nhà đều còn hạn bảo hành, sau này hỏng có thể gọi trực tiếp tôi sửa. Bạn nghiêng về cách đặt cọc và thanh toán nào?",
+        "en": "All appliances are under warranty, so you can contact me directly for repairs. Which deposit and payment schedule would you prefer?",
+        "hint": "我希望押一付一，所有维修责任也在合同里写清楚。"
+      },
+      {
+        "zh": "可以，明天我把正式合同发给你先看一遍，周六方便的话我们可以签字并交接钥匙。",
+        "py": "Kěyǐ, míngtiān wǒ bǎ zhèngshì hétong fā gěi nǐ xiān kàn yí biàn, zhōuliù fāngbiàn dehuà wǒmen kěyǐ qiānzì bìng jiāojiē yàoshi.",
+        "vi": "Được, mai tôi gửi hợp đồng chính thức để bạn xem trước một lượt, nếu thứ Bảy tiện thì hai bên ký kết và bàn giao chìa khóa nhé.",
+        "en": "Sounds good. I will send the draft contract tomorrow for you to review, and if Saturday works we can sign and hand over the keys.",
+        "hint": "没问题，我看完条款没疑问就定周六签合同。"
+      }
+    ]
+  },
+  {
+    "id": "misunderstanding",
+    "title": "Gỡ hiểu lầm với bạn",
+    "titleEn": "Clearing up a misunderstanding",
+    "place": "Cuộc trò chuyện riêng",
+    "placeEn": "A private conversation",
+    "icon": "和",
+    "level": 6,
+    "goal": "Giải thích, xin lỗi và thống nhất cách trao đổi.",
+    "goalEn": "Explain a misunderstanding, apologize and agree on better communication.",
+    "turns": [
+      {
+        "zh": "昨天你一直没回消息，是不是生气了？",
+        "py": "Zuótiān nǐ yīzhí méi huí xiāoxi, shì bu shì shēngqì le?",
+        "vi": "Hôm qua bạn không trả lời tin nhắn, có phải bạn giận không?",
+        "en": "You didn't reply yesterday. Were you upset?",
+        "hint": "不是，我昨天在赶作业，没注意手机。"
+      },
+      {
+        "zh": "我以为你不想参加我们的活动。",
+        "py": "Wǒ yǐwéi nǐ bù xiǎng cānjiā wǒmen de huódòng.",
+        "vi": "Mình tưởng bạn không muốn tham gia hoạt động cùng bọn mình.",
+        "en": "I thought you didn't want to join our activity.",
+        "hint": "对不起，让你误会了，我其实很想参加。"
+      },
+      {
+        "zh": "下次如果很忙，可以先告诉我吗？",
+        "py": "Xià cì rúguǒ hěn máng, kěyǐ xiān gàosu wǒ ma?",
+        "vi": "Lần sau nếu bận, bạn có thể báo mình trước không?",
+        "en": "Could you let me know next time you're busy?",
+        "hint": "可以，我会先发一条简短的消息。"
+      },
+      {
+        "zh": "那我们今天再一起确认计划吧？",
+        "py": "Nà wǒmen jīntiān zài yīqǐ quèrèn jìhuà ba?",
+        "vi": "Vậy hôm nay mình cùng chốt lại kế hoạch nhé?",
+        "en": "Shall we confirm the plan together today?",
+        "hint": "好，谢谢你愿意和我说清楚。"
+      },
+      {
+        "zh": "另外，原定的分工表里有些时间有点紧，你觉得我们需要微调吗？",
+        "py": "Lìngwài, yuándìng de fēngōngbiǎo lǐ yǒuxiē shíjiān yǒudiǎn jǐn, nǐ juéde wǒmen xūyào wēitiáo ma?",
+        "vi": "Ngoài ra, một số mốc thời gian trong bảng phân công ban đầu hơi gấp, bạn thấy có cần điều chỉnh nhẹ không?",
+        "en": "Also, some deadlines in our original task sheet look a bit tight. Do you think we should tweak them?",
+        "hint": "对，把汇报文字稿延后一天，这样质量更有把握。"
+      },
+      {
+        "zh": "就这么定了，以后有问题我们第一时间开语音聊几分钟，避免文字引起误会。",
+        "py": "Jiù zhème dìng le, yǐhòu yǒu wèntí wǒmen dì yī shíjiān kāi yǔyīn liáo jǐ fēnzhōng, bìmiǎn wénzì yǐnqǐ wùhuì.",
+        "vi": "Chốt vậy nhé, sau này có vấn đề gì mình gọi thoại trao đổi vài phút ngay để tránh hiểu lầm qua tin nhắn.",
+        "en": "Settled then. From now on let us jump on a quick voice call whenever something comes up so text messages do not cause confusion.",
+        "hint": "完全同意，直接沟通高效多了。"
+      }
+    ]
+  },
+  {
+    "id": "social-media",
+    "title": "Mạng xã hội và thời gian",
+    "titleEn": "Social media and your time",
+    "place": "Thảo luận với bạn",
+    "placeEn": "A discussion with a friend",
+    "icon": "网",
+    "level": 7,
+    "goal": "Nêu thói quen, cân nhắc lợi ích và đề xuất thay đổi.",
+    "goalEn": "Describe a habit, weigh benefits and suggest a change.",
+    "turns": [
+      {
+        "zh": "你最近为什么想减少刷短视频的时间？",
+        "py": "Nǐ zuìjìn wèishénme xiǎng jiǎnshǎo shuā duǎn shìpín de shíjiān?",
+        "vi": "Gần đây vì sao bạn muốn giảm thời gian lướt video ngắn?",
+        "en": "Why do you want to spend less time scrolling short videos?",
+        "hint": "因为我常常一刷就忘了时间，影响了学习计划。"
+      },
+      {
+        "zh": "但有些内容也很有用，你怎么看？",
+        "py": "Dàn yǒuxiē nèiróng yě hěn yǒuyòng, nǐ zěnme kàn?",
+        "vi": "Nhưng một số nội dung cũng hữu ích, bạn nghĩ sao?",
+        "en": "Some content is useful, though. What do you think?",
+        "hint": "我同意，关键是主动选择，而不是一直往下刷。"
+      },
+      {
+        "zh": "你准备采取什么具体办法？",
+        "py": "Nǐ zhǔnbèi cǎiqǔ shénme jùtǐ bànfǎ?",
+        "vi": "Bạn định áp dụng cách cụ thể nào?",
+        "en": "What specific approach will you try?",
+        "hint": "我准备关掉不必要的提醒，每天固定一个时间看。"
+      },
+      {
+        "zh": "如果坚持不下来，你会怎么调整？",
+        "py": "Rúguǒ jiānchí bu xiàlái, nǐ huì zěnme tiáozhěng?",
+        "vi": "Nếu chưa duy trì được, bạn sẽ điều chỉnh thế nào?",
+        "en": "How would you adjust if you couldn't keep it up?",
+        "hint": "我会先把目标定小一点，再根据实际情况调整。"
+      },
+      {
+        "zh": "有些平台会用算法不断推荐相似内容，你觉得这会对判断力产生什么影响？",
+        "py": "Yǒuxiē píngtái huì yòng suànfǎ búduàn tuījiàn xiāngsì nèiróng, nǐ juéde zhè huì duì pànduànlì chǎnshēng shénme yǐngxiǎng?",
+        "vi": "Một số nền tảng dùng thuật toán liên tục gợi ý nội dung giống nhau, bạn thấy điều đó ảnh hưởng thế nào đến khả năng đánh giá?",
+        "en": "Some platforms rely on algorithms to feed similar content nonstop. How might that affect critical judgment?",
+        "hint": "长期只看同一种观点容易让人视角变窄，所以需要刻意去听不同声音。"
+      },
+      {
+        "zh": "你打算一个月后用什么标准来检验自己的习惯改善有没有效果？",
+        "py": "Nǐ dǎsuàn yí gè yuè hòu yòng shénme biāozhǔn lái jiǎnyàn zìjǐ de xíguàn gǎishàn yǒu méiyǒu xiàoguǒ?",
+        "vi": "Sau một tháng, bạn dự định dùng tiêu chuẩn nào để kiểm tra xem việc cải thiện thói quen có hiệu quả không?",
+        "en": "What standard will you use after a month to check whether your habit change actually worked?",
+        "hint": "看每周屏幕时间有没有下降，以及晚上专注阅读的时间是否更稳定。"
+      }
+    ]
+  },
+  {
+    "id": "travel-budget",
+    "title": "Cùng bàn ngân sách chuyến đi",
+    "titleEn": "Agreeing on a travel budget",
+    "place": "Nhóm bạn đi du lịch",
+    "placeEn": "Planning a trip with friends",
+    "icon": "旅",
+    "level": 7,
+    "goal": "So sánh lựa chọn và thống nhất cách chia chi phí.",
+    "goalEn": "Compare options and agree on shared travel costs.",
+    "turns": [
+      {
+        "zh": "这次旅行，你希望把预算控制在多少？",
+        "py": "Zhè cì lǚxíng, nǐ xīwàng bǎ yùsuàn kòngzhì zài duōshao?",
+        "vi": "Chuyến đi này bạn muốn giới hạn ngân sách khoảng bao nhiêu?",
+        "en": "What budget would you like to set for this trip?",
+        "hint": "我希望先算清交通和住宿，再决定其他开销。"
+      },
+      {
+        "zh": "住得远一点比较便宜，你愿意吗？",
+        "py": "Zhù de yuǎn yīdiǎn bǐjiào piányi, nǐ yuànyì ma?",
+        "vi": "Ở xa hơn thì rẻ hơn, bạn có đồng ý không?",
+        "en": "Staying farther away is cheaper. Would you be happy with that?",
+        "hint": "可以考虑，但也要把交通费用和时间算进去。"
+      },
+      {
+        "zh": "有人的预算比较紧，我们怎么安排？",
+        "py": "Yǒu rén de yùsuàn bǐjiào jǐn, wǒmen zěnme ānpái?",
+        "vi": "Có người có ngân sách eo hẹp hơn, mình sắp xếp thế nào?",
+        "en": "How should we plan if someone has a tighter budget?",
+        "hint": "先确定大家都能接受的基本方案，额外活动自愿参加。"
+      },
+      {
+        "zh": "共同的费用怎么记录才清楚？",
+        "py": "Gòngtóng de fèiyòng zěnme jìlù cái qīngchu?",
+        "vi": "Ghi lại các chi phí chung thế nào cho rõ ràng?",
+        "en": "How can we keep a clear record of shared expenses?",
+        "hint": "用一张共享表格，及时记录，最后一起核对。"
+      },
+      {
+        "zh": "如果遇到临时天气变化，需要改乘出租车或者调整门票，这笔机动预算从哪里出？",
+        "py": "Rúguǒ yùdào línshí tiānqì biànhuà, xūyào gǎi chéng chūzūchē huòzhě tiáozhěng ménpiào, zhè bǐ jīdòng yùsuàn cóng nǎlǐ chū?",
+        "vi": "Nếu gặp thời tiết thay đổi đột xuất phải chuyển sang đi taxi hoặc đổi vé tham quan, khoản dự phòng đó lấy từ đâu?",
+        "en": "If sudden weather forces us to take taxis or change tickets, where should that contingency budget come from?",
+        "hint": "每个人提前多拿百分之十作为共同备用金，没用完就在旅程结束时退回。"
+      },
+      {
+        "zh": "为了避免最后结账太麻烦，我们最好每隔几天集中核对一次？",
+        "py": "Wèile bìmiǎn zuìhòu jiézhàng tài máfan, wǒmen zuìhǎo měi gé jǐ tiān jízhōng héduì yí cì?",
+        "vi": "Để tránh lúc cuối tổng kết quá rắc rối, mình nên gộp đối soát mấy ngày một lần?",
+        "en": "To avoid a messy settlement at the end, how often should we reconcile expenses together?",
+        "hint": "每天晚上花五分钟核对当天的票据，这样既清楚又不会漏项。"
+      }
+    ]
+  },
+  {
+    "id": "green-event",
+    "title": "Tổ chức hoạt động xanh",
+    "titleEn": "Organizing a green event",
+    "place": "Nhóm tình nguyện",
+    "placeEn": "Volunteer group",
+    "icon": "绿",
+    "level": 7,
+    "goal": "Đề xuất hoạt động và đánh giá cách tham gia thực tế.",
+    "goalEn": "Propose an activity and consider practical ways to participate.",
+    "turns": [
+      {
+        "zh": "这次校园环保活动，你有什么建议？",
+        "py": "Zhè cì xiàoyuán huánbǎo huódòng, nǐ yǒu shénme jiànyì?",
+        "vi": "Bạn có đề xuất gì cho hoạt động bảo vệ môi trường ở trường lần này?",
+        "en": "What would you suggest for this campus environmental event?",
+        "hint": "我们可以办一次旧物交换活动，让闲置物品重新被使用。"
+      },
+      {
+        "zh": "怎样才能吸引更多同学参加？",
+        "py": "Zěnyàng cái néng xīyǐn gèng duō tóngxué cānjiā?",
+        "vi": "Làm sao thu hút thêm các bạn tham gia?",
+        "en": "How could we encourage more students to join?",
+        "hint": "把参与方式说明白，再展示几个具体例子。"
+      },
+      {
+        "zh": "如果有人没有东西可以交换呢？",
+        "py": "Rúguǒ yǒu rén méiyǒu dōngxi kěyǐ jiāohuàn ne?",
+        "vi": "Nếu có bạn không có đồ để trao đổi thì sao?",
+        "en": "What if someone has nothing to exchange?",
+        "hint": "也欢迎来帮忙整理，或者分享修理旧物的经验。"
+      },
+      {
+        "zh": "活动结束后，我们怎么总结效果？",
+        "py": "Huódòng jiéshù hòu, wǒmen zěnme zǒngjié xiàoguǒ?",
+        "vi": "Sau hoạt động, mình tổng kết hiệu quả thế nào?",
+        "en": "How should we evaluate the event afterward?",
+        "hint": "记录交换数量和参与反馈，再讨论下次如何改进。"
+      },
+      {
+        "zh": "活动现场如果有未换出的物品，我们应该怎么妥善处理？",
+        "py": "Huódòng xiànchǎng rúguǒ yǒu wèi huànchū de wùpǐn, wǒmen yīnggāi zěnme tuǒshàn chǔlǐ?",
+        "vi": "Tại chỗ nếu còn những món đồ chưa được trao đổi hết, mình nên xử lý thỏa đáng thế nào?",
+        "en": "If there are leftover items at the end of the event, how should we handle them responsibly?",
+        "hint": "提前说明规则，完好且适合捐赠的交给公益社团，其余由原主人带回。"
+      },
+      {
+        "zh": "为了让理念延续到平时生活里，除了线下活动，我们还能做什么后续引导？",
+        "py": "Wèile ràng lǐniàn yánxù dào píngshí shēnghuó lǐ, chúle xiànxià huódòng, wǒmen hái néng zuò shénme hòuxù yǐndǎo?",
+        "vi": "Để tinh thần này tiếp nối vào đời sống hằng ngày, ngoài hoạt động trực tiếp, mình còn có thể hướng dẫn tiếp theo thế nào?",
+        "en": "To carry this mindset into everyday life beyond the offline event, what follow-up initiative could we run?",
+        "hint": "建一个校园闲置互助群，定期发布旧物维修小贴士。"
+      }
+    ]
+  },
+  {
+    "id": "remote-work",
+    "title": "Bàn về làm việc từ xa",
+    "titleEn": "Discussing remote work",
+    "place": "Buổi trao đổi trong nhóm",
+    "placeEn": "Team discussion",
+    "icon": "远",
+    "level": 8,
+    "goal": "So sánh mô hình làm việc và bảo vệ đề xuất có điều kiện.",
+    "goalEn": "Compare working arrangements and defend a qualified proposal.",
+    "turns": [
+      {
+        "zh": "你觉得远程办公最大的优势是什么？",
+        "py": "Nǐ juéde yuǎnchéng bàngōng zuì dà de yōushì shì shénme?",
+        "vi": "Bạn nghĩ ưu điểm lớn nhất của làm việc từ xa là gì?",
+        "en": "What do you think is the greatest benefit of remote work?",
+        "hint": "对我来说，减少通勤能让我更灵活地安排时间。"
+      },
+      {
+        "zh": "如果团队沟通效率下降，你会怎么处理？",
+        "py": "Rúguǒ tuánduì gōutōng xiàolǜ xiàjiàng, nǐ huì zěnme chǔlǐ?",
+        "vi": "Nếu hiệu quả trao đổi của nhóm giảm, bạn sẽ xử lý thế nào?",
+        "en": "What would you do if team communication became less effective?",
+        "hint": "先确认问题出在哪个环节，再约定清晰的沟通规则。"
+      },
+      {
+        "zh": "你认为所有岗位都适合采用同一种模式吗？",
+        "py": "Nǐ rènwéi suǒyǒu gǎngwèi dōu shìhé cǎiyòng tóng yī zhǒng móshì ma?",
+        "vi": "Bạn cho rằng mọi vị trí đều phù hợp với cùng một mô hình không?",
+        "en": "Do you think the same arrangement suits every role?",
+        "hint": "不一定，应该根据任务性质、协作需求和实际条件来决定。"
+      },
+      {
+        "zh": "如果要向经理提出试行方案，你会怎么说？",
+        "py": "Rúguǒ yào xiàng jīnglǐ tíchū shìxíng fāng'àn, nǐ huì zěnme shuō?",
+        "vi": "Nếu đề xuất thử nghiệm với quản lý, bạn sẽ nói thế nào?",
+        "en": "How would you propose a trial to your manager?",
+        "hint": "建议先小范围试行，明确目标，并在一个月后共同评估。"
+      },
+      {
+        "zh": "在绩效评估上，远程团队容易出现只看在线时长的问题，你建议怎么衡量产出？",
+        "py": "Zài jìxiào pínggū shàng, yuǎnchéng tuánduì róngyì chūxiàn zhǐ kàn zàixiàn shícháng de wèntí, nǐ jiànyì zěnme héngliáng chǎnchū?",
+        "vi": "Trong đánh giá hiệu suất, nhóm làm việc từ xa dễ mắc lỗi chỉ nhìn thời gian trực tuyến, bạn đề xuất đo lường đầu ra thế nào?",
+        "en": "During performance reviews, remote teams risk focusing only on hours online. How would you measure real output?",
+        "hint": "应该以阶段性成果、按时交付率和跨部门协作质量作为核心指标。"
+      },
+      {
+        "zh": "对于刚入职的新人来说，远程模式可能会放慢成长，你打算如何帮助他们融入？",
+        "py": "Duìyú gāng rùzhí de xīnrén lái shuō, yuǎnchéng móshì kěnéng huì fàngmàn chéngzhǎng, nǐ dǎsuàn rúhé bāngzhù tāmen róngrù?",
+        "vi": "Với nhân sự mới vào, mô hình từ xa có thể làm chậm quá trình trưởng thành, bạn định giúp họ hòa nhập ra sao?",
+        "en": "For new hires, remote work can slow onboarding growth. How would you help them integrate?",
+        "hint": "为新人指定固定导师，在前两周保留每天短会和集中到岗交流的时间。"
+      }
+    ]
+  },
+  {
+    "id": "ai-learning",
+    "title": "Dùng AI hỗ trợ học tập",
+    "titleEn": "Using AI to support learning",
+    "place": "Buổi chia sẻ cách học",
+    "placeEn": "Study methods discussion",
+    "icon": "智",
+    "level": 8,
+    "goal": "Phân biệt hỗ trợ với phụ thuộc và giải thích cách kiểm chứng.",
+    "goalEn": "Distinguish support from dependence and explain how to verify information.",
+    "turns": [
+      {
+        "zh": "你平时怎么用人工智能辅助学习？",
+        "py": "Nǐ píngshí zěnme yòng réngōng zhìnéng fǔzhù xuéxí?",
+        "vi": "Bạn thường dùng trí tuệ nhân tạo hỗ trợ việc học thế nào?",
+        "en": "How do you usually use AI to support your learning?",
+        "hint": "我会用它练习提问和整理思路，但先自己尝试完成任务。"
+      },
+      {
+        "zh": "面对看起来很流畅的回答，你怎么判断是否可靠？",
+        "py": "Miànduì kàn qǐlái hěn liúchàng de huídá, nǐ zěnme pànduàn shìfǒu kěkào?",
+        "vi": "Với câu trả lời có vẻ rất trôi chảy, bạn đánh giá độ đáng tin thế nào?",
+        "en": "How do you assess a fluent-sounding answer's reliability?",
+        "hint": "我会核对原始资料，尤其留意来源、条件和不确定的部分。"
+      },
+      {
+        "zh": "如果越来越依赖工具，你会怎样调整？",
+        "py": "Rúguǒ yuèláiyuè yīlài gōngjù, nǐ huì zěnyàng tiáozhěng?",
+        "vi": "Nếu ngày càng phụ thuộc vào công cụ, bạn sẽ điều chỉnh ra sao?",
+        "en": "How would you adjust if you became increasingly dependent on the tool?",
+        "hint": "我会增加脱离工具的练习，看看自己能否独立解释和运用。"
+      },
+      {
+        "zh": "你会如何向同学说明合理使用工具的原则？",
+        "py": "Nǐ huì rúhé xiàng tóngxué shuōmíng hélǐ shǐyòng gōngjù de yuánzé?",
+        "vi": "Bạn sẽ giải thích nguyên tắc dùng công cụ hợp lý với bạn học thế nào?",
+        "en": "How would you explain responsible tool use to a classmate?",
+        "hint": "把工具当作辅助，保留自己的判断，并遵守课程对使用方式的要求。"
+      },
+      {
+        "zh": "在团队写作或科研项目中，如果成员使用了生成工具，应该怎么做到公开透明？",
+        "py": "Zài tuánduì xiězuò huò kēyán xiàngmù zhōng, rúguǒ chéngyuán shǐyòng le shēngchéng gōngjù, yīnggāi zěnme zuòdào gōngkāi tòumíng?",
+        "vi": "Trong bài viết nhóm hoặc dự án nghiên cứu, nếu thành viên có dùng công cụ tạo sinh, nên làm thế nào để công khai minh bạch?",
+        "en": "In team writing or research projects, how should members stay transparent if they used generative tools?",
+        "hint": "按规范如实说明工具介入的环节和提示思路，并对所有引用事实独立核查签字。"
+      },
+      {
+        "zh": "站在更长远的角度看，哪些能力反而因为技术普及而变得更值得训练？",
+        "py": "Zhàn zài gèng chángyuǎn de jiǎodù kàn, nǎxiē nénglì fǎn'ér yīnwèi jìshù pǔjí ér biànde gèng zhídé xùnliàn?",
+        "vi": "Nhìn ở góc độ dài hạn hơn, những năng lực nào lại càng đáng rèn luyện khi công nghệ phổ cập?",
+        "en": "Looking further ahead, which skills become even more valuable to train precisely because these tools are widespread?",
+        "hint": "提出准确问题的能力、跨来源验证的习惯以及清晰严谨的逻辑表达。"
+      }
+    ]
+  },
+  {
+    "id": "collaboration",
+    "title": "Thương lượng kế hoạch hợp tác",
+    "titleEn": "Negotiating a collaboration plan",
+    "place": "Cuộc họp đối tác",
+    "placeEn": "Partner meeting",
+    "icon": "协",
+    "level": 8,
+    "goal": "Làm rõ ưu tiên, đề xuất đánh đổi và xác nhận điểm đã thống nhất.",
+    "goalEn": "Clarify priorities, propose trade-offs and summarize an agreement.",
+    "turns": [
+      {
+        "zh": "在这次合作中，你们最优先考虑什么？",
+        "py": "Zài zhè cì hézuò zhōng, nǐmen zuì yōuxiān kǎolǜ shénme?",
+        "vi": "Trong lần hợp tác này, bên bạn ưu tiên điều gì nhất?",
+        "en": "What is your top priority for this collaboration?",
+        "hint": "我们最看重交付质量，希望先把验收标准说清楚。"
+      },
+      {
+        "zh": "如果预算不变，时间和范围能否调整？",
+        "py": "Rúguǒ yùsuàn bù biàn, shíjiān hé fànwéi néngfǒu tiáozhěng?",
+        "vi": "Nếu ngân sách giữ nguyên, thời gian và phạm vi có thể điều chỉnh không?",
+        "en": "With the budget unchanged, could we adjust the timeline or scope?",
+        "hint": "可以考虑分阶段完成，先交付最关键的部分。"
+      },
+      {
+        "zh": "如果中途出现新的需求，双方应该如何沟通？",
+        "py": "Rúguǒ zhōngtú chūxiàn xīn de xūqiú, shuāngfāng yīnggāi rúhé gōutōng?",
+        "vi": "Nếu giữa chừng xuất hiện yêu cầu mới, hai bên nên trao đổi thế nào?",
+        "en": "How should both sides communicate if new requirements arise?",
+        "hint": "先说明变化及其影响，再共同确认是否调整原来的安排。"
+      },
+      {
+        "zh": "你能概括一下我们目前达成的共识吗？",
+        "py": "Nǐ néng gàikuò yīxià wǒmen mùqián dáchéng de gòngshí ma?",
+        "vi": "Bạn có thể tóm tắt những điểm mình đã thống nhất không?",
+        "en": "Could you summarize what we have agreed on so far?",
+        "hint": "先确认标准，再分阶段交付，并定期同步进展和风险。"
+      },
+      {
+        "zh": "在第一阶段验收时，如果我们对同一项指标的解释出现分歧，按什么机制裁定？",
+        "py": "Zài dì yī jiēduàn yànshōu shí, rúguǒ wǒmen duì tóng yí xiàng zhǐbiāo de jiěshì chūxiàn fēnqí, àn shénme jīzhì cáidìng?",
+        "vi": "Khi nghiệm thu giai đoạn 1, nếu hai bên hiểu khác nhau về cùng một chỉ số thì xử lý theo cơ chế nào?",
+        "en": "If we interpret a metric differently at stage-one acceptance, what mechanism settles it?",
+        "hint": "以合同附件里的客观测试用例为准，如有灰色地带由双方负责人三天内书面确认。"
+      },
+      {
+        "zh": "会后什么时候把这份纪要和后续排期发给各自团队确认？",
+        "py": "Huìhòu shénme shíhou bǎ zhè fèn jìyào hé hòuxù páiqī fā gěi gèzì tuánduì quèrèn?",
+        "vi": "Sau cuộc họp bao giờ gửi biên bản này và lịch trình tiếp theo cho hai đội xác nhận?",
+        "en": "When after this meeting should we send the summary and follow-up schedule to both teams for sign-off?",
+        "hint": "今天下班前由我整理发送，明天中午前双方确认完毕并正式启动。"
+      }
+    ]
+  },
+  {
+    "id": "cross-cultural",
+    "title": "Giao tiếp giữa các nền văn hóa",
+    "titleEn": "Communicating across cultures",
+    "place": "Nhóm trao đổi quốc tế",
+    "placeEn": "International exchange group",
+    "icon": "文",
+    "level": 8,
+    "goal": "Hỏi để làm rõ, tránh suy diễn và đề xuất cách hợp tác tôn trọng nhau.",
+    "goalEn": "Clarify meaning, avoid assumptions and suggest a respectful way to work together.",
+    "turns": [
+      {
+        "zh": "和不同文化背景的人合作时，你遇到过什么误会？",
+        "py": "Hé bùtóng wénhuà bèijǐng de rén hézuò shí, nǐ yùdào guo shénme wùhuì?",
+        "vi": "Khi hợp tác với người có nền văn hóa khác, bạn từng gặp hiểu lầm nào?",
+        "en": "What misunderstandings have you encountered when working across cultures?",
+        "hint": "有一次我把对方的沉默理解成同意，后来才发现他还在考虑。"
+      },
+      {
+        "zh": "现在遇到类似情况，你会如何确认？",
+        "py": "Xiànzài yùdào lèisì qíngkuàng, nǐ huì rúhé quèrèn?",
+        "vi": "Giờ nếu gặp tình huống tương tự, bạn sẽ xác nhận thế nào?",
+        "en": "How would you check your understanding in a similar situation now?",
+        "hint": "我会礼貌地追问，确认对方的想法，而不是替对方下结论。"
+      },
+      {
+        "zh": "怎样区分个人习惯和文化差异？",
+        "py": "Zěnyàng qūfēn gèrén xíguàn hé wénhuà chāyì?",
+        "vi": "Làm sao phân biệt thói quen cá nhân với khác biệt văn hóa?",
+        "en": "How can you distinguish personal habits from cultural differences?",
+        "hint": "先了解具体的人和情境，不急着把一个人的表现概括成整个群体的特点。"
+      },
+      {
+        "zh": "如果双方表达方式不同，你会提出什么建议？",
+        "py": "Rúguǒ shuāngfāng biǎodá fāngshì bùtóng, nǐ huì tíchū shénme jiànyì?",
+        "vi": "Nếu cách diễn đạt của hai bên khác nhau, bạn sẽ đề xuất điều gì?",
+        "en": "What would you suggest if the two sides communicate differently?",
+        "hint": "提前约定反馈方式，允许彼此澄清，并确认大家对关键事项的理解一致。"
+      },
+      {
+        "zh": "有些文化习惯用委婉方式说不，你怎么区分对方是真犹豫还是礼貌拒绝？",
+        "py": "Yǒuxiē wénhuà xíguàn yòng wěiwǎn fāngshì shuō bù, nǐ zěnme qūfēn duìfāng shì zhēn yóuyù háishi lǐmào jùjué?",
+        "vi": "Một số nền văn hóa quen từ chối khéo léo, bạn phân biệt thế nào giữa việc đối phương đang do dự thật hay đang lịch sự từ chối?",
+        "en": "Some cultures refuse indirectly. How do you tell genuine hesitation apart from a polite no?",
+        "hint": "看对方是否给出具体修改建议和时间线；如果没有实际推进动作，通常说明还无法接受。"
+      },
+      {
+        "zh": "当跨国团队跨越多个时区协作时，怎么兼顾效率与相互尊重？",
+        "py": "Dāng kuàguó tuánduì kuàyuè duō gè shíqū xiézuò shí, zěnme jiāngù xiàolǜ yǔ xiānghù zūnzhòng?",
+        "vi": "Khi đội ngũ đa quốc gia làm việc qua nhiều múi giờ, làm sao dung hòa giữa hiệu suất và sự tôn trọng lẫn nhau?",
+        "en": "When an international team collaborates across time zones, how do you balance efficiency with mutual respect?",
+        "hint": "重要同步会议尽量轮流照顾作息，平时多用书面背景说明减少深夜紧急打扰。"
+      }
+    ]
+  }
+]

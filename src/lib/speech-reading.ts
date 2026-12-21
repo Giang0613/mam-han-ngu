@@ -1,6 +1,7 @@
 import {pinyin} from 'pinyin-pro';
 import phones from './mandarin-phones.json';
 import {readingFor} from './chinese-reading';
+import {alignReading} from './reading-alignment';
 
 const syllables=new Set(Object.keys(phones));
 const marked='āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ';
@@ -18,7 +19,18 @@ export function speechReading(text:string,provided?:string):string|undefined{
  const expected=pinyin(text,{type:'array',toneType:'none',toneSandhi:false,nonZh:'removed'}).map(s=>s.replace(/ü/g,'v'));
  const count=[...text].filter(c=>/\p{Script=Han}/u.test(c)).length;
  if(!count||count>256||count!==expected.length)return undefined;
- const raw=(provided||readingFor(text)).normalize('NFC').toLowerCase().replace(/u:/g,'ü');
+ let raw=(provided||readingFor(text)).normalize('NFC').toLowerCase().replace(/u:/g,'ü');
+ // Display keeps standard erhua spelling (huór, zhèr). The speech protocol
+ // needs one phone slot per written Hanzi, including the suffix 儿. Expand
+ // only a fused unit confirmed by the shared aligner; 女儿 and 儿子 stay intact.
+ if(text.includes('儿')){
+  const aligned=alignReading(text,raw);
+  if(aligned)raw=aligned.map(unit=>{
+   const py=unit.reading||'',han=[...unit.text].filter(c=>/\p{Script=Han}/u.test(c)).length;
+   const chunks=py.trim().split(/\s+/).filter(Boolean).length;
+   return unit.text.endsWith('儿')&&han>chunks&&py.endsWith('r')?py.slice(0,-1)+' er':py;
+  }).join(' ');
+ }
  const chunks=raw.match(/[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ1-5]+/g)||[];
  const sequence=chunks.join(''),boundaries=new Set<number>();let offset=0;
  for(const c of chunks){offset+=c.length;boundaries.add(offset)}

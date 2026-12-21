@@ -35,7 +35,7 @@ Model dịch NLLB-200 distilled 600M chạy trên CPU cục bộ, ONNX q8, revis
 
 Giữ `pinyinSource`, chữ gốc, trang và STT trong dữ liệu. Chữ hiển thị được chuẩn hóa Unicode và tách chú thích; sửa âm nhẹ cho chín từ thông dụng (包子, 本子, 帽子, 袜子, 椅子, 桌子, 杯子, 儿子, 名字) và nối phụ âm bị ngắt do xuống dòng PDF. Không tự thay dấu ü thành u. Các ví dụ nguồn và cách đọc đa âm vẫn cần rà soát chuyên môn.
 
-Nút nghe dùng Kokoro TTS cục bộ đã có, có trạng thái chuẩn bị/phát/dừng; không phải audio đề thi. Chữ đa âm đứng riêng có thể cần nghe trong một câu để đúng nghĩa. Không suy ra điểm phát âm của người học từ chức năng này.
+Nút nghe dùng giọng Quan thoại Xiaoxiao, có trạng thái chuẩn bị/phát/dừng và bộ nhớ đệm để nghe lại. Tạo bản đọc mới cần mạng; đây không phải audio đề thi. Chữ đa âm đứng riêng có thể cần nghe trong một câu để đúng nghĩa. Không suy ra điểm phát âm của người học từ chức năng này. Xem [cơ chế phát và kiểm thử](AUDIO_PLAYBACK.md).
 
 ## Học và lưu kết quả
 

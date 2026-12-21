@@ -2,11 +2,15 @@ import {exercises,exerciseById,grammar,lessons,grammarById,words,CONTENT_VERSION
 import {stories} from './reading-data';
 import {type Snapshot,type Attempt} from './study-types';
 import {hskExercises} from './hsk/catalog';
+import {sproutExercises,sproutCourses} from './hsk/sprout-course';
+import {allPassageClozeExercises} from './hsk/passage-cloze';
+import {pinyinExercises} from './pinyin-data';
 import {validVocabularyExerciseId} from './hsk/vocabulary-attempts';
 export const grammarExercises:Exercise[]=grammar.map(g=>({id:`grammar-${g.id}`,lessonId:'grammar',kind:'order',skill:'grammar',prompt:`Sắp câu theo mẫu: ${g.formula}`,tokens:g.tokens,answer:g.tokens.join(''),explanation:`${g.zh} ${g.vi} ${g.note}`,concept:g.id}));
-export const readingExercises:Exercise[]=stories.map(s=>({id:`reading-${s.id}`,lessonId:'reading',kind:'choice',skill:'reading' as Exercise['skill'],prompt:s.question,options:s.options.map((o,i)=>({id:String(i),text:o})),answer:String(s.answer),explanation:s.explanation,concept:`story-${s.id}`}));
-export const toneExercises:Exercise[]=[{zh:'妈',py:'mā',tone:1},{zh:'麻',py:'má',tone:2},{zh:'马',py:'mǎ',tone:3},{zh:'骂',py:'mà',tone:4},{zh:'你',py:'nǐ',tone:3},{zh:'好',py:'hǎo',tone:3},{zh:'是',py:'shì',tone:4},{zh:'书',py:'shū',tone:1},{zh:'人',py:'rén',tone:2},{zh:'吗',py:'ma',tone:5}].map((x,i)=>({id:`tone-${i+1}`,lessonId:'pinyin',kind:'choice',skill:'pinyin' as Exercise['skill'],prompt:`“${x.py}” mang thanh nào?`,zh:x.zh,pinyin:x.py,options:[{id:'1',text:'Thanh 1 · cao và ngang'},{id:'2',text:'Thanh 2 · đi lên'},{id:'3',text:'Thanh 3 · thấp'},{id:'4',text:'Thanh 4 · đi xuống'},{id:'5',text:'Thanh nhẹ'}],answer:String(x.tone),explanation:`${x.zh} (${x.py}) là ${x.tone===5?'thanh nhẹ':`thanh ${x.tone}`}. Đây là bài nhận diện ký hiệu, chưa đánh giá âm thanh bạn phát ra.`,concept:`tone-${x.tone}`}));
-export const allExercises={...exerciseById,...Object.fromEntries([...grammarExercises,...readingExercises,...toneExercises,...hskExercises].map(e=>[e.id,e]))};
+export const readingExercises:Exercise[]=stories.flatMap(s=>s.questions.map((q,index)=>({id:index===0?`reading-${s.id}`:`reading-${s.id}-${index+1}`,lessonId:'reading',kind:'choice',skill:'reading' as Exercise['skill'],prompt:q.prompt,options:q.options.map((o,i)=>({id:String(i),text:o})),answer:String(q.answer),explanation:q.explanation,concept:`story-${s.id}`})));
+export const toneExercises:Exercise[]=pinyinExercises.filter(e=>e.id.startsWith('tone-'));
+export {pinyinExercises};
+export const allExercises={...exerciseById,...Object.fromEntries([...grammarExercises,...readingExercises,...pinyinExercises,...hskExercises,...sproutExercises,...sproutCourses[2].exercises,...sproutCourses[3].exercises,...sproutCourses[4].exercises,...sproutCourses[5].exercises,...sproutCourses[6].exercises,...allPassageClozeExercises].map(e=>[e.id,e]))};
 export function localDay(d:Date|string){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Ho_Chi_Minh',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(d))}
 export function progressPercent(completedCount:number,totalCount:number){
  if(!Number.isFinite(completedCount)||!Number.isFinite(totalCount)||totalCount<=0)return 0;

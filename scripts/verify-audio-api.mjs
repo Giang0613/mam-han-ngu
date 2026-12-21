@@ -10,7 +10,7 @@ const responses=await Promise.all([fetch(url),fetch(url)]),buffers=[];
 for(const response of responses){
  if(response.status!==200)throw Error(`Audio HTTP ${response.status}: ${await response.text()}`);
  assert.equal(response.headers.get('content-type'),'audio/wav');
- assert.equal(response.headers.get('x-audio-revision'),'mandarin-xiaoxiao-reference-v6');
+ assert.equal(response.headers.get('x-audio-revision'),'mandarin-xiaoxiao-reference-v7');
  const b=Buffer.from(await response.arrayBuffer());buffers.push(b);
  assert.equal(b.toString('ascii',0,4),'RIFF');assert.equal(b.toString('ascii',8,12),'WAVE');
  assert.equal(b.readUInt16LE(20),1);assert.equal(b.readUInt16LE(22),1);assert.equal(b.readUInt32LE(24),24000);assert.equal(b.readUInt16LE(34),16);
@@ -28,7 +28,7 @@ for(const rate of ['NaN','0.1','2','Infinity'])assert.equal((await fetch(`${url}
 const slow=Buffer.from(await (await fetch(`${url}&rate=0.7`)).arrayBuffer()),fast=Buffer.from(await (await fetch(`${url}&rate=1.2`)).arrayBuffer());
 assert.ok(slow.length>buffers[0].length&&buffers[0].length>fast.length,'Native rendering must respect reading speed');assert.notDeepEqual(slow,buffers[0]);
 console.log('Native slow/normal/fast synthesis and cache separation passed. Browser playback remains at 1x.');
-const single=`${base}/api/audio?v=6&text=${encodeURIComponent('行')}`;
+const single=`${base}/api/audio?v=7&text=${encodeURIComponent('行')}`;
 for(const py of ['hang2','xing2'])assert.equal((await fetch(`${single}&py=${py}`)).status,200);
 const hang=Buffer.from(await (await fetch(`${single}&py=hang2`)).arrayBuffer()),xing=Buffer.from(await (await fetch(`${single}&py=xing2`)).arrayBuffer());
 assert.notDeepEqual(hang,xing,'Polyphonic variants must use different phonemes and cache entries');

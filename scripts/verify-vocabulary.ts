@@ -4,12 +4,33 @@ import {vocabularyCorpus,vocabularyExercise,vocabularyLessonExercises,vocabulary
 import {dictionarySearch} from '../src/lib/dictionary-server';
 import {grade} from '../src/lib/course';
 import {validVocabularyExerciseId} from '../src/lib/hsk/vocabulary-attempts';
+import {speechReading} from '../src/lib/speech-reading';
+
+const cedict=JSON.parse(readFileSync('data/cedict.json','utf8')) as Array<{traditional:string;hanzi:string}>;
+const simpSet=new Set<string>();
+for(const entry of cedict)for(const ch of entry.hanzi)if(/\p{Script=Han}/u.test(ch))simpSet.add(ch);
+const strictTradSet=new Set<string>();
+for(const entry of cedict){if(entry.traditional===entry.hanzi)continue;for(const ch of entry.traditional)if(/\p{Script=Han}/u.test(ch)&&!simpSet.has(ch))strictTradSet.add(ch);}
+const badMeaning=/\b(the|and|with|from|into|onto|about|something|someone|sb|sth|etc|lit\.|fig\.|coll\.|archaic|abbr\.|variant|idiom|pr\.|CL:|sway|swing|oscillate|breastfeeding|encyclopedia|armor|dialect|surname)\b|hạt mô hình|hạt phân loại|hạt cuối|một người nào đó|một cái gì đó|của một người|với tay của một người|phá vỡ hoặc phá vỡ|Tháp khoa học|Một trăm một cách|Một chiếc gốm|tự mình lội lên|lỗi thời cũ/i;
 const {entries,lessons,sources}=vocabularyCorpus();
 assert.equal(entries.length,11715);assert.equal(new Set(entries.map(w=>w.id)).size,entries.length);
 assert.deepEqual(sources.map(s=>s.rows),[499,772,973,1000,1071,1800,5600]);
 assert.equal(new Set(lessons.flatMap(l=>l.wordIds)).size,entries.length);
 assert.equal(lessons.reduce((n,l)=>n+l.wordIds.length,0),entries.length);
 assert.ok(entries.every(w=>w.meaning.trim()&&w.pinyin.trim()&&w.sourcePage&&w.sourceRow&&w.language==='vi'));
+for(const w of entries){
+ assert.notEqual(w.translationStatus,'draft',w.id);
+ const s=w.senses[0];
+ assert.ok(s?.example?.trim()&&s?.examplePinyin?.trim()&&s?.exampleMeaning?.trim(),`Missing example fields for ${w.id}`);
+ if(w.level>=7){
+  assert.ok(w.meaningEn?.trim(),`Missing meaningEn for ${w.id}`);
+  if(w.translationStatus==='adapted')assert.ok(s.partOfSpeech?.trim(),`Missing partOfSpeech for ${w.id}`);
+  assert.ok(!badMeaning.test(w.meaning),`Quality leak in ${w.id}: ${w.meaning}`);
+  assert.ok(!/\d/.test(s.example!),`ASCII digit in example for ${w.id}: ${s.example}`);
+  for(const ch of s.example!)assert.ok(!strictTradSet.has(ch),`Traditional char ${ch} in ${w.id}: ${s.example}`);
+  assert.ok(speechReading(s.example!,s.examplePinyin!),`Invalid speechReading for ${w.id}: ${s.example} || ${s.examplePinyin}`);
+ }
+}
 const counts=[499,772,973,1000,1071,1800];
 for(let level=1;level<=9;level++){
  const words=entries.filter(w=>w.level===level),levelLessons=lessons.filter(l=>l.level===level);

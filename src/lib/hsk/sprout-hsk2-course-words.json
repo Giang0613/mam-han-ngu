@@ -1,0 +1,6716 @@
+[
+  {
+    "id": "hskpdf-2-0001",
+    "hanzi": "啊",
+    "pinyin": "a",
+    "meaning": {
+      "vi": "A, à",
+      "en": "sentence-final particle expressing acknowledgement"
+    }
+  },
+  {
+    "id": "hskpdf-2-0002",
+    "hanzi": "爱情",
+    "pinyin": "àiqíng",
+    "meaning": {
+      "vi": "Tình yêu, tình cảm",
+      "en": "romantic love"
+    }
+  },
+  {
+    "id": "hskpdf-2-0003",
+    "hanzi": "爱人",
+    "pinyin": "ài ren",
+    "meaning": {
+      "vi": "Vợ hoặc chồng; người bạn đời",
+      "en": "spouse"
+    }
+  },
+  {
+    "id": "hskpdf-2-0004",
+    "hanzi": "安静",
+    "pinyin": "ānjìng",
+    "meaning": {
+      "vi": "Yên tĩnh",
+      "en": "quiet"
+    }
+  },
+  {
+    "id": "hskpdf-2-0005",
+    "hanzi": "安全",
+    "pinyin": "ānquán",
+    "meaning": {
+      "vi": "An toàn",
+      "en": "safe; safety"
+    }
+  },
+  {
+    "id": "hskpdf-2-0006",
+    "hanzi": "白色",
+    "pinyin": "báisè",
+    "meaning": {
+      "vi": "Màu trắng",
+      "en": "white colour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0007",
+    "hanzi": "班长",
+    "pinyin": "bānzhǎng",
+    "meaning": {
+      "vi": "Lớp trưởng",
+      "en": "class monitor"
+    }
+  },
+  {
+    "id": "hskpdf-2-0008",
+    "hanzi": "办",
+    "pinyin": "bàn",
+    "meaning": {
+      "vi": "Làm, xử lý",
+      "en": "organise; handle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0009",
+    "hanzi": "办法",
+    "pinyin": "bànfǎ",
+    "meaning": {
+      "vi": "Cách làm, biện pháp",
+      "en": "way; solution"
+    }
+  },
+  {
+    "id": "hskpdf-2-0010",
+    "hanzi": "办公室",
+    "pinyin": "bàngōngshì",
+    "meaning": {
+      "vi": "Phòng làm việc",
+      "en": "office"
+    }
+  },
+  {
+    "id": "hskpdf-2-0011",
+    "hanzi": "半夜",
+    "pinyin": "bànyè",
+    "meaning": {
+      "vi": "Nửa đêm",
+      "en": "midnight"
+    }
+  },
+  {
+    "id": "hskpdf-2-0012",
+    "hanzi": "帮助",
+    "pinyin": "bāngzhù",
+    "meaning": {
+      "vi": "Giúp đỡ",
+      "en": "help"
+    }
+  },
+  {
+    "id": "hskpdf-2-0013",
+    "hanzi": "饱",
+    "pinyin": "bǎo",
+    "meaning": {
+      "vi": "No",
+      "en": "full after eating"
+    }
+  },
+  {
+    "id": "hskpdf-2-0014",
+    "hanzi": "报名",
+    "pinyin": "bàomíng",
+    "meaning": {
+      "vi": "Đăng ký",
+      "en": "register"
+    }
+  },
+  {
+    "id": "hskpdf-2-0015",
+    "hanzi": "报纸",
+    "pinyin": "bàozhǐ",
+    "meaning": {
+      "vi": "Báo, tờ báo",
+      "en": "newspaper"
+    }
+  },
+  {
+    "id": "hskpdf-2-0016",
+    "hanzi": "北方",
+    "pinyin": "běifāng",
+    "meaning": {
+      "vi": "Phương bắc",
+      "en": "the north"
+    }
+  },
+  {
+    "id": "hskpdf-2-0017",
+    "hanzi": "背",
+    "pinyin": "bēi",
+    "meaning": {
+      "vi": "Cõng, mang vác bó",
+      "en": "carry on one’s back"
+    }
+  },
+  {
+    "id": "hskpdf-2-0018",
+    "hanzi": "比如",
+    "pinyin": "bǐrú",
+    "meaning": {
+      "vi": "Ví dụ",
+      "en": "for example"
+    }
+  },
+  {
+    "id": "hskpdf-2-0019",
+    "hanzi": "比如说",
+    "pinyin": "bǐrú shuō",
+    "meaning": {
+      "vi": "Ví dụ, chẳng hạn như",
+      "en": "for example"
+    }
+  },
+  {
+    "id": "hskpdf-2-0020",
+    "hanzi": "笔",
+    "pinyin": "bǐ",
+    "meaning": {
+      "vi": "Bút",
+      "en": "pen"
+    }
+  },
+  {
+    "id": "hskpdf-2-0021",
+    "hanzi": "笔记",
+    "pinyin": "bǐjì",
+    "meaning": {
+      "vi": "Ghi",
+      "en": "notes; take notes"
+    }
+  },
+  {
+    "id": "hskpdf-2-0022",
+    "hanzi": "笔记本",
+    "pinyin": "bǐjìběn",
+    "meaning": {
+      "vi": "Sổ ghi chép",
+      "en": "notebook"
+    }
+  },
+  {
+    "id": "hskpdf-2-0023",
+    "hanzi": "必须",
+    "pinyin": "bìxū",
+    "meaning": {
+      "vi": "Cần, phải",
+      "en": "must"
+    }
+  },
+  {
+    "id": "hskpdf-2-0024",
+    "hanzi": "边",
+    "pinyin": "biān",
+    "meaning": {
+      "vi": "Bên, bên cạnh",
+      "en": "side"
+    }
+  },
+  {
+    "id": "hskpdf-2-0025",
+    "hanzi": "变",
+    "pinyin": "biàn",
+    "meaning": {
+      "vi": "Biến đổi, thay đổi",
+      "en": "change"
+    }
+  },
+  {
+    "id": "hskpdf-2-0026",
+    "hanzi": "变成",
+    "pinyin": "biànchéng",
+    "meaning": {
+      "vi": "Trở thành, biến thành",
+      "en": "turn into"
+    }
+  },
+  {
+    "id": "hskpdf-2-0027",
+    "hanzi": "遍",
+    "pinyin": "biàn",
+    "meaning": {
+      "vi": "Lần",
+      "en": "one complete repetition"
+    }
+  },
+  {
+    "id": "hskpdf-2-0028",
+    "hanzi": "表",
+    "pinyin": "biǎo",
+    "meaning": {
+      "vi": "Bảng, đồng hồ",
+      "en": "table; chart"
+    }
+  },
+  {
+    "id": "hskpdf-2-0029",
+    "hanzi": "表示",
+    "pinyin": "biǎoshì",
+    "meaning": {
+      "vi": "Biểu thị, bày tỏ",
+      "en": "indicate; express"
+    }
+  },
+  {
+    "id": "hskpdf-2-0030",
+    "hanzi": "不错",
+    "pinyin": "búcuò",
+    "meaning": {
+      "vi": "Không tệ, khá tốt",
+      "en": "quite good"
+    }
+  },
+  {
+    "id": "hskpdf-2-0031",
+    "hanzi": "不但",
+    "pinyin": "búdàn",
+    "meaning": {
+      "vi": "Không những, không chỉ",
+      "en": "not only"
+    }
+  },
+  {
+    "id": "hskpdf-2-0032",
+    "hanzi": "不够",
+    "pinyin": "búgòu",
+    "meaning": {
+      "vi": "Không đủ",
+      "en": "not enough"
+    }
+  },
+  {
+    "id": "hskpdf-2-0033",
+    "hanzi": "不过",
+    "pinyin": "búguò",
+    "meaning": {
+      "vi": "Nhưng, tuy nhiên",
+      "en": "however"
+    }
+  },
+  {
+    "id": "hskpdf-2-0034",
+    "hanzi": "不太",
+    "pinyin": "bú tài",
+    "meaning": {
+      "vi": "Không quá, không lắm",
+      "en": "not very"
+    }
+  },
+  {
+    "id": "hskpdf-2-0035",
+    "hanzi": "不要",
+    "pinyin": "búyào",
+    "meaning": {
+      "vi": "Đừng, không được",
+      "en": "do not"
+    }
+  },
+  {
+    "id": "hskpdf-2-0036",
+    "hanzi": "不好意思",
+    "pinyin": "bù hǎoyìsi",
+    "meaning": {
+      "vi": "Ngại, xấu hổ",
+      "en": "excuse me; feel embarrassed"
+    }
+  },
+  {
+    "id": "hskpdf-2-0037",
+    "hanzi": "不久",
+    "pinyin": "bùjiǔ",
+    "meaning": {
+      "vi": "Không lâu, chẳng bao lâu",
+      "en": "before long"
+    }
+  },
+  {
+    "id": "hskpdf-2-0038",
+    "hanzi": "不满",
+    "pinyin": "bùmǎn",
+    "meaning": {
+      "vi": "Không hài lòng",
+      "en": "be dissatisfied"
+    }
+  },
+  {
+    "id": "hskpdf-2-0039",
+    "hanzi": "不如",
+    "pinyin": "bùrú",
+    "meaning": {
+      "vi": "Không bằng chi bằng, thà rằng",
+      "en": "it would be better to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0040",
+    "hanzi": "不少",
+    "pinyin": "bù shǎo",
+    "meaning": {
+      "vi": "Không ít",
+      "en": "quite a few"
+    }
+  },
+  {
+    "id": "hskpdf-2-0041",
+    "hanzi": "不同",
+    "pinyin": "bù tóng",
+    "meaning": {
+      "vi": "Không giống, khác nhau",
+      "en": "different"
+    }
+  },
+  {
+    "id": "hskpdf-2-0042",
+    "hanzi": "不行",
+    "pinyin": "bùxíng",
+    "meaning": {
+      "vi": "Không được, không ổn",
+      "en": "not possible; not allowed"
+    }
+  },
+  {
+    "id": "hskpdf-2-0043",
+    "hanzi": "不一定",
+    "pinyin": "bùyídìng",
+    "meaning": {
+      "vi": "Không nhất định, chưa chắc",
+      "en": "not necessarily"
+    }
+  },
+  {
+    "id": "hskpdf-2-0044",
+    "hanzi": "不一会儿",
+    "pinyin": "bù yíhuìr",
+    "meaning": {
+      "vi": "Chẳng bao lâu, không lâu sau",
+      "en": "before long"
+    }
+  },
+  {
+    "id": "hskpdf-2-0045",
+    "hanzi": "部分",
+    "pinyin": "bùfen",
+    "meaning": {
+      "vi": "Phần, bộ phận",
+      "en": "part"
+    }
+  },
+  {
+    "id": "hskpdf-2-0046",
+    "hanzi": "才",
+    "pinyin": "cái",
+    "meaning": {
+      "vi": "Mới; mãi mới; chỉ (nhấn mạnh thời điểm)",
+      "en": "only just; not until"
+    }
+  },
+  {
+    "id": "hskpdf-2-0047",
+    "hanzi": "菜单",
+    "pinyin": "càidān",
+    "meaning": {
+      "vi": "Thực đơn",
+      "en": "menu"
+    }
+  },
+  {
+    "id": "hskpdf-2-0048",
+    "hanzi": "参观",
+    "pinyin": "cānguān",
+    "meaning": {
+      "vi": "Tham quan",
+      "en": "visit"
+    }
+  },
+  {
+    "id": "hskpdf-2-0049",
+    "hanzi": "参加",
+    "pinyin": "cānjiā",
+    "meaning": {
+      "vi": "Tham gia",
+      "en": "take part"
+    }
+  },
+  {
+    "id": "hskpdf-2-0050",
+    "hanzi": "草",
+    "pinyin": "cǎo",
+    "meaning": {
+      "vi": "Cỏ",
+      "en": "grass"
+    }
+  },
+  {
+    "id": "hskpdf-2-0051",
+    "hanzi": "草地",
+    "pinyin": "cǎodì",
+    "meaning": {
+      "vi": "Bãi cỏ",
+      "en": "lawn"
+    }
+  },
+  {
+    "id": "hskpdf-2-0052",
+    "hanzi": "层",
+    "pinyin": "céng",
+    "meaning": {
+      "vi": "Tầng (lầu)",
+      "en": "floor of a building"
+    }
+  },
+  {
+    "id": "hskpdf-2-0053",
+    "hanzi": "查",
+    "pinyin": "chá",
+    "meaning": {
+      "vi": "Tra cứu, kiểm tra",
+      "en": "look up"
+    }
+  },
+  {
+    "id": "hskpdf-2-0054",
+    "hanzi": "差不多",
+    "pinyin": "chàbuduō",
+    "meaning": {
+      "vi": "Gần như, xấp xỉ",
+      "en": "almost the same"
+    }
+  },
+  {
+    "id": "hskpdf-2-0055",
+    "hanzi": "长",
+    "pinyin": "cháng",
+    "meaning": {
+      "vi": "Dài",
+      "en": "long"
+    }
+  },
+  {
+    "id": "hskpdf-2-0056",
+    "hanzi": "常见",
+    "pinyin": "chángjiàn",
+    "meaning": {
+      "vi": "Thường thấy",
+      "en": "commonly seen"
+    }
+  },
+  {
+    "id": "hskpdf-2-0057",
+    "hanzi": "常用",
+    "pinyin": "chángyòng",
+    "meaning": {
+      "vi": "Thường dùng",
+      "en": "commonly used"
+    }
+  },
+  {
+    "id": "hskpdf-2-0058",
+    "hanzi": "场",
+    "pinyin": "chǎng",
+    "meaning": {
+      "vi": "Lượng từ cho hoạt động, sự kiện",
+      "en": "measure word for events"
+    }
+  },
+  {
+    "id": "hskpdf-2-0059",
+    "hanzi": "超过",
+    "pinyin": "chāoguò",
+    "meaning": {
+      "vi": "Vượt qua",
+      "en": "exceed"
+    }
+  },
+  {
+    "id": "hskpdf-2-0060",
+    "hanzi": "超市",
+    "pinyin": "chāoshì",
+    "meaning": {
+      "vi": "Siêu thị",
+      "en": "supermarket"
+    }
+  },
+  {
+    "id": "hskpdf-2-0061",
+    "hanzi": "车辆",
+    "pinyin": "chēliàng",
+    "meaning": {
+      "vi": "Xe cộ",
+      "en": "vehicle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0062",
+    "hanzi": "称",
+    "pinyin": "chēng",
+    "meaning": {
+      "vi": "Gọi là; gọi tên",
+      "en": "call; refer to as"
+    }
+  },
+  {
+    "id": "hskpdf-2-0063",
+    "hanzi": "成",
+    "pinyin": "chéng",
+    "meaning": {
+      "vi": "Thành; làm thành công",
+      "en": "succeed; accomplish"
+    }
+  },
+  {
+    "id": "hskpdf-2-0064",
+    "hanzi": "成绩",
+    "pinyin": "chéngjì",
+    "meaning": {
+      "vi": "Thành tích",
+      "en": "achievement; school result"
+    }
+  },
+  {
+    "id": "hskpdf-2-0065",
+    "hanzi": "成为",
+    "pinyin": "chéngwéi",
+    "meaning": {
+      "vi": "Trở thành",
+      "en": "become"
+    }
+  },
+  {
+    "id": "hskpdf-2-0066",
+    "hanzi": "重复",
+    "pinyin": "chóngfù",
+    "meaning": {
+      "vi": "Lặp lại",
+      "en": "repeat"
+    }
+  },
+  {
+    "id": "hskpdf-2-0067",
+    "hanzi": "重新",
+    "pinyin": "chóngxīn",
+    "meaning": {
+      "vi": "Làm lại từ đầu",
+      "en": "again; afresh"
+    }
+  },
+  {
+    "id": "hskpdf-2-0068",
+    "hanzi": "出发",
+    "pinyin": "chūfā",
+    "meaning": {
+      "vi": "Xuất phát",
+      "en": "set off"
+    }
+  },
+  {
+    "id": "hskpdf-2-0069",
+    "hanzi": "出国",
+    "pinyin": "chūguó",
+    "meaning": {
+      "vi": "Ra nước ngoài",
+      "en": "go abroad"
+    }
+  },
+  {
+    "id": "hskpdf-2-0070",
+    "hanzi": "出口",
+    "pinyin": "chūkǒu",
+    "meaning": {
+      "vi": "Lối ra",
+      "en": "exit"
+    }
+  },
+  {
+    "id": "hskpdf-2-0071",
+    "hanzi": "出门",
+    "pinyin": "chūmén",
+    "meaning": {
+      "vi": "Ra ngoài",
+      "en": "go out"
+    }
+  },
+  {
+    "id": "hskpdf-2-0072",
+    "hanzi": "出生",
+    "pinyin": "chūshēng",
+    "meaning": {
+      "vi": "Sinh ra",
+      "en": "be born"
+    }
+  },
+  {
+    "id": "hskpdf-2-0073",
+    "hanzi": "出现",
+    "pinyin": "chūxiàn",
+    "meaning": {
+      "vi": "Xuất hiện",
+      "en": "appear"
+    }
+  },
+  {
+    "id": "hskpdf-2-0074",
+    "hanzi": "出院",
+    "pinyin": "chūyuàn",
+    "meaning": {
+      "vi": "Xuất viện",
+      "en": "leave hospital"
+    }
+  },
+  {
+    "id": "hskpdf-2-0075",
+    "hanzi": "出租",
+    "pinyin": "chūzū",
+    "meaning": {
+      "vi": "Cho thuê",
+      "en": "rent out"
+    }
+  },
+  {
+    "id": "hskpdf-2-0076",
+    "hanzi": "出租车",
+    "pinyin": "chūzūchē",
+    "meaning": {
+      "vi": "Xe taxi",
+      "en": "taxi"
+    }
+  },
+  {
+    "id": "hskpdf-2-0077",
+    "hanzi": "船",
+    "pinyin": "chuán",
+    "meaning": {
+      "vi": "Thuyền",
+      "en": "boat"
+    }
+  },
+  {
+    "id": "hskpdf-2-0078",
+    "hanzi": "吹",
+    "pinyin": "chuī",
+    "meaning": {
+      "vi": "Thổi",
+      "en": "blow"
+    }
+  },
+  {
+    "id": "hskpdf-2-0079",
+    "hanzi": "春节",
+    "pinyin": "Chūnjié",
+    "meaning": {
+      "vi": "Tết nguyên đán",
+      "en": "Spring Festival"
+    }
+  },
+  {
+    "id": "hskpdf-2-0080",
+    "hanzi": "春天",
+    "pinyin": "chūntiān",
+    "meaning": {
+      "vi": "Mùa xuân",
+      "en": "spring"
+    }
+  },
+  {
+    "id": "hskpdf-2-0081",
+    "hanzi": "词",
+    "pinyin": "cí",
+    "meaning": {
+      "vi": "Từ, lời, lời văn",
+      "en": "word"
+    }
+  },
+  {
+    "id": "hskpdf-2-0082",
+    "hanzi": "词典",
+    "pinyin": "cídiǎn",
+    "meaning": {
+      "vi": "Từ điển",
+      "en": "word dictionary"
+    }
+  },
+  {
+    "id": "hskpdf-2-0083",
+    "hanzi": "词语",
+    "pinyin": "cíyǔ",
+    "meaning": {
+      "vi": "Từ ngữ",
+      "en": "word or expression"
+    }
+  },
+  {
+    "id": "hskpdf-2-0084",
+    "hanzi": "从小",
+    "pinyin": "cóngxiǎo",
+    "meaning": {
+      "vi": "Từ nhỏ",
+      "en": "since childhood"
+    }
+  },
+  {
+    "id": "hskpdf-2-0085",
+    "hanzi": "答应",
+    "pinyin": "dāyìng",
+    "meaning": {
+      "vi": "Đồng ý, hứa",
+      "en": "agree to a request"
+    }
+  },
+  {
+    "id": "hskpdf-2-0086",
+    "hanzi": "打工",
+    "pinyin": "dǎgōng",
+    "meaning": {
+      "vi": "Làm việc (bán thời gian)",
+      "en": "work a part-time job"
+    }
+  },
+  {
+    "id": "hskpdf-2-0087",
+    "hanzi": "打算",
+    "pinyin": "dǎsuàn",
+    "meaning": {
+      "vi": "Dự định, kế hoạch",
+      "en": "intend; plan to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0088",
+    "hanzi": "打印",
+    "pinyin": "dǎyìn",
+    "meaning": {
+      "vi": "In ấn",
+      "en": "print"
+    }
+  },
+  {
+    "id": "hskpdf-2-0089",
+    "hanzi": "大部分",
+    "pinyin": "dà bù fèn",
+    "meaning": {
+      "vi": "Phần lớn, đa số",
+      "en": "most; a large part"
+    }
+  },
+  {
+    "id": "hskpdf-2-0090",
+    "hanzi": "大大",
+    "pinyin": "dà dà",
+    "meaning": {
+      "vi": "Rất, cực kỳ",
+      "en": "greatly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0091",
+    "hanzi": "大海",
+    "pinyin": "dàhǎi",
+    "meaning": {
+      "vi": "Đại dương, biển lớn",
+      "en": "ocean"
+    }
+  },
+  {
+    "id": "hskpdf-2-0092",
+    "hanzi": "大多数",
+    "pinyin": "dàduōshù",
+    "meaning": {
+      "vi": "Đại đa số, phần lớn",
+      "en": "the great majority"
+    }
+  },
+  {
+    "id": "hskpdf-2-0093",
+    "hanzi": "大家",
+    "pinyin": "dàjiā",
+    "meaning": {
+      "vi": "Mọi người",
+      "en": "everyone"
+    }
+  },
+  {
+    "id": "hskpdf-2-0094",
+    "hanzi": "大量",
+    "pinyin": "dàliàng",
+    "meaning": {
+      "vi": "Số lượng lớn",
+      "en": "a large amount"
+    }
+  },
+  {
+    "id": "hskpdf-2-0095",
+    "hanzi": "大门",
+    "pinyin": "dàmén",
+    "meaning": {
+      "vi": "Cổng lớn",
+      "en": "main entrance"
+    }
+  },
+  {
+    "id": "hskpdf-2-0096",
+    "hanzi": "大人",
+    "pinyin": "dà ren",
+    "meaning": {
+      "vi": "Người lớn",
+      "en": "adult"
+    }
+  },
+  {
+    "id": "hskpdf-2-0097",
+    "hanzi": "大声",
+    "pinyin": "dàshēng",
+    "meaning": {
+      "vi": "Nói to, giọng to",
+      "en": "loudly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0098",
+    "hanzi": "大小",
+    "pinyin": "dàxiǎo",
+    "meaning": {
+      "vi": "Kích thước, lớn nhỏ",
+      "en": "size"
+    }
+  },
+  {
+    "id": "hskpdf-2-0099",
+    "hanzi": "大衣",
+    "pinyin": "dàyī",
+    "meaning": {
+      "vi": "Áo khoác dài",
+      "en": "overcoat"
+    }
+  },
+  {
+    "id": "hskpdf-2-0100",
+    "hanzi": "大自然",
+    "pinyin": "dàzìrán",
+    "meaning": {
+      "vi": "Thiên nhiên",
+      "en": "nature"
+    }
+  },
+  {
+    "id": "hskpdf-2-0101",
+    "hanzi": "带",
+    "pinyin": "dài",
+    "meaning": {
+      "vi": "Mang, đem theo",
+      "en": "bring; carry"
+    }
+  },
+  {
+    "id": "hskpdf-2-0102",
+    "hanzi": "带来",
+    "pinyin": "dàilái",
+    "meaning": {
+      "vi": "Mang đến",
+      "en": "bring along"
+    }
+  },
+  {
+    "id": "hskpdf-2-0103",
+    "hanzi": "单位",
+    "pinyin": "dānwèi",
+    "meaning": {
+      "vi": "Đơn vị (công tác)",
+      "en": "workplace"
+    }
+  },
+  {
+    "id": "hskpdf-2-0104",
+    "hanzi": "但",
+    "pinyin": "dàn",
+    "meaning": {
+      "vi": "Nhưng",
+      "en": "but"
+    }
+  },
+  {
+    "id": "hskpdf-2-0105",
+    "hanzi": "但是",
+    "pinyin": "dànshì",
+    "meaning": {
+      "vi": "Nhưng mà",
+      "en": "but"
+    }
+  },
+  {
+    "id": "hskpdf-2-0106",
+    "hanzi": "蛋",
+    "pinyin": "dàn",
+    "meaning": {
+      "vi": "Trứng",
+      "en": "egg"
+    }
+  },
+  {
+    "id": "hskpdf-2-0107",
+    "hanzi": "当",
+    "pinyin": "dāng",
+    "meaning": {
+      "vi": "Làm",
+      "en": "act as; serve as"
+    }
+  },
+  {
+    "id": "hskpdf-2-0108",
+    "hanzi": "当时",
+    "pinyin": "dāngshí",
+    "meaning": {
+      "vi": "Lúc đó, thời điểm đó",
+      "en": "at the time"
+    }
+  },
+  {
+    "id": "hskpdf-2-0109",
+    "hanzi": "倒",
+    "pinyin": "dǎo",
+    "meaning": {
+      "vi": "Ngã; đổ",
+      "en": "fall; topple"
+    }
+  },
+  {
+    "id": "hskpdf-2-0110",
+    "hanzi": "到处",
+    "pinyin": "dàochù",
+    "meaning": {
+      "vi": "Khắp nơi",
+      "en": "everywhere"
+    }
+  },
+  {
+    "id": "hskpdf-2-0111",
+    "hanzi": "倒",
+    "pinyin": "dào",
+    "meaning": {
+      "vi": "Rót; đổ chất lỏng",
+      "en": "pour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0112",
+    "hanzi": "道",
+    "pinyin": "dào",
+    "meaning": {
+      "vi": "Con đường, lối đi",
+      "en": "path; way"
+    }
+  },
+  {
+    "id": "hskpdf-2-0113",
+    "hanzi": "道路",
+    "pinyin": "dàolù",
+    "meaning": {
+      "vi": "Đường sá, con đường",
+      "en": "road"
+    }
+  },
+  {
+    "id": "hskpdf-2-0114",
+    "hanzi": "道理",
+    "pinyin": "dào li",
+    "meaning": {
+      "vi": "Đạo lý, lý lẽ",
+      "en": "reason; sense"
+    }
+  },
+  {
+    "id": "hskpdf-2-0115",
+    "hanzi": "得",
+    "pinyin": "dé",
+    "meaning": {
+      "vi": "Đạt được; giành được",
+      "en": "attain; win"
+    }
+  },
+  {
+    "id": "hskpdf-2-0116",
+    "hanzi": "得出",
+    "pinyin": "déchū",
+    "meaning": {
+      "vi": "Rút ra (kết luận)",
+      "en": "reach a conclusion"
+    }
+  },
+  {
+    "id": "hskpdf-2-0117",
+    "hanzi": "的话",
+    "pinyin": "dehuà",
+    "meaning": {
+      "vi": "Nếu",
+      "en": "if; in the event that"
+    }
+  },
+  {
+    "id": "hskpdf-2-0118",
+    "hanzi": "得",
+    "pinyin": "de",
+    "meaning": {
+      "vi": "Trợ từ nối động từ với trạng thái, đọc nhẹ",
+      "en": "neutral particle linking a verb and description"
+    }
+  },
+  {
+    "id": "hskpdf-2-0119",
+    "hanzi": "灯",
+    "pinyin": "dēng",
+    "meaning": {
+      "vi": "Đèn",
+      "en": "lamp"
+    }
+  },
+  {
+    "id": "hskpdf-2-0121",
+    "hanzi": "等到",
+    "pinyin": "děngdào",
+    "meaning": {
+      "vi": "Đợi đến lúc",
+      "en": "wait until"
+    }
+  },
+  {
+    "id": "hskpdf-2-0122",
+    "hanzi": "等于",
+    "pinyin": "děngyú",
+    "meaning": {
+      "vi": "Bằng với, tương đương",
+      "en": "equal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0123",
+    "hanzi": "低",
+    "pinyin": "dī",
+    "meaning": {
+      "vi": "Thấp",
+      "en": "low"
+    }
+  },
+  {
+    "id": "hskpdf-2-0124",
+    "hanzi": "地球",
+    "pinyin": "dìqiú",
+    "meaning": {
+      "vi": "Trái đất",
+      "en": "Earth"
+    }
+  },
+  {
+    "id": "hskpdf-2-0125",
+    "hanzi": "地铁",
+    "pinyin": "dìtiě",
+    "meaning": {
+      "vi": "Tàu điện ngầm",
+      "en": "metro"
+    }
+  },
+  {
+    "id": "hskpdf-2-0126",
+    "hanzi": "地铁站",
+    "pinyin": "dìtiězhàn",
+    "meaning": {
+      "vi": "Ga tàu điện ngầm",
+      "en": "metro station"
+    }
+  },
+  {
+    "id": "hskpdf-2-0127",
+    "hanzi": "点头",
+    "pinyin": "diǎn tóu",
+    "meaning": {
+      "vi": "Gật đầu",
+      "en": "nod"
+    }
+  },
+  {
+    "id": "hskpdf-2-0128",
+    "hanzi": "店",
+    "pinyin": "diàn",
+    "meaning": {
+      "vi": "Cửa hàng",
+      "en": "shop"
+    }
+  },
+  {
+    "id": "hskpdf-2-0129",
+    "hanzi": "掉",
+    "pinyin": "diào",
+    "meaning": {
+      "vi": "Rơi, rớt",
+      "en": "fall; drop"
+    }
+  },
+  {
+    "id": "hskpdf-2-0130",
+    "hanzi": "东北",
+    "pinyin": "dōngběi",
+    "meaning": {
+      "vi": "Đông bắc",
+      "en": "northeast"
+    }
+  },
+  {
+    "id": "hskpdf-2-0131",
+    "hanzi": "东方",
+    "pinyin": "dōngfāng",
+    "meaning": {
+      "vi": "Phương đông, hướng đông",
+      "en": "the east"
+    }
+  },
+  {
+    "id": "hskpdf-2-0132",
+    "hanzi": "东南",
+    "pinyin": "dōngnán",
+    "meaning": {
+      "vi": "Đông nam",
+      "en": "southeast"
+    }
+  },
+  {
+    "id": "hskpdf-2-0133",
+    "hanzi": "冬天",
+    "pinyin": "dōngtiān",
+    "meaning": {
+      "vi": "Mùa đông",
+      "en": "winter"
+    }
+  },
+  {
+    "id": "hskpdf-2-0134",
+    "hanzi": "懂",
+    "pinyin": "dǒng",
+    "meaning": {
+      "vi": "Hiểu",
+      "en": "understand"
+    }
+  },
+  {
+    "id": "hskpdf-2-0135",
+    "hanzi": "懂得",
+    "pinyin": "dǒngdé",
+    "meaning": {
+      "vi": "Hiểu rõ, biết",
+      "en": "understand how or why"
+    }
+  },
+  {
+    "id": "hskpdf-2-0136",
+    "hanzi": "动物",
+    "pinyin": "dòngwù",
+    "meaning": {
+      "vi": "Động vật",
+      "en": "animal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0137",
+    "hanzi": "动物园",
+    "pinyin": "dòngwùyuán",
+    "meaning": {
+      "vi": "Sở thú",
+      "en": "zoo"
+    }
+  },
+  {
+    "id": "hskpdf-2-0138",
+    "hanzi": "读音",
+    "pinyin": "dúyīn",
+    "meaning": {
+      "vi": "Cách phát âm",
+      "en": "pronunciation"
+    }
+  },
+  {
+    "id": "hskpdf-2-0139",
+    "hanzi": "度",
+    "pinyin": "dù",
+    "meaning": {
+      "vi": "Độ, mức độ",
+      "en": "degree"
+    }
+  },
+  {
+    "id": "hskpdf-2-0140",
+    "hanzi": "短",
+    "pinyin": "duǎn",
+    "meaning": {
+      "vi": "Ngắn",
+      "en": "short"
+    }
+  },
+  {
+    "id": "hskpdf-2-0141",
+    "hanzi": "短信",
+    "pinyin": "duǎnxìn",
+    "meaning": {
+      "vi": "Tin nhắn",
+      "en": "text message"
+    }
+  },
+  {
+    "id": "hskpdf-2-0142",
+    "hanzi": "段",
+    "pinyin": "duàn",
+    "meaning": {
+      "vi": "Đoạn, khúc",
+      "en": "section; paragraph"
+    }
+  },
+  {
+    "id": "hskpdf-2-0143",
+    "hanzi": "队",
+    "pinyin": "duì",
+    "meaning": {
+      "vi": "Đội, nhóm",
+      "en": "team"
+    }
+  },
+  {
+    "id": "hskpdf-2-0144",
+    "hanzi": "队长",
+    "pinyin": "duìzhǎng",
+    "meaning": {
+      "vi": "Đội trưởng",
+      "en": "team captain"
+    }
+  },
+  {
+    "id": "hskpdf-2-0146",
+    "hanzi": "对话",
+    "pinyin": "duìhuà",
+    "meaning": {
+      "vi": "Đối thoại",
+      "en": "conversation"
+    }
+  },
+  {
+    "id": "hskpdf-2-0147",
+    "hanzi": "对面",
+    "pinyin": "duìmiàn",
+    "meaning": {
+      "vi": "Đối diện",
+      "en": "opposite"
+    }
+  },
+  {
+    "id": "hskpdf-2-0149",
+    "hanzi": "多久",
+    "pinyin": "duōjiǔ",
+    "meaning": {
+      "vi": "Bao lâu",
+      "en": "how long"
+    }
+  },
+  {
+    "id": "hskpdf-2-0150",
+    "hanzi": "多么",
+    "pinyin": "duōme",
+    "meaning": {
+      "vi": "Biết bao, bao nhiêu",
+      "en": "how; to such a degree"
+    }
+  },
+  {
+    "id": "hskpdf-2-0151",
+    "hanzi": "多数",
+    "pinyin": "duōshù",
+    "meaning": {
+      "vi": "Đa số, số đông",
+      "en": "majority"
+    }
+  },
+  {
+    "id": "hskpdf-2-0152",
+    "hanzi": "多云",
+    "pinyin": "duōyún",
+    "meaning": {
+      "vi": "Nhiều mây",
+      "en": "cloudy"
+    }
+  },
+  {
+    "id": "hskpdf-2-0153",
+    "hanzi": "而且",
+    "pinyin": "érqiě",
+    "meaning": {
+      "vi": "Hơn nữa, mà còn",
+      "en": "moreover"
+    }
+  },
+  {
+    "id": "hskpdf-2-0154",
+    "hanzi": "发",
+    "pinyin": "fā",
+    "meaning": {
+      "vi": "Phát ra, gửi đi",
+      "en": "send"
+    }
+  },
+  {
+    "id": "hskpdf-2-0155",
+    "hanzi": "发现",
+    "pinyin": "fāxiàn",
+    "meaning": {
+      "vi": "Phát hiện",
+      "en": "discover"
+    }
+  },
+  {
+    "id": "hskpdf-2-0156",
+    "hanzi": "饭馆",
+    "pinyin": "fànguǎn",
+    "meaning": {
+      "vi": "Nhà hàng, quán ăn",
+      "en": "restaurant"
+    }
+  },
+  {
+    "id": "hskpdf-2-0157",
+    "hanzi": "方便",
+    "pinyin": "fāngbiàn",
+    "meaning": {
+      "vi": "Tiện lợi",
+      "en": "convenient"
+    }
+  },
+  {
+    "id": "hskpdf-2-0158",
+    "hanzi": "方便面",
+    "pinyin": "fāngbiànmiàn",
+    "meaning": {
+      "vi": "Mì ăn liền",
+      "en": "instant noodles"
+    }
+  },
+  {
+    "id": "hskpdf-2-0159",
+    "hanzi": "方法",
+    "pinyin": "fāngfǎ",
+    "meaning": {
+      "vi": "Phương pháp",
+      "en": "method"
+    }
+  },
+  {
+    "id": "hskpdf-2-0160",
+    "hanzi": "方面",
+    "pinyin": "fāngmiàn",
+    "meaning": {
+      "vi": "Phương diện, khía cạnh",
+      "en": "aspect"
+    }
+  },
+  {
+    "id": "hskpdf-2-0161",
+    "hanzi": "方向",
+    "pinyin": "fāngxiàng",
+    "meaning": {
+      "vi": "Phương hướng",
+      "en": "direction"
+    }
+  },
+  {
+    "id": "hskpdf-2-0162",
+    "hanzi": "放下",
+    "pinyin": "fàngxià",
+    "meaning": {
+      "vi": "Đặt xuống",
+      "en": "put down"
+    }
+  },
+  {
+    "id": "hskpdf-2-0163",
+    "hanzi": "放心",
+    "pinyin": "fàngxīn",
+    "meaning": {
+      "vi": "Yên tâm",
+      "en": "feel reassured"
+    }
+  },
+  {
+    "id": "hskpdf-2-0164",
+    "hanzi": "分开",
+    "pinyin": "fēnkāi",
+    "meaning": {
+      "vi": "Tách ra, phân ly",
+      "en": "separate"
+    }
+  },
+  {
+    "id": "hskpdf-2-0165",
+    "hanzi": "分数",
+    "pinyin": "fēnshù",
+    "meaning": {
+      "vi": "Điểm số",
+      "en": "score"
+    }
+  },
+  {
+    "id": "hskpdf-2-0166",
+    "hanzi": "分钟",
+    "pinyin": "fēnzhōng",
+    "meaning": {
+      "vi": "Phút",
+      "en": "minute"
+    }
+  },
+  {
+    "id": "hskpdf-2-0167",
+    "hanzi": "份",
+    "pinyin": "fèn",
+    "meaning": {
+      "vi": "Phần; suất",
+      "en": "portion"
+    }
+  },
+  {
+    "id": "hskpdf-2-0168",
+    "hanzi": "封",
+    "pinyin": "fēng",
+    "meaning": {
+      "vi": "Lượng từ cho thư",
+      "en": "measure word for letters"
+    }
+  },
+  {
+    "id": "hskpdf-2-0169",
+    "hanzi": "服务",
+    "pinyin": "fúwù",
+    "meaning": {
+      "vi": "Sự phục vụ, dịch vụ",
+      "en": "service"
+    }
+  },
+  {
+    "id": "hskpdf-2-0170",
+    "hanzi": "复习",
+    "pinyin": "fùxí",
+    "meaning": {
+      "vi": "Ôn tập",
+      "en": "review"
+    }
+  },
+  {
+    "id": "hskpdf-2-0171",
+    "hanzi": "该",
+    "pinyin": "gāi",
+    "meaning": {
+      "vi": "Nên, cần",
+      "en": "ought to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0172",
+    "hanzi": "改",
+    "pinyin": "gǎi",
+    "meaning": {
+      "vi": "Sửa, thay đổi",
+      "en": "correct; revise"
+    }
+  },
+  {
+    "id": "hskpdf-2-0173",
+    "hanzi": "改变",
+    "pinyin": "gǎibiàn",
+    "meaning": {
+      "vi": "Thay đổi",
+      "en": "change something"
+    }
+  },
+  {
+    "id": "hskpdf-2-0174",
+    "hanzi": "干杯",
+    "pinyin": "gānbēi",
+    "meaning": {
+      "vi": "Cạn ly",
+      "en": "cheers; make a toast"
+    }
+  },
+  {
+    "id": "hskpdf-2-0175",
+    "hanzi": "感到",
+    "pinyin": "gǎndào",
+    "meaning": {
+      "vi": "Cảm thấy",
+      "en": "feel"
+    }
+  },
+  {
+    "id": "hskpdf-2-0176",
+    "hanzi": "感动",
+    "pinyin": "gǎndòng",
+    "meaning": {
+      "vi": "Cảm động, xúc động",
+      "en": "be moved emotionally"
+    }
+  },
+  {
+    "id": "hskpdf-2-0177",
+    "hanzi": "感觉",
+    "pinyin": "gǎnjué",
+    "meaning": {
+      "vi": "Cảm giác, cảm thấy",
+      "en": "feeling"
+    }
+  },
+  {
+    "id": "hskpdf-2-0178",
+    "hanzi": "感谢",
+    "pinyin": "gǎnxiè",
+    "meaning": {
+      "vi": "Cảm ơn",
+      "en": "thank"
+    }
+  },
+  {
+    "id": "hskpdf-2-0179",
+    "hanzi": "干活儿",
+    "pinyin": "gàn huór",
+    "meaning": {
+      "vi": "Làm việc",
+      "en": "work; do a job"
+    }
+  },
+  {
+    "id": "hskpdf-2-0180",
+    "hanzi": "刚",
+    "pinyin": "gāng",
+    "meaning": {
+      "vi": "Vừa mới",
+      "en": "just"
+    }
+  },
+  {
+    "id": "hskpdf-2-0181",
+    "hanzi": "刚才",
+    "pinyin": "gāngcái",
+    "meaning": {
+      "vi": "Lúc nãy",
+      "en": "a moment ago"
+    }
+  },
+  {
+    "id": "hskpdf-2-0182",
+    "hanzi": "刚刚",
+    "pinyin": "gānggāng",
+    "meaning": {
+      "vi": "Vừa mới",
+      "en": "just now"
+    }
+  },
+  {
+    "id": "hskpdf-2-0183",
+    "hanzi": "高级",
+    "pinyin": "gāojí",
+    "meaning": {
+      "vi": "Cao cấp",
+      "en": "advanced"
+    }
+  },
+  {
+    "id": "hskpdf-2-0184",
+    "hanzi": "高中",
+    "pinyin": "gāozhōng",
+    "meaning": {
+      "vi": "Cấp 3, trung học phổ thông",
+      "en": "senior high school"
+    }
+  },
+  {
+    "id": "hskpdf-2-0185",
+    "hanzi": "个子",
+    "pinyin": "gèzi",
+    "meaning": {
+      "vi": "Vóc dáng, chiều cao",
+      "en": "height; build"
+    }
+  },
+  {
+    "id": "hskpdf-2-0186",
+    "hanzi": "更",
+    "pinyin": "gèng",
+    "meaning": {
+      "vi": "Hơn, càng",
+      "en": "more"
+    }
+  },
+  {
+    "id": "hskpdf-2-0187",
+    "hanzi": "公共汽车",
+    "pinyin": "gōnggòng qìchē",
+    "meaning": {
+      "vi": "Xe buýt công cộng",
+      "en": "bus"
+    }
+  },
+  {
+    "id": "hskpdf-2-0188",
+    "hanzi": "公交车",
+    "pinyin": "gōngjiāochē",
+    "meaning": {
+      "vi": "Xe buýt",
+      "en": "bus"
+    }
+  },
+  {
+    "id": "hskpdf-2-0189",
+    "hanzi": "公斤",
+    "pinyin": "gōngjīn",
+    "meaning": {
+      "vi": "Kilogram",
+      "en": "kilogram"
+    }
+  },
+  {
+    "id": "hskpdf-2-0190",
+    "hanzi": "公里",
+    "pinyin": "gōnglǐ",
+    "meaning": {
+      "vi": "Kilomet",
+      "en": "kilometre"
+    }
+  },
+  {
+    "id": "hskpdf-2-0191",
+    "hanzi": "公路",
+    "pinyin": "gōnglù",
+    "meaning": {
+      "vi": "Đường quốc lộ",
+      "en": "main road"
+    }
+  },
+  {
+    "id": "hskpdf-2-0192",
+    "hanzi": "公平",
+    "pinyin": "gōngpíng",
+    "meaning": {
+      "vi": "Công bằng",
+      "en": "fair"
+    }
+  },
+  {
+    "id": "hskpdf-2-0193",
+    "hanzi": "公司",
+    "pinyin": "gōngsī",
+    "meaning": {
+      "vi": "Công ty",
+      "en": "company"
+    }
+  },
+  {
+    "id": "hskpdf-2-0194",
+    "hanzi": "公园",
+    "pinyin": "gōngyuán",
+    "meaning": {
+      "vi": "Công viên",
+      "en": "park"
+    }
+  },
+  {
+    "id": "hskpdf-2-0195",
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "meaning": {
+      "vi": "Chó",
+      "en": "dog"
+    }
+  },
+  {
+    "id": "hskpdf-2-0196",
+    "hanzi": "够",
+    "pinyin": "gòu",
+    "meaning": {
+      "vi": "Đủ",
+      "en": "be enough"
+    }
+  },
+  {
+    "id": "hskpdf-2-0197",
+    "hanzi": "故事",
+    "pinyin": "gùshì",
+    "meaning": {
+      "vi": "Câu chuyện",
+      "en": "story"
+    }
+  },
+  {
+    "id": "hskpdf-2-0198",
+    "hanzi": "故意",
+    "pinyin": "gùyì",
+    "meaning": {
+      "vi": "Cố ý",
+      "en": "deliberately"
+    }
+  },
+  {
+    "id": "hskpdf-2-0199",
+    "hanzi": "顾客",
+    "pinyin": "gùkè",
+    "meaning": {
+      "vi": "Khách hàng",
+      "en": "customer"
+    }
+  },
+  {
+    "id": "hskpdf-2-0200",
+    "hanzi": "关机",
+    "pinyin": "guānjī",
+    "meaning": {
+      "vi": "Tắt máy",
+      "en": "switch off"
+    }
+  },
+  {
+    "id": "hskpdf-2-0201",
+    "hanzi": "关心",
+    "pinyin": "guānxīn",
+    "meaning": {
+      "vi": "Quan tâm",
+      "en": "care about"
+    }
+  },
+  {
+    "id": "hskpdf-2-0202",
+    "hanzi": "观点",
+    "pinyin": "guāndiǎn",
+    "meaning": {
+      "vi": "Quan điểm",
+      "en": "viewpoint"
+    }
+  },
+  {
+    "id": "hskpdf-2-0203",
+    "hanzi": "广场",
+    "pinyin": "guǎngchǎng",
+    "meaning": {
+      "vi": "Quảng trường",
+      "en": "square; plaza"
+    }
+  },
+  {
+    "id": "hskpdf-2-0204",
+    "hanzi": "广告",
+    "pinyin": "guǎnggào",
+    "meaning": {
+      "vi": "Quảng cáo",
+      "en": "advertisement"
+    }
+  },
+  {
+    "id": "hskpdf-2-0205",
+    "hanzi": "国际",
+    "pinyin": "guójì",
+    "meaning": {
+      "vi": "Quốc tế",
+      "en": "international"
+    }
+  },
+  {
+    "id": "hskpdf-2-0206",
+    "hanzi": "过来",
+    "pinyin": "guò lái",
+    "meaning": {
+      "vi": "Qua đây, đến đây",
+      "en": "come over"
+    }
+  },
+  {
+    "id": "hskpdf-2-0207",
+    "hanzi": "过年",
+    "pinyin": "guò nián",
+    "meaning": {
+      "vi": "Đón tết, đón năm mới",
+      "en": "celebrate the New Year"
+    }
+  },
+  {
+    "id": "hskpdf-2-0208",
+    "hanzi": "过去",
+    "pinyin": "guòqù",
+    "meaning": {
+      "vi": "Quá khứ, đã qua",
+      "en": "the past"
+    }
+  },
+  {
+    "id": "hskpdf-2-0210",
+    "hanzi": "海",
+    "pinyin": "hǎi",
+    "meaning": {
+      "vi": "Biển",
+      "en": "sea"
+    }
+  },
+  {
+    "id": "hskpdf-2-0211",
+    "hanzi": "海边",
+    "pinyin": "hǎibiān",
+    "meaning": {
+      "vi": "Bờ biển",
+      "en": "seaside"
+    }
+  },
+  {
+    "id": "hskpdf-2-0212",
+    "hanzi": "喊",
+    "pinyin": "hǎn",
+    "meaning": {
+      "vi": "Hét, hô, gọi",
+      "en": "call out; shout"
+    }
+  },
+  {
+    "id": "hskpdf-2-0214",
+    "hanzi": "好处",
+    "pinyin": "hǎo chu",
+    "meaning": {
+      "vi": "Điểm tốt, lợi ích",
+      "en": "benefit"
+    }
+  },
+  {
+    "id": "hskpdf-2-0215",
+    "hanzi": "好多",
+    "pinyin": "hǎoduō",
+    "meaning": {
+      "vi": "Rất nhiều",
+      "en": "a great many"
+    }
+  },
+  {
+    "id": "hskpdf-2-0216",
+    "hanzi": "好久",
+    "pinyin": "hǎojiǔ",
+    "meaning": {
+      "vi": "Rất lâu",
+      "en": "a long time"
+    }
+  },
+  {
+    "id": "hskpdf-2-0217",
+    "hanzi": "好人",
+    "pinyin": "hǎorén",
+    "meaning": {
+      "vi": "Người tốt",
+      "en": "kind person"
+    }
+  },
+  {
+    "id": "hskpdf-2-0218",
+    "hanzi": "好事",
+    "pinyin": "hǎoshì",
+    "meaning": {
+      "vi": "Việc tốt",
+      "en": "good deed"
+    }
+  },
+  {
+    "id": "hskpdf-2-0219",
+    "hanzi": "好像",
+    "pinyin": "hǎoxiàng",
+    "meaning": {
+      "vi": "Hình như, dường như",
+      "en": "seem"
+    }
+  },
+  {
+    "id": "hskpdf-2-0220",
+    "hanzi": "合适",
+    "pinyin": "héshì",
+    "meaning": {
+      "vi": "Phù hợp",
+      "en": "suitable"
+    }
+  },
+  {
+    "id": "hskpdf-2-0221",
+    "hanzi": "河",
+    "pinyin": "hé",
+    "meaning": {
+      "vi": "Sông",
+      "en": "river"
+    }
+  },
+  {
+    "id": "hskpdf-2-0222",
+    "hanzi": "黑",
+    "pinyin": "hēi",
+    "meaning": {
+      "vi": "Đen",
+      "en": "black"
+    }
+  },
+  {
+    "id": "hskpdf-2-0223",
+    "hanzi": "黑板",
+    "pinyin": "hēibǎn",
+    "meaning": {
+      "vi": "Bảng đen",
+      "en": "blackboard"
+    }
+  },
+  {
+    "id": "hskpdf-2-0224",
+    "hanzi": "黑色",
+    "pinyin": "hēisè",
+    "meaning": {
+      "vi": "Màu đen",
+      "en": "black colour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0225",
+    "hanzi": "红",
+    "pinyin": "hóng",
+    "meaning": {
+      "vi": "Đỏ",
+      "en": "red"
+    }
+  },
+  {
+    "id": "hskpdf-2-0226",
+    "hanzi": "红色",
+    "pinyin": "hóngsè",
+    "meaning": {
+      "vi": "Màu đỏ",
+      "en": "red colour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0227",
+    "hanzi": "后来",
+    "pinyin": "hòulái",
+    "meaning": {
+      "vi": "Sau này, về sau",
+      "en": "later"
+    }
+  },
+  {
+    "id": "hskpdf-2-0228",
+    "hanzi": "忽然",
+    "pinyin": "hūrán",
+    "meaning": {
+      "vi": "Đột nhiên, bỗng nhiên",
+      "en": "suddenly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0229",
+    "hanzi": "湖",
+    "pinyin": "hú",
+    "meaning": {
+      "vi": "Hồ",
+      "en": "lake"
+    }
+  },
+  {
+    "id": "hskpdf-2-0230",
+    "hanzi": "护照",
+    "pinyin": "hùzhào",
+    "meaning": {
+      "vi": "Hộ chiếu",
+      "en": "passport"
+    }
+  },
+  {
+    "id": "hskpdf-2-0232",
+    "hanzi": "花园",
+    "pinyin": "huāyuán",
+    "meaning": {
+      "vi": "Vườn hoa",
+      "en": "flower garden"
+    }
+  },
+  {
+    "id": "hskpdf-2-0233",
+    "hanzi": "画",
+    "pinyin": "huà",
+    "meaning": {
+      "vi": "Vẽ, phác họa",
+      "en": "draw; paint"
+    }
+  },
+  {
+    "id": "hskpdf-2-0234",
+    "hanzi": "画家",
+    "pinyin": "huàjiā",
+    "meaning": {
+      "vi": "Họa sĩ",
+      "en": "painter"
+    }
+  },
+  {
+    "id": "hskpdf-2-0235",
+    "hanzi": "画儿",
+    "pinyin": "huàr",
+    "meaning": {
+      "vi": "Tranh vẽ",
+      "en": "painting"
+    }
+  },
+  {
+    "id": "hskpdf-2-0236",
+    "hanzi": "坏处",
+    "pinyin": "huài chu",
+    "meaning": {
+      "vi": "Điều xấu, tác hại",
+      "en": "drawback"
+    }
+  },
+  {
+    "id": "hskpdf-2-0237",
+    "hanzi": "坏人",
+    "pinyin": "huàirén",
+    "meaning": {
+      "vi": "Người xấu",
+      "en": "bad person"
+    }
+  },
+  {
+    "id": "hskpdf-2-0238",
+    "hanzi": "欢迎",
+    "pinyin": "huānyíng",
+    "meaning": {
+      "vi": "Hoan nghênh, chào mừng",
+      "en": "welcome"
+    }
+  },
+  {
+    "id": "hskpdf-2-0239",
+    "hanzi": "换",
+    "pinyin": "huàn",
+    "meaning": {
+      "vi": "Đổi, thay đổi",
+      "en": "change; exchange"
+    }
+  },
+  {
+    "id": "hskpdf-2-0240",
+    "hanzi": "黄",
+    "pinyin": "huáng",
+    "meaning": {
+      "vi": "Màu vàng",
+      "en": "yellow"
+    }
+  },
+  {
+    "id": "hskpdf-2-0241",
+    "hanzi": "黄色",
+    "pinyin": "huángsè",
+    "meaning": {
+      "vi": "Màu vàng",
+      "en": "yellow colour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0243",
+    "hanzi": "回国",
+    "pinyin": "huíguó",
+    "meaning": {
+      "vi": "Về nước",
+      "en": "return to one’s home country"
+    }
+  },
+  {
+    "id": "hskpdf-2-0245",
+    "hanzi": "活动",
+    "pinyin": "huódòng",
+    "meaning": {
+      "vi": "Hoạt động, sự kiện",
+      "en": "activity"
+    }
+  },
+  {
+    "id": "hskpdf-2-0246",
+    "hanzi": "或",
+    "pinyin": "huò",
+    "meaning": {
+      "vi": "Hoặc, hay",
+      "en": "or"
+    }
+  },
+  {
+    "id": "hskpdf-2-0247",
+    "hanzi": "或者",
+    "pinyin": "huòzhě",
+    "meaning": {
+      "vi": "Hoặc là, hay là",
+      "en": "or"
+    }
+  },
+  {
+    "id": "hskpdf-2-0248",
+    "hanzi": "机会",
+    "pinyin": "jīhuì",
+    "meaning": {
+      "vi": "Cơ hội",
+      "en": "opportunity"
+    }
+  },
+  {
+    "id": "hskpdf-2-0249",
+    "hanzi": "鸡",
+    "pinyin": "jī",
+    "meaning": {
+      "vi": "Gà",
+      "en": "chicken"
+    }
+  },
+  {
+    "id": "hskpdf-2-0250",
+    "hanzi": "级",
+    "pinyin": "jí",
+    "meaning": {
+      "vi": "Cấp bậc, trình độ",
+      "en": "level"
+    }
+  },
+  {
+    "id": "hskpdf-2-0251",
+    "hanzi": "急",
+    "pinyin": "jí",
+    "meaning": {
+      "vi": "Gấp, khẩn cấp",
+      "en": "feel rushed; urgent"
+    }
+  },
+  {
+    "id": "hskpdf-2-0252",
+    "hanzi": "计划",
+    "pinyin": "jìhuà",
+    "meaning": {
+      "vi": "Kế hoạch",
+      "en": "plan"
+    }
+  },
+  {
+    "id": "hskpdf-2-0253",
+    "hanzi": "计算机",
+    "pinyin": "jìsuànjī",
+    "meaning": {
+      "vi": "Máy tính",
+      "en": "computer"
+    }
+  },
+  {
+    "id": "hskpdf-2-0254",
+    "hanzi": "加",
+    "pinyin": "jiā",
+    "meaning": {
+      "vi": "Cộng, thêm",
+      "en": "add"
+    }
+  },
+  {
+    "id": "hskpdf-2-0255",
+    "hanzi": "加油",
+    "pinyin": "jiā yóu",
+    "meaning": {
+      "vi": "Cố lên, tiếp nhiên liệu",
+      "en": "come on; keep going"
+    }
+  },
+  {
+    "id": "hskpdf-2-0257",
+    "hanzi": "家庭",
+    "pinyin": "jiātíng",
+    "meaning": {
+      "vi": "Gia đình",
+      "en": "family"
+    }
+  },
+  {
+    "id": "hskpdf-2-0258",
+    "hanzi": "家长",
+    "pinyin": "jiāzhǎng",
+    "meaning": {
+      "vi": "Phụ huynh",
+      "en": "parent or guardian"
+    }
+  },
+  {
+    "id": "hskpdf-2-0259",
+    "hanzi": "假",
+    "pinyin": "jiǎ",
+    "meaning": {
+      "vi": "Giả",
+      "en": "false; fake"
+    }
+  },
+  {
+    "id": "hskpdf-2-0260",
+    "hanzi": "假期",
+    "pinyin": "jiàqī",
+    "meaning": {
+      "vi": "Kỳ nghỉ",
+      "en": "holiday"
+    }
+  },
+  {
+    "id": "hskpdf-2-0261",
+    "hanzi": "检查",
+    "pinyin": "jiǎnchá",
+    "meaning": {
+      "vi": "Kiểm tra",
+      "en": "check"
+    }
+  },
+  {
+    "id": "hskpdf-2-0263",
+    "hanzi": "见过",
+    "pinyin": "jiàn guo",
+    "meaning": {
+      "vi": "Đã gặp qua",
+      "en": "have met before"
+    }
+  },
+  {
+    "id": "hskpdf-2-0264",
+    "hanzi": "牛",
+    "pinyin": "niú",
+    "meaning": {
+      "vi": "Bò",
+      "en": "cattle; beef"
+    }
+  },
+  {
+    "id": "hskpdf-2-0265",
+    "hanzi": "健康",
+    "pinyin": "jiànkāng",
+    "meaning": {
+      "vi": "Khỏe mạnh, sức khỏe",
+      "en": "health"
+    }
+  },
+  {
+    "id": "hskpdf-2-0266",
+    "hanzi": "讲",
+    "pinyin": "jiǎng",
+    "meaning": {
+      "vi": "Nói, giảng",
+      "en": "tell; explain"
+    }
+  },
+  {
+    "id": "hskpdf-2-0267",
+    "hanzi": "讲话",
+    "pinyin": "jiǎng huà",
+    "meaning": {
+      "vi": "Nói chuyện",
+      "en": "speak"
+    }
+  },
+  {
+    "id": "hskpdf-2-0268",
+    "hanzi": "交",
+    "pinyin": "jiāo",
+    "meaning": {
+      "vi": "Giao, kết giao",
+      "en": "hand in"
+    }
+  },
+  {
+    "id": "hskpdf-2-0269",
+    "hanzi": "交给",
+    "pinyin": "jiāo gěi",
+    "meaning": {
+      "vi": "Giao cho",
+      "en": "hand over to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0270",
+    "hanzi": "交朋友",
+    "pinyin": "jiāo péngyou",
+    "meaning": {
+      "vi": "Kết bạn",
+      "en": "make friends"
+    }
+  },
+  {
+    "id": "hskpdf-2-0271",
+    "hanzi": "交通",
+    "pinyin": "jiāotōng",
+    "meaning": {
+      "vi": "Giao thông",
+      "en": "traffic"
+    }
+  },
+  {
+    "id": "hskpdf-2-0272",
+    "hanzi": "角",
+    "pinyin": "jiǎo",
+    "meaning": {
+      "vi": "Góc",
+      "en": "corner"
+    }
+  },
+  {
+    "id": "hskpdf-2-0273",
+    "hanzi": "角度",
+    "pinyin": "jiǎodù",
+    "meaning": {
+      "vi": "Góc độ, quan điểm",
+      "en": "perspective"
+    }
+  },
+  {
+    "id": "hskpdf-2-0274",
+    "hanzi": "饺子",
+    "pinyin": "jiǎo zi",
+    "meaning": {
+      "vi": "Sủi cảo",
+      "en": "dumplings"
+    }
+  },
+  {
+    "id": "hskpdf-2-0275",
+    "hanzi": "脚",
+    "pinyin": "jiǎo",
+    "meaning": {
+      "vi": "Chân",
+      "en": "foot"
+    }
+  },
+  {
+    "id": "hskpdf-2-0276",
+    "hanzi": "叫作",
+    "pinyin": "jiàozuò",
+    "meaning": {
+      "vi": "Gọi là",
+      "en": "be called"
+    }
+  },
+  {
+    "id": "hskpdf-2-0277",
+    "hanzi": "教师",
+    "pinyin": "jiàoshī",
+    "meaning": {
+      "vi": "Giáo viên",
+      "en": "teacher"
+    }
+  },
+  {
+    "id": "hskpdf-2-0278",
+    "hanzi": "教室",
+    "pinyin": "jiàoshì",
+    "meaning": {
+      "vi": "Phòng học",
+      "en": "classroom"
+    }
+  },
+  {
+    "id": "hskpdf-2-0279",
+    "hanzi": "教学",
+    "pinyin": "jiàoxué",
+    "meaning": {
+      "vi": "Giảng dạy",
+      "en": "teaching"
+    }
+  },
+  {
+    "id": "hskpdf-2-0280",
+    "hanzi": "教育",
+    "pinyin": "jiàoyù",
+    "meaning": {
+      "vi": "Giáo dục",
+      "en": "education"
+    }
+  },
+  {
+    "id": "hskpdf-2-0281",
+    "hanzi": "接",
+    "pinyin": "jiē",
+    "meaning": {
+      "vi": "Nhận, tiếp đón, đón",
+      "en": "catch; receive"
+    }
+  },
+  {
+    "id": "hskpdf-2-0282",
+    "hanzi": "接到",
+    "pinyin": "jiēdào",
+    "meaning": {
+      "vi": "Nhận được",
+      "en": "receive a call or message"
+    }
+  },
+  {
+    "id": "hskpdf-2-0283",
+    "hanzi": "接受",
+    "pinyin": "jiēshòu",
+    "meaning": {
+      "vi": "Chấp nhận, tiếp nhận",
+      "en": "accept"
+    }
+  },
+  {
+    "id": "hskpdf-2-0284",
+    "hanzi": "接下来",
+    "pinyin": "jiē xiàlái",
+    "meaning": {
+      "vi": "Tiếp theo",
+      "en": "next"
+    }
+  },
+  {
+    "id": "hskpdf-2-0285",
+    "hanzi": "接着",
+    "pinyin": "jiē zhe",
+    "meaning": {
+      "vi": "Tiếp tục",
+      "en": "next; continue"
+    }
+  },
+  {
+    "id": "hskpdf-2-0286",
+    "hanzi": "街",
+    "pinyin": "jiē",
+    "meaning": {
+      "vi": "Phố, đường phố",
+      "en": "street"
+    }
+  },
+  {
+    "id": "hskpdf-2-0288",
+    "hanzi": "节",
+    "pinyin": "jié",
+    "meaning": {
+      "vi": "Tiết học",
+      "en": "class period"
+    }
+  },
+  {
+    "id": "hskpdf-2-0289",
+    "hanzi": "节目",
+    "pinyin": "jiémù",
+    "meaning": {
+      "vi": "Chương trình",
+      "en": "programme"
+    }
+  },
+  {
+    "id": "hskpdf-2-0290",
+    "hanzi": "节日",
+    "pinyin": "jiérì",
+    "meaning": {
+      "vi": "Ngày lễ, ngày hội",
+      "en": "festival"
+    }
+  },
+  {
+    "id": "hskpdf-2-0291",
+    "hanzi": "结果",
+    "pinyin": "jiéguǒ",
+    "meaning": {
+      "vi": "Kết quả",
+      "en": "result"
+    }
+  },
+  {
+    "id": "hskpdf-2-0292",
+    "hanzi": "借",
+    "pinyin": "jiè",
+    "meaning": {
+      "vi": "Mượn, vay",
+      "en": "borrow"
+    }
+  },
+  {
+    "id": "hskpdf-2-0293",
+    "hanzi": "斤",
+    "pinyin": "jīn",
+    "meaning": {
+      "vi": "Cân",
+      "en": "jin, a unit of weight"
+    }
+  },
+  {
+    "id": "hskpdf-2-0294",
+    "hanzi": "今后",
+    "pinyin": "jīnhòu",
+    "meaning": {
+      "vi": "Từ nay về sau",
+      "en": "from now on"
+    }
+  },
+  {
+    "id": "hskpdf-2-0295",
+    "hanzi": "进入",
+    "pinyin": "jìnrù",
+    "meaning": {
+      "vi": "Tiến vào, đi vào",
+      "en": "enter"
+    }
+  },
+  {
+    "id": "hskpdf-2-0296",
+    "hanzi": "进行",
+    "pinyin": "jìnxíng",
+    "meaning": {
+      "vi": "Tiến hành",
+      "en": "carry out"
+    }
+  },
+  {
+    "id": "hskpdf-2-0297",
+    "hanzi": "近",
+    "pinyin": "jìn",
+    "meaning": {
+      "vi": "Gần",
+      "en": "near"
+    }
+  },
+  {
+    "id": "hskpdf-2-0298",
+    "hanzi": "经常",
+    "pinyin": "jīngcháng",
+    "meaning": {
+      "vi": "Thường xuyên",
+      "en": "frequently"
+    }
+  },
+  {
+    "id": "hskpdf-2-0299",
+    "hanzi": "经过",
+    "pinyin": "jīngguò",
+    "meaning": {
+      "vi": "Đi qua, trải qua",
+      "en": "pass through"
+    }
+  },
+  {
+    "id": "hskpdf-2-0300",
+    "hanzi": "经理",
+    "pinyin": "jīnglǐ",
+    "meaning": {
+      "vi": "Giám đốc, quản lý",
+      "en": "manager"
+    }
+  },
+  {
+    "id": "hskpdf-2-0301",
+    "hanzi": "酒",
+    "pinyin": "jiǔ",
+    "meaning": {
+      "vi": "Rượu",
+      "en": "alcoholic drink"
+    }
+  },
+  {
+    "id": "hskpdf-2-0302",
+    "hanzi": "酒店",
+    "pinyin": "jiǔdiàn",
+    "meaning": {
+      "vi": "Khách sạn",
+      "en": "hotel"
+    }
+  },
+  {
+    "id": "hskpdf-2-0303",
+    "hanzi": "就要",
+    "pinyin": "jiùyào",
+    "meaning": {
+      "vi": "Sắp (làm gì đó)",
+      "en": "be about to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0304",
+    "hanzi": "举",
+    "pinyin": "jǔ",
+    "meaning": {
+      "vi": "Nâng, giơ (tay)",
+      "en": "raise"
+    }
+  },
+  {
+    "id": "hskpdf-2-0305",
+    "hanzi": "举手",
+    "pinyin": "jǔshǒu",
+    "meaning": {
+      "vi": "Giơ tay",
+      "en": "raise a hand"
+    }
+  },
+  {
+    "id": "hskpdf-2-0306",
+    "hanzi": "举行",
+    "pinyin": "jǔxíng",
+    "meaning": {
+      "vi": "Tổ chức (họp, hoạt động)",
+      "en": "hold an event"
+    }
+  },
+  {
+    "id": "hskpdf-2-0307",
+    "hanzi": "句",
+    "pinyin": "jù",
+    "meaning": {
+      "vi": "Câu",
+      "en": "sentence"
+    }
+  },
+  {
+    "id": "hskpdf-2-0308",
+    "hanzi": "句子",
+    "pinyin": "jùzi",
+    "meaning": {
+      "vi": "Câu (ngữ pháp)",
+      "en": "sentence"
+    }
+  },
+  {
+    "id": "hskpdf-2-0309",
+    "hanzi": "卡",
+    "pinyin": "kǎ",
+    "meaning": {
+      "vi": "Thẻ, card",
+      "en": "card"
+    }
+  },
+  {
+    "id": "hskpdf-2-0310",
+    "hanzi": "开机",
+    "pinyin": "kāijī",
+    "meaning": {
+      "vi": "Bật máy",
+      "en": "switch on"
+    }
+  },
+  {
+    "id": "hskpdf-2-0311",
+    "hanzi": "开心",
+    "pinyin": "kāixīn",
+    "meaning": {
+      "vi": "Vui vẻ, hạnh phúc",
+      "en": "happy"
+    }
+  },
+  {
+    "id": "hskpdf-2-0312",
+    "hanzi": "开学",
+    "pinyin": "kāixué",
+    "meaning": {
+      "vi": "Khai giảng",
+      "en": "start of term"
+    }
+  },
+  {
+    "id": "hskpdf-2-0313",
+    "hanzi": "看法",
+    "pinyin": "kànfǎ",
+    "meaning": {
+      "vi": "Quan điểm, cách nhìn",
+      "en": "view"
+    }
+  },
+  {
+    "id": "hskpdf-2-0314",
+    "hanzi": "考生",
+    "pinyin": "kǎoshēng",
+    "meaning": {
+      "vi": "Thí sinh",
+      "en": "exam candidate"
+    }
+  },
+  {
+    "id": "hskpdf-2-0315",
+    "hanzi": "靠",
+    "pinyin": "kào",
+    "meaning": {
+      "vi": "Tựa, kê",
+      "en": "beside; against"
+    }
+  },
+  {
+    "id": "hskpdf-2-0316",
+    "hanzi": "科",
+    "pinyin": "kē",
+    "meaning": {
+      "vi": "Môn học; ngành học",
+      "en": "subject; academic field"
+    }
+  },
+  {
+    "id": "hskpdf-2-0317",
+    "hanzi": "科学",
+    "pinyin": "kēxué",
+    "meaning": {
+      "vi": "Khoa học",
+      "en": "science"
+    }
+  },
+  {
+    "id": "hskpdf-2-0318",
+    "hanzi": "可爱",
+    "pinyin": "kě'ài",
+    "meaning": {
+      "vi": "Đáng yêu",
+      "en": "cute"
+    }
+  },
+  {
+    "id": "hskpdf-2-0319",
+    "hanzi": "可能",
+    "pinyin": "kěnéng",
+    "meaning": {
+      "vi": "Có thể, khả năng",
+      "en": "possible"
+    }
+  },
+  {
+    "id": "hskpdf-2-0320",
+    "hanzi": "可怕",
+    "pinyin": "kěpà",
+    "meaning": {
+      "vi": "Đáng sợ",
+      "en": "frightening"
+    }
+  },
+  {
+    "id": "hskpdf-2-0321",
+    "hanzi": "可是",
+    "pinyin": "kěshì",
+    "meaning": {
+      "vi": "Nhưng, thế nhưng",
+      "en": "but"
+    }
+  },
+  {
+    "id": "hskpdf-2-0322",
+    "hanzi": "可以",
+    "pinyin": "kěyǐ",
+    "meaning": {
+      "vi": "Có thể, được phép",
+      "en": "may; can"
+    }
+  },
+  {
+    "id": "hskpdf-2-0323",
+    "hanzi": "克",
+    "pinyin": "kè",
+    "meaning": {
+      "vi": "Gram (đơn vị đo lường)",
+      "en": "gram"
+    }
+  },
+  {
+    "id": "hskpdf-2-0324",
+    "hanzi": "刻",
+    "pinyin": "kè",
+    "meaning": {
+      "vi": "Khắc, 15 phút",
+      "en": "quarter of an hour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0325",
+    "hanzi": "客人",
+    "pinyin": "kèrén",
+    "meaning": {
+      "vi": "Khách",
+      "en": "guest"
+    }
+  },
+  {
+    "id": "hskpdf-2-0326",
+    "hanzi": "课堂",
+    "pinyin": "kètáng",
+    "meaning": {
+      "vi": "Lớp học, giảng đường",
+      "en": "class session"
+    }
+  },
+  {
+    "id": "hskpdf-2-0327",
+    "hanzi": "空气",
+    "pinyin": "kōngqì",
+    "meaning": {
+      "vi": "Không khí",
+      "en": "air"
+    }
+  },
+  {
+    "id": "hskpdf-2-0328",
+    "hanzi": "哭",
+    "pinyin": "kū",
+    "meaning": {
+      "vi": "Khóc",
+      "en": "cry"
+    }
+  },
+  {
+    "id": "hskpdf-2-0329",
+    "hanzi": "快餐",
+    "pinyin": "kuàicān",
+    "meaning": {
+      "vi": "Thức ăn nhanh",
+      "en": "fast food"
+    }
+  },
+  {
+    "id": "hskpdf-2-0330",
+    "hanzi": "快乐",
+    "pinyin": "kuàilè",
+    "meaning": {
+      "vi": "Vui vẻ, hạnh phúc",
+      "en": "happy"
+    }
+  },
+  {
+    "id": "hskpdf-2-0331",
+    "hanzi": "快点儿",
+    "pinyin": "kuài diǎnr",
+    "meaning": {
+      "vi": "Nhanh lên",
+      "en": "hurry up"
+    }
+  },
+  {
+    "id": "hskpdf-2-0332",
+    "hanzi": "快要",
+    "pinyin": "kuàiyào",
+    "meaning": {
+      "vi": "Sắp, sắp sửa",
+      "en": "be about to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0333",
+    "hanzi": "筷子",
+    "pinyin": "kuàizi",
+    "meaning": {
+      "vi": "Đũa",
+      "en": "chopsticks"
+    }
+  },
+  {
+    "id": "hskpdf-2-0334",
+    "hanzi": "拉",
+    "pinyin": "lā",
+    "meaning": {
+      "vi": "Kéo, lôi, lôi kéo, dắt",
+      "en": "pull"
+    }
+  },
+  {
+    "id": "hskpdf-2-0335",
+    "hanzi": "来自",
+    "pinyin": "láizì",
+    "meaning": {
+      "vi": "Đến từ, xuất phát từ",
+      "en": "come from"
+    }
+  },
+  {
+    "id": "hskpdf-2-0336",
+    "hanzi": "蓝",
+    "pinyin": "lán",
+    "meaning": {
+      "vi": "Xanh",
+      "en": "blue"
+    }
+  },
+  {
+    "id": "hskpdf-2-0337",
+    "hanzi": "蓝色",
+    "pinyin": "lánsè",
+    "meaning": {
+      "vi": "Màu xanh lam",
+      "en": "blue colour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0338",
+    "hanzi": "篮球",
+    "pinyin": "lánqiú",
+    "meaning": {
+      "vi": "Bóng rổ",
+      "en": "basketball"
+    }
+  },
+  {
+    "id": "hskpdf-2-0341",
+    "hanzi": "老年",
+    "pinyin": "lǎonián",
+    "meaning": {
+      "vi": "Tuổi già, người già",
+      "en": "old age"
+    }
+  },
+  {
+    "id": "hskpdf-2-0342",
+    "hanzi": "老朋友",
+    "pinyin": "lǎo péngyou",
+    "meaning": {
+      "vi": "Bạn cũ",
+      "en": "old friend"
+    }
+  },
+  {
+    "id": "hskpdf-2-0343",
+    "hanzi": "老是",
+    "pinyin": "lǎoshì",
+    "meaning": {
+      "vi": "Luôn luôn, lúc nào cũng",
+      "en": "always; repeatedly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0344",
+    "hanzi": "离",
+    "pinyin": "lí",
+    "meaning": {
+      "vi": "Cách",
+      "en": "be a distance from"
+    }
+  },
+  {
+    "id": "hskpdf-2-0345",
+    "hanzi": "离开",
+    "pinyin": "líkāi",
+    "meaning": {
+      "vi": "Rời khỏi, rời xa",
+      "en": "leave"
+    }
+  },
+  {
+    "id": "hskpdf-2-0346",
+    "hanzi": "礼物",
+    "pinyin": "lǐwù",
+    "meaning": {
+      "vi": "Quà, quà tặng",
+      "en": "gift"
+    }
+  },
+  {
+    "id": "hskpdf-2-0347",
+    "hanzi": "里头",
+    "pinyin": "lǐtou",
+    "meaning": {
+      "vi": "Bên trong",
+      "en": "inside"
+    }
+  },
+  {
+    "id": "hskpdf-2-0348",
+    "hanzi": "理想",
+    "pinyin": "lǐxiǎng",
+    "meaning": {
+      "vi": "Lý tưởng",
+      "en": "ambition; ideal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0349",
+    "hanzi": "例如",
+    "pinyin": "lìrú",
+    "meaning": {
+      "vi": "Ví dụ như",
+      "en": "for example"
+    }
+  },
+  {
+    "id": "hskpdf-2-0350",
+    "hanzi": "例子",
+    "pinyin": "lì zi",
+    "meaning": {
+      "vi": "Ví dụ",
+      "en": "example"
+    }
+  },
+  {
+    "id": "hskpdf-2-0351",
+    "hanzi": "脸",
+    "pinyin": "liǎn",
+    "meaning": {
+      "vi": "Mặt",
+      "en": "face"
+    }
+  },
+  {
+    "id": "hskpdf-2-0352",
+    "hanzi": "练",
+    "pinyin": "liàn",
+    "meaning": {
+      "vi": "Luyện tập",
+      "en": "practise"
+    }
+  },
+  {
+    "id": "hskpdf-2-0353",
+    "hanzi": "练习",
+    "pinyin": "liànxí",
+    "meaning": {
+      "vi": "Luyện tập, rèn luyện",
+      "en": "practice"
+    }
+  },
+  {
+    "id": "hskpdf-2-0354",
+    "hanzi": "凉",
+    "pinyin": "liáng",
+    "meaning": {
+      "vi": "Mát mẻ",
+      "en": "cool"
+    }
+  },
+  {
+    "id": "hskpdf-2-0355",
+    "hanzi": "凉快",
+    "pinyin": "liángkuai",
+    "meaning": {
+      "vi": "Mát mẻ, dễ chịu",
+      "en": "pleasantly cool"
+    }
+  },
+  {
+    "id": "hskpdf-2-0357",
+    "hanzi": "亮",
+    "pinyin": "liàng",
+    "meaning": {
+      "vi": "Sáng",
+      "en": "bright"
+    }
+  },
+  {
+    "id": "hskpdf-2-0358",
+    "hanzi": "辆",
+    "pinyin": "liàng",
+    "meaning": {
+      "vi": "Lượng từ cho xe",
+      "en": "measure word for vehicles"
+    }
+  },
+  {
+    "id": "hskpdf-2-0359",
+    "hanzi": "零下",
+    "pinyin": "líng xià",
+    "meaning": {
+      "vi": "Dưới không độ",
+      "en": "below zero"
+    }
+  },
+  {
+    "id": "hskpdf-2-0360",
+    "hanzi": "留",
+    "pinyin": "liú",
+    "meaning": {
+      "vi": "Lưu lại, ở lại",
+      "en": "keep; stay"
+    }
+  },
+  {
+    "id": "hskpdf-2-0361",
+    "hanzi": "留下",
+    "pinyin": "liúxia",
+    "meaning": {
+      "vi": "Để lại, lưu lại",
+      "en": "leave behind"
+    }
+  },
+  {
+    "id": "hskpdf-2-0362",
+    "hanzi": "留学生",
+    "pinyin": "liúxuéshēng",
+    "meaning": {
+      "vi": "Du học sinh",
+      "en": "international student"
+    }
+  },
+  {
+    "id": "hskpdf-2-0363",
+    "hanzi": "流",
+    "pinyin": "liú",
+    "meaning": {
+      "vi": "Chảy",
+      "en": "flow"
+    }
+  },
+  {
+    "id": "hskpdf-2-0364",
+    "hanzi": "流利",
+    "pinyin": "liúlì",
+    "meaning": {
+      "vi": "Lưu loát, trôi chảy",
+      "en": "fluent"
+    }
+  },
+  {
+    "id": "hskpdf-2-0365",
+    "hanzi": "流行",
+    "pinyin": "liúxíng",
+    "meaning": {
+      "vi": "Thịnh hành, phổ biến",
+      "en": "popular; in fashion"
+    }
+  },
+  {
+    "id": "hskpdf-2-0366",
+    "hanzi": "路边",
+    "pinyin": "lù biān",
+    "meaning": {
+      "vi": "Ven đường",
+      "en": "roadside"
+    }
+  },
+  {
+    "id": "hskpdf-2-0367",
+    "hanzi": "旅客",
+    "pinyin": "lǚkè",
+    "meaning": {
+      "vi": "Khách du lịch",
+      "en": "traveller"
+    }
+  },
+  {
+    "id": "hskpdf-2-0368",
+    "hanzi": "旅行",
+    "pinyin": "lǚxíng",
+    "meaning": {
+      "vi": "Du lịch",
+      "en": "travel"
+    }
+  },
+  {
+    "id": "hskpdf-2-0369",
+    "hanzi": "旅游",
+    "pinyin": "lǚyóu",
+    "meaning": {
+      "vi": "Du lịch, du ngoạn",
+      "en": "tourism; travel for leisure"
+    }
+  },
+  {
+    "id": "hskpdf-2-0370",
+    "hanzi": "绿",
+    "pinyin": "lǜ",
+    "meaning": {
+      "vi": "Màu xanh lá cây; Chuyển xanh",
+      "en": "green"
+    }
+  },
+  {
+    "id": "hskpdf-2-0371",
+    "hanzi": "绿色",
+    "pinyin": "lǜsè",
+    "meaning": {
+      "vi": "Màu xanh lá cây; Xanh, sạch",
+      "en": "green colour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0372",
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "meaning": {
+      "vi": "Bán",
+      "en": "sell"
+    }
+  },
+  {
+    "id": "hskpdf-2-0373",
+    "hanzi": "满",
+    "pinyin": "mǎn",
+    "meaning": {
+      "vi": "Đầy, tràn đầy",
+      "en": "full; occupied"
+    }
+  },
+  {
+    "id": "hskpdf-2-0374",
+    "hanzi": "满意",
+    "pinyin": "mǎnyì",
+    "meaning": {
+      "vi": "Hài lòng, thỏa mãn",
+      "en": "satisfied"
+    }
+  },
+  {
+    "id": "hskpdf-2-0375",
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "meaning": {
+      "vi": "Mèo",
+      "en": "cat"
+    }
+  },
+  {
+    "id": "hskpdf-2-0376",
+    "hanzi": "米",
+    "pinyin": "mǐ",
+    "meaning": {
+      "vi": "Gạo",
+      "en": "rice"
+    }
+  },
+  {
+    "id": "hskpdf-2-0377",
+    "hanzi": "面",
+    "pinyin": "miàn",
+    "meaning": {
+      "vi": "Lượng từ cho cờ",
+      "en": "measure word for flags"
+    }
+  },
+  {
+    "id": "hskpdf-2-0378",
+    "hanzi": "面",
+    "pinyin": "miàn",
+    "meaning": {
+      "vi": "Mặt; phía của một vật",
+      "en": "side; surface"
+    }
+  },
+  {
+    "id": "hskpdf-2-0379",
+    "hanzi": "面前",
+    "pinyin": "miànqián",
+    "meaning": {
+      "vi": "Trước mặt",
+      "en": "in front of"
+    }
+  },
+  {
+    "id": "hskpdf-2-0380",
+    "hanzi": "名",
+    "pinyin": "míng",
+    "meaning": {
+      "vi": "Tên",
+      "en": "name"
+    }
+  },
+  {
+    "id": "hskpdf-2-0381",
+    "hanzi": "名称",
+    "pinyin": "míngchēng",
+    "meaning": {
+      "vi": "Danh xưng, tên gọi",
+      "en": "name; title"
+    }
+  },
+  {
+    "id": "hskpdf-2-0382",
+    "hanzi": "名单",
+    "pinyin": "míngdān",
+    "meaning": {
+      "vi": "Danh sách",
+      "en": "list of names"
+    }
+  },
+  {
+    "id": "hskpdf-2-0383",
+    "hanzi": "明星",
+    "pinyin": "míngxīng",
+    "meaning": {
+      "vi": "Ngôi sao, người nổi tiếng",
+      "en": "celebrity"
+    }
+  },
+  {
+    "id": "hskpdf-2-0384",
+    "hanzi": "目的",
+    "pinyin": "mùdì",
+    "meaning": {
+      "vi": "Mục đích",
+      "en": "purpose"
+    }
+  },
+  {
+    "id": "hskpdf-2-0385",
+    "hanzi": "拿出",
+    "pinyin": "náchū",
+    "meaning": {
+      "vi": "Lấy ra",
+      "en": "take out"
+    }
+  },
+  {
+    "id": "hskpdf-2-0386",
+    "hanzi": "拿到",
+    "pinyin": "ná dào",
+    "meaning": {
+      "vi": "Lấy được",
+      "en": "obtain; get"
+    }
+  },
+  {
+    "id": "hskpdf-2-0388",
+    "hanzi": "那会儿",
+    "pinyin": "nàhuìr",
+    "meaning": {
+      "vi": "Khi đó, lúc đó",
+      "en": "at that time"
+    }
+  },
+  {
+    "id": "hskpdf-2-0389",
+    "hanzi": "那么",
+    "pinyin": "nàme",
+    "meaning": {
+      "vi": "Như vậy, thế thì",
+      "en": "then; in that way"
+    }
+  },
+  {
+    "id": "hskpdf-2-0390",
+    "hanzi": "那时候",
+    "pinyin": "nà shí hou",
+    "meaning": {
+      "vi": "Khi đó, lúc đó",
+      "en": "at that time"
+    }
+  },
+  {
+    "id": "hskpdf-2-0391",
+    "hanzi": "那样",
+    "pinyin": "nàyàng",
+    "meaning": {
+      "vi": "Như vậy",
+      "en": "in that way"
+    }
+  },
+  {
+    "id": "hskpdf-2-0392",
+    "hanzi": "南方",
+    "pinyin": "nánfāng",
+    "meaning": {
+      "vi": "Miền nam",
+      "en": "the south"
+    }
+  },
+  {
+    "id": "hskpdf-2-0393",
+    "hanzi": "难过",
+    "pinyin": "nánguò",
+    "meaning": {
+      "vi": "Buồn, khó chịu",
+      "en": "sad; upset"
+    }
+  },
+  {
+    "id": "hskpdf-2-0394",
+    "hanzi": "难看",
+    "pinyin": "nánkàn",
+    "meaning": {
+      "vi": "Xấu, khó coi",
+      "en": "unpleasant to hear"
+    }
+  },
+  {
+    "id": "hskpdf-2-0395",
+    "hanzi": "难受",
+    "pinyin": "nánshòu",
+    "meaning": {
+      "vi": "Khó chịu",
+      "en": "feel unwell"
+    }
+  },
+  {
+    "id": "hskpdf-2-0396",
+    "hanzi": "难题",
+    "pinyin": "nántí",
+    "meaning": {
+      "vi": "Câu hỏi khó, vấn đề khó",
+      "en": "difficult question"
+    }
+  },
+  {
+    "id": "hskpdf-2-0397",
+    "hanzi": "难听",
+    "pinyin": "nántīng",
+    "meaning": {
+      "vi": "Khó nghe",
+      "en": "unattractive"
+    }
+  },
+  {
+    "id": "hskpdf-2-0398",
+    "hanzi": "能够",
+    "pinyin": "nénggòu",
+    "meaning": {
+      "vi": "Có thể",
+      "en": "be able to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0400",
+    "hanzi": "年轻",
+    "pinyin": "niánqīng",
+    "meaning": {
+      "vi": "Trẻ",
+      "en": "young"
+    }
+  },
+  {
+    "id": "hskpdf-2-0401",
+    "hanzi": "鸟",
+    "pinyin": "niǎo",
+    "meaning": {
+      "vi": "Con chim",
+      "en": "bird"
+    }
+  },
+  {
+    "id": "hskpdf-2-0402",
+    "hanzi": "弄",
+    "pinyin": "nòng",
+    "meaning": {
+      "vi": "Làm, gây ra",
+      "en": "do; handle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0403",
+    "hanzi": "努力",
+    "pinyin": "nǔlì",
+    "meaning": {
+      "vi": "Nỗ lực, cố gắng",
+      "en": "make an effort"
+    }
+  },
+  {
+    "id": "hskpdf-2-0404",
+    "hanzi": "爬",
+    "pinyin": "pá",
+    "meaning": {
+      "vi": "Leo, bò",
+      "en": "climb"
+    }
+  },
+  {
+    "id": "hskpdf-2-0405",
+    "hanzi": "爬山",
+    "pinyin": "páshān",
+    "meaning": {
+      "vi": "Leo núi",
+      "en": "climb a hill or mountain"
+    }
+  },
+  {
+    "id": "hskpdf-2-0406",
+    "hanzi": "怕",
+    "pinyin": "pà",
+    "meaning": {
+      "vi": "Sợ",
+      "en": "be afraid"
+    }
+  },
+  {
+    "id": "hskpdf-2-0407",
+    "hanzi": "排",
+    "pinyin": "pái",
+    "meaning": {
+      "vi": "Xếp hàng, sắp xếp; Hàng, dãy, băng",
+      "en": "row"
+    }
+  },
+  {
+    "id": "hskpdf-2-0408",
+    "hanzi": "排队",
+    "pinyin": "páiduì",
+    "meaning": {
+      "vi": "Xếp hàng",
+      "en": "queue"
+    }
+  },
+  {
+    "id": "hskpdf-2-0409",
+    "hanzi": "排球",
+    "pinyin": "páiqiú",
+    "meaning": {
+      "vi": "Bóng chuyền",
+      "en": "volleyball"
+    }
+  },
+  {
+    "id": "hskpdf-2-0410",
+    "hanzi": "碰",
+    "pinyin": "pèng",
+    "meaning": {
+      "vi": "Va chạm",
+      "en": "bump"
+    }
+  },
+  {
+    "id": "hskpdf-2-0411",
+    "hanzi": "碰到",
+    "pinyin": "pèngdào",
+    "meaning": {
+      "vi": "Gặp phải",
+      "en": "bump into"
+    }
+  },
+  {
+    "id": "hskpdf-2-0412",
+    "hanzi": "碰见",
+    "pinyin": "pèngjiàn",
+    "meaning": {
+      "vi": "Gặp gỡ",
+      "en": "meet by chance"
+    }
+  },
+  {
+    "id": "hskpdf-2-0413",
+    "hanzi": "篇",
+    "pinyin": "piān",
+    "meaning": {
+      "vi": "Lượng từ cho bài viết",
+      "en": "measure word for written pieces"
+    }
+  },
+  {
+    "id": "hskpdf-2-0414",
+    "hanzi": "便宜",
+    "pinyin": "piányi",
+    "meaning": {
+      "vi": "Rẻ",
+      "en": "inexpensive"
+    }
+  },
+  {
+    "id": "hskpdf-2-0415",
+    "hanzi": "片",
+    "pinyin": "piàn",
+    "meaning": {
+      "vi": "Miếng; lát",
+      "en": "slice; piece"
+    }
+  },
+  {
+    "id": "hskpdf-2-0417",
+    "hanzi": "平",
+    "pinyin": "píng",
+    "meaning": {
+      "vi": "Bằng phẳng",
+      "en": "flat; level"
+    }
+  },
+  {
+    "id": "hskpdf-2-0418",
+    "hanzi": "平安",
+    "pinyin": "píng'ān",
+    "meaning": {
+      "vi": "Bình an",
+      "en": "safe and sound"
+    }
+  },
+  {
+    "id": "hskpdf-2-0419",
+    "hanzi": "平常",
+    "pinyin": "píngcháng",
+    "meaning": {
+      "vi": "Bình thường",
+      "en": "ordinarily"
+    }
+  },
+  {
+    "id": "hskpdf-2-0420",
+    "hanzi": "平等",
+    "pinyin": "píngděng",
+    "meaning": {
+      "vi": "Bình đẳng",
+      "en": "equal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0421",
+    "hanzi": "平时",
+    "pinyin": "píngshí",
+    "meaning": {
+      "vi": "Thường ngày",
+      "en": "usually"
+    }
+  },
+  {
+    "id": "hskpdf-2-0422",
+    "hanzi": "瓶",
+    "pinyin": "píng",
+    "meaning": {
+      "vi": "Chai, lọ",
+      "en": "bottle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0423",
+    "hanzi": "瓶子",
+    "pinyin": "píngzi",
+    "meaning": {
+      "vi": "Chai, lọ",
+      "en": "bottle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0424",
+    "hanzi": "普通",
+    "pinyin": "pǔtōng",
+    "meaning": {
+      "vi": "Bình thường",
+      "en": "ordinary"
+    }
+  },
+  {
+    "id": "hskpdf-2-0425",
+    "hanzi": "普通话",
+    "pinyin": "pǔtōnghuà",
+    "meaning": {
+      "vi": "Tiếng phổ thông",
+      "en": "Mandarin Chinese"
+    }
+  },
+  {
+    "id": "hskpdf-2-0426",
+    "hanzi": "其他",
+    "pinyin": "qítā",
+    "meaning": {
+      "vi": "Khác, những cái khác",
+      "en": "other"
+    }
+  },
+  {
+    "id": "hskpdf-2-0427",
+    "hanzi": "其中",
+    "pinyin": "qízhōng",
+    "meaning": {
+      "vi": "Trong đó",
+      "en": "among them"
+    }
+  },
+  {
+    "id": "hskpdf-2-0428",
+    "hanzi": "骑",
+    "pinyin": "qí",
+    "meaning": {
+      "vi": "Cưỡi (xe, ngựa)",
+      "en": "ride"
+    }
+  },
+  {
+    "id": "hskpdf-2-0429",
+    "hanzi": "骑车",
+    "pinyin": "qí chē",
+    "meaning": {
+      "vi": "Đi xe (đạp, máy)",
+      "en": "ride a bicycle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0430",
+    "hanzi": "起飞",
+    "pinyin": "qǐfēi",
+    "meaning": {
+      "vi": "Cất cánh",
+      "en": "take off"
+    }
+  },
+  {
+    "id": "hskpdf-2-0431",
+    "hanzi": "气",
+    "pinyin": "qì",
+    "meaning": {
+      "vi": "Khí; yếu tố trong các từ 天气 và 空气",
+      "en": "air; element in weather words"
+    }
+  },
+  {
+    "id": "hskpdf-2-0432",
+    "hanzi": "气温",
+    "pinyin": "qì wēn",
+    "meaning": {
+      "vi": "Nhiệt độ",
+      "en": "air temperature"
+    }
+  },
+  {
+    "id": "hskpdf-2-0433",
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "meaning": {
+      "vi": "Một nghìn",
+      "en": "one thousand"
+    }
+  },
+  {
+    "id": "hskpdf-2-0434",
+    "hanzi": "千克",
+    "pinyin": "qiānkè",
+    "meaning": {
+      "vi": "Kilogram (kg)",
+      "en": "kilogram"
+    }
+  },
+  {
+    "id": "hskpdf-2-0435",
+    "hanzi": "前年",
+    "pinyin": "qiánnián",
+    "meaning": {
+      "vi": "Năm kia",
+      "en": "the year before last"
+    }
+  },
+  {
+    "id": "hskpdf-2-0436",
+    "hanzi": "墙",
+    "pinyin": "qiáng",
+    "meaning": {
+      "vi": "Bức tường",
+      "en": "wall"
+    }
+  },
+  {
+    "id": "hskpdf-2-0437",
+    "hanzi": "青年",
+    "pinyin": "qīngnián",
+    "meaning": {
+      "vi": "Thanh niên",
+      "en": "young adult"
+    }
+  },
+  {
+    "id": "hskpdf-2-0438",
+    "hanzi": "青少年",
+    "pinyin": "qīng-shàonián",
+    "meaning": {
+      "vi": "Thanh thiếu niên",
+      "en": "young people and teenagers"
+    }
+  },
+  {
+    "id": "hskpdf-2-0439",
+    "hanzi": "轻",
+    "pinyin": "qīng",
+    "meaning": {
+      "vi": "Nhẹ",
+      "en": "light in weight"
+    }
+  },
+  {
+    "id": "hskpdf-2-0440",
+    "hanzi": "清楚",
+    "pinyin": "qīng chu",
+    "meaning": {
+      "vi": "Rõ ràng",
+      "en": "clear"
+    }
+  },
+  {
+    "id": "hskpdf-2-0441",
+    "hanzi": "晴",
+    "pinyin": "qíng",
+    "meaning": {
+      "vi": "Trời trong, trời quang",
+      "en": "clear weather"
+    }
+  },
+  {
+    "id": "hskpdf-2-0442",
+    "hanzi": "晴天",
+    "pinyin": "qíngtiān",
+    "meaning": {
+      "vi": "Ngày nắng",
+      "en": "sunny day"
+    }
+  },
+  {
+    "id": "hskpdf-2-0443",
+    "hanzi": "请客",
+    "pinyin": "qǐngkè",
+    "meaning": {
+      "vi": "Mời khách",
+      "en": "treat someone to a meal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0444",
+    "hanzi": "请求",
+    "pinyin": "qǐng qiú",
+    "meaning": {
+      "vi": "Yêu cầu, xin ý kiến, đề nghị",
+      "en": "ask for help; request"
+    }
+  },
+  {
+    "id": "hskpdf-2-0445",
+    "hanzi": "秋天",
+    "pinyin": "qiūtiān",
+    "meaning": {
+      "vi": "Mùa thu",
+      "en": "autumn"
+    }
+  },
+  {
+    "id": "hskpdf-2-0447",
+    "hanzi": "球场",
+    "pinyin": "qiúchǎng",
+    "meaning": {
+      "vi": "Sân bóng",
+      "en": "sports court"
+    }
+  },
+  {
+    "id": "hskpdf-2-0448",
+    "hanzi": "球队",
+    "pinyin": "qiúduì",
+    "meaning": {
+      "vi": "Đội bóng",
+      "en": "sports team"
+    }
+  },
+  {
+    "id": "hskpdf-2-0449",
+    "hanzi": "球鞋",
+    "pinyin": "qiúxié",
+    "meaning": {
+      "vi": "Giày thể thao",
+      "en": "sports shoes"
+    }
+  },
+  {
+    "id": "hskpdf-2-0450",
+    "hanzi": "取",
+    "pinyin": "qǔ",
+    "meaning": {
+      "vi": "Lấy, rút",
+      "en": "take; retrieve"
+    }
+  },
+  {
+    "id": "hskpdf-2-0451",
+    "hanzi": "取得",
+    "pinyin": "qǔdé",
+    "meaning": {
+      "vi": "Đạt được",
+      "en": "achieve"
+    }
+  },
+  {
+    "id": "hskpdf-2-0452",
+    "hanzi": "全",
+    "pinyin": "quán",
+    "meaning": {
+      "vi": "Toàn bộ",
+      "en": "all; whole"
+    }
+  },
+  {
+    "id": "hskpdf-2-0453",
+    "hanzi": "全部",
+    "pinyin": "quánbù",
+    "meaning": {
+      "vi": "Toàn bộ",
+      "en": "all"
+    }
+  },
+  {
+    "id": "hskpdf-2-0454",
+    "hanzi": "全国",
+    "pinyin": "quánguó",
+    "meaning": {
+      "vi": "Toàn quốc",
+      "en": "nationwide"
+    }
+  },
+  {
+    "id": "hskpdf-2-0455",
+    "hanzi": "全家",
+    "pinyin": "quánjiā",
+    "meaning": {
+      "vi": "Cả nhà, cả gia đình",
+      "en": "the whole family"
+    }
+  },
+  {
+    "id": "hskpdf-2-0456",
+    "hanzi": "全年",
+    "pinyin": "quánnián",
+    "meaning": {
+      "vi": "Cả năm",
+      "en": "whole year"
+    }
+  },
+  {
+    "id": "hskpdf-2-0457",
+    "hanzi": "全身",
+    "pinyin": "quánshēn",
+    "meaning": {
+      "vi": "Toàn thân, cả người",
+      "en": "whole body"
+    }
+  },
+  {
+    "id": "hskpdf-2-0458",
+    "hanzi": "全体",
+    "pinyin": "quántǐ",
+    "meaning": {
+      "vi": "Toàn thể",
+      "en": "all members"
+    }
+  },
+  {
+    "id": "hskpdf-2-0459",
+    "hanzi": "让",
+    "pinyin": "ràng",
+    "meaning": {
+      "vi": "Làm cho, khiến cho",
+      "en": "let; make someone"
+    }
+  },
+  {
+    "id": "hskpdf-2-0460",
+    "hanzi": "然后",
+    "pinyin": "ránhòu",
+    "meaning": {
+      "vi": "Sau đó",
+      "en": "then"
+    }
+  },
+  {
+    "id": "hskpdf-2-0461",
+    "hanzi": "热情",
+    "pinyin": "rèqíng",
+    "meaning": {
+      "vi": "Nhiệt tình",
+      "en": "warm and welcoming"
+    }
+  },
+  {
+    "id": "hskpdf-2-0462",
+    "hanzi": "人口",
+    "pinyin": "rénkǒu",
+    "meaning": {
+      "vi": "Dân số",
+      "en": "population"
+    }
+  },
+  {
+    "id": "hskpdf-2-0463",
+    "hanzi": "人们",
+    "pinyin": "rénmen",
+    "meaning": {
+      "vi": "Mọi người",
+      "en": "people"
+    }
+  },
+  {
+    "id": "hskpdf-2-0464",
+    "hanzi": "人数",
+    "pinyin": "rénshù",
+    "meaning": {
+      "vi": "Số người, sĩ số, số lượng người",
+      "en": "number of people"
+    }
+  },
+  {
+    "id": "hskpdf-2-0465",
+    "hanzi": "认为",
+    "pinyin": "rènwéi",
+    "meaning": {
+      "vi": "Cho rằng, nghĩ rằng",
+      "en": "think; consider"
+    }
+  },
+  {
+    "id": "hskpdf-2-0466",
+    "hanzi": "日报",
+    "pinyin": "rìbào",
+    "meaning": {
+      "vi": "Nhật báo, báo hằng ngày",
+      "en": "daily newspaper"
+    }
+  },
+  {
+    "id": "hskpdf-2-0467",
+    "hanzi": "日子",
+    "pinyin": "rìzi",
+    "meaning": {
+      "vi": "Ngày, cuộc sống",
+      "en": "day; days of life"
+    }
+  },
+  {
+    "id": "hskpdf-2-0468",
+    "hanzi": "如果",
+    "pinyin": "rúguǒ",
+    "meaning": {
+      "vi": "Nếu như",
+      "en": "if"
+    }
+  },
+  {
+    "id": "hskpdf-2-0470",
+    "hanzi": "商量",
+    "pinyin": "shāng liang",
+    "meaning": {
+      "vi": "Thương lượng, bàn bạc",
+      "en": "discuss"
+    }
+  },
+  {
+    "id": "hskpdf-2-0471",
+    "hanzi": "商人",
+    "pinyin": "shāngrén",
+    "meaning": {
+      "vi": "Thương nhân, doanh nhân",
+      "en": "merchant"
+    }
+  },
+  {
+    "id": "hskpdf-2-0472",
+    "hanzi": "上周",
+    "pinyin": "shàng zhōu",
+    "meaning": {
+      "vi": "Tuần trước",
+      "en": "last week"
+    }
+  },
+  {
+    "id": "hskpdf-2-0473",
+    "hanzi": "少数",
+    "pinyin": "shǎoshù",
+    "meaning": {
+      "vi": "Số ít, thiểu số",
+      "en": "minority"
+    }
+  },
+  {
+    "id": "hskpdf-2-0474",
+    "hanzi": "少年",
+    "pinyin": "shàonián",
+    "meaning": {
+      "vi": "Thiếu niên, thanh thiếu niên",
+      "en": "teenager"
+    }
+  },
+  {
+    "id": "hskpdf-2-0475",
+    "hanzi": "身边",
+    "pinyin": "shēnbiān",
+    "meaning": {
+      "vi": "Bên cạnh, bên người",
+      "en": "at one’s side"
+    }
+  },
+  {
+    "id": "hskpdf-2-0476",
+    "hanzi": "什么样",
+    "pinyin": "shénmeyàng",
+    "meaning": {
+      "vi": "Như thế nào, loại nào",
+      "en": "what kind"
+    }
+  },
+  {
+    "id": "hskpdf-2-0477",
+    "hanzi": "生",
+    "pinyin": "shēng",
+    "meaning": {
+      "vi": "Sinh, sinh ra",
+      "en": "be born"
+    }
+  },
+  {
+    "id": "hskpdf-2-0478",
+    "hanzi": "生词",
+    "pinyin": "shēngcí",
+    "meaning": {
+      "vi": "Từ mới",
+      "en": "new word"
+    }
+  },
+  {
+    "id": "hskpdf-2-0479",
+    "hanzi": "生活",
+    "pinyin": "shēnghuó",
+    "meaning": {
+      "vi": "Cuộc sống, sinh hoạt",
+      "en": "life; daily living"
+    }
+  },
+  {
+    "id": "hskpdf-2-0480",
+    "hanzi": "声音",
+    "pinyin": "shēngyīn",
+    "meaning": {
+      "vi": "Âm thanh, giọng nói",
+      "en": "sound; voice"
+    }
+  },
+  {
+    "id": "hskpdf-2-0481",
+    "hanzi": "省",
+    "pinyin": "shěng",
+    "meaning": {
+      "vi": "Tỉnh",
+      "en": "province"
+    }
+  },
+  {
+    "id": "hskpdf-2-0482",
+    "hanzi": "省",
+    "pinyin": "shěng",
+    "meaning": {
+      "vi": "Tiết kiệm",
+      "en": "save; economise"
+    }
+  },
+  {
+    "id": "hskpdf-2-0483",
+    "hanzi": "十分",
+    "pinyin": "shífēn",
+    "meaning": {
+      "vi": "Rất, vô cùng",
+      "en": "very"
+    }
+  },
+  {
+    "id": "hskpdf-2-0484",
+    "hanzi": "实际",
+    "pinyin": "shíjì",
+    "meaning": {
+      "vi": "Thực tế",
+      "en": "actual; in reality"
+    }
+  },
+  {
+    "id": "hskpdf-2-0485",
+    "hanzi": "实习",
+    "pinyin": "shíxí",
+    "meaning": {
+      "vi": "Thực tập",
+      "en": "work experience; internship"
+    }
+  },
+  {
+    "id": "hskpdf-2-0486",
+    "hanzi": "实现",
+    "pinyin": "shíxiàn",
+    "meaning": {
+      "vi": "Thực hiện",
+      "en": "realise an aim"
+    }
+  },
+  {
+    "id": "hskpdf-2-0487",
+    "hanzi": "实在",
+    "pinyin": "shí zài",
+    "meaning": {
+      "vi": "Thật sự; quả thực",
+      "en": "really; indeed"
+    }
+  },
+  {
+    "id": "hskpdf-2-0488",
+    "hanzi": "实在",
+    "pinyin": "shí zai",
+    "meaning": {
+      "vi": "Thật thà; làm việc chắc chắn",
+      "en": "honest; dependable in work"
+    }
+  },
+  {
+    "id": "hskpdf-2-0489",
+    "hanzi": "食物",
+    "pinyin": "shíwù",
+    "meaning": {
+      "vi": "Thức ăn, thực phẩm",
+      "en": "food"
+    }
+  },
+  {
+    "id": "hskpdf-2-0490",
+    "hanzi": "使用",
+    "pinyin": "shǐyòng",
+    "meaning": {
+      "vi": "Sử dụng",
+      "en": "use"
+    }
+  },
+  {
+    "id": "hskpdf-2-0491",
+    "hanzi": "市",
+    "pinyin": "shì",
+    "meaning": {
+      "vi": "Thành phố, thị trấn",
+      "en": "city"
+    }
+  },
+  {
+    "id": "hskpdf-2-0492",
+    "hanzi": "市长",
+    "pinyin": "shìzhǎng",
+    "meaning": {
+      "vi": "Thị trưởng",
+      "en": "mayor"
+    }
+  },
+  {
+    "id": "hskpdf-2-0493",
+    "hanzi": "事情",
+    "pinyin": "shì qing",
+    "meaning": {
+      "vi": "Sự việc, chuyện",
+      "en": "matter; affair"
+    }
+  },
+  {
+    "id": "hskpdf-2-0494",
+    "hanzi": "收",
+    "pinyin": "shōu",
+    "meaning": {
+      "vi": "Nhận, thu",
+      "en": "collect; put away"
+    }
+  },
+  {
+    "id": "hskpdf-2-0495",
+    "hanzi": "收到",
+    "pinyin": "shōudào",
+    "meaning": {
+      "vi": "Nhận được",
+      "en": "receive"
+    }
+  },
+  {
+    "id": "hskpdf-2-0496",
+    "hanzi": "收入",
+    "pinyin": "shōurù",
+    "meaning": {
+      "vi": "Thu nhập",
+      "en": "income"
+    }
+  },
+  {
+    "id": "hskpdf-2-0497",
+    "hanzi": "手表",
+    "pinyin": "shǒubiǎo",
+    "meaning": {
+      "vi": "Đồng hồ đeo tay",
+      "en": "watch"
+    }
+  },
+  {
+    "id": "hskpdf-2-0498",
+    "hanzi": "受到",
+    "pinyin": "shòudào",
+    "meaning": {
+      "vi": "Nhận được",
+      "en": "receive help or an effect"
+    }
+  },
+  {
+    "id": "hskpdf-2-0499",
+    "hanzi": "舒服",
+    "pinyin": "shūfu",
+    "meaning": {
+      "vi": "Thoải mái",
+      "en": "comfortable"
+    }
+  },
+  {
+    "id": "hskpdf-2-0500",
+    "hanzi": "熟",
+    "pinyin": "shú",
+    "meaning": {
+      "vi": "Quen thuộc; Chín (trái cây)",
+      "en": "cooked"
+    }
+  },
+  {
+    "id": "hskpdf-2-0501",
+    "hanzi": "数",
+    "pinyin": "shǔ",
+    "meaning": {
+      "vi": "Đếm",
+      "en": "count"
+    }
+  },
+  {
+    "id": "hskpdf-2-0502",
+    "hanzi": "数字",
+    "pinyin": "shùzì",
+    "meaning": {
+      "vi": "Chữ số",
+      "en": "digit; numeral"
+    }
+  },
+  {
+    "id": "hskpdf-2-0503",
+    "hanzi": "水平",
+    "pinyin": "shuǐpíng",
+    "meaning": {
+      "vi": "Trình độ",
+      "en": "proficiency level"
+    }
+  },
+  {
+    "id": "hskpdf-2-0504",
+    "hanzi": "顺利",
+    "pinyin": "shùnlì",
+    "meaning": {
+      "vi": "Thuận lợi",
+      "en": "go smoothly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0505",
+    "hanzi": "说明",
+    "pinyin": "shuōmíng",
+    "meaning": {
+      "vi": "Giải thích",
+      "en": "explain"
+    }
+  },
+  {
+    "id": "hskpdf-2-0506",
+    "hanzi": "司机",
+    "pinyin": "sījī",
+    "meaning": {
+      "vi": "Tài xế",
+      "en": "driver"
+    }
+  },
+  {
+    "id": "hskpdf-2-0507",
+    "hanzi": "送到",
+    "pinyin": "sòngdào",
+    "meaning": {
+      "vi": "Gửi đến, đưa đến",
+      "en": "deliver to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0508",
+    "hanzi": "送给",
+    "pinyin": "sòng gěi",
+    "meaning": {
+      "vi": "Tặng cho",
+      "en": "give as a gift"
+    }
+  },
+  {
+    "id": "hskpdf-2-0509",
+    "hanzi": "算",
+    "pinyin": "suàn",
+    "meaning": {
+      "vi": "Đếm, tính toán xem như, coi là thôi, bỏ đi",
+      "en": "count as; consider"
+    }
+  },
+  {
+    "id": "hskpdf-2-0510",
+    "hanzi": "虽然",
+    "pinyin": "suīrán",
+    "meaning": {
+      "vi": "Mặc dù",
+      "en": "although"
+    }
+  },
+  {
+    "id": "hskpdf-2-0511",
+    "hanzi": "随便",
+    "pinyin": "suíbiàn",
+    "meaning": {
+      "vi": "Tùy tiện, tùy ý",
+      "en": "as one wishes"
+    }
+  },
+  {
+    "id": "hskpdf-2-0512",
+    "hanzi": "随时",
+    "pinyin": "suíshí",
+    "meaning": {
+      "vi": "Bất cứ lúc nào",
+      "en": "at any time"
+    }
+  },
+  {
+    "id": "hskpdf-2-0513",
+    "hanzi": "所以",
+    "pinyin": "suǒyǐ",
+    "meaning": {
+      "vi": "Cho nên, vậy nên, vì vậy",
+      "en": "therefore"
+    }
+  },
+  {
+    "id": "hskpdf-2-0514",
+    "hanzi": "所有",
+    "pinyin": "suǒyǒu",
+    "meaning": {
+      "vi": "Tất cả",
+      "en": "all"
+    }
+  },
+  {
+    "id": "hskpdf-2-0515",
+    "hanzi": "它",
+    "pinyin": "tā",
+    "meaning": {
+      "vi": "Nó (chỉ đồ vật, động vật)",
+      "en": "it"
+    }
+  },
+  {
+    "id": "hskpdf-2-0516",
+    "hanzi": "它们",
+    "pinyin": "tāmen",
+    "meaning": {
+      "vi": "Chúng, bọn chúng (chỉ đồ vật, động vật số nhiều)",
+      "en": "they, for nonhuman referents"
+    }
+  },
+  {
+    "id": "hskpdf-2-0517",
+    "hanzi": "太太",
+    "pinyin": "tàitai",
+    "meaning": {
+      "vi": "Bà, vợ",
+      "en": "lady; wife"
+    }
+  },
+  {
+    "id": "hskpdf-2-0518",
+    "hanzi": "太阳",
+    "pinyin": "tài yang",
+    "meaning": {
+      "vi": "Mặt trời",
+      "en": "sun"
+    }
+  },
+  {
+    "id": "hskpdf-2-0519",
+    "hanzi": "态度",
+    "pinyin": "tài du",
+    "meaning": {
+      "vi": "Thái độ",
+      "en": "attitude"
+    }
+  },
+  {
+    "id": "hskpdf-2-0520",
+    "hanzi": "讨论",
+    "pinyin": "tǎolùn",
+    "meaning": {
+      "vi": "Thảo luận",
+      "en": "discussion"
+    }
+  },
+  {
+    "id": "hskpdf-2-0521",
+    "hanzi": "套",
+    "pinyin": "tào",
+    "meaning": {
+      "vi": "Bộ (quần áo, sách, đồ vật)",
+      "en": "set of things"
+    }
+  },
+  {
+    "id": "hskpdf-2-0522",
+    "hanzi": "特别",
+    "pinyin": "tèbié",
+    "meaning": {
+      "vi": "Đặc biệt, vô cùng, rất; Đặc biệt",
+      "en": "especially"
+    }
+  },
+  {
+    "id": "hskpdf-2-0523",
+    "hanzi": "特点",
+    "pinyin": "tèdiǎn",
+    "meaning": {
+      "vi": "Đặc điểm",
+      "en": "characteristic"
+    }
+  },
+  {
+    "id": "hskpdf-2-0524",
+    "hanzi": "疼",
+    "pinyin": "téng",
+    "meaning": {
+      "vi": "Đau",
+      "en": "hurt"
+    }
+  },
+  {
+    "id": "hskpdf-2-0525",
+    "hanzi": "提",
+    "pinyin": "tí",
+    "meaning": {
+      "vi": "Nêu ra, đề xuất",
+      "en": "raise a point"
+    }
+  },
+  {
+    "id": "hskpdf-2-0526",
+    "hanzi": "提出",
+    "pinyin": "tíchū",
+    "meaning": {
+      "vi": "Đề xuất, đưa ra",
+      "en": "propose"
+    }
+  },
+  {
+    "id": "hskpdf-2-0527",
+    "hanzi": "提到",
+    "pinyin": "tídào",
+    "meaning": {
+      "vi": "Nhắc đến, đề cập đến",
+      "en": "mention"
+    }
+  },
+  {
+    "id": "hskpdf-2-0528",
+    "hanzi": "提高",
+    "pinyin": "tígāo",
+    "meaning": {
+      "vi": "Nâng cao, cải thiện",
+      "en": "improve"
+    }
+  },
+  {
+    "id": "hskpdf-2-0529",
+    "hanzi": "题",
+    "pinyin": "tí",
+    "meaning": {
+      "vi": "Câu hỏi, đề bài",
+      "en": "question"
+    }
+  },
+  {
+    "id": "hskpdf-2-0530",
+    "hanzi": "体育",
+    "pinyin": "tǐyù",
+    "meaning": {
+      "vi": "Thể thao",
+      "en": "physical education; sport"
+    }
+  },
+  {
+    "id": "hskpdf-2-0531",
+    "hanzi": "体育场",
+    "pinyin": "tǐyùchǎng",
+    "meaning": {
+      "vi": "Sân vận động",
+      "en": "stadium"
+    }
+  },
+  {
+    "id": "hskpdf-2-0532",
+    "hanzi": "体育馆",
+    "pinyin": "tǐyùguǎn",
+    "meaning": {
+      "vi": "Nhà thi đấu thể thao",
+      "en": "sports hall"
+    }
+  },
+  {
+    "id": "hskpdf-2-0533",
+    "hanzi": "天上",
+    "pinyin": "tiānshàng",
+    "meaning": {
+      "vi": "Trên trời",
+      "en": "in the sky"
+    }
+  },
+  {
+    "id": "hskpdf-2-0534",
+    "hanzi": "条",
+    "pinyin": "tiáo",
+    "meaning": {
+      "vi": "Lượng từ cho vật dài, đường, tin nhắn",
+      "en": "measure word for roads and long things"
+    }
+  },
+  {
+    "id": "hskpdf-2-0535",
+    "hanzi": "条件",
+    "pinyin": "tiáojiàn",
+    "meaning": {
+      "vi": "Điều kiện",
+      "en": "condition"
+    }
+  },
+  {
+    "id": "hskpdf-2-0536",
+    "hanzi": "听讲",
+    "pinyin": "tīngjiǎng",
+    "meaning": {
+      "vi": "Nghe giảng",
+      "en": "listen to a lesson"
+    }
+  },
+  {
+    "id": "hskpdf-2-0537",
+    "hanzi": "听说",
+    "pinyin": "tīngshuō",
+    "meaning": {
+      "vi": "Nghe nói",
+      "en": "hear that"
+    }
+  },
+  {
+    "id": "hskpdf-2-0538",
+    "hanzi": "停",
+    "pinyin": "tíng",
+    "meaning": {
+      "vi": "Dừng lại",
+      "en": "stop"
+    }
+  },
+  {
+    "id": "hskpdf-2-0539",
+    "hanzi": "停车",
+    "pinyin": "tíngchē",
+    "meaning": {
+      "vi": "Đỗ xe",
+      "en": "park a vehicle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0540",
+    "hanzi": "停车场",
+    "pinyin": "tíngchēchǎng",
+    "meaning": {
+      "vi": "Bãi đỗ xe",
+      "en": "car park"
+    }
+  },
+  {
+    "id": "hskpdf-2-0541",
+    "hanzi": "挺",
+    "pinyin": "tǐng",
+    "meaning": {
+      "vi": "Rất, khá",
+      "en": "quite; rather"
+    }
+  },
+  {
+    "id": "hskpdf-2-0542",
+    "hanzi": "挺好",
+    "pinyin": "tǐng hǎo",
+    "meaning": {
+      "vi": "Khá tốt",
+      "en": "quite good"
+    }
+  },
+  {
+    "id": "hskpdf-2-0543",
+    "hanzi": "通",
+    "pinyin": "tōng",
+    "meaning": {
+      "vi": "Thông, thông suốt",
+      "en": "connect; get through"
+    }
+  },
+  {
+    "id": "hskpdf-2-0544",
+    "hanzi": "通过",
+    "pinyin": "tōngguò",
+    "meaning": {
+      "vi": "Thông qua",
+      "en": "pass an exam"
+    }
+  },
+  {
+    "id": "hskpdf-2-0545",
+    "hanzi": "通知",
+    "pinyin": "tōngzhī",
+    "meaning": {
+      "vi": "Thông báo; Báo tin, báo cho biết, thông tri",
+      "en": "notify"
+    }
+  },
+  {
+    "id": "hskpdf-2-0546",
+    "hanzi": "同时",
+    "pinyin": "tóngshí",
+    "meaning": {
+      "vi": "Đồng thời",
+      "en": "at the same time"
+    }
+  },
+  {
+    "id": "hskpdf-2-0547",
+    "hanzi": "同事",
+    "pinyin": "tóngshì",
+    "meaning": {
+      "vi": "Đồng nghiệp",
+      "en": "colleague"
+    }
+  },
+  {
+    "id": "hskpdf-2-0548",
+    "hanzi": "同样",
+    "pinyin": "tóngyàng",
+    "meaning": {
+      "vi": "Giống nhau",
+      "en": "the same"
+    }
+  },
+  {
+    "id": "hskpdf-2-0549",
+    "hanzi": "头",
+    "pinyin": "tóu",
+    "meaning": {
+      "vi": "Đầu",
+      "en": "head"
+    }
+  },
+  {
+    "id": "hskpdf-2-0550",
+    "hanzi": "头",
+    "pinyin": "tou",
+    "meaning": {
+      "vi": "Yếu tố đọc nhẹ chỉ phía, bên trong 里头",
+      "en": "neutral-tone location suffix in 里头"
+    }
+  },
+  {
+    "id": "hskpdf-2-0551",
+    "hanzi": "头发",
+    "pinyin": "tóufa",
+    "meaning": {
+      "vi": "Tóc",
+      "en": "hair"
+    }
+  },
+  {
+    "id": "hskpdf-2-0552",
+    "hanzi": "图片",
+    "pinyin": "túpiàn",
+    "meaning": {
+      "vi": "Hình ảnh",
+      "en": "picture"
+    }
+  },
+  {
+    "id": "hskpdf-2-0553",
+    "hanzi": "推",
+    "pinyin": "tuī",
+    "meaning": {
+      "vi": "Đẩy",
+      "en": "push"
+    }
+  },
+  {
+    "id": "hskpdf-2-0554",
+    "hanzi": "腿",
+    "pinyin": "tuǐ",
+    "meaning": {
+      "vi": "Chân",
+      "en": "leg"
+    }
+  },
+  {
+    "id": "hskpdf-2-0555",
+    "hanzi": "外地",
+    "pinyin": "wàidì",
+    "meaning": {
+      "vi": "Ngoại tỉnh, nơi khác",
+      "en": "away from home; elsewhere"
+    }
+  },
+  {
+    "id": "hskpdf-2-0556",
+    "hanzi": "外卖",
+    "pinyin": "wàimài",
+    "meaning": {
+      "vi": "Đồ ăn mang đi",
+      "en": "takeaway food"
+    }
+  },
+  {
+    "id": "hskpdf-2-0557",
+    "hanzi": "完",
+    "pinyin": "wán",
+    "meaning": {
+      "vi": "Xong, hoàn thành",
+      "en": "finish"
+    }
+  },
+  {
+    "id": "hskpdf-2-0558",
+    "hanzi": "完成",
+    "pinyin": "wánchéng",
+    "meaning": {
+      "vi": "Hoàn thành",
+      "en": "complete"
+    }
+  },
+  {
+    "id": "hskpdf-2-0559",
+    "hanzi": "完全",
+    "pinyin": "wánquán",
+    "meaning": {
+      "vi": "Hoàn toàn",
+      "en": "completely"
+    }
+  },
+  {
+    "id": "hskpdf-2-0560",
+    "hanzi": "晚安",
+    "pinyin": "wǎn’ān",
+    "meaning": {
+      "vi": "Chúc ngủ ngon",
+      "en": "good night"
+    }
+  },
+  {
+    "id": "hskpdf-2-0561",
+    "hanzi": "晚报",
+    "pinyin": "wǎnbào",
+    "meaning": {
+      "vi": "Báo buổi tối",
+      "en": "evening newspaper"
+    }
+  },
+  {
+    "id": "hskpdf-2-0562",
+    "hanzi": "晚餐",
+    "pinyin": "wǎncān",
+    "meaning": {
+      "vi": "Bữa tối",
+      "en": "dinner"
+    }
+  },
+  {
+    "id": "hskpdf-2-0563",
+    "hanzi": "晚会",
+    "pinyin": "wǎnhuì",
+    "meaning": {
+      "vi": "Tiệc tối",
+      "en": "evening gathering"
+    }
+  },
+  {
+    "id": "hskpdf-2-0564",
+    "hanzi": "碗",
+    "pinyin": "wǎn",
+    "meaning": {
+      "vi": "Cái bát",
+      "en": "bowl"
+    }
+  },
+  {
+    "id": "hskpdf-2-0565",
+    "hanzi": "万",
+    "pinyin": "wàn",
+    "meaning": {
+      "vi": "Mười nghìn",
+      "en": "ten thousand"
+    }
+  },
+  {
+    "id": "hskpdf-2-0566",
+    "hanzi": "网",
+    "pinyin": "wǎng",
+    "meaning": {
+      "vi": "Lưới (đánh bắt cá, chim) mạng, mạng lưới, hệ thống",
+      "en": "network; internet"
+    }
+  },
+  {
+    "id": "hskpdf-2-0567",
+    "hanzi": "网球",
+    "pinyin": "wǎngqiú",
+    "meaning": {
+      "vi": "Quần vợt",
+      "en": "tennis"
+    }
+  },
+  {
+    "id": "hskpdf-2-0568",
+    "hanzi": "网站",
+    "pinyin": "wǎngzhàn",
+    "meaning": {
+      "vi": "Trang web",
+      "en": "website"
+    }
+  },
+  {
+    "id": "hskpdf-2-0569",
+    "hanzi": "往",
+    "pinyin": "wǎng",
+    "meaning": {
+      "vi": "Hướng về",
+      "en": "towards"
+    }
+  },
+  {
+    "id": "hskpdf-2-0570",
+    "hanzi": "为",
+    "pinyin": "wèi",
+    "meaning": {
+      "vi": "Cho; vì lợi ích của",
+      "en": "for; for the benefit of"
+    }
+  },
+  {
+    "id": "hskpdf-2-0571",
+    "hanzi": "为什么",
+    "pinyin": "wèi shénme",
+    "meaning": {
+      "vi": "Tại sao",
+      "en": "why"
+    }
+  },
+  {
+    "id": "hskpdf-2-0572",
+    "hanzi": "位",
+    "pinyin": "wèi",
+    "meaning": {
+      "vi": "Lượng từ lịch sự cho người",
+      "en": "respectful measure word for people"
+    }
+  },
+  {
+    "id": "hskpdf-2-0573",
+    "hanzi": "味道",
+    "pinyin": "wèi dao",
+    "meaning": {
+      "vi": "Hương vị",
+      "en": "flavour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0574",
+    "hanzi": "喂",
+    "pinyin": "wèi",
+    "meaning": {
+      "vi": "A lô",
+      "en": "hello on the phone"
+    }
+  },
+  {
+    "id": "hskpdf-2-0575",
+    "hanzi": "温度",
+    "pinyin": "wēndù",
+    "meaning": {
+      "vi": "Nhiệt độ",
+      "en": "temperature"
+    }
+  },
+  {
+    "id": "hskpdf-2-0577",
+    "hanzi": "问路",
+    "pinyin": "wènlù",
+    "meaning": {
+      "vi": "Hỏi đường",
+      "en": "ask directions"
+    }
+  },
+  {
+    "id": "hskpdf-2-0578",
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "meaning": {
+      "vi": "Câu hỏi, vấn đề",
+      "en": "question"
+    }
+  },
+  {
+    "id": "hskpdf-2-0579",
+    "hanzi": "午餐",
+    "pinyin": "wǔcān",
+    "meaning": {
+      "vi": "Bữa trưa",
+      "en": "lunch"
+    }
+  },
+  {
+    "id": "hskpdf-2-0580",
+    "hanzi": "午睡",
+    "pinyin": "wǔshuì",
+    "meaning": {
+      "vi": "Ngủ trưa",
+      "en": "take a midday nap"
+    }
+  },
+  {
+    "id": "hskpdf-2-0581",
+    "hanzi": "西北",
+    "pinyin": "xīběi",
+    "meaning": {
+      "vi": "Tây bắc",
+      "en": "northwest"
+    }
+  },
+  {
+    "id": "hskpdf-2-0582",
+    "hanzi": "西餐",
+    "pinyin": "xīcān",
+    "meaning": {
+      "vi": "Món ăn phương tây",
+      "en": "Western food"
+    }
+  },
+  {
+    "id": "hskpdf-2-0583",
+    "hanzi": "西方",
+    "pinyin": "xīfāng",
+    "meaning": {
+      "vi": "Phương tây",
+      "en": "the West"
+    }
+  },
+  {
+    "id": "hskpdf-2-0584",
+    "hanzi": "西南",
+    "pinyin": "xīnán",
+    "meaning": {
+      "vi": "Tây nam",
+      "en": "southwest"
+    }
+  },
+  {
+    "id": "hskpdf-2-0585",
+    "hanzi": "西医",
+    "pinyin": "xīyī",
+    "meaning": {
+      "vi": "Tây y",
+      "en": "Western medicine"
+    }
+  },
+  {
+    "id": "hskpdf-2-0586",
+    "hanzi": "习惯",
+    "pinyin": "xíguàn",
+    "meaning": {
+      "vi": "Thói quen",
+      "en": "habit"
+    }
+  },
+  {
+    "id": "hskpdf-2-0587",
+    "hanzi": "洗衣机",
+    "pinyin": "xǐyījī",
+    "meaning": {
+      "vi": "Máy giặt",
+      "en": "washing machine"
+    }
+  },
+  {
+    "id": "hskpdf-2-0588",
+    "hanzi": "洗澡",
+    "pinyin": "xǐzǎo",
+    "meaning": {
+      "vi": "Tắm",
+      "en": "bathe"
+    }
+  },
+  {
+    "id": "hskpdf-2-0590",
+    "hanzi": "下雪",
+    "pinyin": "xiàxuě",
+    "meaning": {
+      "vi": "Tuyết rơi",
+      "en": "snowfall"
+    }
+  },
+  {
+    "id": "hskpdf-2-0591",
+    "hanzi": "下周",
+    "pinyin": "xiàzhōu",
+    "meaning": {
+      "vi": "Tuần sau",
+      "en": "next week"
+    }
+  },
+  {
+    "id": "hskpdf-2-0592",
+    "hanzi": "夏天",
+    "pinyin": "xiàtiān",
+    "meaning": {
+      "vi": "Mùa hè",
+      "en": "summer"
+    }
+  },
+  {
+    "id": "hskpdf-2-0593",
+    "hanzi": "相同",
+    "pinyin": "xiāngtóng",
+    "meaning": {
+      "vi": "Giống nhau",
+      "en": "identical"
+    }
+  },
+  {
+    "id": "hskpdf-2-0594",
+    "hanzi": "相信",
+    "pinyin": "xiāngxìn",
+    "meaning": {
+      "vi": "Tin tưởng",
+      "en": "believe"
+    }
+  },
+  {
+    "id": "hskpdf-2-0595",
+    "hanzi": "响",
+    "pinyin": "xiǎng",
+    "meaning": {
+      "vi": "Tiếng, âm thanh",
+      "en": "ring; sound"
+    }
+  },
+  {
+    "id": "hskpdf-2-0596",
+    "hanzi": "想到",
+    "pinyin": "xiǎngdào",
+    "meaning": {
+      "vi": "Nghĩ đến, nhớ đến",
+      "en": "think of"
+    }
+  },
+  {
+    "id": "hskpdf-2-0597",
+    "hanzi": "想法",
+    "pinyin": "xiǎng·fǎ",
+    "meaning": {
+      "vi": "Ý tưởng, suy nghĩ",
+      "en": "idea"
+    }
+  },
+  {
+    "id": "hskpdf-2-0598",
+    "hanzi": "想起",
+    "pinyin": "xiǎngqǐ",
+    "meaning": {
+      "vi": "Nhớ lại, nghĩ ra",
+      "en": "recall"
+    }
+  },
+  {
+    "id": "hskpdf-2-0599",
+    "hanzi": "向",
+    "pinyin": "xiàng",
+    "meaning": {
+      "vi": "Hướng về, về phía",
+      "en": "in the direction of"
+    }
+  },
+  {
+    "id": "hskpdf-2-0600",
+    "hanzi": "相机",
+    "pinyin": "xiàngjī",
+    "meaning": {
+      "vi": "Máy ảnh",
+      "en": "camera"
+    }
+  },
+  {
+    "id": "hskpdf-2-0601",
+    "hanzi": "像",
+    "pinyin": "xiàng",
+    "meaning": {
+      "vi": "Giống như",
+      "en": "resemble"
+    }
+  },
+  {
+    "id": "hskpdf-2-0603",
+    "hanzi": "小声",
+    "pinyin": "xiǎoshēng",
+    "meaning": {
+      "vi": "Giọng nhỏ",
+      "en": "quietly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0604",
+    "hanzi": "小时候",
+    "pinyin": "xiǎo shí hou",
+    "meaning": {
+      "vi": "Thời thơ ấu",
+      "en": "in childhood"
+    }
+  },
+  {
+    "id": "hskpdf-2-0605",
+    "hanzi": "小说",
+    "pinyin": "xiǎoshuō",
+    "meaning": {
+      "vi": "Tiểu thuyết",
+      "en": "novel"
+    }
+  },
+  {
+    "id": "hskpdf-2-0606",
+    "hanzi": "小心",
+    "pinyin": "xiǎoxīn",
+    "meaning": {
+      "vi": "Cẩn thận",
+      "en": "be careful"
+    }
+  },
+  {
+    "id": "hskpdf-2-0607",
+    "hanzi": "小组",
+    "pinyin": "xiǎozǔ",
+    "meaning": {
+      "vi": "Nhóm nhỏ",
+      "en": "small group"
+    }
+  },
+  {
+    "id": "hskpdf-2-0608",
+    "hanzi": "校园",
+    "pinyin": "xiàoyuán",
+    "meaning": {
+      "vi": "Khuôn viên trường",
+      "en": "campus"
+    }
+  },
+  {
+    "id": "hskpdf-2-0609",
+    "hanzi": "校长",
+    "pinyin": "xiàozhǎng",
+    "meaning": {
+      "vi": "Hiệu trưởng",
+      "en": "head teacher"
+    }
+  },
+  {
+    "id": "hskpdf-2-0610",
+    "hanzi": "笑话",
+    "pinyin": "xiào hua",
+    "meaning": {
+      "vi": "Chê cười; chế giễu",
+      "en": "make fun of"
+    }
+  },
+  {
+    "id": "hskpdf-2-0611",
+    "hanzi": "笑话儿",
+    "pinyin": "xiào huar",
+    "meaning": {
+      "vi": "Truyện cười",
+      "en": "joke; funny story"
+    }
+  },
+  {
+    "id": "hskpdf-2-0612",
+    "hanzi": "鞋",
+    "pinyin": "xié",
+    "meaning": {
+      "vi": "Giày",
+      "en": "shoe"
+    }
+  },
+  {
+    "id": "hskpdf-2-0613",
+    "hanzi": "心里",
+    "pinyin": "xīn·lǐ",
+    "meaning": {
+      "vi": "Trong lòng",
+      "en": "in one’s heart"
+    }
+  },
+  {
+    "id": "hskpdf-2-0614",
+    "hanzi": "心情",
+    "pinyin": "xīnqíng",
+    "meaning": {
+      "vi": "Tâm trạng",
+      "en": "mood"
+    }
+  },
+  {
+    "id": "hskpdf-2-0615",
+    "hanzi": "心中",
+    "pinyin": "xīnzhōng",
+    "meaning": {
+      "vi": "Trong lòng",
+      "en": "in one’s mind"
+    }
+  },
+  {
+    "id": "hskpdf-2-0616",
+    "hanzi": "新闻",
+    "pinyin": "xīnwén",
+    "meaning": {
+      "vi": "Tin tức",
+      "en": "news"
+    }
+  },
+  {
+    "id": "hskpdf-2-0617",
+    "hanzi": "信",
+    "pinyin": "xìn",
+    "meaning": {
+      "vi": "Thư, niềm tin",
+      "en": "letter"
+    }
+  },
+  {
+    "id": "hskpdf-2-0618",
+    "hanzi": "信号",
+    "pinyin": "xìnhào",
+    "meaning": {
+      "vi": "Tín hiệu",
+      "en": "signal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0619",
+    "hanzi": "信息",
+    "pinyin": "xìnxī",
+    "meaning": {
+      "vi": "Thông tin",
+      "en": "information"
+    }
+  },
+  {
+    "id": "hskpdf-2-0620",
+    "hanzi": "信心",
+    "pinyin": "xìnxīn",
+    "meaning": {
+      "vi": "Lòng tin",
+      "en": "confidence"
+    }
+  },
+  {
+    "id": "hskpdf-2-0621",
+    "hanzi": "信用卡",
+    "pinyin": "xìnyòngkǎ",
+    "meaning": {
+      "vi": "Thẻ tín dụng",
+      "en": "credit card"
+    }
+  },
+  {
+    "id": "hskpdf-2-0622",
+    "hanzi": "星星",
+    "pinyin": "xīng xing",
+    "meaning": {
+      "vi": "Ngôi sao",
+      "en": "star"
+    }
+  },
+  {
+    "id": "hskpdf-2-0623",
+    "hanzi": "行动",
+    "pinyin": "xíngdòng",
+    "meaning": {
+      "vi": "Hành động",
+      "en": "action"
+    }
+  },
+  {
+    "id": "hskpdf-2-0624",
+    "hanzi": "行人",
+    "pinyin": "xíngrén",
+    "meaning": {
+      "vi": "Người đi bộ",
+      "en": "pedestrian"
+    }
+  },
+  {
+    "id": "hskpdf-2-0625",
+    "hanzi": "行为",
+    "pinyin": "xíngwéi",
+    "meaning": {
+      "vi": "Hành vi",
+      "en": "behaviour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0626",
+    "hanzi": "姓",
+    "pinyin": "xìng",
+    "meaning": {
+      "vi": "Họ",
+      "en": "surname"
+    }
+  },
+  {
+    "id": "hskpdf-2-0627",
+    "hanzi": "姓名",
+    "pinyin": "xìngmíng",
+    "meaning": {
+      "vi": "Họ và tên",
+      "en": "full name"
+    }
+  },
+  {
+    "id": "hskpdf-2-0628",
+    "hanzi": "休假",
+    "pinyin": "xiūjià",
+    "meaning": {
+      "vi": "Nghỉ phép",
+      "en": "take leave"
+    }
+  },
+  {
+    "id": "hskpdf-2-0629",
+    "hanzi": "许多",
+    "pinyin": "xǔduō",
+    "meaning": {
+      "vi": "Nhiều",
+      "en": "many"
+    }
+  },
+  {
+    "id": "hskpdf-2-0630",
+    "hanzi": "选",
+    "pinyin": "xuǎn",
+    "meaning": {
+      "vi": "Chọn lựa",
+      "en": "choose"
+    }
+  },
+  {
+    "id": "hskpdf-2-0631",
+    "hanzi": "学期",
+    "pinyin": "xuéqī",
+    "meaning": {
+      "vi": "Học kỳ",
+      "en": "school term"
+    }
+  },
+  {
+    "id": "hskpdf-2-0632",
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "meaning": {
+      "vi": "Tuyết",
+      "en": "snow"
+    }
+  },
+  {
+    "id": "hskpdf-2-0633",
+    "hanzi": "颜色",
+    "pinyin": "yánsè",
+    "meaning": {
+      "vi": "Màu sắc",
+      "en": "colour"
+    }
+  },
+  {
+    "id": "hskpdf-2-0634",
+    "hanzi": "眼",
+    "pinyin": "yǎn",
+    "meaning": {
+      "vi": "Mắt",
+      "en": "eye"
+    }
+  },
+  {
+    "id": "hskpdf-2-0635",
+    "hanzi": "眼睛",
+    "pinyin": "yǎn jing",
+    "meaning": {
+      "vi": "Đôi mắt",
+      "en": "eyes"
+    }
+  },
+  {
+    "id": "hskpdf-2-0636",
+    "hanzi": "养",
+    "pinyin": "yǎng",
+    "meaning": {
+      "vi": "Nuôi",
+      "en": "keep; raise an animal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0637",
+    "hanzi": "样子",
+    "pinyin": "yàngzi",
+    "meaning": {
+      "vi": "Dáng vẻ, kiểu dáng",
+      "en": "appearance"
+    }
+  },
+  {
+    "id": "hskpdf-2-0638",
+    "hanzi": "要求",
+    "pinyin": "yāoqiú",
+    "meaning": {
+      "vi": "Yêu cầu",
+      "en": "requirement; request"
+    }
+  },
+  {
+    "id": "hskpdf-2-0639",
+    "hanzi": "药",
+    "pinyin": "yào",
+    "meaning": {
+      "vi": "Thuốc",
+      "en": "medicine"
+    }
+  },
+  {
+    "id": "hskpdf-2-0640",
+    "hanzi": "药店",
+    "pinyin": "yàodiàn",
+    "meaning": {
+      "vi": "Hiệu thuốc",
+      "en": "pharmacy"
+    }
+  },
+  {
+    "id": "hskpdf-2-0641",
+    "hanzi": "药片",
+    "pinyin": "yàopiàn",
+    "meaning": {
+      "vi": "Viên thuốc",
+      "en": "tablet; pill"
+    }
+  },
+  {
+    "id": "hskpdf-2-0642",
+    "hanzi": "药水",
+    "pinyin": "yàoshuǐ",
+    "meaning": {
+      "vi": "Thuốc nước",
+      "en": "liquid medicine"
+    }
+  },
+  {
+    "id": "hskpdf-2-0643",
+    "hanzi": "也许",
+    "pinyin": "yěxǔ",
+    "meaning": {
+      "vi": "Có lẽ, có thể",
+      "en": "perhaps"
+    }
+  },
+  {
+    "id": "hskpdf-2-0644",
+    "hanzi": "夜",
+    "pinyin": "yè",
+    "meaning": {
+      "vi": "Đêm",
+      "en": "night"
+    }
+  },
+  {
+    "id": "hskpdf-2-0645",
+    "hanzi": "夜里",
+    "pinyin": "yè lǐ",
+    "meaning": {
+      "vi": "Trong đêm",
+      "en": "at night"
+    }
+  },
+  {
+    "id": "hskpdf-2-0646",
+    "hanzi": "一部分",
+    "pinyin": "yí bùfen",
+    "meaning": {
+      "vi": "Một phần",
+      "en": "a portion"
+    }
+  },
+  {
+    "id": "hskpdf-2-0647",
+    "hanzi": "一定",
+    "pinyin": "yídìng",
+    "meaning": {
+      "vi": "Nhất định",
+      "en": "certainly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0648",
+    "hanzi": "一共",
+    "pinyin": "yígòng",
+    "meaning": {
+      "vi": "Tổng cộng",
+      "en": "in total"
+    }
+  },
+  {
+    "id": "hskpdf-2-0650",
+    "hanzi": "一路平安",
+    "pinyin": "yílù píng’ān",
+    "meaning": {
+      "vi": "Thượng lộ bình an",
+      "en": "have a safe journey"
+    }
+  },
+  {
+    "id": "hskpdf-2-0651",
+    "hanzi": "一路顺风",
+    "pinyin": "yílù shùnfēng",
+    "meaning": {
+      "vi": "Thuận buồm xuôi gió",
+      "en": "have a smooth journey"
+    }
+  },
+  {
+    "id": "hskpdf-2-0652",
+    "hanzi": "已经",
+    "pinyin": "yǐjīng",
+    "meaning": {
+      "vi": "Đã",
+      "en": "already"
+    }
+  },
+  {
+    "id": "hskpdf-2-0653",
+    "hanzi": "以后",
+    "pinyin": "yǐhòu",
+    "meaning": {
+      "vi": "Sau này, về sau",
+      "en": "after; in future"
+    }
+  },
+  {
+    "id": "hskpdf-2-0654",
+    "hanzi": "以前",
+    "pinyin": "yǐqián",
+    "meaning": {
+      "vi": "Trước đây, trước kia",
+      "en": "before; previously"
+    }
+  },
+  {
+    "id": "hskpdf-2-0655",
+    "hanzi": "以上",
+    "pinyin": "yǐshàng",
+    "meaning": {
+      "vi": "Trở lên",
+      "en": "at or above"
+    }
+  },
+  {
+    "id": "hskpdf-2-0656",
+    "hanzi": "以下",
+    "pinyin": "yǐxià",
+    "meaning": {
+      "vi": "Trở xuống",
+      "en": "at or below"
+    }
+  },
+  {
+    "id": "hskpdf-2-0657",
+    "hanzi": "以外",
+    "pinyin": "yǐwài",
+    "meaning": {
+      "vi": "Ngoài ra",
+      "en": "apart from"
+    }
+  },
+  {
+    "id": "hskpdf-2-0658",
+    "hanzi": "以为",
+    "pinyin": "yǐwéi",
+    "meaning": {
+      "vi": "Cho rằng, tưởng rằng",
+      "en": "have assumed"
+    }
+  },
+  {
+    "id": "hskpdf-2-0659",
+    "hanzi": "椅子",
+    "pinyin": "yǐzi",
+    "meaning": {
+      "vi": "Cái ghế",
+      "en": "chair"
+    }
+  },
+  {
+    "id": "hskpdf-2-0660",
+    "hanzi": "一般",
+    "pinyin": "yìbān",
+    "meaning": {
+      "vi": "Thông thường",
+      "en": "generally"
+    }
+  },
+  {
+    "id": "hskpdf-2-0661",
+    "hanzi": "一点点",
+    "pinyin": "yì diǎndiǎn",
+    "meaning": {
+      "vi": "Một chút",
+      "en": "a tiny bit"
+    }
+  },
+  {
+    "id": "hskpdf-2-0662",
+    "hanzi": "一生",
+    "pinyin": "yìshēng",
+    "meaning": {
+      "vi": "Cả đời",
+      "en": "a lifetime"
+    }
+  },
+  {
+    "id": "hskpdf-2-0663",
+    "hanzi": "一直",
+    "pinyin": "yìzhí",
+    "meaning": {
+      "vi": "Luôn luôn, suốt",
+      "en": "all along"
+    }
+  },
+  {
+    "id": "hskpdf-2-0664",
+    "hanzi": "亿",
+    "pinyin": "yì",
+    "meaning": {
+      "vi": "100 triệu",
+      "en": "one hundred million"
+    }
+  },
+  {
+    "id": "hskpdf-2-0665",
+    "hanzi": "意见",
+    "pinyin": "yìjiàn",
+    "meaning": {
+      "vi": "Ý kiến",
+      "en": "suggestion; opinion"
+    }
+  },
+  {
+    "id": "hskpdf-2-0666",
+    "hanzi": "意思",
+    "pinyin": "yì si",
+    "meaning": {
+      "vi": "Ý nghĩa, ý tứ",
+      "en": "meaning"
+    }
+  },
+  {
+    "id": "hskpdf-2-0667",
+    "hanzi": "因为",
+    "pinyin": "yīnwèi",
+    "meaning": {
+      "vi": "Bởi vì",
+      "en": "because"
+    }
+  },
+  {
+    "id": "hskpdf-2-0668",
+    "hanzi": "阳",
+    "pinyin": "yáng",
+    "meaning": {
+      "vi": "Yếu tố chỉ mặt trời, ánh sáng trong 太阳 và 阳光",
+      "en": "sun/light element in 太阳 and 阳光"
+    }
+  },
+  {
+    "id": "hskpdf-2-0670",
+    "hanzi": "音节",
+    "pinyin": "yīnjié",
+    "meaning": {
+      "vi": "Âm tiết",
+      "en": "syllable"
+    }
+  },
+  {
+    "id": "hskpdf-2-0671",
+    "hanzi": "音乐",
+    "pinyin": "yīnyuè",
+    "meaning": {
+      "vi": "Âm nhạc",
+      "en": "music"
+    }
+  },
+  {
+    "id": "hskpdf-2-0672",
+    "hanzi": "音乐会",
+    "pinyin": "yīnyuèhuì",
+    "meaning": {
+      "vi": "Buổi hòa nhạc",
+      "en": "concert"
+    }
+  },
+  {
+    "id": "hskpdf-2-0673",
+    "hanzi": "银行",
+    "pinyin": "yínháng",
+    "meaning": {
+      "vi": "Ngân hàng",
+      "en": "bank"
+    }
+  },
+  {
+    "id": "hskpdf-2-0674",
+    "hanzi": "银行卡",
+    "pinyin": "yínhángkǎ",
+    "meaning": {
+      "vi": "Thẻ ngân hàng",
+      "en": "bank card"
+    }
+  },
+  {
+    "id": "hskpdf-2-0675",
+    "hanzi": "应该",
+    "pinyin": "yīnggāi",
+    "meaning": {
+      "vi": "Nên, phải",
+      "en": "should"
+    }
+  },
+  {
+    "id": "hskpdf-2-0676",
+    "hanzi": "英文",
+    "pinyin": "Yīngwén",
+    "meaning": {
+      "vi": "Tiếng Anh",
+      "en": "English writing or language"
+    }
+  },
+  {
+    "id": "hskpdf-2-0677",
+    "hanzi": "英语",
+    "pinyin": "Yīngyǔ",
+    "meaning": {
+      "vi": "Tiếng Anh",
+      "en": "English language"
+    }
+  },
+  {
+    "id": "hskpdf-2-0678",
+    "hanzi": "影片",
+    "pinyin": "yǐngpiàn",
+    "meaning": {
+      "vi": "Bộ phim",
+      "en": "film"
+    }
+  },
+  {
+    "id": "hskpdf-2-0679",
+    "hanzi": "影响",
+    "pinyin": "yǐngxiǎng",
+    "meaning": {
+      "vi": "Ảnh hưởng",
+      "en": "influence"
+    }
+  },
+  {
+    "id": "hskpdf-2-0680",
+    "hanzi": "永远",
+    "pinyin": "yǒngyuǎn",
+    "meaning": {
+      "vi": "Mãi mãi",
+      "en": "forever"
+    }
+  },
+  {
+    "id": "hskpdf-2-0681",
+    "hanzi": "油",
+    "pinyin": "yóu",
+    "meaning": {
+      "vi": "Dầu",
+      "en": "oil"
+    }
+  },
+  {
+    "id": "hskpdf-2-0682",
+    "hanzi": "游客",
+    "pinyin": "yóukè",
+    "meaning": {
+      "vi": "Du khách",
+      "en": "tourist"
+    }
+  },
+  {
+    "id": "hskpdf-2-0683",
+    "hanzi": "友好",
+    "pinyin": "yǒuhǎo",
+    "meaning": {
+      "vi": "Thân thiện",
+      "en": "friendly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0684",
+    "hanzi": "有空儿",
+    "pinyin": "yǒu kòngr",
+    "meaning": {
+      "vi": "Rảnh rỗi",
+      "en": "have free time"
+    }
+  },
+  {
+    "id": "hskpdf-2-0685",
+    "hanzi": "有人",
+    "pinyin": "yǒu rén",
+    "meaning": {
+      "vi": "Có người",
+      "en": "someone"
+    }
+  },
+  {
+    "id": "hskpdf-2-0686",
+    "hanzi": "有点儿",
+    "pinyin": "yǒu  diǎnr",
+    "meaning": {
+      "vi": "Hơi, một chút",
+      "en": "a little, before an adjective"
+    }
+  },
+  {
+    "id": "hskpdf-2-0687",
+    "hanzi": "有意思",
+    "pinyin": "yǒu yìsi",
+    "meaning": {
+      "vi": "Thú vị, có ý nghĩa",
+      "en": "interesting"
+    }
+  },
+  {
+    "id": "hskpdf-2-0688",
+    "hanzi": "又",
+    "pinyin": "yòu",
+    "meaning": {
+      "vi": "Lại, vừa... vừa...",
+      "en": "again; also"
+    }
+  },
+  {
+    "id": "hskpdf-2-0689",
+    "hanzi": "鱼",
+    "pinyin": "yú",
+    "meaning": {
+      "vi": "Cá",
+      "en": "fish"
+    }
+  },
+  {
+    "id": "hskpdf-2-0690",
+    "hanzi": "语言",
+    "pinyin": "yǔyán",
+    "meaning": {
+      "vi": "Ngôn ngữ",
+      "en": "language"
+    }
+  },
+  {
+    "id": "hskpdf-2-0691",
+    "hanzi": "原来",
+    "pinyin": "yuánlái",
+    "meaning": {
+      "vi": "Hóa ra, vốn dĩ",
+      "en": "as it turns out"
+    }
+  },
+  {
+    "id": "hskpdf-2-0692",
+    "hanzi": "原因",
+    "pinyin": "yuányīn",
+    "meaning": {
+      "vi": "Nguyên nhân",
+      "en": "cause"
+    }
+  },
+  {
+    "id": "hskpdf-2-0693",
+    "hanzi": "院",
+    "pinyin": "yuàn",
+    "meaning": {
+      "vi": "Viện, sân",
+      "en": "courtyard"
+    }
+  },
+  {
+    "id": "hskpdf-2-0694",
+    "hanzi": "院长",
+    "pinyin": "yuànzhǎng",
+    "meaning": {
+      "vi": "Viện trưởng",
+      "en": "hospital director"
+    }
+  },
+  {
+    "id": "hskpdf-2-0695",
+    "hanzi": "院子",
+    "pinyin": "yuànzi",
+    "meaning": {
+      "vi": "Sân, sân vườn",
+      "en": "courtyard"
+    }
+  },
+  {
+    "id": "hskpdf-2-0697",
+    "hanzi": "月份",
+    "pinyin": "yuèfèn",
+    "meaning": {
+      "vi": "Tháng trong năm",
+      "en": "month of the year"
+    }
+  },
+  {
+    "id": "hskpdf-2-0698",
+    "hanzi": "月亮",
+    "pinyin": "yuè liang",
+    "meaning": {
+      "vi": "Mặt trăng",
+      "en": "moon"
+    }
+  },
+  {
+    "id": "hskpdf-2-0699",
+    "hanzi": "越",
+    "pinyin": "yuè",
+    "meaning": {
+      "vi": "Càng… càng…",
+      "en": "the more… the more…"
+    }
+  },
+  {
+    "id": "hskpdf-2-0700",
+    "hanzi": "越来越",
+    "pinyin": "yuè lái yuè",
+    "meaning": {
+      "vi": "Ngày càng",
+      "en": "increasingly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0701",
+    "hanzi": "云",
+    "pinyin": "yún",
+    "meaning": {
+      "vi": "Mây",
+      "en": "cloud"
+    }
+  },
+  {
+    "id": "hskpdf-2-0702",
+    "hanzi": "运动",
+    "pinyin": "yùndòng",
+    "meaning": {
+      "vi": "Vận động, thể thao",
+      "en": "exercise; sport"
+    }
+  },
+  {
+    "id": "hskpdf-2-0703",
+    "hanzi": "咱",
+    "pinyin": "zán",
+    "meaning": {
+      "vi": "Tôi, ta, mình",
+      "en": "we, informal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0704",
+    "hanzi": "咱们",
+    "pinyin": "zánmen",
+    "meaning": {
+      "vi": "Chúng ta",
+      "en": "we including the listener"
+    }
+  },
+  {
+    "id": "hskpdf-2-0705",
+    "hanzi": "脏",
+    "pinyin": "zāng",
+    "meaning": {
+      "vi": "Bẩn",
+      "en": "dirty"
+    }
+  },
+  {
+    "id": "hskpdf-2-0706",
+    "hanzi": "早餐",
+    "pinyin": "zǎocān",
+    "meaning": {
+      "vi": "Bữa sáng",
+      "en": "breakfast"
+    }
+  },
+  {
+    "id": "hskpdf-2-0707",
+    "hanzi": "早晨",
+    "pinyin": "zǎochén",
+    "meaning": {
+      "vi": "Buổi sáng sớm",
+      "en": "early morning"
+    }
+  },
+  {
+    "id": "hskpdf-2-0708",
+    "hanzi": "早就",
+    "pinyin": "zǎo jiù",
+    "meaning": {
+      "vi": "Đã sớm",
+      "en": "long since"
+    }
+  },
+  {
+    "id": "hskpdf-2-0709",
+    "hanzi": "怎么办",
+    "pinyin": "zěnme bàn",
+    "meaning": {
+      "vi": "Làm sao bây giờ?",
+      "en": "what to do"
+    }
+  },
+  {
+    "id": "hskpdf-2-0710",
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "meaning": {
+      "vi": "Như thế nào",
+      "en": "how; what it is like"
+    }
+  },
+  {
+    "id": "hskpdf-2-0711",
+    "hanzi": "怎样",
+    "pinyin": "zěnyàng",
+    "meaning": {
+      "vi": "Như thế nào",
+      "en": "how; in what way"
+    }
+  },
+  {
+    "id": "hskpdf-2-0712",
+    "hanzi": "占",
+    "pinyin": "zhàn",
+    "meaning": {
+      "vi": "Chiếm",
+      "en": "take up space"
+    }
+  },
+  {
+    "id": "hskpdf-2-0714",
+    "hanzi": "站住",
+    "pinyin": "zhànzhù",
+    "meaning": {
+      "vi": "Đứng lại",
+      "en": "stop moving"
+    }
+  },
+  {
+    "id": "hskpdf-2-0715",
+    "hanzi": "长",
+    "pinyin": "zhǎng",
+    "meaning": {
+      "vi": "Lớn lên; phát triển",
+      "en": "grow"
+    }
+  },
+  {
+    "id": "hskpdf-2-0716",
+    "hanzi": "长大",
+    "pinyin": "zhǎngdà",
+    "meaning": {
+      "vi": "Trưởng thành",
+      "en": "grow up"
+    }
+  },
+  {
+    "id": "hskpdf-2-0717",
+    "hanzi": "找出",
+    "pinyin": "zhǎochū",
+    "meaning": {
+      "vi": "Tìm ra",
+      "en": "find out"
+    }
+  },
+  {
+    "id": "hskpdf-2-0718",
+    "hanzi": "照顾",
+    "pinyin": "zhào gu",
+    "meaning": {
+      "vi": "Chăm sóc",
+      "en": "take care of"
+    }
+  },
+  {
+    "id": "hskpdf-2-0719",
+    "hanzi": "照片",
+    "pinyin": "zhàopiàn",
+    "meaning": {
+      "vi": "Ảnh",
+      "en": "photograph"
+    }
+  },
+  {
+    "id": "hskpdf-2-0720",
+    "hanzi": "照相",
+    "pinyin": "zhào xiàng",
+    "meaning": {
+      "vi": "Chụp ảnh",
+      "en": "take photographs"
+    }
+  },
+  {
+    "id": "hskpdf-2-0721",
+    "hanzi": "这么",
+    "pinyin": "zhème",
+    "meaning": {
+      "vi": "Như vậy",
+      "en": "so; in this way"
+    }
+  },
+  {
+    "id": "hskpdf-2-0722",
+    "hanzi": "这时候",
+    "pinyin": "zhè shí hou",
+    "meaning": {
+      "vi": "Lúc này; thời gian này",
+      "en": "at this moment"
+    }
+  },
+  {
+    "id": "hskpdf-2-0723",
+    "hanzi": "这样",
+    "pinyin": "zhèyàng",
+    "meaning": {
+      "vi": "Như thế này",
+      "en": "in this way"
+    }
+  },
+  {
+    "id": "hskpdf-2-0724",
+    "hanzi": "真正",
+    "pinyin": "zhēnzhèng",
+    "meaning": {
+      "vi": "Thật sự",
+      "en": "truly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0725",
+    "hanzi": "正常",
+    "pinyin": "zhèngcháng",
+    "meaning": {
+      "vi": "Bình thường",
+      "en": "normal"
+    }
+  },
+  {
+    "id": "hskpdf-2-0726",
+    "hanzi": "正好",
+    "pinyin": "zhènghǎo",
+    "meaning": {
+      "vi": "Vừa hay, đúng lúc",
+      "en": "just right; coincidentally"
+    }
+  },
+  {
+    "id": "hskpdf-2-0727",
+    "hanzi": "正确",
+    "pinyin": "zhèngquè",
+    "meaning": {
+      "vi": "Chính xác, đúng đắn",
+      "en": "correct"
+    }
+  },
+  {
+    "id": "hskpdf-2-0728",
+    "hanzi": "正是",
+    "pinyin": "zhèngshì",
+    "meaning": {
+      "vi": "Chính là",
+      "en": "be exactly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0729",
+    "hanzi": "直接",
+    "pinyin": "zhíjiē",
+    "meaning": {
+      "vi": "Trực tiếp",
+      "en": "directly"
+    }
+  },
+  {
+    "id": "hskpdf-2-0730",
+    "hanzi": "只",
+    "pinyin": "zhǐ",
+    "meaning": {
+      "vi": "Chỉ (trong phạm vi)",
+      "en": "only"
+    }
+  },
+  {
+    "id": "hskpdf-2-0731",
+    "hanzi": "只要",
+    "pinyin": "zhǐyào",
+    "meaning": {
+      "vi": "Chỉ cần",
+      "en": "provided that"
+    }
+  },
+  {
+    "id": "hskpdf-2-0732",
+    "hanzi": "只能",
+    "pinyin": "zhǐnéng",
+    "meaning": {
+      "vi": "Chỉ có thể",
+      "en": "can only"
+    }
+  },
+  {
+    "id": "hskpdf-2-0733",
+    "hanzi": "纸",
+    "pinyin": "zhǐ",
+    "meaning": {
+      "vi": "Giấy",
+      "en": "paper"
+    }
+  },
+  {
+    "id": "hskpdf-2-0734",
+    "hanzi": "中餐",
+    "pinyin": "zhōngcān",
+    "meaning": {
+      "vi": "Món ăn trung quốc",
+      "en": "Chinese food"
+    }
+  },
+  {
+    "id": "hskpdf-2-0735",
+    "hanzi": "中级",
+    "pinyin": "zhōngjí",
+    "meaning": {
+      "vi": "Trung cấp",
+      "en": "intermediate"
+    }
+  },
+  {
+    "id": "hskpdf-2-0736",
+    "hanzi": "中年",
+    "pinyin": "zhōngnián",
+    "meaning": {
+      "vi": "Trung niên",
+      "en": "middle age"
+    }
+  },
+  {
+    "id": "hskpdf-2-0737",
+    "hanzi": "中小学",
+    "pinyin": "zhōng xiǎoxué",
+    "meaning": {
+      "vi": "Trường tiểu học và trung học",
+      "en": "primary and secondary schools"
+    }
+  },
+  {
+    "id": "hskpdf-2-0738",
+    "hanzi": "中心",
+    "pinyin": "zhōngxīn",
+    "meaning": {
+      "vi": "Trung tâm",
+      "en": "centre"
+    }
+  },
+  {
+    "id": "hskpdf-2-0739",
+    "hanzi": "中医",
+    "pinyin": "zhōngyī",
+    "meaning": {
+      "vi": "Đông y",
+      "en": "traditional Chinese medicine"
+    }
+  },
+  {
+    "id": "hskpdf-2-0740",
+    "hanzi": "重点",
+    "pinyin": "zhòngdiǎn",
+    "meaning": {
+      "vi": "Trọng điểm",
+      "en": "key point"
+    }
+  },
+  {
+    "id": "hskpdf-2-0741",
+    "hanzi": "重视",
+    "pinyin": "zhòngshì",
+    "meaning": {
+      "vi": "Coi trọng",
+      "en": "value; attach importance to"
+    }
+  },
+  {
+    "id": "hskpdf-2-0742",
+    "hanzi": "周",
+    "pinyin": "zhōu",
+    "meaning": {
+      "vi": "Tuần",
+      "en": "week"
+    }
+  },
+  {
+    "id": "hskpdf-2-0743",
+    "hanzi": "周末",
+    "pinyin": "zhōumò",
+    "meaning": {
+      "vi": "Cuối tuần",
+      "en": "weekend"
+    }
+  },
+  {
+    "id": "hskpdf-2-0744",
+    "hanzi": "周年",
+    "pinyin": "zhōunián",
+    "meaning": {
+      "vi": "Kỷ niệm năm",
+      "en": "anniversary"
+    }
+  },
+  {
+    "id": "hskpdf-2-0745",
+    "hanzi": "主人",
+    "pinyin": "zhǔrén",
+    "meaning": {
+      "vi": "Chủ nhân",
+      "en": "owner"
+    }
+  },
+  {
+    "id": "hskpdf-2-0746",
+    "hanzi": "主要",
+    "pinyin": "zhǔyào",
+    "meaning": {
+      "vi": "Chủ yếu",
+      "en": "main"
+    }
+  },
+  {
+    "id": "hskpdf-2-0747",
+    "hanzi": "住房",
+    "pinyin": "zhùfáng",
+    "meaning": {
+      "vi": "Nhà ở",
+      "en": "housing"
+    }
+  },
+  {
+    "id": "hskpdf-2-0748",
+    "hanzi": "住院",
+    "pinyin": "zhùyuàn",
+    "meaning": {
+      "vi": "Nhập viện",
+      "en": "stay in hospital"
+    }
+  },
+  {
+    "id": "hskpdf-2-0749",
+    "hanzi": "装",
+    "pinyin": "zhuāng",
+    "meaning": {
+      "vi": "Lắp đặt, giả vờ",
+      "en": "assemble; install"
+    }
+  },
+  {
+    "id": "hskpdf-2-0750",
+    "hanzi": "准确",
+    "pinyin": "zhǔnquè",
+    "meaning": {
+      "vi": "Chính xác",
+      "en": "accurate"
+    }
+  },
+  {
+    "id": "hskpdf-2-0751",
+    "hanzi": "自己",
+    "pinyin": "zìjǐ",
+    "meaning": {
+      "vi": "Bản thân",
+      "en": "oneself"
+    }
+  },
+  {
+    "id": "hskpdf-2-0752",
+    "hanzi": "自行车",
+    "pinyin": "zìxíngchē",
+    "meaning": {
+      "vi": "Xe đạp",
+      "en": "bicycle"
+    }
+  },
+  {
+    "id": "hskpdf-2-0753",
+    "hanzi": "自由",
+    "pinyin": "zìyóu",
+    "meaning": {
+      "vi": "Tự do",
+      "en": "free; freedom"
+    }
+  },
+  {
+    "id": "hskpdf-2-0754",
+    "hanzi": "字典",
+    "pinyin": "zìdiǎn",
+    "meaning": {
+      "vi": "Từ điển",
+      "en": "character dictionary"
+    }
+  },
+  {
+    "id": "hskpdf-2-0755",
+    "hanzi": "走过",
+    "pinyin": "zǒuguò",
+    "meaning": {
+      "vi": "Đi qua",
+      "en": "walk past"
+    }
+  },
+  {
+    "id": "hskpdf-2-0756",
+    "hanzi": "走进",
+    "pinyin": "zǒujìn",
+    "meaning": {
+      "vi": "Đi vào",
+      "en": "walk into"
+    }
+  },
+  {
+    "id": "hskpdf-2-0757",
+    "hanzi": "走开",
+    "pinyin": "zǒukāi",
+    "meaning": {
+      "vi": "Đi ra xa",
+      "en": "walk away"
+    }
+  },
+  {
+    "id": "hskpdf-2-0758",
+    "hanzi": "租",
+    "pinyin": "zū",
+    "meaning": {
+      "vi": "Thuê",
+      "en": "rent"
+    }
+  },
+  {
+    "id": "hskpdf-2-0759",
+    "hanzi": "组",
+    "pinyin": "zǔ",
+    "meaning": {
+      "vi": "Nhóm, tổ",
+      "en": "group"
+    }
+  },
+  {
+    "id": "hskpdf-2-0760",
+    "hanzi": "组成",
+    "pinyin": "zǔchéng",
+    "meaning": {
+      "vi": "Cấu thành",
+      "en": "form a group"
+    }
+  },
+  {
+    "id": "hskpdf-2-0761",
+    "hanzi": "组长",
+    "pinyin": "zǔzhǎng",
+    "meaning": {
+      "vi": "Tổ trưởng",
+      "en": "group leader"
+    }
+  },
+  {
+    "id": "hskpdf-2-0762",
+    "hanzi": "嘴",
+    "pinyin": "zuǐ",
+    "meaning": {
+      "vi": "Miệng",
+      "en": "mouth"
+    }
+  },
+  {
+    "id": "hskpdf-2-0763",
+    "hanzi": "最近",
+    "pinyin": "zuìjìn",
+    "meaning": {
+      "vi": "Gần đây",
+      "en": "recently"
+    }
+  },
+  {
+    "id": "hskpdf-2-0764",
+    "hanzi": "作家",
+    "pinyin": "zuòjiā",
+    "meaning": {
+      "vi": "Nhà văn",
+      "en": "writer"
+    }
+  },
+  {
+    "id": "hskpdf-2-0765",
+    "hanzi": "作文",
+    "pinyin": "zuòwén",
+    "meaning": {
+      "vi": "Bài văn",
+      "en": "essay"
+    }
+  },
+  {
+    "id": "hskpdf-2-0766",
+    "hanzi": "作业",
+    "pinyin": "zuòyè",
+    "meaning": {
+      "vi": "Bài tập",
+      "en": "assignment"
+    }
+  },
+  {
+    "id": "hskpdf-2-0767",
+    "hanzi": "作用",
+    "pinyin": "zuòyòng",
+    "meaning": {
+      "vi": "Tác dụng, ảnh hưởng",
+      "en": "function; effect"
+    }
+  },
+  {
+    "id": "hskpdf-2-0768",
+    "hanzi": "座",
+    "pinyin": "zuò",
+    "meaning": {
+      "vi": "Lượng từ cho công trình, địa điểm lớn",
+      "en": "measure word for large places"
+    }
+  },
+  {
+    "id": "hskpdf-2-0769",
+    "hanzi": "座位",
+    "pinyin": "zuòwèi",
+    "meaning": {
+      "vi": "Chỗ ngồi",
+      "en": "seat"
+    }
+  },
+  {
+    "id": "hskpdf-2-0770",
+    "hanzi": "做到",
+    "pinyin": "zuòdào",
+    "meaning": {
+      "vi": "Làm được",
+      "en": "achieve; manage to do"
+    }
+  },
+  {
+    "id": "hskpdf-2-0771",
+    "hanzi": "做法",
+    "pinyin": "zuòfǎ",
+    "meaning": {
+      "vi": "Cách làm, phương pháp",
+      "en": "way of doing something"
+    }
+  },
+  {
+    "id": "hskpdf-2-0772",
+    "hanzi": "做饭",
+    "pinyin": "zuòfàn",
+    "meaning": {
+      "vi": "Nấu ăn",
+      "en": "cook a meal"
+    }
+  }
+]

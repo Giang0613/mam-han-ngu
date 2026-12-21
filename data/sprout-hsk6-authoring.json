@@ -1,0 +1,4298 @@
+{
+  "revision": "sprout-hsk6-20261211-v1",
+  "level": 6,
+  "levelLabel": "HSK 6 · 3.0",
+  "author": "Mầm Hán Ngữ · AI-assisted original draft",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "alignment": "Edition 1 (Stages 1–4): 240 core HSK 6 entries from the local lexicon, excluding all HSK 1–5 overlaps. Original teaching sequence, not verified coverage of an official exam syllabus.",
+  "stages": [
+    {
+      "id": 1,
+      "title": {
+        "vi": "Xã hội đương đại, đô thị và chất lượng sống",
+        "en": "Contemporary society, cities and quality of life"
+      }
+    },
+    {
+      "id": 2,
+      "title": {
+        "vi": "Tài chính, quản trị và phân tích vấn đề phức tạp",
+        "en": "Finance, management and analyzing complex issues"
+      }
+    },
+    {
+      "id": 3,
+      "title": {
+        "vi": "Khoa học, truyền thông và đổi mới sáng tạo",
+        "en": "Science, media and innovation"
+      }
+    },
+    {
+      "id": 4,
+      "title": {
+        "vi": "Di sản văn hóa, tâm lý và lập luận học thuật",
+        "en": "Cultural heritage, psychology and formal argumentation"
+      }
+    }
+  ],
+  "pronunciationOverrides": {},
+  "glossOverrides": {
+    "hskpdf-6-0042": {
+      "vi": "Dự phòng",
+      "en": "spare; backup"
+    },
+    "hskpdf-6-0100": {
+      "vi": "Chất liệu",
+      "en": "material quality"
+    },
+    "hskpdf-6-0129": {
+      "vi": "Nhiệt độ phòng",
+      "en": "room temperature"
+    },
+    "hskpdf-6-0132": {
+      "vi": "Nhà thi đấu, hội trường",
+      "en": "sports or exhibition venue"
+    },
+    "hskpdf-6-0134": {
+      "vi": "Nhà sản xuất",
+      "en": "manufacturer; factory"
+    },
+    "hskpdf-6-0316": {
+      "vi": "Tòa (lượng từ nhà)",
+      "en": "measure word for buildings"
+    },
+    "hskpdf-6-0398": {
+      "vi": "Trang phục, y phục",
+      "en": "garment; attire"
+    },
+    "hskpdf-6-0490": {
+      "vi": "Chính thức, cơ quan nhà nước",
+      "en": "official; authority"
+    },
+    "hskpdf-6-0630": {
+      "vi": "Đời thường gia đình",
+      "en": "home-style; everyday family life"
+    },
+    "hskpdf-6-0631": {
+      "vi": "Mọi nhà, từng gia đình",
+      "en": "every household"
+    },
+    "hskpdf-6-0633": {
+      "vi": "Nội thất gia đình",
+      "en": "home living; home furnishings"
+    },
+    "hskpdf-6-0822": {
+      "vi": "Chắc chắn, bền chặt",
+      "en": "firm; sturdy"
+    },
+    "hskpdf-6-0850": {
+      "vi": "Nguyên vật liệu",
+      "en": "raw material; stuff"
+    },
+    "hskpdf-6-0860": {
+      "vi": "Hành lang tòa nhà",
+      "en": "building corridor"
+    },
+    "hskpdf-6-0921": {
+      "vi": "Nhà nghỉ homestay",
+      "en": "homestay; guesthouse"
+    },
+    "hskpdf-6-0023": {
+      "vi": "Chăm sóc sức khỏe",
+      "en": "health care"
+    },
+    "hskpdf-6-0066": {
+      "vi": "Cái cổ",
+      "en": "neck"
+    },
+    "hskpdf-6-0204": {
+      "vi": "Bệnh truyền nhiễm",
+      "en": "infectious disease"
+    },
+    "hskpdf-6-0266": {
+      "vi": "Ra đời, hình thành",
+      "en": "to be born; to emerge"
+    },
+    "hskpdf-6-0349": {
+      "vi": "Phát bệnh",
+      "en": "onset of illness"
+    },
+    "hskpdf-6-0382": {
+      "vi": "Lá phổi",
+      "en": "lung"
+    },
+    "hskpdf-6-0480": {
+      "vi": "Xương",
+      "en": "bone"
+    },
+    "hskpdf-6-0580": {
+      "vi": "Bệnh nhân",
+      "en": "patient"
+    },
+    "hskpdf-6-0617": {
+      "vi": "Cấp cứu, sơ cứu",
+      "en": "emergency first aid"
+    },
+    "hskpdf-6-0774": {
+      "vi": "Phục hồi sức khỏe",
+      "en": "to recover health"
+    },
+    "hskpdf-6-0899": {
+      "vi": "Đẹp mắt, thẩm mỹ",
+      "en": "aesthetically pleasing"
+    },
+    "hskpdf-6-1409": {
+      "vi": "Vi khuẩn",
+      "en": "bacteria; germ"
+    },
+    "hskpdf-6-1472": {
+      "vi": "Trái tim",
+      "en": "heart"
+    },
+    "hskpdf-6-1496": {
+      "vi": "Máu",
+      "en": "blood"
+    },
+    "hskpdf-6-1540": {
+      "vi": "Y dược, thuốc men",
+      "en": "medicine and healthcare"
+    },
+    "hskpdf-6-0379": {
+      "vi": "Béo, nhiều mỡ",
+      "en": "fatty; rich in fat"
+    },
+    "hskpdf-6-0404": {
+      "vi": "Uống thuốc, dùng thuốc",
+      "en": "to take medicine"
+    },
+    "hskpdf-6-0669": {
+      "vi": "Nước tương",
+      "en": "soy sauce"
+    },
+    "hskpdf-6-0733": {
+      "vi": "Đồ uống, thức uống",
+      "en": "beverages and drinks"
+    },
+    "hskpdf-6-0805": {
+      "vi": "Kiểu, mẫu sản phẩm",
+      "en": "style; product model"
+    },
+    "hskpdf-6-0879": {
+      "vi": "Bánh xe",
+      "en": "wheel"
+    },
+    "hskpdf-6-1192": {
+      "vi": "Cảm giác thèm ăn",
+      "en": "appetite"
+    },
+    "hskpdf-6-1266": {
+      "vi": "Bánh trôi thang viên",
+      "en": "sweet glutinous rice balls"
+    },
+    "hskpdf-6-1274": {
+      "vi": "Suất ăn theo bộ",
+      "en": "set meal; combo"
+    },
+    "hskpdf-6-1539": {
+      "vi": "Ăn mặc ở đi lại",
+      "en": "food, clothing, shelter and travel"
+    },
+    "hskpdf-6-1584": {
+      "vi": "Nước uống sạch",
+      "en": "drinking water"
+    },
+    "hskpdf-6-1624": {
+      "vi": "Bánh nguyên tiêu, rằm tháng Giêng",
+      "en": "Lantern Festival rice dumplings"
+    },
+    "hskpdf-6-1737": {
+      "vi": "Cháo",
+      "en": "porridge; congee"
+    },
+    "hskpdf-6-1791": {
+      "vi": "Bánh ú lá tre",
+      "en": "wrapped sticky rice dumpling"
+    },
+    "hskpdf-6-0031": {
+      "vi": "Phơi bày, bộc lộ",
+      "en": "to expose; to reveal"
+    },
+    "hskpdf-6-0326": {
+      "vi": "Vượt sông, đi phà",
+      "en": "to cross water; to ferry"
+    },
+    "hskpdf-6-0518": {
+      "vi": "Bờ biển",
+      "en": "seacoast; shoreline"
+    },
+    "hskpdf-6-0519": {
+      "vi": "Độ cao mực nước biển",
+      "en": "elevation above sea level"
+    },
+    "hskpdf-6-0520": {
+      "vi": "Mặt biển",
+      "en": "sea surface"
+    },
+    "hskpdf-6-0521": {
+      "vi": "Vùng biển, hải vực",
+      "en": "sea area; maritime zone"
+    },
+    "hskpdf-6-0551": {
+      "vi": "Lũ lụt",
+      "en": "flood; deluge"
+    },
+    "hskpdf-6-0938": {
+      "vi": "Mẹ, giống cái",
+      "en": "mother; female"
+    },
+    "hskpdf-6-0962": {
+      "vi": "Đồng ruộng",
+      "en": "farmland; cultivated fields"
+    },
+    "hskpdf-6-1097": {
+      "vi": "Biển người đông nghịt",
+      "en": "huge dense crowd"
+    },
+    "hskpdf-6-1137": {
+      "vi": "Đỉnh núi",
+      "en": "mountaintop"
+    },
+    "hskpdf-6-1138": {
+      "vi": "Ngọn núi",
+      "en": "mountain peak"
+    },
+    "hskpdf-6-1139": {
+      "vi": "Sườn núi",
+      "en": "hillside; mountain slope"
+    },
+    "hskpdf-6-1173": {
+      "vi": "Sinh thái",
+      "en": "ecology; ecosystem"
+    },
+    "hskpdf-6-1504": {
+      "vi": "Ven biển",
+      "en": "coastal"
+    },
+    "hskpdf-6-0032": {
+      "vi": "Tòa soạn báo",
+      "en": "newspaper office"
+    },
+    "hskpdf-6-0005": {
+      "vi": "Đắt đỏ",
+      "en": "expensive"
+    },
+    "hskpdf-6-0094": {
+      "vi": "Tài sản",
+      "en": "assets and property"
+    },
+    "hskpdf-6-0098": {
+      "vi": "Nghiệp vụ tài vụ",
+      "en": "financial operations"
+    },
+    "hskpdf-6-0198": {
+      "vi": "Tiết kiệm tích lũy",
+      "en": "bank savings"
+    },
+    "hskpdf-6-0307": {
+      "vi": "Giảm mạnh",
+      "en": "to drop sharply"
+    },
+    "hskpdf-6-0311": {
+      "vi": "Định giá bán",
+      "en": "price setting"
+    },
+    "hskpdf-6-0373": {
+      "vi": "Giá nhà đất",
+      "en": "housing prices"
+    },
+    "hskpdf-6-0477": {
+      "vi": "Cổ phiếu",
+      "en": "company shares"
+    },
+    "hskpdf-6-0506": {
+      "vi": "Quý giá",
+      "en": "precious and valuable"
+    },
+    "hskpdf-6-0523": {
+      "vi": "Mùa đông khắc nghiệt",
+      "en": "harsh winter"
+    },
+    "hskpdf-6-0601": {
+      "vi": "Tiền tệ",
+      "en": "currency"
+    },
+    "hskpdf-6-0700": {
+      "vi": "Số tiền giao dịch",
+      "en": "monetary amount"
+    },
+    "hskpdf-6-0702": {
+      "vi": "Tiền bạc",
+      "en": "money and wealth"
+    },
+    "hskpdf-6-0703": {
+      "vi": "Thị trường tài chính",
+      "en": "financial sector"
+    },
+    "hskpdf-6-0727": {
+      "vi": "Thuần, ròng",
+      "en": "net (after deductions)"
+    },
+    "hskpdf-6-0007": {
+      "vi": "Dân văn phòng",
+      "en": "white-collar worker"
+    },
+    "hskpdf-6-0137": {
+      "vi": "Nhà sản xuất (mục 137)",
+      "en": "manufacturer"
+    },
+    "hskpdf-6-0225": {
+      "vi": "Hành nghề",
+      "en": "to work in an industry"
+    },
+    "hskpdf-6-0429": {
+      "vi": "Vị trí công việc",
+      "en": "job position"
+    },
+    "hskpdf-6-0830": {
+      "vi": "Lý lẽ; xử lý",
+      "en": "reason; to handle"
+    },
+    "hskpdf-6-1071": {
+      "vi": "Tìm việc làm",
+      "en": "job hunting"
+    },
+    "hskpdf-6-1205": {
+      "vi": "Công việc sự vụ",
+      "en": "administrative affairs"
+    },
+    "hskpdf-6-1311": {
+      "vi": "Người cùng ngành",
+      "en": "industry peer"
+    },
+    "hskpdf-6-1467": {
+      "vi": "Tiền lương",
+      "en": "salary"
+    },
+    "hskpdf-6-1534": {
+      "vi": "Ngành nghề",
+      "en": "profession; trade"
+    },
+    "hskpdf-6-1703": {
+      "vi": "Nhân viên công ty",
+      "en": "office staff"
+    },
+    "hskpdf-6-1704": {
+      "vi": "Chức trách công việc",
+      "en": "duty and responsibility"
+    },
+    "hskpdf-6-0033": {
+      "vi": "Bùng nổ, phát nổ",
+      "en": "explosion; to surge"
+    },
+    "hskpdf-6-0034": {
+      "vi": "Thái độ bi quan",
+      "en": "pessimistic"
+    },
+    "hskpdf-6-0038": {
+      "vi": "Bắc Mỹ",
+      "en": "North America"
+    },
+    "hskpdf-6-0083": {
+      "vi": "Đơn vị quân đội",
+      "en": "armed unit"
+    },
+    "hskpdf-6-0360": {
+      "vi": "Thẩm phán",
+      "en": "court judge"
+    },
+    "hskpdf-6-0452": {
+      "vi": "Cảnh sát công an",
+      "en": "public security police"
+    },
+    "hskpdf-6-0664": {
+      "vi": "Tướng quân",
+      "en": "military general"
+    },
+    "hskpdf-6-0757": {
+      "vi": "Lực lượng quân đội",
+      "en": "armed forces"
+    },
+    "hskpdf-6-0923": {
+      "vi": "Dân chủ",
+      "en": "democracy"
+    },
+    "hskpdf-6-1017": {
+      "vi": "Quân cờ",
+      "en": "chess piece"
+    },
+    "hskpdf-6-1081": {
+      "vi": "Quyền lực",
+      "en": "power and authority"
+    },
+    "hskpdf-6-1096": {
+      "vi": "Bình quân đầu người",
+      "en": "per capita"
+    },
+    "hskpdf-6-1388": {
+      "vi": "Khối xã hội nhân văn",
+      "en": "liberal arts"
+    },
+    "hskpdf-6-1664": {
+      "vi": "Chiến tranh",
+      "en": "warfare"
+    },
+    "hskpdf-6-1688": {
+      "vi": "Chính sách",
+      "en": "public policy"
+    },
+    "hskpdf-6-1800": {
+      "vi": "Tội ác, tội danh",
+      "en": "crime; guilt"
+    },
+    "hskpdf-6-0206": {
+      "vi": "Truyền tải dữ liệu",
+      "en": "data transmission"
+    },
+    "hskpdf-6-0638": {
+      "vi": "Giả thuyết, giả sử",
+      "en": "hypothesis; to suppose"
+    },
+    "hskpdf-6-0694": {
+      "vi": "Giải mã, phân tích",
+      "en": "to interpret; to decode"
+    },
+    "hskpdf-6-0833": {
+      "vi": "Triết lý, ý niệm",
+      "en": "guiding philosophy"
+    },
+    "hskpdf-6-0935": {
+      "vi": "Mô hình phân tích",
+      "en": "analytical model"
+    },
+    "hskpdf-6-1511": {
+      "vi": "Thảo luận chuyên sâu",
+      "en": "seminar discussion"
+    },
+    "hskpdf-6-0751": {
+      "vi": "Quyên góp tiền",
+      "en": "charitable donation"
+    },
+    "hskpdf-6-0770": {
+      "vi": "Đánh giá triển vọng cao",
+      "en": "optimistic about"
+    },
+    "hskpdf-6-0797": {
+      "vi": "Khấu trừ",
+      "en": "to deduct"
+    },
+    "hskpdf-6-0803": {
+      "vi": "Kế toán",
+      "en": "accountant"
+    },
+    "hskpdf-6-0831": {
+      "vi": "Quản lý tài chính cá nhân",
+      "en": "personal finance management"
+    },
+    "hskpdf-6-0842": {
+      "vi": "Tiền lãi",
+      "en": "interest rate return"
+    },
+    "hskpdf-6-0909": {
+      "vi": "Miễn thuế",
+      "en": "tax-exempt"
+    },
+    "hskpdf-6-1211": {
+      "vi": "Lợi nhuận thu về",
+      "en": "financial return"
+    },
+    "hskpdf-6-1321": {
+      "vi": "Đầu tư",
+      "en": "investment"
+    },
+    "hskpdf-6-1342": {
+      "vi": "Hoàn thuế",
+      "en": "tax refund"
+    },
+    "hskpdf-6-1478": {
+      "vi": "Hiệu năng trên giá thành",
+      "en": "cost-performance ratio"
+    },
+    "hskpdf-6-0119": {
+      "vi": "Ổ cắm điện",
+      "en": "power outlet; socket"
+    },
+    "hskpdf-6-0301": {
+      "vi": "Điện lực",
+      "en": "electrical power"
+    },
+    "hskpdf-6-0303": {
+      "vi": "Nguồn điện",
+      "en": "power source; power supply"
+    },
+    "hskpdf-6-0351": {
+      "vi": "Phát điện",
+      "en": "to generate electricity"
+    },
+    "hskpdf-6-0437": {
+      "vi": "Công nghệ cao mới",
+      "en": "high and new technology"
+    },
+    "hskpdf-6-0451": {
+      "vi": "Cung điện",
+      "en": "palace; temple"
+    },
+    "hskpdf-6-0611": {
+      "vi": "Máy móc, cơ khí",
+      "en": "machinery; mechanical"
+    },
+    "hskpdf-6-0626": {
+      "vi": "Kỹ xảo, kỹ thuật",
+      "en": "technique; skill"
+    },
+    "hskpdf-6-0954": {
+      "vi": "Năng lượng",
+      "en": "energy; energy source"
+    },
+    "hskpdf-6-1094": {
+      "vi": "Trí tuệ nhân tạo",
+      "en": "artificial intelligence"
+    },
+    "hskpdf-6-1305": {
+      "vi": "Gọi điện trò chuyện",
+      "en": "to talk by phone; phone call"
+    },
+    "hskpdf-6-1622": {
+      "vi": "Yếu tố, nguyên tố",
+      "en": "element; component"
+    },
+    "hskpdf-6-0029": {
+      "vi": "Báo chí và tạp chí",
+      "en": "newspapers and periodicals"
+    },
+    "hskpdf-6-1307": {
+      "vi": "Thông tin liên lạc, tin tức",
+      "en": "telecommunications; news dispatch"
+    },
+    "hskpdf-6-1464": {
+      "vi": "Truyền thông mới",
+      "en": "new media"
+    },
+    "hskpdf-6-0002": {
+      "vi": "Ví dụ thực tế, án lệ",
+      "en": "case study; instance"
+    },
+    "hskpdf-6-0053": {
+      "vi": "Bắt buộc (môn học)",
+      "en": "compulsory; required course"
+    },
+    "hskpdf-6-0075": {
+      "vi": "Học bù",
+      "en": "to make up a missed class"
+    },
+    "hskpdf-6-0077": {
+      "vi": "Học thêm, phụ đạo",
+      "en": "to take extra tutoring lessons"
+    },
+    "hskpdf-6-0140": {
+      "vi": "Chép lại, sao chép",
+      "en": "to copy; to plagiarize"
+    },
+    "hskpdf-6-0432": {
+      "vi": "Bậc cao, đại học",
+      "en": "higher; advanced"
+    },
+    "hskpdf-6-0453": {
+      "vi": "Công trường",
+      "en": "construction site"
+    },
+    "hskpdf-6-0479": {
+      "vi": "Thị trường chứng khoán",
+      "en": "stock market"
+    },
+    "hskpdf-6-0536": {
+      "vi": "Ham học hỏi",
+      "en": "eager to learn; studious"
+    },
+    "hskpdf-6-0651": {
+      "vi": "Kiểm tra, đo đạc",
+      "en": "to test; to inspect"
+    },
+    "hskpdf-6-0680": {
+      "vi": "Bài học kinh nghiệm",
+      "en": "lesson; moral; to lecture"
+    },
+    "hskpdf-6-0697": {
+      "vi": "Tham khảo, học hỏi",
+      "en": "to draw lessons from; to learn from"
+    },
+    "hskpdf-6-0734": {
+      "vi": "Theo học (tại trường)",
+      "en": "to attend school; to study at"
+    },
+    "hskpdf-6-0764": {
+      "vi": "Mở (khóa học, cơ sở)",
+      "en": "to offer a course; to set up"
+    },
+    "hskpdf-6-0780": {
+      "vi": "Khoa học viễn tưởng",
+      "en": "science fiction"
+    },
+    "hskpdf-6-0279": {
+      "vi": "Giảng viên hướng dẫn",
+      "en": "academic advisor; mentor"
+    },
+    "hskpdf-6-0474": {
+      "vi": "Cô (em hoặc chị gái của bố)",
+      "en": "paternal aunt"
+    },
+    "hskpdf-6-0478": {
+      "vi": "Người xưa",
+      "en": "the ancients; people of old"
+    },
+    "hskpdf-6-0554": {
+      "vi": "Thế hệ sau",
+      "en": "later generations; descendants"
+    },
+    "hskpdf-6-0556": {
+      "vi": "Người hoặc điều sau",
+      "en": "the latter"
+    },
+    "hskpdf-6-0560": {
+      "vi": "Hộ gia đình",
+      "en": "household; family"
+    },
+    "hskpdf-6-0593": {
+      "vi": "Hôn nhân",
+      "en": "marriage"
+    },
+    "hskpdf-6-0639": {
+      "vi": "Lấy chồng, xuất giá",
+      "en": "to marry a husband"
+    },
+    "hskpdf-6-0735": {
+      "vi": "Cậu (anh hoặc em trai của mẹ)",
+      "en": "maternal uncle"
+    },
+    "hskpdf-6-0892": {
+      "vi": "Người khiếm thị",
+      "en": "blind person"
+    },
+    "hskpdf-6-0933": {
+      "vi": "Người mẫu",
+      "en": "fashion model"
+    },
+    "hskpdf-6-0939": {
+      "vi": "Tiếng mẹ đẻ",
+      "en": "mother tongue; native language"
+    },
+    "hskpdf-6-1039": {
+      "vi": "Người hoặc điều trước",
+      "en": "the former"
+    },
+    "hskpdf-6-1050": {
+      "vi": "Người thân, họ hàng",
+      "en": "relatives; kin"
+    },
+    "hskpdf-6-1076": {
+      "vi": "Cưới vợ",
+      "en": "to marry a wife"
+    },
+    "hskpdf-6-0008": {
+      "vi": "Bày ra, đặt",
+      "en": "to place; to display"
+    },
+    "hskpdf-6-0009": {
+      "vi": "Sắp đặt, trưng bày",
+      "en": "to arrange; to set out"
+    },
+    "hskpdf-6-0022": {
+      "vi": "Bảo quản, giữ gìn",
+      "en": "to keep safely; to take care of"
+    },
+    "hskpdf-6-0024": {
+      "vi": "Giữ ấm",
+      "en": "to keep warm"
+    },
+    "hskpdf-6-0073": {
+      "vi": "Bắt, đánh bắt",
+      "en": "to catch; to capture"
+    },
+    "hskpdf-6-0122": {
+      "vi": "Tạo ra, sản lượng",
+      "en": "to produce; output"
+    },
+    "hskpdf-6-0170": {
+      "vi": "Nắm giữ, sở hữu",
+      "en": "to hold; to possess"
+    },
+    "hskpdf-6-0175": {
+      "vi": "Làm phong phú, đầy đặn",
+      "en": "substantial; to enrich"
+    },
+    "hskpdf-6-0196": {
+      "vi": "Lưu trữ, tích trữ",
+      "en": "to store; to stockpile"
+    },
+    "hskpdf-6-0213": {
+      "vi": "Thành lập, tạo dựng",
+      "en": "to found; to establish"
+    },
+    "hskpdf-6-0215": {
+      "vi": "Sáng tạo, ý tưởng mới",
+      "en": "creativity; creative idea"
+    },
+    "hskpdf-6-0242": {
+      "vi": "Rèn giũa, tạo dựng",
+      "en": "to forge; to build up"
+    },
+    "hskpdf-6-0263": {
+      "vi": "Làm lỡ, chậm trễ",
+      "en": "to delay; to hold up"
+    },
+    "hskpdf-6-0362": {
+      "vi": "Lần, phen",
+      "en": "turn; time; measure for efforts"
+    },
+    "hskpdf-6-0411": {
+      "vi": "Giàu có, sung túc",
+      "en": "prosperous; affluent"
+    },
+    "hskpdf-6-0442": {
+      "vi": "ca hát, xướng ca",
+      "en": "to sing"
+    },
+    "hskpdf-6-0590": {
+      "vi": "hội họa, vẽ tranh",
+      "en": "painting; to paint"
+    },
+    "hskpdf-6-0627": {
+      "vi": "kỹ nghệ, tay nghề",
+      "en": "craftsmanship; artistic skill"
+    },
+    "hskpdf-6-1176": {
+      "vi": "thơ ca, thi từ",
+      "en": "classical poetry and lyrics"
+    },
+    "hskpdf-6-1294": {
+      "vi": "ngây thơ, hồn nhiên",
+      "en": "naive; innocent"
+    },
+    "hskpdf-6-1391": {
+      "vi": "cổ vật, di vật văn hóa",
+      "en": "cultural relic"
+    },
+    "hskpdf-6-1404": {
+      "vi": "tập tục, phong tục",
+      "en": "custom; local tradition"
+    },
+    "hskpdf-6-1411": {
+      "vi": "hý khúc truyền thống",
+      "en": "traditional Chinese opera"
+    },
+    "hskpdf-6-1544": {
+      "vi": "di sản",
+      "en": "cultural heritage; legacy"
+    },
+    "hskpdf-6-0021": {
+      "vi": "bóng chày",
+      "en": "baseball"
+    },
+    "hskpdf-6-1284": {
+      "vi": "thể dục dụng cụ",
+      "en": "gymnastics"
+    },
+    "hskpdf-6-1296": {
+      "vi": "điền kinh",
+      "en": "track and field"
+    },
+    "hskpdf-6-0040": {
+      "vi": "bị ép buộc",
+      "en": "to be forced"
+    },
+    "hskpdf-6-0041": {
+      "vi": "áo ba lỗ, áo gi-lê",
+      "en": "sleeveless vest"
+    },
+    "hskpdf-6-0043": {
+      "vi": "tăng gấp bội",
+      "en": "to multiply; to increase sharply"
+    },
+    "hskpdf-6-0315": {
+      "vi": "đặt làm riêng, tùy chỉnh",
+      "en": "custom-made; to customize"
+    },
+    "hskpdf-6-0322": {
+      "vi": "trêu đùa, chọc cười",
+      "en": "to tease playfully; amusing"
+    },
+    "hskpdf-6-0344": {
+      "vi": "buồn nôn, ghê tởm",
+      "en": "nauseating; disgusting"
+    },
+    "hskpdf-6-0350": {
+      "vi": "âu sầu, lo âu",
+      "en": "to fret; to feel gloomy"
+    },
+    "hskpdf-6-0390": {
+      "vi": "phẫn nộ, giận dữ",
+      "en": "indignant; furious"
+    },
+    "hskpdf-6-0482": {
+      "vi": "bận tâm, chăm lo",
+      "en": "to look after; to heed"
+    },
+    "hskpdf-6-0489": {
+      "vi": "quan tâm, yêu thương",
+      "en": "to care for affectionately"
+    },
+    "hskpdf-6-0625": {
+      "vi": "cô đơn, hiu quạnh",
+      "en": "lonely; lonesome"
+    },
+    "hskpdf-6-0671": {
+      "vi": "tâm điểm, tiêu điểm",
+      "en": "focal point; center of attention"
+    },
+    "hskpdf-6-0673": {
+      "vi": "bồn chồn, lo lắng",
+      "en": "anxious; apprehensive"
+    },
+    "hskpdf-6-0790": {
+      "vi": "kinh hãi, sợ hãi",
+      "en": "fear; dread"
+    },
+    "hskpdf-6-0827": {
+      "vi": "sẵn lòng, vui vẻ làm",
+      "en": "willing and glad to"
+    },
+    "hskpdf-6-0971": {
+      "vi": "mong mỏi, trông đợi",
+      "en": "to look forward to"
+    },
+    "hskpdf-6-1163": {
+      "vi": "thân tâm, thể chất và tinh thần",
+      "en": "body and mind"
+    },
+    "hskpdf-6-1240": {
+      "vi": "nhớ nhung, thương nhớ",
+      "en": "to miss deeply; to long for"
+    },
+    "hskpdf-6-0192": {
+      "vi": "du ngoạn, đi chơi xa",
+      "en": "to go on an outing"
+    },
+    "hskpdf-6-0208": {
+      "vi": "tàu thuyền nói chung",
+      "en": "ships and boats"
+    },
+    "hskpdf-6-0253": {
+      "vi": "châu Đại Dương",
+      "en": "Oceania"
+    },
+    "hskpdf-6-0278": {
+      "vi": "đổi xe, chuyển tuyến",
+      "en": "to transfer buses or trains"
+    },
+    "hskpdf-6-0491": {
+      "vi": "tham quan, ngắm cảnh",
+      "en": "sightseeing; to tour"
+    },
+    "hskpdf-6-0508": {
+      "vi": "quốc bảo, bảo vật quốc gia",
+      "en": "national treasure"
+    },
+    "hskpdf-6-0512": {
+      "vi": "tình hình đất nước, quốc tình",
+      "en": "national conditions"
+    },
+    "hskpdf-6-0602": {
+      "vi": "xe tải chở hàng",
+      "en": "freight truck"
+    },
+    "hskpdf-6-0605": {
+      "vi": "xe cơ giới",
+      "en": "motor vehicle"
+    },
+    "hskpdf-6-0787": {
+      "vi": "xe khách đường dài",
+      "en": "passenger coach"
+    },
+    "hskpdf-6-0814": {
+      "vi": "qua lại, giao lưu",
+      "en": "to travel back and forth; dealings"
+    },
+    "hskpdf-6-0857": {
+      "vi": "lưu lượng giao thông hoặc mạng",
+      "en": "traffic or data volume"
+    },
+    "hskpdf-6-0876": {
+      "vi": "tàu thủy cỡ lớn",
+      "en": "steamship; ocean liner"
+    },
+    "hskpdf-6-0878": {
+      "vi": "xe lăn",
+      "en": "wheelchair"
+    },
+    "hskpdf-6-0934": {
+      "vi": "xe mô tô, xe máy",
+      "en": "motorcycle"
+    },
+    "hskpdf-6-0004": {
+      "vi": "ám chỉ, gợi ý ngầm",
+      "en": "to hint; subtle implication"
+    },
+    "hskpdf-6-0006": {
+      "vi": "uổng công, luống công",
+      "en": "in vain; for nothing"
+    },
+    "hskpdf-6-0010": {
+      "vi": "điểm phần trăm",
+      "en": "percentage point"
+    },
+    "hskpdf-6-0011": {
+      "vi": "bách hóa tổng hợp",
+      "en": "department store goods"
+    },
+    "hskpdf-6-0012": {
+      "vi": "thoát khỏi, giũ bỏ",
+      "en": "to break away from"
+    },
+    "hskpdf-6-0013": {
+      "vi": "thất bại, thua cuộc",
+      "en": "to lose; to fail"
+    },
+    "hskpdf-6-0015": {
+      "vi": "chúc Tết, đi bái niên",
+      "en": "to pay a New Year visit"
+    },
+    "hskpdf-6-0017": {
+      "vi": "phiên bản",
+      "en": "version; edition"
+    },
+    "hskpdf-6-0018": {
+      "vi": "đi kèm, song hành",
+      "en": "to accompany; to occur alongside"
+    },
+    "hskpdf-6-0020": {
+      "vi": "tấm gương, hình mẫu",
+      "en": "role model; example"
+    },
+    "hskpdf-6-0025": {
+      "vi": "bảo hành sửa chữa",
+      "en": "warranty; repair guarantee"
+    },
+    "hskpdf-6-0026": {
+      "vi": "bảo đảm, che chở",
+      "en": "to safeguard; to guarantee"
+    },
+    "hskpdf-6-0027": {
+      "vi": "nổ tung, bùng lên",
+      "en": "to burst; to explode"
+    },
+    "hskpdf-6-0028": {
+      "vi": "bùng nổ, bộc phát",
+      "en": "to erupt; to break out"
+    },
+    "hskpdf-6-0030": {
+      "vi": "bạo lực",
+      "en": "violence; forceful"
+    }
+  },
+  "phraseReadings": {
+    "同行": "tóng háng",
+    "会计": "kuài jì"
+  },
+  "contextLines": {},
+  "helpers": [
+    {
+      "zh": "小禾",
+      "meaning": {
+        "vi": "Tiểu Hòa (tên nhân vật)",
+        "en": "Xiao He (character name)"
+      }
+    },
+    {
+      "zh": "安安",
+      "meaning": {
+        "vi": "An An (tên nhân vật)",
+        "en": "Anan (character name)"
+      }
+    },
+    {
+      "zh": "阿文",
+      "meaning": {
+        "vi": "A Văn (tên bạn học)",
+        "en": "A Wen (classmate name)"
+      }
+    },
+    {
+      "zh": "林老师",
+      "meaning": {
+        "vi": "thầy Lâm",
+        "en": "Teacher Lin"
+      }
+    }
+  ],
+  "confusableGroups": [
+    [
+      "故乡",
+      "家乡"
+    ],
+    [
+      "价格",
+      "价钱"
+    ],
+    [
+      "电子邮件",
+      "邮件"
+    ],
+    [
+      "亲人",
+      "家属"
+    ],
+    [
+      "服装",
+      "衬衫",
+      "上衣"
+    ],
+    [
+      "红茶",
+      "绿茶",
+      "奶茶"
+    ],
+    [
+      "成功",
+      "成果"
+    ],
+    [
+      "体验",
+      "经历"
+    ],
+    [
+      "员工",
+      "人员"
+    ],
+    [
+      "主任",
+      "领导"
+    ],
+    [
+      "表演",
+      "演出"
+    ],
+    [
+      "保护",
+      "环保"
+    ],
+    [
+      "身份证",
+      "证件",
+      "证明"
+    ],
+    [
+      "付",
+      "支付"
+    ],
+    [
+      "搬",
+      "搬家"
+    ],
+    [
+      "整理",
+      "整齐"
+    ],
+    [
+      "感情",
+      "感受"
+    ]
+  ],
+  "lessons": [
+    {
+      "number": 1,
+      "slug": "1",
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Không gian sống và cải tạo đô thị",
+        "en": "Living spaces and urban renovation"
+      },
+      "goal": {
+        "vi": "Thảo luận về chất liệu nội thất, tiêu chuẩn an toàn công trình và sự đổi mới của khu dân cư đô thị.",
+        "en": "Discuss interior materials, building safety standards, and the renewal of urban residential neighborhoods."
+      },
+      "wordIds": [
+        "hskpdf-6-0042",
+        "hskpdf-6-0100",
+        "hskpdf-6-0129",
+        "hskpdf-6-0132",
+        "hskpdf-6-0134",
+        "hskpdf-6-0316",
+        "hskpdf-6-0398",
+        "hskpdf-6-0490",
+        "hskpdf-6-0630",
+        "hskpdf-6-0631",
+        "hskpdf-6-0633",
+        "hskpdf-6-0822",
+        "hskpdf-6-0850",
+        "hskpdf-6-0860",
+        "hskpdf-6-0921"
+      ],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "安安，前面那栋刚刚改造好的民宿，连楼道里的家居摆设都很有家常气息。",
+          "meaning": {
+            "vi": "An An, homestay ở tòa nhà vừa cải tạo phía trước ngay cả đồ nội thất ở hành lang cũng mang đậm hơi thở gia đình.",
+            "en": "An An, in that newly renovated homestay building ahead, even the home furnishings in the corridor feel cozy and home-like."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "是啊，官方对公共场馆和民宿的安全检查很严，要求结构必须牢固，用料也要环保。",
+          "meaning": {
+            "vi": "Đúng vậy, cơ quan chức năng kiểm tra an toàn các nhà thi đấu công cộng và homestay rất nghiêm, yêu cầu kết cấu phải vững chắc và vật liệu cũng phải thân thiện môi trường.",
+            "en": "Yes, official safety inspections for public venues and homestays are strict, requiring sturdy structures and eco-friendly materials."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "我问过厂家，这批装饰板材的材质在常温下很稳定，不会释放刺激性气味。",
+          "meaning": {
+            "vi": "Mình đã hỏi nhà sản xuất, chất liệu của lô tấm ốp trang trí này rất ổn định ở nhiệt độ phòng, không phát tán mùi hắc khó chịu.",
+            "en": "I asked the manufacturer; the material of these decorative panels is very stable at room temperature and releases no irritating odor."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "他们还准备了备用电源和舒适的家居服，细节做得比普通酒店还周到。",
+          "meaning": {
+            "vi": "Họ còn chuẩn bị cả nguồn điện dự phòng và đồ mặc nhà thoải mái, từng chi tiết còn chu đáo hơn khách sạn thông thường.",
+            "en": "They also prepared backup power and comfortable loungewear, paying closer attention to detail than ordinary hotels."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "如今城市更新不仅重视高大场馆的建设，也让家家户户身边的老楼道变得整洁明亮。",
+          "meaning": {
+            "vi": "Ngày nay, công cuộc chỉnh trang đô thị không chỉ chú trọng xây dựng các công trình lớn mà còn giúp hành lang cũ bên cạnh mỗi gia đình trở nên sạch sẽ, sáng sủa.",
+            "en": "Today, urban renewal values not only grand public venues, but also makes the old corridors beside every household clean and bright."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "无论是长住的居民还是短途旅客，都能在安全耐用的生活环境里感受温暖与便利。",
+          "meaning": {
+            "vi": "Dù là cư dân sống lâu dài hay du khách ngắn ngày đều có thể cảm nhận sự ấm áp và tiện nghi trong môi trường sống an toàn, bền vững.",
+            "en": "Both long-term residents and short-stay travelers can feel warmth and convenience in a safe, durable living environment."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Nhấn mạnh phạm vi với 连……都……",
+          "en": "Emphasizing extremes with 连...都..."
+        },
+        "pattern": "连 ＋ 名词短语 ＋ 都 ＋ 谓语",
+        "example": {
+          "zh": "那栋民宿连楼道都打扫得十分干净。",
+          "meaning": {
+            "vi": "Homestay ở tòa nhà đó ngay cả hành lang cũng được dọn dẹp vô cùng sạch sẽ.",
+            "en": "In that homestay building, even the corridor is cleaned spotlessly."
+          }
+        },
+        "explanation": {
+          "vi": "Cấu trúc 连……都…… đưa ra một chi tiết nhỏ hoặc ít ngờ tới nhất để nhấn mạnh mức độ toàn diện của sự việc.",
+          "en": "The pattern 连...都... highlights an unexpected or minor detail to emphasize how thorough a situation is."
+        },
+        "mistake": {
+          "vi": "Tránh lược bỏ 都 hoặc 也 phía sau danh từ được nhấn mạnh, vì điều đó làm câu thiếu trọng tâm ngữ pháp.",
+          "en": "Avoid omitting 都 or 也 after the highlighted noun phrase, as the sentence will lose its emphatic balance."
+        },
+        "tokens": [
+          "那栋",
+          "民宿",
+          "连",
+          "楼道",
+          "都",
+          "打扫得",
+          "十分",
+          "干净"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Cơ quan chức năng yêu cầu điều gì đối với nhà thi đấu công cộng và homestay?",
+            "en": "What do official inspections require for public venues and homestays?"
+          },
+          "options": [
+            "结构牢固且用料环保",
+            "必须降低房间温度",
+            "全部换成进口家居服"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Theo nhà sản xuất, lô tấm ốp trang trí có ưu điểm gì ở nhiệt độ phòng?",
+            "en": "According to the manufacturer, what is the advantage of the decorative panels at room temperature?"
+          },
+          "options": [
+            "材质稳定且无刺激性气味",
+            "可以自动提供备用电源",
+            "外观比高大场馆更豪华"
+          ],
+          "evidence": 2
+        }
+      ],
+      "cloze": {
+        "zh": "为了让停电时电梯仍能运行，这栋新建的社区场馆特意安装了___电源。",
+        "answer": "备用",
+        "distractors": [
+          "家常",
+          "常温"
+        ],
+        "explanation": {
+          "vi": "备用电源 nghĩa là nguồn điện dự phòng, phù hợp với ngữ cảnh phòng khi mất điện.",
+          "en": "备用电源 means backup power supply, fitting the context of preparing for a power outage."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy mô tả trong khoảng một phút một khu nhà ở hoặc homestay được cải tạo gần nơi bạn sống, sử dụng ít nhất bốn từ như 栋, 楼道, 材质, 家居, 备用.",
+        "en": "Speak for about one minute describing a renovated apartment building or homestay near you, using at least four target words such as 栋, 楼道, 材质, 家居, and 备用."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ nhận xét về vai trò của tiêu chuẩn vật liệu và chỉnh trang hành lang khu dân cư trong nâng cao chất lượng sống đô thị.",
+        "en": "Write a paragraph of at least 150 Chinese characters commenting on how material standards and corridor upgrades improve urban quality of life."
+      }
+    },
+    {
+      "number": 2,
+      "slug": "2",
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Y tế cộng đồng và phục hồi sức khỏe",
+        "en": "Community healthcare and recovery"
+      },
+      "goal": {
+        "vi": "Trao đổi về khám triệu chứng cơ thể, tiến bộ y dược trong phòng chống bệnh và quản lý sức khỏe hằng ngày.",
+        "en": "Discuss physical symptom checkups, medical advances in disease control, and daily health management."
+      },
+      "wordIds": [
+        "hskpdf-6-0023",
+        "hskpdf-6-0066",
+        "hskpdf-6-0204",
+        "hskpdf-6-0266",
+        "hskpdf-6-0349",
+        "hskpdf-6-0382",
+        "hskpdf-6-0480",
+        "hskpdf-6-0580",
+        "hskpdf-6-0617",
+        "hskpdf-6-0774",
+        "hskpdf-6-0899",
+        "hskpdf-6-1409",
+        "hskpdf-6-1472",
+        "hskpdf-6-1496",
+        "hskpdf-6-1540"
+      ],
+      "lines": [
+        {
+          "speaker": "阿文",
+          "zh": "林医生，我最近总觉得脖子酸痛，又担心肺和心脏出问题，该怎么检查才好？",
+          "meaning": {
+            "vi": "Bác sĩ Lâm, gần đây tôi cứ thấy mỏi cổ, lại lo phổi và tim có vấn đề, nên kiểm tra thế nào cho ổn?",
+            "en": "Dr. Lin, my neck has been aching lately, and I am worried about my lungs and heart. What tests should I get?"
+          }
+        },
+        {
+          "speaker": "林医生",
+          "zh": "别紧张，我们先查一下血液和骨头状况，再看看是不是细菌引起的轻微感染。",
+          "meaning": {
+            "vi": "Đừng căng thẳng, chúng ta kiểm tra tình trạng máu và xương trước, rồi xem có phải nhiễm trùng nhẹ do vi khuẩn gây ra không.",
+            "en": "Do not worry. Let us check your blood and bones first, and see if it is a mild bacterial infection."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "听说新型医药技术诞生以后，很多传染病在刚发病时就能得到有效控制了。",
+          "meaning": {
+            "vi": "Nghe nói từ khi công nghệ y dược mới ra đời, nhiều bệnh truyền nhiễm vừa mới phát bệnh đã có thể được kiểm soát hiệu quả.",
+            "en": "I heard that since new medical technologies emerged, many infectious diseases can be controlled effectively right at onset."
+          }
+        },
+        {
+          "speaker": "林医生",
+          "zh": "对，现代急救体系也越来越完善，患者只要及时就医，通常能更快走向康复。",
+          "meaning": {
+            "vi": "Đúng vậy, hệ thống cấp cứu hiện đại cũng ngày càng hoàn thiện, bệnh nhân chỉ cần đi khám kịp thời thường sẽ hồi phục nhanh hơn.",
+            "en": "Yes, modern emergency care is also improving steadily. As long as patients seek care promptly, they usually recover faster."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "如今社区医院不仅注重日常保健指导，连候诊大厅的设计也兼顾实用与美观。",
+          "meaning": {
+            "vi": "Ngày nay bệnh viện cộng đồng không chỉ chú trọng hướng dẫn chăm sóc sức khỏe hằng ngày mà ngay cả thiết kế sảnh chờ cũng kết hợp tính thực dụng và thẩm mỹ.",
+            "en": "Today, community hospitals focus not only on daily health care guidance, but also design waiting halls for both practicality and aesthetics."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "科学监测与规律作息相结合，正帮助越来越多人把健康管理融入平凡的每一天。",
+          "meaning": {
+            "vi": "Sự kết hợp giữa theo dõi khoa học và sinh hoạt điều độ đang giúp ngày càng nhiều người đưa việc quản lý sức khỏe vào từng ngày bình dị.",
+            "en": "Combining scientific monitoring with regular routines is helping more people integrate health management into everyday life."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Diễn tả điều kiện tối thiểu với 只要……就……",
+          "en": "Expressing sufficient conditions with 只要...就..."
+        },
+        "pattern": "主语 ＋ 只要 ＋ 条件 ＋ 就 ＋ 结果",
+        "example": {
+          "zh": "患者只要及时就医就能更快康复。",
+          "meaning": {
+            "vi": "Bệnh nhân chỉ cần đi khám kịp thời là có thể phục hồi nhanh hơn.",
+            "en": "As long as patients seek medical care promptly, they can recover faster."
+          }
+        },
+        "explanation": {
+          "vi": "Cấu trúc 只要……就…… nêu ra một điều kiện cần thiết và đủ để dẫn tới kết quả mong muốn ở vế sau.",
+          "en": "The structure 只要...就... introduces a sufficient condition that leads directly to the outcome in the second clause."
+        },
+        "mistake": {
+          "vi": "Không nhầm lẫn 只要 (chỉ cần, điều kiện đủ) với 只有……才…… (chỉ có, điều kiện duy nhất).",
+          "en": "Do not confuse 只要 (as long as) with 只有...才... (only if), which marks an exclusive condition."
+        },
+        "tokens": [
+          "患者",
+          "只要",
+          "及时",
+          "就医",
+          "就",
+          "能",
+          "更快",
+          "康复"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Bác sĩ Lâm dự định kiểm tra những yếu tố nào cho A Văn trước tiên?",
+            "en": "What does Dr. Lin plan to check first for A Wen?"
+          },
+          "options": [
+            "血液、骨头以及细菌感染情况",
+            "社区医院大厅的美观程度",
+            "新型传染病的疫苗记录"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Bệnh viện cộng đồng hiện nay chú trọng thêm khía cạnh nào bên cạnh chăm sóc sức khỏe?",
+            "en": "Besides daily health care, what else do community hospitals pay attention to?"
+          },
+          "options": [
+            "候诊大厅既实用又美观",
+            "要求患者自己学习急救",
+            "只收治心脏和肺部疾病"
+          ],
+          "evidence": 4
+        }
+      ],
+      "cloze": {
+        "zh": "因为及时开展了___治疗，那位突发呼吸困难的老人很快就脱离了危险。",
+        "answer": "急救",
+        "distractors": [
+          "美观",
+          "细菌"
+        ],
+        "explanation": {
+          "vi": "急救 là cấp cứu, đúng với tình huống bệnh nhân đột ngột khó thở và được cứu thoát khỏi nguy hiểm.",
+          "en": "急救 means emergency treatment, fitting a situation where an elderly patient is rescued from sudden danger."
+        }
+      },
+      "speaking": {
+        "vi": "Đóng vai bác sĩ và bệnh nhân để trao đổi cách phòng tránh bệnh truyền nhiễm và giữ gìn sức khỏe hằng ngày, dùng các từ 保健, 传染病, 血液, 康复.",
+        "en": "Role-play a doctor and patient discussing how to prevent infectious diseases and maintain daily health, using 保健, 传染病, 血液, and 康复."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ về tầm quan trọng của khám sức khỏe định kỳ và hệ thống y tế cộng đồng đối với người dân thành thị.",
+        "en": "Write a paragraph of at least 150 Chinese characters on the importance of regular checkups and community healthcare for urban residents."
+      }
+    },
+    {
+      "number": 3,
+      "slug": "3",
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Ẩm thực cân bằng và an toàn thực phẩm",
+        "en": "Balanced dining and food safety"
+      },
+      "goal": {
+        "vi": "Bàn luận về thói quen ăn uống lành mạnh, món ăn truyền thống dịp lễ và ý thức giám sát vệ sinh thực phẩm.",
+        "en": "Discuss healthy dining habits, traditional festive dishes, and awareness of food hygiene."
+      },
+      "wordIds": [
+        "hskpdf-6-0379",
+        "hskpdf-6-0404",
+        "hskpdf-6-0669",
+        "hskpdf-6-0733",
+        "hskpdf-6-0805",
+        "hskpdf-6-0879",
+        "hskpdf-6-1192",
+        "hskpdf-6-1266",
+        "hskpdf-6-1274",
+        "hskpdf-6-1539",
+        "hskpdf-6-1584",
+        "hskpdf-6-1624",
+        "hskpdf-6-1737",
+        "hskpdf-6-1791",
+        "hskpdf-6-0031"
+      ],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "这家新推出的轻食套餐真不错，没有太肥的肉，酱油也用得恰到好处，让人很有食欲。",
+          "meaning": {
+            "vi": "Suất ăn nhẹ mới ra mắt của quán này ngon thật, không có thịt quá béo, nước tương nêm cũng vừa vặn khiến người ta rất thèm ăn.",
+            "en": "This newly launched light set meal is great—no overly fatty meat, and the soy sauce is used just right to boost your appetite."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "确实，他们连饮用水和酒水都标注了来源，还另外送了一碗热乎乎的小米粥。",
+          "meaning": {
+            "vi": "Đúng thế, họ ghi rõ nguồn gốc của cả nước uống lẫn đồ uống có cồn, lại còn tặng thêm một bát cháo kê nóng hổi.",
+            "en": "Indeed, they even label the source of their drinking water and beverages, and include a warm bowl of millet porridge."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "对了，我刚服用完维生素，不能吃太甜，但过元宵时还是想尝几个汤圆和粽子。",
+          "meaning": {
+            "vi": "À đúng rồi, mình vừa uống vitamin xong nên không ăn quá ngọt được, nhưng đến Tết Nguyên Tiêu vẫn muốn nếm vài viên bánh trôi và bánh ú.",
+            "en": "By the way, I just took my vitamins and cannot eat anything too sweet, yet during Lantern Festival I still want to try some rice balls and zongzi."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "街口那辆餐车轮子虽小，却推出好几款传统小吃，听说以前也暴露过卫生问题呢。",
+          "meaning": {
+            "vi": "Xe bán đồ ăn đầu phố bánh xe tuy nhỏ nhưng bán mấy món ăn vặt truyền thống liền, nghe nói trước đây cũng từng bộc lộ vấn đề vệ sinh đấy.",
+            "en": "That food cart at the street corner has small wheels but offers several traditional snacks, though it reportedly exposed hygiene issues before."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "谈到人们的衣食住行，饮食安全与营养均衡始终是决定生活幸福感的重要基础。",
+          "meaning": {
+            "vi": "Khi nói đến nhu cầu ăn mặc ở đi lại của con người, an toàn thực phẩm và cân bằng dinh dưỡng luôn là nền tảng quan trọng quyết định cảm giác hạnh phúc.",
+            "en": "When it comes to basic daily needs, food safety and balanced nutrition remain key foundations for life satisfaction."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "保留传统节令风味的同时减少油腻与负担，正成为越来越多家庭的餐桌新选择。",
+          "meaning": {
+            "vi": "Giữ lại hương vị lễ tết truyền thống đồng thời giảm dầu mỡ và gánh nặng tiêu hóa đang trở thành lựa chọn mới trên bàn ăn của nhiều gia đình.",
+            "en": "Preserving festive traditional flavors while cutting grease and heaviness is becoming a new dining choice for more families."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Liên kết tương phản nhẹ với ……虽……，却……",
+          "en": "Expressing mild contrast with 虽...却..."
+        },
+        "pattern": "主语 ＋ 虽 ＋ 情况甲 ＋ 却 ＋ 情况乙",
+        "example": {
+          "zh": "那辆餐车虽小，却卖好几款传统点心。",
+          "meaning": {
+            "vi": "Chiếc xe đồ ăn đó tuy nhỏ nhưng lại bán mấy kiểu bánh truyền thống liền.",
+            "en": "Although that food cart is small, it sells several types of traditional snacks."
+          }
+        },
+        "explanation": {
+          "vi": "Cấu trúc 虽……却…… mang sắc thái trang trọng và gọn hơn 虽然……但是……, thường dùng trong văn viết hoặc nhận xét súc tích.",
+          "en": "The structure 虽...却... is slightly more concise and literary than 虽然...但是..., ideal for crisp commentary."
+        },
+        "mistake": {
+          "vi": "Không đặt thêm 但是 sau 却 trong cùng một câu vì hai từ bị trùng chức năng chuyển ý.",
+          "en": "Do not add 但是 after 却 in the same sentence, as both express contrast and become redundant."
+        },
+        "tokens": [
+          "那辆",
+          "餐车",
+          "虽",
+          "小",
+          "却",
+          "卖",
+          "好几款",
+          "传统",
+          "点心"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Vì sao Tiểu Hòa thấy suất ăn nhẹ mới ra mắt rất kích thích vị giác?",
+            "en": "Why does Xiao He find the new light set meal appetizing?"
+          },
+          "options": [
+            "肉不肥且酱油用得恰当",
+            "里面有很多甜汤圆和粽子",
+            "餐车轮子设计得十分特别"
+          ],
+          "evidence": 0
+        },
+        {
+          "prompt": {
+            "vi": "Nhà hàng đã thể hiện sự minh bạch về đồ uống bằng cách nào?",
+            "en": "How did the restaurant show transparency regarding drinks?"
+          },
+          "options": [
+            "标注饮用水和酒水的来源",
+            "免费赠送维生素片服用",
+            "取消所有高热量套餐"
+          ],
+          "evidence": 1
+        }
+      ],
+      "cloze": {
+        "zh": "一次突击检查___了这家加工厂卫生管理混乱的漏洞，促使商家尽快整改。",
+        "answer": "暴露",
+        "distractors": [
+          "服用",
+          "食欲"
+        ],
+        "explanation": {
+          "vi": "暴露 nghĩa là phơi bày, làm lộ ra (khuyết điểm, lỗ hổng), kết hợp tự nhiên với 漏洞.",
+          "en": "暴露 means to expose or reveal (a flaw or loophole), pairing naturally with 漏洞."
+        }
+      },
+      "speaking": {
+        "vi": "Chia sẻ thói quen ăn uống lành mạnh của bạn trong dịp lễ truyền thống, sử dụng các từ 套餐, 食欲, 汤圆, 粽子, 饮用水.",
+        "en": "Share your healthy eating habits during traditional festivals, using 套餐, 食欲, 汤圆, 粽子, and 饮用水."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ bàn về cách cân bằng giữa thưởng thức ẩm thực truyền thống và bảo đảm an toàn, dinh dưỡng trong đời sống hiện đại.",
+        "en": "Write a paragraph of at least 150 Chinese characters on balancing traditional food enjoyment with safety and nutrition in modern life."
+      }
+    },
+    {
+      "number": 4,
+      "slug": "4",
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Sinh thái ven biển và bảo vệ thiên nhiên",
+        "en": "Coastal ecology and nature conservation"
+      },
+      "goal": {
+        "vi": "Phỏng vấn và phân tích các giải pháp phục hồi vùng biển, phòng chống lũ lụt và phát triển du lịch bền vững.",
+        "en": "Interview and analyze solutions for marine restoration, flood prevention, and sustainable tourism."
+      },
+      "wordIds": [
+        "hskpdf-6-0326",
+        "hskpdf-6-0518",
+        "hskpdf-6-0519",
+        "hskpdf-6-0520",
+        "hskpdf-6-0521",
+        "hskpdf-6-0551",
+        "hskpdf-6-0938",
+        "hskpdf-6-0962",
+        "hskpdf-6-1097",
+        "hskpdf-6-1137",
+        "hskpdf-6-1138",
+        "hskpdf-6-1139",
+        "hskpdf-6-1173",
+        "hskpdf-6-1504",
+        "hskpdf-6-0032"
+      ],
+      "lines": [
+        {
+          "speaker": "小周",
+          "zh": "陈老师，我们报社想报道沿海地区的生态变化，听说这片海域的水质改善了很多。",
+          "meaning": {
+            "vi": "Thầy Trần, tòa soạn báo chúng em muốn đưa tin về sự biến đổi sinh thái ở vùng ven biển, nghe nói chất lượng nước vùng biển này đã cải thiện rất nhiều.",
+            "en": "Professor Chen, our newspaper office wants to report on ecological changes in coastal areas; we heard water quality in this sea area has improved greatly."
+          }
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "是的，去年洪水退去后，大家一起修复海岸林带，保护了下游大片农田不受侵蚀。",
+          "meaning": {
+            "vi": "Đúng vậy, sau khi lũ lụt năm ngoái rút đi, mọi người cùng nhau phục hồi dải rừng bờ biển, bảo vệ nhiều cánh đồng hạ lưu không bị xói mòn.",
+            "en": "Yes, after last year's flood receded, everyone restored the coastal forest belt together, protecting large stretches of downstream farmland from erosion."
+          }
+        },
+        {
+          "speaker": "小周",
+          "zh": "我早上坐船渡过海湾时，海面格外平静，从山坡一路望向山顶和山峰，风景真美。",
+          "meaning": {
+            "vi": "Sáng nay khi em ngồi thuyền qua vịnh, mặt biển phẳng lặng lạ thường, nhìn từ sườn núi lên tới đỉnh núi và các ngọn núi, phong cảnh thật đẹp.",
+            "en": "When I crossed the bay by boat this morning, the sea surface was remarkably calm; looking from the hillside up to the mountaintop and peaks, the scenery was stunning."
+          }
+        },
+        {
+          "speaker": "陈老师",
+          "zh": "这座小岛海拔虽不高，却是海鸟筑巢的地方，每逢节假日观景台总是人山人海。",
+          "meaning": {
+            "vi": "Hòn đảo nhỏ này độ cao tuy không lớn nhưng là nơi chim biển làm tổ, cứ đến dịp lễ đài ngắm cảnh lại đông nghịt người.",
+            "en": "Though this small island is not high in elevation, seabirds nest here, and on holidays the viewing platform is always packed with people."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "护林员在巡查时还发现几只母鸟正带领幼鸟觅食，说明当地自然环境正在稳步恢复。",
+          "meaning": {
+            "vi": "Kiểm lâm khi tuần tra còn phát hiện vài chim mẹ đang dẫn chim non kiếm ăn, cho thấy môi trường tự nhiên địa phương đang phục hồi vững chắc.",
+            "en": "During patrols, rangers also spotted several mother birds leading chicks to forage, showing the local natural environment is steadily recovering."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "如何在开发旅游与守护湿地之间找到平衡，已成为许多海滨城市共同面对的课题。",
+          "meaning": {
+            "vi": "Làm thế nào để tìm được sự cân bằng giữa phát triển du lịch và gìn giữ vùng đất ngập nước đã trở thành bài toán chung của nhiều thành phố ven biển.",
+            "en": "Finding a balance between tourism development and wetland conservation has become a shared challenge for many coastal cities."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Diễn tả phạm vi không gian từ điểm đầu tới điểm cuối với 从……一路……",
+          "en": "Describing spatial progression with 从...一路..."
+        },
+        "pattern": "从 ＋ 起点 ＋ 一路 ＋ 动词 ＋ 终点",
+        "example": {
+          "zh": "游人从山坡一路走到山顶看海面。",
+          "meaning": {
+            "vi": "Du khách đi một mạch từ sườn núi lên tới đỉnh núi ngắm mặt biển.",
+            "en": "Visitors walked all the way from the hillside to the mountaintop to view the sea surface."
+          }
+        },
+        "explanation": {
+          "vi": "Phó từ 一路 kết hợp với 从……到/向…… nhấn mạnh quá trình di chuyển hoặc quan sát liên tục dọc theo một tuyến không gian.",
+          "en": "Combining 从...到/向... with 一路 emphasizes continuous movement or visual progression along a route."
+        },
+        "mistake": {
+          "vi": "Tránh dùng 一路 cho những hành động diễn ra tại chỗ không có sự dịch chuyển hay kéo dài.",
+          "en": "Avoid using 一路 for static actions that do not involve movement or progression along a path."
+        },
+        "tokens": [
+          "游人",
+          "从",
+          "山坡",
+          "一路",
+          "走到",
+          "山顶",
+          "看",
+          "海面"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Sau trận lũ năm ngoái, người dân đã bảo vệ đồng ruộng hạ lưu bằng cách nào?",
+            "en": "How did people protect downstream farmland after last year's flood?"
+          },
+          "options": [
+            "共同修复海岸林带",
+            "在山顶修建大型报社",
+            "禁止游客乘船渡过海湾"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Chi tiết nào cho thấy môi trường tự nhiên tại địa phương đang phục hồi tốt?",
+            "en": "Which detail indicates that the local natural environment is recovering steadily?"
+          },
+          "options": [
+            "几只母鸟正带领幼鸟觅食",
+            "山峰海拔比去年升高很多",
+            "观景台在工作日也人山人海"
+          ],
+          "evidence": 4
+        }
+      ],
+      "cloze": {
+        "zh": "周末天气晴朗，海滨公园里___，大家纷纷在岸边拍照留念。",
+        "answer": "人山人海",
+        "distractors": [
+          "山峰",
+          "农田"
+        ],
+        "explanation": {
+          "vi": "人山人海 là thành ngữ miêu tả cảnh tượng người đông nghịt, phù hợp với công viên ven biển cuối tuần.",
+          "en": "人山人海 is an idiom describing a huge crowd, fitting a busy seaside park on a sunny weekend."
+        }
+      },
+      "speaking": {
+        "vi": "Tóm tắt một phóng sự ngắn về bảo vệ sinh thái vùng biển và du lịch có trách nhiệm, sử dụng các từ 沿海, 生态, 海岸, 洪水, 农田.",
+        "en": "Summarize a short news report on marine ecological protection and responsible tourism, using 沿海, 生态, 海岸, 洪水, and 农田."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ đề xuất giải pháp cân bằng giữa phát triển du lịch biển và bảo vệ hệ sinh thái tự nhiên.",
+        "en": "Write a paragraph of at least 150 Chinese characters proposing ways to balance coastal tourism development with natural ecosystem protection."
+      }
+    },
+    {
+      "slug": "review-1",
+      "stage": 1,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập chặng 1: Đời sống đô thị, sức khỏe và sinh thái",
+        "en": "Stage 1 Review: Urban life, health and ecology"
+      },
+      "goal": {
+        "vi": "Tổng hợp vốn từ về không gian sống, y tế, ẩm thực an toàn và bảo vệ thiên nhiên trong một cuộc trao đổi tổng hợp.",
+        "en": "Synthesize vocabulary on living spaces, healthcare, safe dining, and nature conservation in an integrated discussion."
+      },
+      "wordIds": [],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "阿文，你上周去沿海民宿采访，报社那篇关于绿色生活的报道反响怎么样？",
+          "meaning": {
+            "vi": "A Văn, tuần trước bạn đi phỏng vấn ở homestay ven biển, bài báo của tòa soạn về lối sống xanh phản hồi thế nào?",
+            "en": "A Wen, you went to interview a coastal homestay last week. How was the response to your newspaper's report on green living?"
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "很受欢迎！读者特别关心那栋老楼道怎么改造成安全、美观又环保的家居空间。",
+          "meaning": {
+            "vi": "Rất được đón nhận! Độc giả đặc biệt quan tâm hành lang cũ ở tòa nhà đó đã cải tạo thành không gian sống an toàn, đẹp mắt và thân thiện môi trường ra sao.",
+            "en": "Very well received! Readers especially cared about how that old building corridor was renovated into a safe, attractive, eco-friendly living space."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "我也很喜欢他们提倡的日常保健理念，清淡套餐搭配干净饮用水，让人更有食欲。",
+          "meaning": {
+            "vi": "Mình cũng rất thích quan niệm chăm sóc sức khỏe hằng ngày mà họ đề xướng, suất ăn thanh đạm kết hợp nước uống sạch khiến người ta ăn ngon miệng hơn.",
+            "en": "I also like the daily wellness concept they promote—light set meals paired with clean drinking water really boost one's appetite."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "确实，从城市社区到山坡海岸的生态修复，每个细节都关系到居民的健康与康复。",
+          "meaning": {
+            "vi": "Đúng thế, từ khu dân cư đô thị đến việc phục hồi sinh thái từ sườn núi ra bờ biển, từng chi tiết đều gắn với sức khỏe và sự hồi phục của cư dân.",
+            "en": "Indeed, from urban communities to ecological restoration across hillsides and coasts, every detail affects residents' health and recovery."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "无论居住条件如何升级，衣食住行始终离不开自然资源的支撑与科学的公共管理。",
+          "meaning": {
+            "vi": "Dù điều kiện sinh sống có nâng cấp thế nào, ăn mặc ở đi lại vẫn luôn không thể tách rời sự nâng đỡ của tài nguyên thiên nhiên và quản lý công khoa học.",
+            "en": "No matter how living conditions upgrade, daily life essentials always rely on natural resources and sound public management."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "当城市发展兼顾安全便利与生态平衡，人们便能在日常生活中收获长久的安心。",
+          "meaning": {
+            "vi": "Khi phát triển đô thị hài hòa giữa an toàn tiện lợi và cân bằng sinh thái, con người sẽ gặt hái được sự an tâm bền lâu trong đời sống thường nhật.",
+            "en": "When urban development balances safety, convenience, and ecological harmony, people gain lasting peace of mind in everyday life."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Nhấn mạnh tính bất biến với 无论……始终……",
+          "en": "Expressing constancy with 无论...始终..."
+        },
+        "pattern": "无论 ＋ 条件变化 ＋ 主语 ＋ 始终 ＋ 结论",
+        "example": {
+          "zh": "无论条件如何变化，安全始终是基础。",
+          "meaning": {
+            "vi": "Dù điều kiện thay đổi thế nào, an toàn vẫn luôn là nền tảng.",
+            "en": "No matter how conditions change, safety always remains the foundation."
+          }
+        },
+        "explanation": {
+          "vi": "Cấu trúc 无论……始终…… nhấn mạnh một nguyên tắc cốt lõi không thay đổi bất chấp hoàn cảnh bên ngoài biến động.",
+          "en": "The pattern 无论...始终... stresses an unchanging core principle regardless of shifting external circumstances."
+        },
+        "mistake": {
+          "vi": "Sau 无论 phải là mệnh đề có từ nghi vấn hoặc lựa chọn như 如何, 还是, 怎么, không dùng mệnh đề khẳng định đơn thuần.",
+          "en": "After 无论, use an interrogative or choice phrase such as 如何, 还是, or 怎么 rather than a plain declarative clause."
+        },
+        "tokens": [
+          "无论",
+          "条件",
+          "如何",
+          "变化",
+          "安全",
+          "始终",
+          "是",
+          "基础"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Độc giả quan tâm nhất đến nội dung nào trong bài báo về lối sống xanh?",
+            "en": "What did readers care most about in the newspaper report on green living?"
+          },
+          "options": [
+            "老楼道改造成环保家居空间",
+            "沿海山区海拔的具体数据",
+            "高档酒店的备用电源品牌"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Theo bài đọc, điều gì giúp cư dân có được sự an tâm lâu dài?",
+            "en": "According to the passage, what brings residents lasting peace of mind?"
+          },
+          "options": [
+            "发展兼顾安全便利与生态平衡",
+            "每天只食用清淡粥和套餐",
+            "将所有旧场馆全部拆除重建"
+          ],
+          "evidence": 5
+        }
+      ],
+      "cloze": {
+        "zh": "社区改善居住环境的同时注重___平衡，让居民在干净舒适的家园里安居乐业。",
+        "answer": "生态",
+        "distractors": [
+          "套餐",
+          "楼道"
+        ],
+        "explanation": {
+          "vi": "生态平衡 là cân bằng sinh thái, kết hợp chuẩn xác về ngữ nghĩa và văn phong.",
+          "en": "生态平衡 means ecological balance, matching both the meaning and formal tone."
+        }
+      },
+      "speaking": {
+        "vi": "Thực hiện một bài trình bày ngắn kết nối bốn chủ đề nhà ở, sức khỏe, ẩm thực và môi trường tại thành phố bạn đang sống.",
+        "en": "Deliver a short presentation connecting the four themes of housing, health, dining, and environment in the city where you live."
+      },
+      "writing": {
+        "vi": "Viết một bài luận ngắn tối thiểu 200 chữ phân tích mối liên hệ giữa chất lượng không gian sống, chăm sóc sức khỏe, ẩm thực lành mạnh và bảo vệ sinh thái.",
+        "en": "Write a short essay of at least 200 Chinese characters analyzing the link between living-space quality, healthcare, healthy dining, and ecological protection."
+      }
+    },
+    {
+      "number": 5,
+      "slug": "5",
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Vượt qua mùa đông tài chính",
+        "en": "Navigating a Financial Winter"
+      },
+      "goal": {
+        "vi": "Thảo luận về biến động cổ phiếu, giá nhà, định giá doanh nghiệp và quản lý tài sản trong giai đoạn kinh tế thắt chặt.",
+        "en": "Discuss stock fluctuations, housing prices, corporate pricing, and asset management during tighter economic cycles."
+      },
+      "wordIds": [
+        "hskpdf-6-0005",
+        "hskpdf-6-0094",
+        "hskpdf-6-0098",
+        "hskpdf-6-0198",
+        "hskpdf-6-0307",
+        "hskpdf-6-0311",
+        "hskpdf-6-0373",
+        "hskpdf-6-0477",
+        "hskpdf-6-0506",
+        "hskpdf-6-0523",
+        "hskpdf-6-0601",
+        "hskpdf-6-0700",
+        "hskpdf-6-0702",
+        "hskpdf-6-0703",
+        "hskpdf-6-0727"
+      ],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "经历了金融寒冬之后，最近股票市场持续走低，连一线城市的房价也跟着跌了不少。",
+          "meaning": {
+            "vi": "Sau mùa đông tài chính, gần đây thị trường cổ phiếu tiếp tục đi xuống, ngay cả giá nhà ở các thành phố hạng nhất cũng giảm không ít.",
+            "en": "After the financial winter, the stock market has stayed weak recently, and even housing prices in tier-one cities have dropped noticeably."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "是啊，现在大家对金钱和财产更加谨慎，不再盲目购买昂贵或贵重的商品了。",
+          "meaning": {
+            "vi": "Đúng vậy, hiện nay mọi người càng thận trọng hơn với tiền bạc và tài sản, không còn mua sắm mù quáng những món hàng đắt đỏ hay quý giá nữa.",
+            "en": "Indeed, people are now much more cautious with money and property, no longer blindly buying expensive or precious goods."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "我看不少企业都在调整定价策略，希望稳住核心客户，同时保证足够的财务现金流。",
+          "meaning": {
+            "vi": "Mình thấy nhiều doanh nghiệp đang điều chỉnh chiến lược định giá, hy vọng giữ chân khách hàng cốt lõi đồng thời bảo đảm đủ dòng tiền tài vụ.",
+            "en": "I see many companies adjusting their pricing strategies to retain core clients while ensuring sufficient financial cash flow."
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "面对货币波动，个人更应该做好储蓄规划，别只看表面金额，而要算清实际净收益。",
+          "meaning": {
+            "vi": "Trước biến động tiền tệ, cá nhân càng nên lập kế hoạch tiết kiệm tốt, đừng chỉ nhìn vào số tiền bề nổi mà phải tính rõ lợi nhuận ròng thực tế.",
+            "en": "Facing currency fluctuations, individuals should plan their savings carefully, looking beyond nominal amounts to calculate real net returns."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "在经济下行周期里，无论家庭还是企业，都必须重新审视自己的资产配置与风险承受能力。",
+          "meaning": {
+            "vi": "Trong chu kỳ kinh tế đi xuống, dù là gia đình hay doanh nghiệp đều phải xem xét lại phân bổ tài sản và khả năng chịu rủi ro của mình.",
+            "en": "During an economic downturn, both households and businesses must reassess their asset allocation and risk tolerance."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "只有守住现金储备、理性评估消费与投资，才能在市场波动中保护好长期积累的财富。",
+          "meaning": {
+            "vi": "Chỉ khi giữ vững dự trữ tiền mặt, đánh giá lý trí việc chi tiêu và đầu tư thì mới có thể bảo vệ tốt khối tài sản tích lũy lâu dài giữa biến động thị trường.",
+            "en": "Only by maintaining cash reserves and rationally evaluating spending and investment can one protect long-term accumulated wealth amid market swings."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc đối chiếu '别只……，而要……'",
+          "en": "Contrastive Frame: 'bie zhi..., er yao...'"
+        },
+        "pattern": "别只 ＋ V1/A，而要 ＋ V2/B",
+        "example": {
+          "zh": "别只看表面金额，而要算清实际净收益。",
+          "meaning": {
+            "vi": "Đừng chỉ nhìn vào số tiền bề nổi, mà phải tính rõ lợi nhuận ròng thực tế.",
+            "en": "Do not only look at the nominal amount; instead, calculate the actual net return."
+          }
+        },
+        "explanation": {
+          "vi": "Cấu trúc '别只……，而要……' khuyên người nghe không nên dừng lại ở một góc nhìn hẹp (V1), mà cần chuyển hướng sang hành động hoặc tiêu chuẩn đúng đắn hơn (V2).",
+          "en": "This structure advises against stopping at a narrow focus (V1) and redirects attention toward a more substantive action or criterion (V2)."
+        },
+        "mistake": {
+          "vi": "Tránh bỏ chữ '而' khi hai vế đối lập rõ ràng về phương hướng hành động ở văn phong trang trọng.",
+          "en": "Avoid dropping 'er' in formal contexts when the second clause directly contrasts the first."
+        },
+        "tokens": [
+          "别",
+          "只",
+          "看",
+          "表面",
+          "金额",
+          "而",
+          "要",
+          "算清",
+          "实际",
+          "净收益"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Theo Tiểu Hòa, thị trường gần đây có biểu hiện gì sau mùa đông tài chính?",
+            "en": "According to Xiaohe, what has happened in the market recently after the financial winter?"
+          },
+          "options": [
+            "股票持续走低且房价下跌",
+            "昂贵商品销量大幅上升",
+            "企业全面停止调整定价"
+          ],
+          "evidence": 0
+        },
+        {
+          "prompt": {
+            "vi": "Thầy Lâm khuyên cá nhân nên chú trọng điều gì khi tiền tệ biến động?",
+            "en": "What does Teacher Lin advise individuals to focus on during currency fluctuations?"
+          },
+          "options": [
+            "做好储蓄并算清净收益",
+            "立刻买入大量贵重商品",
+            "把所有现金都投入股市"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "面对市场寒冬，许多企业主动调整产品___，以吸引更看重性价比的消费者。",
+        "answer": "定价",
+        "distractors": [
+          "财产",
+          "寒冬"
+        ],
+        "explanation": {
+          "vi": "'调整产品定价' (điều chỉnh định giá sản phẩm) phù hợp nhất với ngữ cảnh thu hút người tiêu dùng trong giai đoạn khó khăn.",
+          "en": "'Adjusting product pricing' fits the context of attracting value-conscious consumers during a downturn."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy nói khoảng 1 phút về cách bạn cân bằng giữa tiết kiệm, tiêu dùng hợp lý và bảo vệ tài sản khi thị trường biến động.",
+        "en": "Speak for about one minute on how you balance savings, sensible spending, and asset protection during market volatility."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ Hán phân tích vì sao doanh nghiệp và cá nhân cần chú trọng dòng tiền và lợi nhuận ròng trong giai đoạn kinh tế khó khăn.",
+        "en": "Write a short essay of at least 150 Chinese characters analyzing why both businesses and individuals should focus on cash flow and net returns during economic slowdowns."
+      }
+    },
+    {
+      "number": 6,
+      "slug": "6",
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Vị thế mới nơi công sở",
+        "en": "Redefining Roles in the Workplace"
+      },
+      "goal": {
+        "vi": "Trao đổi về thị trường việc làm, áp lực ngành nghề, trách nhiệm công việc và cách thích nghi trước sự bùng nổ thông tin.",
+        "en": "Discuss the job market, industry pressures, workplace responsibilities, and adapting amid rapid information growth."
+      },
+      "wordIds": [
+        "hskpdf-6-0007",
+        "hskpdf-6-0137",
+        "hskpdf-6-0225",
+        "hskpdf-6-0429",
+        "hskpdf-6-0830",
+        "hskpdf-6-1071",
+        "hskpdf-6-1205",
+        "hskpdf-6-1311",
+        "hskpdf-6-1467",
+        "hskpdf-6-1534",
+        "hskpdf-6-1703",
+        "hskpdf-6-1704",
+        "hskpdf-6-0033",
+        "hskpdf-6-0034",
+        "hskpdf-6-0038"
+      ],
+      "lines": [
+        {
+          "speaker": "安安",
+          "zh": "今年北美洲的科技厂商裁员不少，连资深白领求职时也感到竞争异常激烈。",
+          "meaning": {
+            "vi": "Năm nay các hãng công nghệ ở Bắc Mỹ cắt giảm nhân sự không ít, ngay cả dân văn phòng lâu năm khi tìm việc cũng thấy cạnh tranh vô cùng khốc liệt.",
+            "en": "This year many tech manufacturers in North America cut staff, and even senior white-collar workers face fierce competition when job hunting."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "确实，有些传统行业正经历转型阵痛，不少从业人员都对未来的薪水增长有点悲观。",
+          "meaning": {
+            "vi": "Đúng vậy, một số ngành truyền thống đang trải qua giai đoạn chuyển đổi khó khăn, không ít người hành nghề có phần bi quan về mức tăng lương tương lai.",
+            "en": "True, some traditional industries are going through painful transitions, leaving many practitioners somewhat pessimistic about future salary growth."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "不过数据爆炸的时代也催生了新岗位，我们公司的年轻职员每天都要处理大量跨界事务。",
+          "meaning": {
+            "vi": "Tuy nhiên thời đại bùng nổ dữ liệu cũng tạo ra nhiều vị trí mới, nhân viên trẻ ở công ty mình mỗi ngày đều phải xử lý rất nhiều công việc liên ngành.",
+            "en": "Yet the age of data explosion has also created new positions; young staff at our company handle a wide range of cross-disciplinary affairs every day."
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "无论环境怎么变，都要先理清自己的核心职责，多向优秀同行请教，才能站稳脚跟。",
+          "meaning": {
+            "vi": "Dù môi trường thay đổi thế nào, cũng phải làm rõ chức trách cốt lõi của bản thân trước, chịu khó học hỏi đồng nghiệp giỏi cùng ngành thì mới đứng vững được.",
+            "en": "No matter how the environment changes, you must clarify your core duties and learn from strong industry peers to stay firmly grounded."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "面对职业市场的结构性调整，焦虑并不能解决问题，持续更新技能才是应对变化的关键。",
+          "meaning": {
+            "vi": "Trước sự điều chỉnh cơ cấu của thị trường lao động, lo âu không giải quyết được vấn đề, liên tục cập nhật kỹ năng mới là chìa khóa ứng phó biến động.",
+            "en": "Facing structural shifts in the job market, anxiety solves nothing; continuously updating skills is the key to navigating change."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "只要把眼前的本职工作做深做透，即便行业节奏加快，职场人依然能够找到清晰的成长路径。",
+          "meaning": {
+            "vi": "Chỉ cần làm sâu và làm thấu công việc trước mắt, dù nhịp độ ngành nghề có nhanh hơn thì người đi làm vẫn tìm được lộ trình phát triển rõ ràng.",
+            "en": "As long as you master your current role thoroughly, even as industry pace accelerates, professionals can still find a clear growth path."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc nhượng bộ '即便……，依然……'",
+          "en": "Concessive Frame: 'jibian..., yiran...'"
+        },
+        "pattern": "即便 ＋ S/Clause A，S ＋ 依然 ＋ VP",
+        "example": {
+          "zh": "即便行业节奏加快，职场人依然能够找到清晰的成长路径。",
+          "meaning": {
+            "vi": "Ngay cả khi nhịp độ ngành nghề tăng nhanh, người đi làm vẫn có thể tìm thấy lộ trình phát triển rõ ràng.",
+            "en": "Even if the pace of the industry accelerates, professionals can still find a clear path for growth."
+          }
+        },
+        "explanation": {
+          "vi": "'即便……，依然……' nhấn mạnh kết quả phía sau vẫn giữ nguyên bất chấp điều kiện giả định bất lợi ở vế trước, mang sắc thái trang trọng hơn '就算'.",
+          "en": "'jibian..., yiran...' stresses that the main outcome remains steady despite an unfavorable hypothetical condition, carrying a more formal tone than 'jiusuan'."
+        },
+        "mistake": {
+          "vi": "Không dùng '即便' cho sự việc đã hoàn toàn chắc chắn trong quá khứ nếu muốn nhấn mạnh thực tế đã xảy ra (khi đó nên dùng '虽然').",
+          "en": "Do not use 'jibian' for purely factual past events when a concession of reality is intended; use 'suiran' instead."
+        },
+        "tokens": [
+          "即便",
+          "行业",
+          "节奏",
+          "加快",
+          "职场人",
+          "依然",
+          "能够",
+          "找到",
+          "清晰的",
+          "成长",
+          "路径"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Vì sao người trong một số ngành truyền thống cảm thấy bi quan theo lời Tiểu Hòa?",
+            "en": "Why do workers in some traditional industries feel pessimistic according to Xiaohe?"
+          },
+          "options": [
+            "行业转型影响未来薪水增长",
+            "年轻职员不愿处理日常事务",
+            "北美洲厂商全面停止招聘"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Thầy Lâm nhấn mạnh người đi làm cần làm gì để đứng vững khi môi trường thay đổi?",
+            "en": "What does Teacher Lin emphasize professionals should do to stand firm amid change?"
+          },
+          "options": [
+            "理清核心职责并向同行请教",
+            "放弃本职工作立刻转去北美洲",
+            "尽量减少接触跨界工作事务"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "刚进入新部门时，她花了一周时间整理工作流程，明确了团队每个人的___。",
+        "answer": "职责",
+        "distractors": [
+          "悲观",
+          "爆炸"
+        ],
+        "explanation": {
+          "vi": "'明确每个人的职责' (làm rõ chức trách của từng người) phù hợp nhất với ngữ cảnh sắp xếp quy trình làm việc.",
+          "en": "'Clarifying everyone's responsibilities' naturally completes the workplace workflow sentence."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy chia sẻ quan điểm của bạn trong 1 phút về những kỹ năng giúp nhân viên văn phòng giữ được lợi thế khi thị trường việc làm cạnh tranh gay gắt.",
+        "en": "Share your thoughts for one minute on the skills that help office workers stay competitive in a tight job market."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ Hán bàn về cách người đi làm nên đối mặt với sự thay đổi của ngành nghề và tìm kiếm cơ hội phát triển mới.",
+        "en": "Write a short essay of at least 150 Chinese characters discussing how professionals should respond to industry shifts and pursue new growth opportunities."
+      }
+    },
+    {
+      "number": 7,
+      "slug": "7",
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Thể chế, pháp luật và trật tự công",
+        "en": "Institutions, Law, and Public Order"
+      },
+      "goal": {
+        "vi": "Phân tích mối quan hệ giữa quyền lực, chính sách công, pháp quyền và cơ chế truyền tải thông tin minh bạch.",
+        "en": "Analyze the relationship among authority, public policy, the rule of law, and transparent information transmission."
+      },
+      "wordIds": [
+        "hskpdf-6-0083",
+        "hskpdf-6-0360",
+        "hskpdf-6-0452",
+        "hskpdf-6-0664",
+        "hskpdf-6-0757",
+        "hskpdf-6-0923",
+        "hskpdf-6-1017",
+        "hskpdf-6-1081",
+        "hskpdf-6-1096",
+        "hskpdf-6-1388",
+        "hskpdf-6-1664",
+        "hskpdf-6-1688",
+        "hskpdf-6-1800",
+        "hskpdf-6-0206",
+        "hskpdf-6-0638"
+      ],
+      "lines": [
+        {
+          "speaker": "阿文",
+          "zh": "最近我在看一部历史纪录片，讲的是一位将军如何带领军队与部队在战争边缘保持克制。",
+          "meaning": {
+            "vi": "Gần đây mình đang xem một bộ phim tài liệu lịch sử, kể về việc một vị tướng quân dẫn dắt quân đội và bộ đội giữ kiềm chế bên bờ vực chiến tranh như thế nào.",
+            "en": "Recently I have been watching a historical documentary about how a general led the military and troops to exercise restraint on the brink of war."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "我们文科生在研讨课上也常讨论这类话题，比如权力制衡与民主制度怎样影响国家政策。",
+          "meaning": {
+            "vi": "Sinh viên khối xã hội nhân văn tụi mình trong giờ thảo luận cũng hay bàn chủ đề này, chẳng hạn sự kiềm chế quyền lực và thể chế dân chủ ảnh hưởng ra sao đến chính sách quốc gia.",
+            "en": "In our humanities seminars we often discuss such topics too, like how checks on power and democratic institutions shape national policy."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "是的，假设社会缺乏透明的监督，普通人就容易沦为博弈的棋子，连人均福祉也会受损。",
+          "meaning": {
+            "vi": "Đúng vậy, giả sử xã hội thiếu sự giám sát minh bạch, người bình thường rất dễ bị biến thành quân cờ trong cuộc chơi, ngay cả phúc lợi bình quân đầu người cũng bị tổn hại.",
+            "en": "Yes, if society lacks transparent oversight, ordinary people can easily become pawns in power games, and even per capita well-being suffers."
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "现代法治既需要公安办案和法官判罪，也要靠安全的网络传输来保障公开。",
+          "meaning": {
+            "vi": "Pháp quyền hiện đại vừa cần công an điều tra phá án và thẩm phán xét xử tội danh, vừa phải dựa vào truyền tải mạng an toàn để bảo đảm công khai.",
+            "en": "Modern rule of law requires both public security investigation and fair judicial verdicts, along with secure network transmission to ensure transparency."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "历史经验反复证明，稳定的社会秩序既离不开明确的法律边界，也离不开公共政策的理性制定。",
+          "meaning": {
+            "vi": "Kinh nghiệm lịch sử nhiều lần chứng minh, trật tự xã hội ổn định vừa không thể thiếu ranh giới pháp luật rõ ràng, vừa cần sự hoạch định chính sách công một cách lý trí.",
+            "en": "Historical experience repeatedly shows that stable social order relies on both clear legal boundaries and rational public policymaking."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "只有把权力关进制度的笼子里，才能让公平正义落到实处，避免冲突不断升级。",
+          "meaning": {
+            "vi": "Chỉ khi đặt quyền lực vào khuôn khổ thể chế thì công bằng và chính nghĩa mới đi vào thực tế, tránh để xung đột leo thang không ngừng.",
+            "en": "Only by placing authority within institutional boundaries can fairness and justice take root and prevent conflicts from escalating."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc song hành '既离不开……，也离不开……'",
+          "en": "Parallel Necessity: 'ji libukai..., ye libukai...'"
+        },
+        "pattern": "S ＋ 既离不开 ＋ A，也离不开 ＋ B",
+        "example": {
+          "zh": "稳定的社会秩序既离不开明确的法律边界，也离不开公共政策的理性制定。",
+          "meaning": {
+            "vi": "Trật tự xã hội ổn định vừa không thể thiếu ranh giới pháp luật rõ ràng, vừa không thể thiếu việc hoạch định chính sách công lý trí.",
+            "en": "A stable social order depends on both clear legal boundaries and rational public policymaking."
+          }
+        },
+        "explanation": {
+          "vi": "Cụm '既离不开……，也离不开……' dùng để nhấn mạnh hai điều kiện thiết yếu song song, thiếu một trong hai thì chủ thể sẽ không đạt được trạng thái mong muốn.",
+          "en": "This parallel structure highlights two equally indispensable conditions required to sustain a given outcome."
+        },
+        "mistake": {
+          "vi": "Tránh đặt danh từ quá ngắn không cân xứng về cấu trúc giữa vế A và vế B khi viết câu nghị luận.",
+          "en": "Avoid pairing unbalanced phrases in slots A and B in formal writing; keep both noun phrases parallel."
+        },
+        "tokens": [
+          "稳定的",
+          "社会",
+          "秩序",
+          "既",
+          "离不开",
+          "明确的",
+          "法律",
+          "边界",
+          "也",
+          "离不开",
+          "公共",
+          "政策的",
+          "理性",
+          "制定"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Theo An An, điều gì sẽ xảy ra nếu xã hội thiếu sự giám sát minh bạch?",
+            "en": "According to An'an, what happens if society lacks transparent oversight?"
+          },
+          "options": [
+            "普通人沦为棋子且人均福祉受损",
+            "所有历史纪录片都会停止播出",
+            "文科生不再参加研讨课讨论"
+          ],
+          "evidence": 2
+        },
+        {
+          "prompt": {
+            "vi": "Thầy Lâm cho rằng pháp quyền hiện đại cần những yếu tố nào?",
+            "en": "What elements does Teacher Lin say modern rule of law requires?"
+          },
+          "options": [
+            "公安办案法官判罪与安全传输",
+            "减少军队数量并取消所有政策",
+            "只依靠历史经验和口头承诺"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "在分析社会议题时，不能仅凭单一___下结论，而要结合真实数据进行检验。",
+        "answer": "假设",
+        "distractors": [
+          "棋子",
+          "战争"
+        ],
+        "explanation": {
+          "vi": "'单一假设' (một giả thuyết đơn lẻ) phù hợp với ngữ cảnh đối chiếu cùng dữ liệu thực tế để kiểm chứng.",
+          "en": "'A single hypothesis' fits the contrast with testing against real data."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy trình bày trong khoảng 1 phút vì sao tính minh bạch và quy định pháp luật rõ ràng lại quan trọng đối với đời sống người dân.",
+        "en": "Explain for about one minute why transparency and clear legal rules matter for everyday citizens' lives."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ Hán nêu suy nghĩ của bạn về vai trò của chính sách công hợp lý và sự giám sát minh bạch trong xã hội hiện đại.",
+        "en": "Write a short essay of at least 150 Chinese characters on the role of sound public policy and transparent oversight in modern society."
+      }
+    },
+    {
+      "number": 8,
+      "slug": "8",
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Giải mã mô hình và đầu tư thông minh",
+        "en": "Decoding Models and Smart Investing"
+      },
+      "goal": {
+        "vi": "Tìm hiểu cách phân tích mô hình đầu tư, tính toán lãi suất, miễn thuế, hoàn thuế và đánh giá tỷ lệ hiệu năng trên giá thành.",
+        "en": "Learn to interpret investment models, evaluate interest, tax exemptions, tax refunds, and assess cost-performance ratios."
+      },
+      "wordIds": [
+        "hskpdf-6-0694",
+        "hskpdf-6-0833",
+        "hskpdf-6-0935",
+        "hskpdf-6-1511",
+        "hskpdf-6-0751",
+        "hskpdf-6-0770",
+        "hskpdf-6-0797",
+        "hskpdf-6-0803",
+        "hskpdf-6-0831",
+        "hskpdf-6-0842",
+        "hskpdf-6-0909",
+        "hskpdf-6-1211",
+        "hskpdf-6-1321",
+        "hskpdf-6-1342",
+        "hskpdf-6-1478"
+      ],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "今天的理财研讨会上，大家都在解读新的投资模型，很多人依然看好长期稳健的收益。",
+          "meaning": {
+            "vi": "Tại buổi hội thảo quản lý tài chính hôm nay, mọi người đều đang phân tích mô hình đầu tư mới, nhiều người vẫn đánh giá cao lợi nhuận ổn định dài hạn.",
+            "en": "At today's personal finance seminar, everyone was interpreting new investment models, and many still remain optimistic about steady long-term returns."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "不过会计提醒大家，算回报时别忘扣除费用，还要关注利息和免税新规。",
+          "meaning": {
+            "vi": "Tuy nhiên kế toán nhắc mọi người khi tính lợi suất đừng quên khấu trừ chi phí, đồng thời phải chú ý quy định mới về tiền lãi và miễn thuế.",
+            "en": "However, the accountant reminded everyone not to forget deducting fees when calculating returns, and to watch updates on interest and tax-free rules."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "对了，年底前把公益捐款凭证整理好，办理个人所得税退税时还能顺便省下一笔钱。",
+          "meaning": {
+            "vi": "À đúng rồi, trước cuối năm nhớ sắp xếp gọn chứng từ quyên góp công ích, khi làm thủ tục hoàn thuế thu nhập cá nhân còn tiết kiệm thêm được một khoản nữa.",
+            "en": "By the way, organize your charitable donation receipts before year-end; you can also save extra money when filing for an income tax refund."
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "这正是理性消费和资产管理的理念：不盲目追高，而是综合评估产品的性价比与潜在风险。",
+          "meaning": {
+            "vi": "Đó chính là triết lý tiêu dùng lý trí và quản lý tài sản: không chạy theo giá cao một cách mù quáng, mà đánh giá tổng hợp hiệu năng trên giá thành và rủi ro tiềm ẩn của sản phẩm.",
+            "en": "That is precisely the philosophy of rational consumption and asset management: do not chase highs blindly, but weigh cost-performance alongside potential risks."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "成熟的投资者从不迷信单一的暴利神话，而是通过多维度数据模型来平衡风险与长期回报。",
+          "meaning": {
+            "vi": "Nhà đầu tư trưởng thành không bao giờ mê tín huyền thoại siêu lợi nhuận đơn lẻ, mà dùng mô hình dữ liệu đa chiều để cân bằng giữa rủi ro và lợi nhuận dài hạn.",
+            "en": "Mature investors never blindly trust stories of instant windfalls; instead, they use multi-dimensional data models to balance risk and long-term return."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "学会把税务规划、理性储蓄与日常预算结合起来，才能让每一分资金发挥出更大的价值。",
+          "meaning": {
+            "vi": "Học cách kết hợp lập kế hoạch thuế, tiết kiệm lý trí với ngân sách hằng ngày thì mới giúp từng đồng vốn phát huy giá trị lớn hơn.",
+            "en": "Learning to combine tax planning, sensible saving, and daily budgeting allows every unit of capital to generate greater value."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc bác bỏ và khẳng định '从不……，而是……'",
+          "en": "Contrastive Principle: 'cong bu..., ershi...'"
+        },
+        "pattern": "S ＋ 从不 ＋ VP1，而是 ＋ VP2",
+        "example": {
+          "zh": "成熟的投资者从不迷信暴利神话，而是通过数据模型平衡风险。",
+          "meaning": {
+            "vi": "Nhà đầu tư trưởng thành không bao giờ mê tín huyền thoại siêu lợi nhuận, mà dùng mô hình dữ liệu để cân bằng rủi ro.",
+            "en": "Mature investors never blindly believe in windfall myths; instead, they balance risk through data models."
+          }
+        },
+        "explanation": {
+          "vi": "'从不……，而是……' phủ định tuyệt đối một thói quen hoặc quan niệm sai lầm (VP1), sau đó nêu rõ nguyên tắc hành động đúng đắn thay thế (VP2).",
+          "en": "'cong bu..., ershi...' categorically rejects an unsound habit or belief (VP1) and introduces the sound principle that replaces it (VP2)."
+        },
+        "mistake": {
+          "vi": "Tránh nhầm '而是' với '而且': '而是' dùng để thay thế vế phủ định trước đó, không phải để bổ sung thêm ý.",
+          "en": "Do not confuse 'ershi' with 'erqie'; 'ershi' replaces the negated first clause rather than adding to it."
+        },
+        "tokens": [
+          "成熟的",
+          "投资者",
+          "从",
+          "不",
+          "迷信",
+          "暴利",
+          "神话",
+          "而是",
+          "通过",
+          "数据",
+          "模型",
+          "平衡",
+          "风险"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Kế toán nhắc mọi người cần lưu ý điều gì khi tính lợi nhuận đầu tư?",
+            "en": "What did the accountant remind everyone to watch out for when calculating returns?"
+          },
+          "options": [
+            "扣除费用并关注利息和免税新规",
+            "忽略所有手续费只看总金额",
+            "把全部资金都转成捐款凭证"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Theo A Văn, việc giữ lại chứng từ quyên góp công ích giúp ích gì vào cuối năm?",
+            "en": "According to Awen, how does keeping charitable donation receipts help at year-end?"
+          },
+          "options": [
+            "办理个人所得税退税时能省钱",
+            "可以直接提高银行的存款利息",
+            "能够免除所有日常消费的费用"
+          ],
+          "evidence": 2
+        }
+      ],
+      "cloze": {
+        "zh": "购买耐用品时，除了外观之外，我更看重它的___和长期使用成本。",
+        "answer": "性价比",
+        "distractors": [
+          "退税",
+          "捐款"
+        ],
+        "explanation": {
+          "vi": "'性价比' (tỷ lệ hiệu năng trên giá thành) kết hợp tự nhiên với 'chi phí sử dụng dài hạn' khi đánh giá sản phẩm.",
+          "en": "'Cost-performance ratio' pairs naturally with long-term usage cost when evaluating durable goods."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy nói trong 1 phút về những tiêu chí bạn quan tâm nhất khi đánh giá độ hiệu quả (性价比) của một khóa học hoặc khoản đầu tư.",
+        "en": "Speak for one minute about the criteria you care about most when evaluating the cost-performance of a course or investment."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ Hán trình bày quan điểm về cách kết hợp giữa kế hoạch thuế, đánh giá rủi ro và tư duy đầu tư dài hạn.",
+        "en": "Write a short essay of at least 150 Chinese characters presenting your view on combining tax planning, risk evaluation, and long-term investment thinking."
+      }
+    },
+    {
+      "slug": "review-2",
+      "stage": 2,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập chặng 2: Tư duy tài chính, quản trị và chính sách",
+        "en": "Stage 2 Review: Finance, Management, and Policy Thinking"
+      },
+      "goal": {
+        "vi": "Tổng hợp kỹ năng phân tích vấn đề phức tạp từ kinh tế vĩ mô, quản trị công việc đến mô hình đầu tư và khung pháp lý.",
+        "en": "Synthesize complex issue analysis across macroeconomics, workplace management, investment models, and legal frameworks."
+      },
+      "wordIds": [],
+      "lines": [
+        {
+          "speaker": "林老师",
+          "zh": "这一阶段我们探讨了金融波动、职场竞争、公共政策以及理性理财等核心议题。",
+          "meaning": {
+            "vi": "Trong chặng này chúng ta đã thảo luận các chủ đề cốt lõi như biến động tài chính, cạnh tranh công sở, chính sách công và quản lý tài chính lý trí.",
+            "en": "In this stage we explored core topics including financial volatility, workplace competition, public policy, and rational money management."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "我最大的收获是学会用数据模型解读政策变化，不再被短期的市场悲观情绪牵着走。",
+          "meaning": {
+            "vi": "Thu hoạch lớn nhất của em là học được cách dùng mô hình dữ liệu để phân tích thay đổi chính sách, không còn bị tâm lý bi quan ngắn hạn của thị trường dẫn dắt.",
+            "en": "My biggest takeaway is learning to use data models to interpret policy shifts instead of being swayed by short-term market pessimism."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "我也是，以前只看表面薪水或投资收益，现在还会考虑免税规则、财务风险和岗位职责。",
+          "meaning": {
+            "vi": "Em cũng vậy, trước đây chỉ nhìn mức lương hay lợi nhuận đầu tư bề nổi, nay còn cân nhắc thêm quy tắc miễn thuế, rủi ro tài vụ và chức trách vị trí.",
+            "en": "Me too; I used to look only at headline salary or investment returns, whereas now I also consider tax-free rules, financial risks, and role responsibilities."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "无论是企业定价还是个人储蓄，假设前提如果不严谨，再好看的方案也难以经受寒冬考验。",
+          "meaning": {
+            "vi": "Dù là định giá doanh nghiệp hay tiết kiệm cá nhân, nếu tiền đề giả thuyết không chặt chẽ thì phương án có đẹp đến mấy cũng khó vượt qua thử thách mùa đông.",
+            "en": "Whether in corporate pricing or personal savings, if the underlying assumptions are flawed, even the best-looking plan cannot weather a harsh downturn."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "从个人的理财与职业规划，到宏观的制度与产业调整，都需要清晰的逻辑。",
+          "meaning": {
+            "vi": "Từ quản lý tài chính và hoạch định nghề nghiệp cá nhân đến điều chỉnh thể chế và ngành nghề ở tầm vĩ mô, tất cả đều cần tư duy logic rõ ràng.",
+            "en": "From personal finance and career planning to macro institutional and industrial adjustments, clear logic is essential throughout."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "保持独立思考、遵守规则边界并持续积累专业能力，才能在复杂多变的环境中行稳致远。",
+          "meaning": {
+            "vi": "Giữ tư duy độc lập, tuân thủ ranh giới quy tắc và không ngừng tích lũy năng lực chuyên môn thì mới có thể đi vững và tiến xa trong môi trường phức tạp biến động.",
+            "en": "Maintaining independent thinking, respecting institutional boundaries, and steadily building expertise enable steady, long-term progress in a complex world."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc bao quát '无论是……还是……，都……'",
+          "en": "Universal Scope: 'wulun shi... haishi..., dou...'"
+        },
+        "pattern": "无论是 ＋ A ＋ 还是 ＋ B，都 ＋ VP",
+        "example": {
+          "zh": "无论是企业定价还是个人储蓄，都需要严谨的假设前提。",
+          "meaning": {
+            "vi": "Dù là định giá doanh nghiệp hay tiết kiệm cá nhân, đều cần tiền đề giả thuyết chặt chẽ.",
+            "en": "Whether it is corporate pricing or personal savings, rigorous underlying assumptions are required."
+          }
+        },
+        "explanation": {
+          "vi": "'无论是……还是……，都……' khẳng định một quy luật chung áp dụng cho mọi trường hợp được liệt kê, rất phổ biến trong văn nghị luận tổng kết.",
+          "en": "This structure states a general principle that holds true across all listed scenarios, making it ideal for analytical summaries."
+        },
+        "mistake": {
+          "vi": "Không quên chữ '都' hoặc '也' ở mệnh đề kết luận phía sau.",
+          "en": "Do not omit 'dou' or 'ye' in the concluding clause."
+        },
+        "tokens": [
+          "无论是",
+          "企业",
+          "定价",
+          "还是",
+          "个人",
+          "储蓄",
+          "都",
+          "需要",
+          "严谨的",
+          "假设",
+          "前提"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Thu hoạch lớn nhất của Tiểu Hòa trong chặng học này là gì?",
+            "en": "What was Xiaohe's biggest takeaway from this stage?"
+          },
+          "options": [
+            "学会用数据模型解读政策变化",
+            "完全放弃研究市场经济信息",
+            "只根据直觉判断股票涨跌"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Theo A Văn, điều gì khiến một phương án khó vượt qua thử thách mùa đông?",
+            "en": "According to Awen, what makes a plan unable to withstand a harsh downturn?"
+          },
+          "options": [
+            "方案背后的假设前提不够严谨",
+            "企业定价和个人储蓄同时存在",
+            "市场上的讨论人数不够多"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "在分析复杂的社会与经济议题时，保持独立思考并尊重制度___至关重要。",
+        "answer": "边界",
+        "distractors": [
+          "寒冬",
+          "情绪"
+        ],
+        "explanation": {
+          "vi": "'制度边界' (ranh giới thể chế / khuôn khổ quy tắc) khớp trực tiếp với bài đọc tổng kết chặng 2.",
+          "en": "'Institutional boundaries' directly echoes the concluding reading of Stage 2."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy tóm tắt trong 90 giây một mối liên hệ giữa chính sách vĩ mô, định hướng nghề nghiệp và quản lý tài chính cá nhân.",
+        "en": "Summarize in 90 seconds how macro policy, career direction, and personal finance connect with one another."
+      },
+      "writing": {
+        "vi": "Viết một bài nghị luận ngắn tối thiểu 200 chữ Hán liên kết chủ đề quản trị tài chính, phát triển nghề nghiệp và tư duy phân tích dữ liệu trong bối cảnh hiện đại.",
+        "en": "Write a short analytical essay of at least 200 Chinese characters connecting financial management, career development, and data-driven thinking in modern society."
+      }
+    },
+    {
+      "number": 9,
+      "slug": "9",
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Triển lãm công nghệ và truyền thông mới",
+        "en": "Tech Expo and New Media"
+      },
+      "goal": {
+        "vi": "Thảo luận về trí tuệ nhân tạo, năng lượng sạch và sự kết hợp giữa báo chí truyền thống với truyền thông mới.",
+        "en": "Discuss artificial intelligence, clean energy, and how traditional press integrates with new media."
+      },
+      "wordIds": [
+        "hskpdf-6-0119",
+        "hskpdf-6-0301",
+        "hskpdf-6-0303",
+        "hskpdf-6-0351",
+        "hskpdf-6-0437",
+        "hskpdf-6-0451",
+        "hskpdf-6-0611",
+        "hskpdf-6-0626",
+        "hskpdf-6-0954",
+        "hskpdf-6-1094",
+        "hskpdf-6-1305",
+        "hskpdf-6-1622",
+        "hskpdf-6-0029",
+        "hskpdf-6-1307",
+        "hskpdf-6-1464"
+      ],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "我刚刚在科学宫看完高新技术展，那些机械展品和人工智能演示真精彩。",
+          "meaning": {
+            "vi": "Mình vừa xem xong triển lãm công nghệ cao ở Cung Khoa học, những mô hình máy móc và màn trình diễn trí tuệ nhân tạo đó thật tuyệt vời.",
+            "en": "I just finished touring the high-tech exhibition at the Science Palace; those mechanical displays and AI demos were amazing."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "是啊，我也刚和编辑通话，他打算把这次能源与发电的创新写进报刊专栏。",
+          "meaning": {
+            "vi": "Đúng vậy, mình cũng vừa gọi điện cho biên tập viên, anh ấy dự định viết về các sáng tạo năng lượng và phát điện lần này vào chuyên mục báo chí.",
+            "en": "Yes, I also just spoke on the phone with an editor who plans to feature these energy and power-generation innovations in a press column."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "现场的新媒体体验区还介绍了无线通讯，不过我找了好久才发现电源插座。",
+          "meaning": {
+            "vi": "Khu trải nghiệm truyền thông mới tại hiện trường còn giới thiệu thông tin liên lạc không dây, nhưng mình tìm mãi mới thấy ổ cắm nguồn điện.",
+            "en": "The on-site new media zone also introduced wireless communications, though it took me ages to find a power outlet."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "这类场馆离不开稳定的电力支持，解说员还分享了许多低碳节能的实用技巧。",
+          "meaning": {
+            "vi": "Những địa điểm như thế này không thể thiếu nguồn điện lực ổn định, thuyết minh viên còn chia sẻ nhiều kỹ thuật tiết kiệm năng lượng thực tế.",
+            "en": "Venues like this rely on stable electrical power, and the guide also shared many practical low-carbon energy-saving techniques."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "在现代科技馆里，数字元素正在重新连接传统报刊与新媒体平台。",
+          "meaning": {
+            "vi": "Trong bảo tàng khoa học hiện đại, các yếu tố kỹ thuật số đang kết nối lại báo chí truyền thống với nền tảng truyền thông mới.",
+            "en": "Inside modern science museums, digital elements are reconnecting traditional print press with new media platforms."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "无论是高效发电还是智能通讯，技术创新都在让生活更加便捷绿色。",
+          "meaning": {
+            "vi": "Dù là phát điện hiệu suất cao hay liên lạc thông minh, đổi mới công nghệ đều đang giúp cuộc sống tiện lợi và xanh sạch hơn.",
+            "en": "Whether in high-efficiency power generation or smart communications, technological innovation is making life greener and more convenient."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc nhượng bộ điều kiện: 无论是…还是…，都…",
+          "en": "Inclusive concession: whether ... or ..., all ..."
+        },
+        "pattern": "无论是＋A＋还是＋B＋，＋都＋……",
+        "example": {
+          "zh": "无论是传统报刊还是新媒体，都离不开优质的内容。",
+          "meaning": {
+            "vi": "Dù là báo chí truyền thống hay truyền thông mới, đều không thể thiếu nội dung chất lượng.",
+            "en": "Whether it is traditional press or new media, neither can do without quality content."
+          }
+        },
+        "explanation": {
+          "vi": "Dùng để nêu hai hoặc nhiều khả năng đối lập hay song song, nhấn mạnh kết quả phía sau đều đúng trong mọi trường hợp.",
+          "en": "Used to present two or more contrasting or parallel possibilities while emphasizing that the outcome in the main clause applies to all of them."
+        },
+        "mistake": {
+          "vi": "Tránh lược bỏ 都 hoặc 也 ở vế sau khi nối với 无论是, vì câu sẽ mất trọng tâm tổng quát.",
+          "en": "Avoid omitting dou or ye in the second clause after wulun shi, as the sentence loses its inclusive emphasis."
+        },
+        "tokens": [
+          "无论是",
+          "传统",
+          "报刊",
+          "还是",
+          "新媒体",
+          "都",
+          "离不开",
+          "优质",
+          "的",
+          "内容"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Biên tập viên dự định đưa nội dung nào vào chuyên mục báo chí?",
+            "en": "What does the editor plan to write about in the press column?"
+          },
+          "options": [
+            "能源与发电的创新",
+            "无线通讯的广告",
+            "科学宫的门票价格"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Tiểu Hòa đã mất nhiều thời gian tìm thứ gì tại khu trải nghiệm truyền thông mới?",
+            "en": "What did Xiaohe spend a long time looking for in the new media zone?"
+          },
+          "options": [
+            "电源插座",
+            "机械展品",
+            "人工智能手册"
+          ],
+          "evidence": 2
+        }
+      ],
+      "cloze": {
+        "zh": "这家科技馆引入了许多___元素，让观众能够亲身体验未来生活。",
+        "answer": "人工智能",
+        "distractors": [
+          "电源插座",
+          "传统报刊"
+        ],
+        "explanation": {
+          "vi": "人工智能 (trí tuệ nhân tạo) phù hợp nhất với ngữ cảnh công nghệ tương lai tại bảo tàng khoa học.",
+          "en": "Artificial intelligence fits the context of experiencing future technology in a science museum."
+        }
+      },
+      "speaking": {
+        "vi": "Kể lại một lần bạn tham quan triển lãm công nghệ hoặc đọc một tin tức mới về năng lượng sạch và trí tuệ nhân tạo.",
+        "en": "Describe a tech exhibition you visited or a recent news story about clean energy and artificial intelligence."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ về cách truyền thông mới và công nghệ cao thay đổi thói quen đọc tin của giới trẻ.",
+        "en": "Write a paragraph of at least 150 characters about how new media and high technology change young people's reading habits."
+      }
+    },
+    {
+      "number": 10,
+      "slug": "10",
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Khóa học mới và phương pháp học tập",
+        "en": "New Courses and Study Methods"
+      },
+      "goal": {
+        "vi": "Trao đổi về việc mở khóa học bậc đại học, học bù, học hỏi liên ngành và tránh sao chép máy móc.",
+        "en": "Discuss college course offerings, making up classes, interdisciplinary learning, and avoiding plagiarism."
+      },
+      "wordIds": [
+        "hskpdf-6-0002",
+        "hskpdf-6-0053",
+        "hskpdf-6-0075",
+        "hskpdf-6-0077",
+        "hskpdf-6-0140",
+        "hskpdf-6-0432",
+        "hskpdf-6-0453",
+        "hskpdf-6-0479",
+        "hskpdf-6-0536",
+        "hskpdf-6-0651",
+        "hskpdf-6-0680",
+        "hskpdf-6-0697",
+        "hskpdf-6-0734",
+        "hskpdf-6-0764",
+        "hskpdf-6-0780"
+      ],
+      "lines": [
+        {
+          "speaker": "阿文",
+          "zh": "你就读的高等院校今年开设了数据分析必修课，听说还结合了股市案例。",
+          "meaning": {
+            "vi": "Trường đại học bạn đang theo học năm nay mở môn bắt buộc về phân tích dữ liệu, nghe nói còn kết hợp các ví dụ về thị trường chứng khoán.",
+            "en": "The university you attend opened a required data analysis course this year, and I heard it incorporates stock market case studies."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "是呀，我上周生病缺席，多亏好学的同桌帮我补课，才没耽误进度。",
+          "meaning": {
+            "vi": "Đúng vậy, tuần trước mình bị ốm nghỉ học, nhờ bạn cùng bàn ham học hỏi giúp mình học bù nên mới không bị chậm tiến độ.",
+            "en": "Yes, I was sick and missed class last week; thanks to my studious deskmate helping me make up the lesson, I did not fall behind."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "我们教授最反对抄作业，他常拿工地安全检测的教训提醒大家要严谨。",
+          "meaning": {
+            "vi": "Giáo sư của bọn mình phản đối nhất việc chép bài, thầy thường lấy bài học từ kiểm tra an toàn công trường để nhắc nhở mọi người phải nghiêm túc.",
+            "en": "Our professor strongly opposes copying homework and often cites construction-site safety inspection lessons to remind everyone to be rigorous."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "很有道理！我们写论文也会借鉴不同学科的思路，周末我还要去补习编程。",
+          "meaning": {
+            "vi": "Rất có lý! Khi viết luận văn bọn mình cũng tham khảo tư duy từ nhiều ngành khác nhau, cuối tuần mình còn đi học thêm lập trình.",
+            "en": "That makes sense! When writing papers we also draw on ideas from different disciplines, and this weekend I am taking extra coding tutoring."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "如今不少高校甚至把科幻文学引入课堂，引导学生思考科技伦理与社会发展。",
+          "meaning": {
+            "vi": "Ngày nay không ít trường đại học thậm chí đưa văn học khoa học viễn tưởng vào lớp học để định hướng sinh viên suy ngẫm về đạo đức công nghệ và phát triển xã hội.",
+            "en": "Today many universities even bring science fiction into the classroom to guide students in reflecting on tech ethics and social development."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "独立思考与跨界借鉴，比盲目补习更能帮助学生应对真实世界的挑战。",
+          "meaning": {
+            "vi": "Tư duy độc lập và học hỏi liên ngành giúp sinh viên ứng phó với thách thức thực tế tốt hơn việc học thêm một cách mù quáng.",
+            "en": "Independent thinking and cross-disciplinary learning prepare students for real-world challenges far better than blind cramming."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc so sánh lựa chọn: 与其…，不如…",
+          "en": "Preference comparison: rather than ..., it is better to ..."
+        },
+        "pattern": "与其＋A＋，＋不如＋B",
+        "example": {
+          "zh": "与其盲目抄笔记，不如主动借鉴优秀案例。",
+          "meaning": {
+            "vi": "Thay vì chép ghi chú một cách mù quáng, chi bằng chủ động tham khảo những ví dụ xuất sắc.",
+            "en": "Rather than blindly copying notes, it is better to proactively learn from strong case studies."
+          }
+        },
+        "explanation": {
+          "vi": "Dùng để so sánh hai phương án và khẳng định phương án B hợp lý, hiệu quả hơn phương án A.",
+          "en": "Compares two options and states that option B is more reasonable or effective than option A."
+        },
+        "mistake": {
+          "vi": "Đừng đảo ngược vị trí vế muốn khuyên làm lên trước; phương án nên chọn luôn đi sau 不如.",
+          "en": "Do not place the preferred action first; the recommended choice always follows buru."
+        },
+        "tokens": [
+          "与其",
+          "盲目",
+          "抄",
+          "笔记",
+          "不如",
+          "主动",
+          "借鉴",
+          "优秀",
+          "案例"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Giáo sư của A Văn thường lấy bài học nào để nhắc nhở sinh viên phải cẩn trọng?",
+            "en": "What kind of lesson does Awen's professor cite to remind students to be rigorous?"
+          },
+          "options": [
+            "工地安全检测的教训",
+            "股市投资失败的案例",
+            "科幻文学里的故事"
+          ],
+          "evidence": 2
+        },
+        {
+          "prompt": {
+            "vi": "Cuối tuần Tiểu Hòa dự định đi học thêm môn gì?",
+            "en": "What subject does Xiaohe plan to take extra tutoring in this weekend?"
+          },
+          "options": [
+            "编程",
+            "股市分析",
+            "建筑设计"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "这所大学新___了一门跨学科实验课，鼓励学生动手解决问题。",
+        "answer": "开设",
+        "distractors": [
+          "补课",
+          "抄写"
+        ],
+        "explanation": {
+          "vi": "开设 (mở khóa học/chuyên ngành) kết hợp tự nhiên với tân ngữ 一门…课.",
+          "en": "Kaishe (to offer a course) collocates naturally with a course object."
+        }
+      },
+      "speaking": {
+        "vi": "Chia sẻ về một môn học bắt buộc hoặc khóa học tự chọn ấn tượng nhất mà bạn từng theo học và cách bạn ôn tập.",
+        "en": "Share the most memorable required or elective course you have taken and how you reviewed for it."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ bàn về giá trị của việc tham khảo các ví dụ thực tế thay vì chỉ học thuộc lý thuyết.",
+        "en": "Write a paragraph of at least 150 characters on the value of studying real case studies instead of memorizing theory alone."
+      }
+    },
+    {
+      "number": 11,
+      "slug": "11",
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Gia đình, thầy cô và sự gắn kết thế hệ",
+        "en": "Family, Mentors and Generational Ties"
+      },
+      "goal": {
+        "vi": "So sánh quan niệm của người xưa và thế hệ sau về hôn nhân, họ hàng, tiếng mẹ đẻ và hoạt động cộng đồng.",
+        "en": "Compare traditional and modern views on marriage, relatives, mother tongue, and community inclusion."
+      },
+      "wordIds": [
+        "hskpdf-6-0279",
+        "hskpdf-6-0474",
+        "hskpdf-6-0478",
+        "hskpdf-6-0554",
+        "hskpdf-6-0556",
+        "hskpdf-6-0560",
+        "hskpdf-6-0593",
+        "hskpdf-6-0639",
+        "hskpdf-6-0735",
+        "hskpdf-6-0892",
+        "hskpdf-6-0933",
+        "hskpdf-6-0939",
+        "hskpdf-6-1039",
+        "hskpdf-6-1050",
+        "hskpdf-6-1076"
+      ],
+      "lines": [
+        {
+          "speaker": "林老师",
+          "zh": "读了古人的家书后，你的导师有没有谈到传统婚姻观念对后人的影响？",
+          "meaning": {
+            "vi": "Sau khi đọc thư nhà của người xưa, giảng viên hướng dẫn của em có nhắc đến ảnh hưởng của quan niệm hôn nhân truyền thống đối với thế hệ sau không?",
+            "en": "After reading letters from the ancients, did your academic advisor discuss how traditional marriage views affect later generations?"
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "有啊，我们比较了过去和现在，前者更看重亲属安排，后者更尊重个人选择。",
+          "meaning": {
+            "vi": "Có ạ, bọn em đã so sánh quá khứ và hiện tại: cái trước coi trọng sự sắp đặt của họ hàng hơn, còn cái sau tôn trọng lựa chọn cá nhân hơn.",
+            "en": "Yes, we compared the past and the present: the former valued relatives' arrangements more, while the latter respects personal choice more."
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "我姑姑嫁到外地多年，舅舅娶了邻村的老师，两户人家至今仍用母语交流。",
+          "meaning": {
+            "vi": "Cô của thầy lấy chồng xa nhiều năm, cậu cưới cô giáo làng bên, hai hộ gia đình đến nay vẫn trò chuyện bằng tiếng mẹ đẻ.",
+            "en": "My paternal aunt married into another region years ago, and my maternal uncle married a teacher from the next village; both households still converse in their mother tongue."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "听说社区还邀请盲人作家和年轻模特儿一起录有声书，让更多家庭感受温暖。",
+          "meaning": {
+            "vi": "Em nghe nói cộng đồng còn mời nhà văn khiếm thị và người mẫu trẻ cùng thu âm sách nói, để nhiều gia đình cảm nhận được sự ấm áp.",
+            "en": "I heard the community also invited a blind writer and a young model to record audiobooks together so more families feel warmth."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "从家庭亲属到师长导师，每代人都在用自己的方式传承语言与故事。",
+          "meaning": {
+            "vi": "Từ họ hàng trong gia đình đến thầy cô hướng dẫn, mỗi thế hệ đều đang truyền lại ngôn ngữ và câu chuyện theo cách riêng của mình.",
+            "en": "From family relatives to teachers and mentors, every generation passes down language and stories in its own way."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "尊重差异并关爱他人，正是传统智慧留给后人的宝贵礼物。",
+          "meaning": {
+            "vi": "Tôn trọng sự khác biệt và quan tâm đến người khác chính là món quà quý giá mà trí tuệ truyền thống để lại cho thế hệ sau.",
+            "en": "Respecting differences and caring for others is a precious gift left by traditional wisdom to later generations."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cặp đại từ đối chiếu: 前者…，后者…",
+          "en": "Contrastive pronouns: the former ..., the latter ..."
+        },
+        "pattern": "前者＋……＋，＋后者＋……",
+        "example": {
+          "zh": "古人与后人看重的事不同，前者重礼节，后者重个性。",
+          "meaning": {
+            "vi": "Điều người xưa và người đời sau coi trọng khác nhau: người trước trọng lễ nghi, người sau trọng cá tính.",
+            "en": "The ancients and later generations value different things: the former values etiquette, while the latter values individuality."
+          }
+        },
+        "explanation": {
+          "vi": "Dùng 前者 (cái trước) và 后者 (cái sau) để nhắc lại hai đối tượng vừa nêu theo đúng thứ tự, giúp câu văn súc tích, tránh lặp từ.",
+          "en": "Uses qianzhe (the former) and houzhe (the latter) to refer back to two previously mentioned items in order, keeping prose concise."
+        },
+        "mistake": {
+          "vi": "Chú ý thứ tự: 前者 luôn chỉ đối tượng xuất hiện đầu tiên, đừng nhầm lẫn khi câu trước có nhiều hơn hai danh từ.",
+          "en": "Watch the order: qianzhe always refers to the first item mentioned; avoid ambiguity when more than two nouns precede it."
+        },
+        "tokens": [
+          "古人",
+          "与",
+          "后人",
+          "看重",
+          "的",
+          "事",
+          "不同",
+          "前者",
+          "重",
+          "礼节",
+          "后者",
+          "重",
+          "个性"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Theo An An, quan niệm hôn nhân hiện nay khác với trước đây ở điểm nào?",
+            "en": "According to An'an, how does today's view of marriage differ from the past?"
+          },
+          "options": [
+            "更尊重个人选择",
+            "只听亲属的安排",
+            "完全放弃传统礼节"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Cộng đồng đã mời những ai cùng tham gia thu âm sách nói?",
+            "en": "Whom did the community invite to record audiobooks together?"
+          },
+          "options": [
+            "盲人作家和年轻模特儿",
+            "林老师的姑姑和舅舅",
+            "大学导师和古人研究学者"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "尽管长期在国外生活，他们一家依然坚持在家使用___交流。",
+        "answer": "母语",
+        "distractors": [
+          "亲属",
+          "后人"
+        ],
+        "explanation": {
+          "vi": "母语 (tiếng mẹ đẻ) phù hợp nhất với hành động 使用…交流 (sử dụng ngôn ngữ để giao tiếp).",
+          "en": "Muyu (mother tongue) fits naturally with communicating at home."
+        }
+      },
+      "speaking": {
+        "vi": "Kể về một người thân hoặc giảng viên hướng dẫn đã ảnh hưởng tích cực đến cách bạn học tập và đối nhân xử thế.",
+        "en": "Talk about a relative or mentor who has positively shaped your approach to study and relationships."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ về ý nghĩa của việc giữ gìn tiếng mẹ đẻ và gắn kết giữa các thế hệ trong gia đình.",
+        "en": "Write a paragraph of at least 150 characters on preserving one's mother tongue and strengthening intergenerational family bonds."
+      }
+    },
+    {
+      "number": 12,
+      "slug": "12",
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Xưởng sáng tạo và hành trình gây dựng thương hiệu",
+        "en": "Creative Studio and Brand Building"
+      },
+      "goal": {
+        "vi": "Diễn đạt quá trình thành lập xưởng thiết kế, sắp đặt sản phẩm, bảo quản nguyên liệu và phát triển bền vững.",
+        "en": "Describe founding a design studio, displaying goods, storing materials, and achieving sustainable output."
+      },
+      "wordIds": [
+        "hskpdf-6-0008",
+        "hskpdf-6-0009",
+        "hskpdf-6-0022",
+        "hskpdf-6-0024",
+        "hskpdf-6-0073",
+        "hskpdf-6-0122",
+        "hskpdf-6-0170",
+        "hskpdf-6-0175",
+        "hskpdf-6-0196",
+        "hskpdf-6-0213",
+        "hskpdf-6-0215",
+        "hskpdf-6-0242",
+        "hskpdf-6-0263",
+        "hskpdf-6-0362",
+        "hskpdf-6-0411"
+      ],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "你们创建的工作室真宽敞，展架上摆放着许多充满创意的手工保暖围巾。",
+          "meaning": {
+            "vi": "Xưởng làm việc do các bạn thành lập thật rộng rãi, trên kệ trưng bày sắp đặt rất nhiều khăn quàng giữ ấm thủ công đầy sáng tạo.",
+            "en": "The studio you founded is so spacious, with many creative handmade warm scarves arranged on the display racks."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "谢谢！我们费了一番心思打造品牌，每件作品都要妥善保管，绝不能耽误交货。",
+          "meaning": {
+            "vi": "Cảm ơn bạn! Bọn mình đã bỏ ra một phen tâm sức để xây dựng thương hiệu, mỗi sản phẩm đều phải bảo quản cẩn thận, tuyệt đối không để lỡ hẹn giao hàng.",
+            "en": "Thank you! We put real effort into forging the brand; every piece must be kept safely so we never delay delivery."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "我看窗边摆着几幅风景画，听说你们善于从自然中捕捉创意，难怪产出这么稳定。",
+          "meaning": {
+            "vi": "Mình thấy bên cửa sổ bày mấy bức tranh phong cảnh, nghe nói các bạn giỏi nắm bắt ý tưởng từ thiên nhiên, thảo nào sản lượng ổn định như vậy.",
+            "en": "I see several landscape paintings placed by the window; I heard you excel at capturing ideas from nature, no wonder your output is so steady."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "是啊，仓库里储存了充足原料，团队也持有共享理念，大家既充实又逐渐富裕起来。",
+          "meaning": {
+            "vi": "Đúng vậy, trong kho lưu trữ đầy đủ nguyên liệu, đội ngũ cũng giữ tinh thần chia sẻ, mọi người vừa thấy cuộc sống phong phú vừa dần sung túc hơn.",
+            "en": "Yes, the warehouse stores ample materials, and the team holds a shared philosophy, so everyone feels fulfilled and has grown more prosperous."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "把创意摆在核心位置，用心保管每一份信任，团队才能持续产出优质作品。",
+          "meaning": {
+            "vi": "Đặt sự sáng tạo ở vị trí cốt lõi và giữ gìn từng niềm tin bằng cả tấm lòng thì tập thể mới có thể liên tục tạo ra sản phẩm chất lượng.",
+            "en": "By placing creativity at the core and safeguarding every ounce of trust, a team can consistently produce quality work."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "无论事业是否已经富裕，保持学习热情与耐心，才不会耽误长远发展。",
+          "meaning": {
+            "vi": "Dù sự nghiệp đã sung túc hay chưa, giữ vững nhiệt huyết học hỏi và sự kiên nhẫn mới không làm chậm trễ bước phát triển lâu dài.",
+            "en": "Whether a venture is already prosperous or not, keeping patience and a passion for learning ensures long-term growth is never delayed."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc điều kiện cần: 只有…，才不会…",
+          "en": "Necessary condition: only by ..., will you avoid ..."
+        },
+        "pattern": "只有＋A＋，＋才不会＋B",
+        "example": {
+          "zh": "只有妥善保管资料，才不会耽误整个团队的创意产出。",
+          "meaning": {
+            "vi": "Chỉ khi bảo quản tài liệu cẩn thận thì mới không làm lỡ tiến độ sáng tạo của cả nhóm.",
+            "en": "Only by keeping records safely will you avoid delaying the entire team's creative output."
+          }
+        },
+        "explanation": {
+          "vi": "Dùng 只有 nêu điều kiện duy nhất cần đáp ứng, kết hợp với 才不会 để nhấn mạnh nhờ điều kiện đó mà tránh được kết quả tiêu cực.",
+          "en": "Uses zhiyou to state the sole necessary condition, paired with cai buhui to show how a negative outcome is avoided."
+        },
+        "mistake": {
+          "vi": "Không dùng 就 sau 只有; vế sau bắt buộc đi với 才 hoặc 才不会.",
+          "en": "Do not use jiu after zhiyou; the main clause must use cai or cai buhui."
+        },
+        "tokens": [
+          "只有",
+          "妥善",
+          "保管",
+          "资料",
+          "才不会",
+          "耽误",
+          "整个",
+          "团队",
+          "的",
+          "创意",
+          "产出"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Theo A Văn, vì sao tập thể phải bảo quản cẩn thận từng tác phẩm?",
+            "en": "According to Awen, why must every piece be kept safely?"
+          },
+          "options": [
+            "为了不耽误交货",
+            "因为展架太小放不下",
+            "为了把围巾留在仓库"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Đội ngũ của A Văn lấy cảm hứng sáng tạo từ đâu?",
+            "en": "Where does Awen's team capture creative ideas from?"
+          },
+          "options": [
+            "从自然中捕捉创意",
+            "从报纸广告里模仿",
+            "只靠仓库里的旧样品"
+          ],
+          "evidence": 2
+        }
+      ],
+      "cloze": {
+        "zh": "为了迎接冬季，他们提前在仓库里___了大量柔软的羊毛面料。",
+        "answer": "储存",
+        "distractors": [
+          "耽误",
+          "摆放"
+        ],
+        "explanation": {
+          "vi": "储存 (lưu trữ, tích trữ) phù hợp với hành động cất giữ nguyên liệu trong kho.",
+          "en": "Chucun (to store/stockpile) matches keeping raw materials in a warehouse."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy tưởng tượng bạn thành lập một xưởng hoặc dự án sáng tạo nhỏ: bạn sẽ tạo dựng sản phẩm gì và quản lý nguồn lực ra sao?",
+        "en": "Imagine founding a small creative studio or project: what would you build and how would you manage resources?"
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ về điều kiện giúp một tập thể giữ vững sức sáng tạo và không làm chậm tiến độ công việc.",
+        "en": "Write a paragraph of at least 150 characters on what helps a team sustain creativity without delaying deadlines."
+      }
+    },
+    {
+      "slug": "review-3",
+      "stage": 3,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập chặng 3: Tri thức, kết nối và sáng tạo",
+        "en": "Stage 3 Review: Knowledge, Connection and Creativity"
+      },
+      "goal": {
+        "vi": "Tổng hợp từ vựng về công nghệ, truyền thông, học thuật, quan hệ xã hội và hành động sáng tạo trong ngữ cảnh thực tế.",
+        "en": "Synthesize stage vocabulary across tech, media, higher education, relationships, and creative action."
+      },
+      "wordIds": [],
+      "lines": [
+        {
+          "speaker": "小禾",
+          "zh": "这个学期我在高等院校选修了新媒体案例课，导师还带我们用人工智能做实验。",
+          "meaning": {
+            "vi": "Học kỳ này mình chọn học môn ví dụ thực tế truyền thông mới ở trường đại học, giảng viên hướng dẫn còn đưa bọn mình dùng trí tuệ nhân tạo làm thí nghiệm.",
+            "en": "This semester I took a new media case-study elective at college, and my advisor even led us in running AI experiments."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "你们不仅借鉴了古人的传播智慧，还通过报刊与通讯平台产出不少创意专题。",
+          "meaning": {
+            "vi": "Các bạn không chỉ tham khảo trí tuệ truyền đạt của người xưa mà còn tạo ra nhiều chuyên đề sáng tạo qua báo chí và nền tảng truyền thông.",
+            "en": "You not only drew on ancient communication wisdom, but also produced many creative features across print press and communication platforms."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "是啊，在团队创建数字档案库时，大家分工检测电力与电源，一点也没耽误进度。",
+          "meaning": {
+            "vi": "Đúng vậy, khi nhóm thành lập kho lưu trữ số, mọi người phân công kiểm tra điện lực và nguồn điện nên không hề làm lỡ tiến độ chút nào.",
+            "en": "Yes, when the team built the digital archive, everyone divided tasks to inspect power lines and power supplies without delaying progress at all."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "听说你们还为盲人朋友打造了无障碍语音读物，让他们用母语感受科幻故事。",
+          "meaning": {
+            "vi": "Nghe nói các bạn còn tạo dựng sách nói không rào cản cho bạn bè khiếm thị, để họ cảm nhận truyện khoa học viễn tưởng bằng tiếng mẹ đẻ.",
+            "en": "I heard you also crafted accessible audiobooks for blind readers so they can enjoy science-fiction stories in their mother tongue."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "当高新技术与人文关怀相遇，传统元素与现代创意便能共同服务后人。",
+          "meaning": {
+            "vi": "Khi công nghệ cao gặp gỡ sự quan tâm nhân văn, các yếu tố truyền thống và sáng tạo hiện đại có thể cùng phục vụ thế hệ sau.",
+            "en": "When high technology meets human care, traditional elements and modern creativity can together serve future generations."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "保持好学精神，善用科技技巧，就能在变化快速的时代把生活过得更加充实。",
+          "meaning": {
+            "vi": "Giữ vững tinh thần ham học hỏi và vận dụng khéo léo các kỹ thuật công nghệ sẽ giúp cuộc sống trở nên phong phú hơn trong thời đại biến đổi nhanh.",
+            "en": "Keeping a studious spirit and applying tech skills wisely makes life far richer in a fast-changing era."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc ngữ cảnh chuyển hóa: 当…时，…便能…",
+          "en": "Transformative framing: when ..., ... can then ..."
+        },
+        "pattern": "当＋A＋时，＋B＋便能＋C",
+        "example": {
+          "zh": "当高新技术与人文元素结合时，作品便能打动更多人。",
+          "meaning": {
+            "vi": "Khi công nghệ cao kết hợp với yếu tố nhân văn, tác phẩm liền có thể chạm tới trái tim nhiều người hơn.",
+            "en": "When high technology combines with humanistic elements, a work can move even more people."
+          }
+        },
+        "explanation": {
+          "vi": "Dùng 当…时 xác lập bối cảnh hoặc điều kiện chín muồi, còn 便能 diễn tả kết quả thuận lợi nảy sinh một cách tự nhiên.",
+          "en": "Uses dang ... shi to frame the condition or moment, while bian neng expresses the positive capability that naturally follows."
+        },
+        "mistake": {
+          "vi": "Tránh quên chữ 时 ở cuối cụm 当…, vì thiếu 时 câu văn trang trọng sẽ bị hụt nhịp.",
+          "en": "Do not drop shi at the end of the dang ... clause, or formal phrasing feels incomplete."
+        },
+        "tokens": [
+          "当",
+          "高新技术",
+          "与",
+          "人文",
+          "元素",
+          "结合",
+          "时",
+          "作品",
+          "便能",
+          "打动",
+          "更多",
+          "人"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Khi thành lập kho lưu trữ số, nhóm của Tiểu Hòa đã làm gì để không bị chậm tiến độ?",
+            "en": "When creating the digital archive, what did Xiaohe's team do to avoid delays?"
+          },
+          "options": [
+            "分工检测电力与电源",
+            "把所有资料改成纸质报刊",
+            "停止使用人工智能实验"
+          ],
+          "evidence": 2
+        },
+        {
+          "prompt": {
+            "vi": "Nhóm của Tiểu Hòa đã tạo ra sản phẩm gì dành cho người khiếm thị?",
+            "en": "What did Xiaohe's team create for blind readers?"
+          },
+          "options": [
+            "无障碍语音读物",
+            "大型机械模型",
+            "股市案例分析报告"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "这项公益项目___了传统故事与现代声音技术，赢得了广泛赞誉。",
+        "answer": "借鉴",
+        "distractors": [
+          "耽误",
+          "抄袭"
+        ],
+        "explanation": {
+          "vi": "借鉴 (học hỏi, tiếp thu tinh hoa) hợp lý nhất khi kết nối kinh nghiệm truyền thống với công nghệ hiện đại.",
+          "en": "Jiejian (to draw upon) fits combining traditional storytelling with modern audio tech."
+        }
+      },
+      "speaking": {
+        "vi": "Trình bày ngắn gọn cách bạn kết hợp một công cụ công nghệ mới với kiến thức văn hóa hoặc gia đình để tạo ra một sản phẩm hữu ích.",
+        "en": "Briefly explain how you would combine a new technology tool with cultural or family knowledge to build something useful."
+      },
+      "writing": {
+        "vi": "Viết một bài luận ngắn tối thiểu 200 chữ tổng kết mối liên hệ giữa đổi mới công nghệ, giáo dục đại học và trách nhiệm đối với cộng đồng.",
+        "en": "Write a short essay of at least 200 characters summarizing how tech innovation, higher education, and community care reinforce one another."
+      }
+    },
+    {
+      "number": 13,
+      "slug": "13",
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Di sản văn hóa và sức sống thể thao",
+        "en": "Cultural heritage and athletic vitality"
+      },
+      "goal": {
+        "vi": "Thảo luận về việc bảo tồn nghệ thuật truyền thống và phong trào thể thao học đường bằng từ vựng HSK 6.",
+        "en": "Discuss preserving traditional arts and campus sports using HSK 6 vocabulary."
+      },
+      "wordIds": [
+        "hskpdf-6-0442",
+        "hskpdf-6-0590",
+        "hskpdf-6-0627",
+        "hskpdf-6-1176",
+        "hskpdf-6-1294",
+        "hskpdf-6-1391",
+        "hskpdf-6-1404",
+        "hskpdf-6-1411",
+        "hskpdf-6-1544",
+        "hskpdf-6-0021",
+        "hskpdf-6-1284",
+        "hskpdf-6-1296",
+        "hskpdf-6-0040",
+        "hskpdf-6-0041",
+        "hskpdf-6-0043"
+      ],
+      "lines": [
+        {
+          "speaker": "林老师",
+          "zh": "这次文化节既有非物质遗产展，也有体育赛，传统戏曲和诗词歌唱还能吸引学生吗？",
+          "meaning": {
+            "vi": "Lễ hội văn hóa lần này vừa có triển lãm di sản phi vật thể vừa có giải thể thao, hý khúc truyền thống và thơ ca có còn thu hút được học sinh không?",
+            "en": "This cultural festival features both an intangible heritage exhibition and sports events; can traditional opera and sung poetry still attract students?"
+          }
+        },
+        {
+          "speaker": "苏明",
+          "zh": "只要形式新颖，关注度自然倍增。刚参加完棒球赛、穿着运动背心的同学也在认真看文物。",
+          "meaning": {
+            "vi": "Chỉ cần hình thức mới mẻ, mức độ quan tâm tự nhiên sẽ tăng gấp bội. Những bạn vừa đấu xong bóng chày, vẫn mặc áo ba lỗ thể thao cũng đang chăm chú xem cổ vật.",
+            "en": "As long as the format is fresh, attention naturally multiplies. Students who just finished a baseball match and are still wearing sports vests are also examining the cultural relics."
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "过去有些民间技艺被迫中断，如今连田径和体操队员也开始跟着大师学绘画与本地习俗。",
+          "meaning": {
+            "vi": "Trước đây một số kỹ nghệ dân gian từng bị ép gián đoạn, nay ngay cả vận động viên điền kinh và thể dục dụng cụ cũng bắt đầu theo nghệ nhân học vẽ tranh và phong tục địa phương.",
+            "en": "In the past some folk crafts were forced to stop, whereas today even track-and-field and gymnastics athletes are learning painting and local customs from masters."
+          }
+        },
+        {
+          "speaker": "苏明",
+          "zh": "他们用天真却真诚的目光重新理解老传统，让古老艺术在校园里重新活了起来。",
+          "meaning": {
+            "vi": "Các em dùng ánh nhìn hồn nhiên mà chân thành để thấu hiểu lại truyền thống cũ, giúp nghệ thuật cổ xưa sống dậy ngay trong khuôn viên trường.",
+            "en": "They reinterpret old traditions with an innocent yet sincere gaze, bringing ancient arts back to life on campus."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "展厅将古代文物、书画技艺与当代青年风貌融为一体，使原本静默的史料变得亲切生动。",
+          "meaning": {
+            "vi": "Phòng trưng bày hòa quyện cổ vật, kỹ nghệ thư họa cùng diện mạo thanh niên đương đại, khiến những sử liệu vốn lặng lẽ trở nên gần gũi và sinh động.",
+            "en": "The exhibition hall blends ancient relics and painting craftsmanship with contemporary youth spirit, making once-silent historical materials feel approachable and vivid."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "无论是球场上的汗水，还是戏台上的唱腔，都是这代人共同守护的文化印记。",
+          "meaning": {
+            "vi": "Dù là mồ hôi trên sân bóng hay làn điệu trên sân khấu kịch, tất cả đều là dấu ấn văn hóa mà thế hệ này cùng nhau gìn giữ.",
+            "en": "Whether it is sweat on the playing field or singing on the opera stage, both are cultural imprints that this generation safeguards together."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc nhấn mạnh bao trùm: 无论……还是……都……",
+          "en": "Inclusive emphasis pattern: wu lun ... hai shi ... dou ..."
+        },
+        "pattern": "无论 ＋ A，还是 ＋ B，都 ＋ VP",
+        "example": {
+          "zh": "无论是舞台上的戏曲，还是展柜里的文物，都承载着珍贵的历史记忆。",
+          "meaning": {
+            "vi": "Dù là hý khúc trên sân khấu hay cổ vật trong tủ kính, tất cả đều mang theo ký ức lịch sử quý giá.",
+            "en": "Whether it is opera on stage or relics in display cases, both carry precious historical memories."
+          }
+        },
+        "explanation": {
+          "vi": "Dùng để nêu hai hoặc nhiều phương diện tương phản hoặc song song, khẳng định kết luận ở vế sau đúng trong mọi trường hợp.",
+          "en": "Used to present two parallel or contrasting cases, showing that the main clause holds true regardless of which option applies."
+        },
+        "mistake": {
+          "vi": "Tránh bỏ sót phó từ 都 ở vế kết luận vì câu sẽ thiếu điểm nhấn bao quát.",
+          "en": "Avoid omitting the adverb dou in the result clause, as it anchors the inclusive conclusion."
+        },
+        "tokens": [
+          "无论",
+          "是",
+          "舞台",
+          "上",
+          "的",
+          "戏曲",
+          "还是",
+          "展柜",
+          "里",
+          "的",
+          "文物",
+          "都",
+          "承载",
+          "着",
+          "珍贵",
+          "的",
+          "历史",
+          "记忆"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Theo lời Tô Minh, những học sinh vừa đấu xong bóng chày đã làm gì?",
+            "en": "According to Su Ming, what did the students who just finished the baseball game do?"
+          },
+          "options": [
+            "认真观看文物",
+            "立刻练习体操",
+            "回家换掉背心"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Vì sao trước đây một số kỹ nghệ dân gian bị gián đoạn?",
+            "en": "Why were some folk crafts interrupted in the past?"
+          },
+          "options": [
+            "曾被迫中断",
+            "缺乏体育场地",
+            "诗词无人歌唱"
+          ],
+          "evidence": 2
+        }
+      ],
+      "cloze": {
+        "zh": "由于资金严重不足，这项传承百年的手工___曾一度面临失传的危机。",
+        "answer": "技艺",
+        "distractors": [
+          "习俗",
+          "背心"
+        ],
+        "explanation": {
+          "vi": "手工技艺 (kỹ nghệ thủ công) kết hợp chính xác với động từ 传承 (truyền thừa) và danh từ 失传 (thất truyền).",
+          "en": "Shougong jiyi (handicraft skill) pairs naturally with the verbs chuancheng (pass down) and shichuan (be lost)."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy giới thiệu một loại hình nghệ thuật truyền thống hoặc môn thể thao bạn yêu thích trong khoảng một phút, sử dụng cấu trúc 无论……还是……都…….",
+        "en": "Speak for about one minute introducing a traditional art form or sport you like, using the pattern wu lun ... hai shi ... dou ...."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn ngắn tối thiểu 150 chữ Hán bàn về cách kết hợp di sản văn hóa với hoạt động của giới trẻ hiện nay.",
+        "en": "Write a short essay of at least 150 Chinese characters on how to connect cultural heritage with modern youth activities."
+      }
+    },
+    {
+      "number": 14,
+      "slug": "14",
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Thấu hiểu cảm xúc và chăm sóc thân tâm",
+        "en": "Understanding emotions and caring for body and mind"
+      },
+      "goal": {
+        "vi": "Diễn đạt trạng thái tâm lý tinh tế, sự lo âu, nỗi nhớ và tinh thần sẻ chia ở trình độ HSK 6.",
+        "en": "Express nuanced psychological states, anxiety, longing, and empathy at the HSK 6 level."
+      },
+      "wordIds": [
+        "hskpdf-6-0315",
+        "hskpdf-6-0322",
+        "hskpdf-6-0344",
+        "hskpdf-6-0350",
+        "hskpdf-6-0390",
+        "hskpdf-6-0482",
+        "hskpdf-6-0489",
+        "hskpdf-6-0625",
+        "hskpdf-6-0671",
+        "hskpdf-6-0673",
+        "hskpdf-6-0790",
+        "hskpdf-6-0827",
+        "hskpdf-6-0971",
+        "hskpdf-6-1163",
+        "hskpdf-6-1240"
+      ],
+      "lines": [
+        {
+          "speaker": "安安",
+          "zh": "最近项目进度一拖再拖，我每天都在发愁，焦虑得连胃口都变差了，甚至有点恶心。",
+          "meaning": {
+            "vi": "Gần đây tiến độ dự án cứ trì hoãn mãi, ngày nào mình cũng âu sầu, lo lắng đến mức ăn uống kém hẳn đi, thậm chí còn hơi buồn nôn.",
+            "en": "Lately the project keeps getting delayed; I fret every day and feel so anxious that my appetite has worsened, even feeling slightly nauseated."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "别把所有注意力都集中在那些负面的焦点上，先顾好自己的身心健康才是最重要的。",
+          "meaning": {
+            "vi": "Đừng dồn hết sự chú ý vào những tâm điểm tiêu cực ấy nữa, trước tiên phải chăm lo cho sức khỏe thân tâm của bản thân mới là quan trọng nhất.",
+            "en": "Do not fixate all your attention on those negative focal points; looking after your own physical and mental health first is what matters most."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "道理我懂，可是一想到独自在外工作，夜里难免觉得寂寞，对远方家人的思念也越来越深。",
+          "meaning": {
+            "vi": "Lẽ đó mình hiểu chứ, nhưng hễ nghĩ đến cảnh làm việc một mình xa nhà, ban đêm khó tránh khỏi cô đơn, nỗi nhớ nhung gia đình phương xa cũng ngày càng sâu sắc.",
+            "en": "I understand the reasoning, yet whenever I think about working alone far from home, I inevitably feel lonely at night and miss my distant family more deeply."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "我特意为你定制了一个周末放松计划，还准备了几个幽默视频逗你开心，驱散内心的恐惧。",
+          "meaning": {
+            "vi": "Mình đã đặc biệt thiết kế riêng cho cậu một kế hoạch thư giãn cuối tuần, còn chuẩn bị mấy video hài hước để chọc cậu vui, xua tan nỗi sợ hãi trong lòng.",
+            "en": "I specially customized a weekend relaxation plan for you and prepared several funny videos to cheer you up and dispel your inner fear."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "面对压力与挫折时，一味愤怒或逃避往往无济于事，唯有坦然接纳情绪才能慢慢走出低谷。",
+          "meaning": {
+            "vi": "Khi đối mặt với áp lực và trắc trở, cứ mãi phẫn nộ hay trốn tránh thường chẳng giải quyết được gì, chỉ có bình thản đón nhận cảm xúc mới dần bước qua giai đoạn trầm lắng.",
+            "en": "When facing pressure and setbacks, merely getting furious or running away rarely helps; only by calmly accepting one's feelings can one gradually climb out of a slump."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "当人们乐于向身边人传递关爱，彼此之间便会生出盼望，让疲惫的心灵重新获得力量。",
+          "meaning": {
+            "vi": "Khi con người sẵn lòng trao gửi sự quan tâm yêu thương cho những người xung quanh, giữa mọi người sẽ nảy sinh niềm mong đợi tốt đẹp, giúp tâm hồn mệt mỏi có lại sức mạnh.",
+            "en": "When people are glad to extend care to those around them, hope grows between them and tired spirits regain strength."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Phó từ chỉ hành vi phiến diện: 一味……往往……",
+          "en": "Adverb for stubbornly doing one thing: yi wei ... wang wang ..."
+        },
+        "pattern": "一味 ＋ V，往往 ＋ VP",
+        "example": {
+          "zh": "面对困难时，一味焦虑往往解决不了实际问题。",
+          "meaning": {
+            "vi": "Khi đối mặt khó khăn, cứ mãi lo âu thường không giải quyết được vấn đề thực tế.",
+            "en": "When facing difficulties, blindly worrying often fails to solve practical problems."
+          }
+        },
+        "explanation": {
+          "vi": "一味 diễn tả việc khăng khăng lặp lại một thái độ hoặc cách làm thiếu linh hoạt, thường mang sắc thái khuyên nhủ hoặc phê phán nhẹ.",
+          "en": "Yi wei describes persistently repeating one rigid attitude or action, usually carrying an advisory or mildly critical tone."
+        },
+        "mistake": {
+          "vi": "Không dùng 一味 cho hành động tích cực cần kiên trì; hãy dùng 坚持 hoặc 始终 thay thế.",
+          "en": "Do not use yi wei for positive actions that deserve persistence; use jianchi or shizhong instead."
+        },
+        "tokens": [
+          "面对",
+          "困难",
+          "时",
+          "一味",
+          "焦虑",
+          "往往",
+          "解决",
+          "不了",
+          "实际",
+          "问题"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Tiểu Hòa khuyên An An nên ưu tiên điều gì trước tiên?",
+            "en": "What does Xiao He advise An'an to prioritize first?"
+          },
+          "options": [
+            "顾好自己的身心健康",
+            "把注意力放到负面焦点",
+            "继续熬夜赶项目进度"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Tiểu Hòa chuẩn bị video hài hước cho An An nhằm mục đích gì?",
+            "en": "Why did Xiao He prepare funny videos for An'an?"
+          },
+          "options": [
+            "逗她开心并驱散恐惧",
+            "提醒她注意工作焦点",
+            "让她更加思念远方家人"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "社区志愿者始终___孤寡老人的日常生活，经常上门陪他们聊天解闷。",
+        "answer": "关爱",
+        "distractors": [
+          "发愁",
+          "思念"
+        ],
+        "explanation": {
+          "vi": "关爱 (quan tâm, yêu thương) đi với tân ngữ 孤寡老人 (người già neo đơn) rất tự nhiên trong văn cảnh cộng đồng.",
+          "en": "Guan'ai (to care for) collocates naturally with elderly residents in a community support context."
+        }
+      },
+      "speaking": {
+        "vi": "Chia sẻ cách bạn vượt qua áp lực hoặc nỗi cô đơn khi học tập xa nhà, lồng ghép các từ 焦虑, 身心 và 关爱.",
+        "en": "Share how you overcome stress or loneliness when studying far from home, incorporating the words jiaolv, shenxin, and guan'ai."
+      },
+      "writing": {
+        "vi": "Viết một bài nghị luận ngắn ít nhất 150 chữ Hán về tầm quan trọng của sức khỏe tinh thần và sự đồng cảm trong cuộc sống hiện đại.",
+        "en": "Write a short essay of at least 150 Chinese characters on the importance of mental health and empathy in modern life."
+      }
+    },
+    {
+      "number": 15,
+      "slug": "15",
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Giao thông đa phương thức và du lịch quốc tế",
+        "en": "Multimodal transit and international travel"
+      },
+      "goal": {
+        "vi": "Mô tả hành trình du lịch châu Đại Dương, phương tiện giao thông và quy hoạch tiếp cận không rào cản.",
+        "en": "Describe travel in Oceania, transport modes, and accessible transit planning."
+      },
+      "wordIds": [
+        "hskpdf-6-0192",
+        "hskpdf-6-0208",
+        "hskpdf-6-0253",
+        "hskpdf-6-0278",
+        "hskpdf-6-0491",
+        "hskpdf-6-0508",
+        "hskpdf-6-0512",
+        "hskpdf-6-0602",
+        "hskpdf-6-0605",
+        "hskpdf-6-0787",
+        "hskpdf-6-0814",
+        "hskpdf-6-0857",
+        "hskpdf-6-0876",
+        "hskpdf-6-0878",
+        "hskpdf-6-0934"
+      ],
+      "lines": [
+        {
+          "speaker": "阿文",
+          "zh": "下月我准备去大洋洲出游，顺便了解当地国情，您对路线有什么建议？",
+          "meaning": {
+            "vi": "Tháng sau em định đi du ngoạn châu Đại Dương, nhân tiện tìm hiểu tình hình đất nước sở tại, thầy có gợi ý gì về lộ trình không ạ?",
+            "en": "Next month I plan to travel to Oceania and learn about local national conditions; do you have any route suggestions?"
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "各岛来往频繁，可乘轮船观光，陆上则坐长途客车或中途倒车去看当地国宝。",
+          "meaning": {
+            "vi": "Các đảo qua lại tấp nập, có thể đi tàu thủy ngắm cảnh, còn trên đất liền thì bắt xe khách đường dài hoặc đổi tuyến giữa chừng để đi xem quốc bảo địa phương.",
+            "en": "Traffic between the islands is frequent; you can take a steamship for sightseeing, and on land ride a long-distance coach or transfer along the way to see local national treasures."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "听说景区对轮椅使用者很友好，不过旅游旺季那边的交通流量大不大？",
+          "meaning": {
+            "vi": "Nghe nói khu du lịch rất thân thiện với người dùng xe lăn, nhưng vào mùa cao điểm du lịch thì lưu lượng giao thông bên đó có lớn không ạ?",
+            "en": "I heard scenic spots are very friendly to wheelchair users, though is traffic volume heavy there during peak tourist season?"
+          }
+        },
+        {
+          "speaker": "林老师",
+          "zh": "沿海公路上机动车、货车和摩托车都不少，但港口船只调度得很有序。",
+          "meaning": {
+            "vi": "Trên tuyến đường ven biển, xe cơ giới, xe tải và xe máy đều không ít, nhưng tàu thuyền ở cảng được điều phối rất ngăn nắp.",
+            "en": "Along the coastal highway there are plenty of motor vehicles, trucks, and motorcycles, yet vessels at the harbor are dispatched in an orderly way."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "合理的交通布局既要顾及旅客的观光体验，也要科学疏导各类车辆与水路运力。",
+          "meaning": {
+            "vi": "Bố cục giao thông hợp lý vừa phải tính đến trải nghiệm tham quan của du khách, vừa phải điều tiết khoa học các loại xe cộ và năng lực vận tải đường thủy.",
+            "en": "Sensible transit planning must both account for tourists' sightseeing experience and scientifically manage road vehicles and waterway capacity."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "只有完善无障碍设施并优化接驳路线，不同群体才能安心踏上远行之旅。",
+          "meaning": {
+            "vi": "Chỉ khi hoàn thiện cơ sở hạ tầng không rào cản và tối ưu hóa tuyến trung chuyển, các nhóm đối tượng khác nhau mới có thể yên tâm lên đường đi xa.",
+            "en": "Only by improving barrier-free facilities and optimizing transfer routes can diverse groups embark on long journeys with peace of mind."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc song hành cân bằng: 既要……也要……",
+          "en": "Balanced dual requirement: ji yao ... ye yao ..."
+        },
+        "pattern": "既要 ＋ VP1，也要 ＋ VP2",
+        "example": {
+          "zh": "城市交通规划既要满足日常通勤，也要方便外地游客观光。",
+          "meaning": {
+            "vi": "Quy hoạch giao thông đô thị vừa phải đáp ứng nhu cầu đi lại hằng ngày, vừa phải tạo thuận lợi cho du khách phương xa tham quan.",
+            "en": "Urban transport planning must both meet daily commuting needs and facilitate sightseeing for visiting tourists."
+          }
+        },
+        "explanation": {
+          "vi": "Dùng trong văn bản chính luận hoặc thuyết minh để nêu hai yêu cầu cần được đáp ứng đồng thời, không thiên lệch bên nào.",
+          "en": "Used in formal or analytical writing to state two requirements that must be satisfied simultaneously without neglecting either."
+        },
+        "mistake": {
+          "vi": "Tránh đặt hai vế mâu thuẫn trực tiếp hoặc dùng sai thành 既要……但是…….",
+          "en": "Avoid pairing two directly contradictory clauses or mixing the frame into ji yao ... dan shi ...."
+        },
+        "tokens": [
+          "城市",
+          "交通",
+          "规划",
+          "既要",
+          "满足",
+          "日常",
+          "通勤",
+          "也要",
+          "方便",
+          "外地",
+          "游客",
+          "观光"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Theo thầy Lâm, khi đi lại trên đất liền ở châu Đại Dương có thể chọn cách nào?",
+            "en": "According to Teacher Lin, how can one travel overland in Oceania?"
+          },
+          "options": [
+            "坐长途客车或中途倒车",
+            "只驾驶大型货车",
+            "全部步行去港口"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Tình hình giao thông ở vùng ven biển và bến cảng được thầy Lâm mô tả ra sao?",
+            "en": "How does Teacher Lin describe coastal road traffic and harbor operations?"
+          },
+          "options": [
+            "车辆不少但港口船只调度有序",
+            "禁止一切机动车和摩托车通行",
+            "旅游旺季没有任何交通流量"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "为了方便行动不便的老人参观，这座博物馆专门修建了宽敞的___通道。",
+        "answer": "轮椅",
+        "distractors": [
+          "轮船",
+          "货车"
+        ],
+        "explanation": {
+          "vi": "轮椅通道 (lối đi cho xe lăn) phù hợp với ngữ cảnh hỗ trợ người cao tuổi đi lại khó khăn trong bảo tàng.",
+          "en": "Lunyi tongdao (wheelchair ramp or passage) fits the context of helping mobility-impaired visitors in a museum."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy giới thiệu phương án di chuyển thuận tiện và thân thiện cho người cao tuổi khi đi du lịch, dùng cấu trúc 既要……也要…….",
+        "en": "Propose a convenient, senior-friendly travel plan using the pattern ji yao ... ye yao ...."
+      },
+      "writing": {
+        "vi": "Viết một đoạn văn tối thiểu 150 chữ Hán trình bày quan điểm về cách cân bằng phát triển du lịch và bảo vệ hạ tầng giao thông địa phương.",
+        "en": "Write a paragraph of at least 150 Chinese characters presenting your view on balancing tourism growth with local transport infrastructure."
+      }
+    },
+    {
+      "number": 16,
+      "slug": "16",
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Lập luận dữ liệu, trách nhiệm doanh nghiệp và đối thoại lý tính",
+        "en": "Data-driven argument, corporate accountability, and rational dialogue"
+      },
+      "goal": {
+        "vi": "Vận dụng từ vựng HSK 6 để phân tích số liệu, bảo vệ quyền lợi người tiêu dùng và phản bác thái độ cực đoan.",
+        "en": "Use HSK 6 vocabulary to analyze data, discuss consumer protection, and critique extreme reactions."
+      },
+      "wordIds": [
+        "hskpdf-6-0004",
+        "hskpdf-6-0006",
+        "hskpdf-6-0010",
+        "hskpdf-6-0011",
+        "hskpdf-6-0012",
+        "hskpdf-6-0013",
+        "hskpdf-6-0015",
+        "hskpdf-6-0017",
+        "hskpdf-6-0018",
+        "hskpdf-6-0020",
+        "hskpdf-6-0025",
+        "hskpdf-6-0026",
+        "hskpdf-6-0027",
+        "hskpdf-6-0028",
+        "hskpdf-6-0030"
+      ],
+      "lines": [
+        {
+          "speaker": "苏明",
+          "zh": "这份新版本的报告显示，这家百货的售后投诉下降了五个百分点，可见完善保修政策确实有效。",
+          "meaning": {
+            "vi": "Phiên bản mới của báo cáo này cho thấy khiếu nại hậu mãi tại trung tâm bách hóa này đã giảm năm điểm phần trăm, chứng tỏ hoàn thiện chính sách bảo hành thực sự hiệu quả.",
+            "en": "This new version of the report shows that after-sales complaints at the department store fell by five percentage points, proving that improving warranty policies really works."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "是啊，过去他们因服务滞后而败下阵来，白白流失了大量春节拜年期间购物的老顾客。",
+          "meaning": {
+            "vi": "Đúng vậy, trước đây họ từng thất thế vì dịch vụ chậm trễ, để mất uổng công rất nhiều khách quen mua sắm dịp chúc Tết đầu năm.",
+            "en": "Indeed; in the past they lost ground due to lagging service and wasted away many loyal customers shopping during New Year visits."
+          }
+        },
+        {
+          "speaker": "苏明",
+          "zh": "伴随消费升级，企业必须彻底摆脱陈旧思路，把消费者权益保障放在首位，才能成为行业榜样。",
+          "meaning": {
+            "vi": "Đi kèm với xu hướng nâng cấp tiêu dùng, doanh nghiệp phải thoát khỏi hẳn tư duy cũ kỹ, đặt việc bảo đảm quyền lợi người tiêu dùng lên hàng đầu mới có thể trở thành tấm gương của ngành.",
+            "en": "Alongside consumption upgrading, enterprises must break away completely from outdated thinking and put consumer rights protection first to become industry role models."
+          }
+        },
+        {
+          "speaker": "安安",
+          "zh": "这也暗示一个道理：一旦网络舆情爆发，任何敷衍或语言暴力都会瞬间引爆更大的信任危机。",
+          "meaning": {
+            "vi": "Điều này cũng ngầm chỉ một đạo lý: một khi dư luận mạng bùng phát, mọi sự qua loa hay bạo lực ngôn từ đều sẽ châm ngòi cho cuộc khủng hoảng niềm tin lớn hơn.",
+            "en": "This also hints at a clear truth: once online public opinion erupts, any brush-off or verbal abuse will instantly trigger a larger crisis of trust."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "数据变化揭示着市场转向，唯有诚意整改与制度约束并行，企业才能赢得长久口碑。",
+          "meaning": {
+            "vi": "Sự biến động số liệu phản ánh bước chuyển của thị trường; chỉ khi chỉnh đốn chân thành song hành cùng ràng buộc thể chế, doanh nghiệp mới giành được uy tín lâu dài.",
+            "en": "Shifts in data reveal market turns; only when sincere reform runs alongside institutional accountability can an enterprise earn lasting goodwill."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "理性沟通能够化解多数消费纠纷，相反，情绪化的对抗只会让原本可解的难题雪上加霜。",
+          "meaning": {
+            "vi": "Giao tiếp lý tính có thể hóa giải phần lớn tranh chấp tiêu dùng; trái lại, sự đối đầu cảm tính chỉ khiến vấn đề vốn giải quyết được càng thêm trầm trọng.",
+            "en": "Rational communication can resolve most consumer disputes, whereas emotional confrontation only worsens problems that could have been solved."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Cấu trúc điều kiện trang trọng: 唯有……才能……",
+          "en": "Formal condition pattern: wei you ... cai neng ..."
+        },
+        "pattern": "唯有 ＋ NP/VP，才能 ＋ VP",
+        "example": {
+          "zh": "唯有健全制度保障，企业才能彻底摆脱信任危机。",
+          "meaning": {
+            "vi": "Chỉ có hoàn thiện bảo đảm về thể chế, doanh nghiệp mới thoát khỏi hoàn toàn khủng hoảng niềm tin.",
+            "en": "Only by strengthening institutional safeguards can an enterprise fully break free from a crisis of trust."
+          }
+        },
+        "explanation": {
+          "vi": "唯有 trang trọng hơn 只有, thường dùng trong bài nghị luận học thuật hoặc phát biểu chính thức để nhấn mạnh điều kiện tiên quyết duy nhất.",
+          "en": "Wei you is more formal than zhi you and is commonly used in academic essays or official speeches to emphasize an indispensable condition."
+        },
+        "mistake": {
+          "vi": "Không dùng 唯有……就……; vế sau phải đi với 才 hoặc 才能.",
+          "en": "Do not pair wei you with jiu; the second clause requires cai or cai neng."
+        },
+        "tokens": [
+          "唯有",
+          "健全",
+          "制度",
+          "保障",
+          "企业",
+          "才能",
+          "彻底",
+          "摆脱",
+          "信任",
+          "危机"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Báo cáo phiên bản mới cho thấy điểm thay đổi nào tại trung tâm bách hóa?",
+            "en": "What change does the new report show at the department store?"
+          },
+          "options": [
+            "售后投诉下降了五个百分点",
+            "保修政策被彻底取消",
+            "老顾客数量继续大幅流失"
+          ],
+          "evidence": 0
+        },
+        {
+          "prompt": {
+            "vi": "Theo An An, điều gì sẽ xảy ra nếu dư luận bùng phát mà doanh nghiệp dùng thái độ qua loa hay bạo lực ngôn từ?",
+            "en": "According to An'an, what happens if public opinion erupts and a firm responds evasively or aggressively?"
+          },
+          "options": [
+            "会引爆更大的信任危机",
+            "能立刻成为行业榜样",
+            "可避免顾客投诉上涨"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "___数字化浪潮的到来，许多传统企业开始积极探索线上线下融合的新模式。",
+        "answer": "伴随",
+        "distractors": [
+          "摆脱",
+          "暗示"
+        ],
+        "explanation": {
+          "vi": "伴随 (đi kèm với) kết hợp tự nhiên với danh ngữ chỉ xu thế hoặc bối cảnh thời đại như 数字化浪潮的到来.",
+          "en": "Bansui (accompanying) pairs naturally with noun phrases denoting broad trends such as the arrival of the digital wave."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy trình bày ngắn gọn quan điểm về trách nhiệm bảo hành và cách xử lý khiếu nại của doanh nghiệp, sử dụng 唯有……才能…….",
+        "en": "Briefly present your view on corporate warranty responsibilities and complaint handling using wei you ... cai neng ...."
+      },
+      "writing": {
+        "vi": "Viết một bài lập luận học thuật tối thiểu 150 chữ Hán phân tích vì sao đối thoại lý tính giúp giải quyết mâu thuẫn hiệu quả hơn thái độ cực đoan.",
+        "en": "Write a formal argumentative essay of at least 150 Chinese characters analyzing why rational dialogue resolves conflicts more effectively than extreme reactions."
+      }
+    },
+    {
+      "slug": "review-4",
+      "stage": 4,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập Chặng 4: Di sản, tâm lý và tư duy lập luận",
+        "en": "Stage 4 Review: Heritage, psychology, and formal reasoning"
+      },
+      "goal": {
+        "vi": "Tổng hợp từ vựng và cấu trúc lập luận của bốn bài để thảo luận sâu về văn hóa, sức khỏe tinh thần và trật tự xã hội.",
+        "en": "Synthesize vocabulary and argumentative structures from all four lessons to discuss culture, mental health, and civic order."
+      },
+      "wordIds": [],
+      "lines": [
+        {
+          "speaker": "林老师",
+          "zh": "回顾这一阶段，我们聊过戏曲与文物遗产，也探讨了情绪焦虑和出行保障。",
+          "meaning": {
+            "vi": "Nhìn lại chặng này, chúng ta đã bàn về hý khúc và di sản cổ vật, cũng như thảo luận về lo âu tâm lý và bảo đảm đi lại.",
+            "en": "Looking back on this stage, we discussed opera and cultural relics as well as emotional anxiety and transit safeguards."
+          }
+        },
+        {
+          "speaker": "小禾",
+          "zh": "伴随节奏加快，人容易发愁或寂寞，其实适度出游观光很利于调节身心。",
+          "meaning": {
+            "vi": "Đi kèm với nhịp sống nhanh lên, con người dễ âu sầu hoặc cô đơn; thật ra du ngoạn ngắm cảnh điều độ rất có lợi cho việc điều hòa thân tâm.",
+            "en": "As the pace of life speeds up, people easily feel gloomy or lonely; in fact, moderate sightseeing outings greatly help regulate body and mind."
+          }
+        },
+        {
+          "speaker": "苏明",
+          "zh": "若大家坐轮船或客车时多关爱轮椅旅客，这份善意便是最好的文明榜样。",
+          "meaning": {
+            "vi": "Nếu mọi người khi đi tàu thủy hay xe khách quan tâm hơn đến hành khách đi xe lăn, thiện ý ấy chính là tấm gương văn minh đẹp nhất.",
+            "en": "If everyone shows more care toward wheelchair passengers on ships or coaches, that goodwill becomes the finest role model of civility."
+          }
+        },
+        {
+          "speaker": "阿文",
+          "zh": "同样，只有摆脱浮躁心态，古老技艺才不会白白流失，反而能赢得更多关注。",
+          "meaning": {
+            "vi": "Tương tự, chỉ khi thoát khỏi tâm lý xốc nổi, kỹ nghệ cổ xưa mới không bị mai một uổng phí mà trái lại còn thu hút được nhiều sự chú ý hơn.",
+            "en": "Similarly, only by breaking free from an impatient mindset will ancient crafts not fade away in vain, gaining even greater attention instead."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "从心理疏导到遗产保护与公共秩序建设，每个细节都体现着现代社会的温度。",
+          "meaning": {
+            "vi": "Từ giải tỏa tâm lý cho đến bảo vệ di sản và xây dựng trật tự công cộng, mỗi chi tiết đều thể hiện hơi ấm của xã hội hiện đại.",
+            "en": "From psychological support to heritage preservation and public order, every detail reflects the warmth of modern society."
+          }
+        },
+        {
+          "speaker": "-",
+          "zh": "当人们乐于互助并珍视文化根脉时，前行的脚步自然会更加坚定而从容。",
+          "meaning": {
+            "vi": "Khi con người sẵn lòng giúp đỡ lẫn nhau và trân trọng cội nguồn văn hóa, bước chân tiến về phía trước tự nhiên sẽ thêm vững vàng và ung dung.",
+            "en": "When people gladly help one another and cherish cultural roots, their steps forward naturally grow steadier and calmer."
+          }
+        }
+      ],
+      "grammar": {
+        "title": {
+          "vi": "Tổng hợp câu điều kiện cần: 只有……才……",
+          "en": "Review of necessary condition: zhi you ... cai ..."
+        },
+        "pattern": "只有 ＋ A，才 ＋ B",
+        "example": {
+          "zh": "只有摆脱浮躁心态，传统技艺才能真正传承下去。",
+          "meaning": {
+            "vi": "Chỉ khi thoát khỏi tâm lý nóng vội, kỹ nghệ truyền thống mới thực sự được truyền thừa lâu dài.",
+            "en": "Only by breaking free from an impatient mindset can traditional crafts truly be passed down."
+          }
+        },
+        "explanation": {
+          "vi": "Nêu điều kiện tất yếu ở vế 只有 để dẫn tới kết quả ở vế 才, thường dùng để chốt lại luận điểm chính trong phần kết bài.",
+          "en": "States an indispensable condition with zhi you leading to a result marked by cai, ideal for concluding key arguments."
+        },
+        "mistake": {
+          "vi": "Không nhầm lẫn 只有……才…… (điều kiện cần) với 只要……就…… (điều kiện đủ).",
+          "en": "Do not confuse zhi you ... cai ... (necessary condition) with zhi yao ... jiu ... (sufficient condition)."
+        },
+        "tokens": [
+          "只有",
+          "摆脱",
+          "浮躁",
+          "心态",
+          "传统",
+          "技艺",
+          "才能",
+          "真正",
+          "传承",
+          "下去"
+        ],
+        "accepted": []
+      },
+      "questions": [
+        {
+          "prompt": {
+            "vi": "Tiểu Hòa gợi ý cách nào giúp điều hòa thân tâm khi nhịp sống trở nên gấp gáp?",
+            "en": "What does Xiao He suggest to regulate body and mind when life feels rushed?"
+          },
+          "options": [
+            "适度出游观光",
+            "独自待在家中发愁",
+            "加快日常工作节奏"
+          ],
+          "evidence": 1
+        },
+        {
+          "prompt": {
+            "vi": "Theo A Văn, cần điều kiện gì để kỹ nghệ cổ xưa không bị mai một uổng phí?",
+            "en": "According to A Wen, what is needed so that ancient crafts are not lost in vain?"
+          },
+          "options": [
+            "摆脱浮躁心态",
+            "减少公共关注",
+            "放弃传统习俗"
+          ],
+          "evidence": 3
+        }
+      ],
+      "cloze": {
+        "zh": "良好的心理疏导与完善的制度___相辅相成，共同提升人们的生活幸福感。",
+        "answer": "保障",
+        "distractors": [
+          "遗产",
+          "焦虑"
+        ],
+        "explanation": {
+          "vi": "制度保障 (bảo đảm về thể chế) đối xứng với 心理疏导 (giải tỏa tâm lý) và phù hợp với ý nâng cao chỉ số hạnh phúc.",
+          "en": "Zhidu baozhang (institutional safeguards) balances xinli shudao (psychological support) and fits the context of improving well-being."
+        }
+      },
+      "speaking": {
+        "vi": "Hãy tóm tắt mối liên hệ giữa bảo tồn văn hóa, chăm sóc sức khỏe tinh thần và văn minh giao thông trong khoảng hai phút.",
+        "en": "Summarize the connections among cultural preservation, mental well-being, and transit civility in about two minutes."
+      },
+      "writing": {
+        "vi": "Viết một bài nghị luận hoàn chỉnh tối thiểu 200 chữ Hán kết hợp ít nhất sáu từ khóa của Chặng 4 về chủ đề xây dựng xã hội nhân văn và bền vững.",
+        "en": "Write a complete essay of at least 200 Chinese characters using at least six Stage 4 keywords on building a humane and sustainable society."
+      }
+    }
+  ]
+}

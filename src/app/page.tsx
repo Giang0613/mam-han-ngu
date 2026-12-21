@@ -13,9 +13,9 @@ import {LearningGarden} from '@/components/layout/LearningGarden';
 import {countText,dueText,reviewTitle,goalRemaining} from '@/lib/i18n/counts';
 
 const practicePicks = [
-  { href: '/pinyin', label: 'Pinyin & thanh điệu', note: 'Nghe đúng, nói rõ hơn', icon: Headphones, tone: 'blue' },
-  { href: '/practice', label: 'Viết những nét đầu tiên', note: 'Xem mẫu và tự viết', icon: PenLine, tone: 'amber' },
-  { href: '/conversation', label: 'Thử một cuộc trò chuyện', note: 'Tình huống đời thường', icon: MessagesSquare, tone: 'coral' },
+  { href: '/pinyin', label: 'Pinyin & thanh điệu', note: 'Nghe đúng, nói rõ hơn', icon: Headphones, tone: 'mint' },
+  { href: '/practice', label: 'Viết những nét đầu tiên', note: 'Xem mẫu và tự viết', icon: PenLine, tone: 'mint' },
+  { href: '/conversation', label: 'Thử một cuộc trò chuyện', note: 'Tình huống đời thường', icon: MessagesSquare, tone: 'mint' },
 ];
 
 
@@ -25,7 +25,12 @@ export default function Home() {
   const greeting=locale==='en'?(ready&&data.profile.name!=='Học viên'?`Hi, ${data.profile.name}.`:'Hi there.'):`Chào ${ready?data.profile.name:'bạn'}.`;
   const stats = derive(data);
   const hsk=hskProgress(data), current=hsk.next;
-  const recommendation=stats.due.length?{...stats.recommendation,title:reviewTitle(stats.due.length,locale)}:{href:`/hsk/${current.level}/${current.key}`,title:current.title,reason:current.goal};
+  const isFirstRun = ready && stats.xp === 0 && data.attempts.length === 0 && data.cards.length === 0;
+  const recommendation = stats.due.length
+    ? {...stats.recommendation,title:reviewTitle(stats.due.length,locale)}
+    : isFirstRun
+      ? {href:'/hsk/1/course',title:'Bài 1 · Làm quen và chào hỏi đầu tiên',reason:current.goal}
+      : {href:`/hsk/${current.level}/${current.key}`,title:current.title,reason:current.goal};
   const dueCard = stats.due[0];
   const preview = dueCard ? {zh: dueCard.hanzi, pinyin: dueCard.pinyin, vi: dueCard.meaning}
     : {zh:'学习',pinyin:'xuéxí',vi:'học tập'};
@@ -39,10 +44,12 @@ export default function Home() {
           <div className="garden-welcome"><span className="garden-welcome-dot"/><span translate="no">{greeting}</span><span className="garden-welcome-divider"/><span>Mỗi ngày, một khám phá</span></div>
           <h1 id="garden-title"><span>Một chữ hôm nay.</span><em>Một thế giới ngày mai.</em></h1>
           <p className="garden-introduction">Hôm nay, học một chút. Ngày mai, nói tự tin hơn.</p>
-          <div className="garden-next"><span className="study-label">{stats.due.length ? 'Đã đến lúc ôn lại' : `Phần luyện tiếp theo · HSK ${current.level}`}</span><h2 id="next-lesson-title">{recommendation.title}</h2></div>
+          <div className="garden-next"><span className="study-label">{stats.due.length ? 'Đã đến lúc ôn lại' : isFirstRun ? 'Khởi động lộ trình · HSK 1' : `Phần luyện tiếp theo · HSK ${current.level}`}</span><h2 id="next-lesson-title">{recommendation.title}</h2></div>
           <div className="study-hero-actions">
-            <Link href={recommendation.href} className="button-link">{stats.due.length ? 'Ôn tập ngay' : 'Tiếp tục học'} <ArrowRight size={18} /></Link>
-            <span className="study-duration"><Clock3 size={16} /> {dueCard ? dueText(stats.due.length,locale) : countText(current.exercises.length,'question',locale)}</span>
+            <Link href={recommendation.href} className="button-link">{stats.due.length ? 'Ôn tập ngay' : isFirstRun ? 'Bắt đầu bài đầu tiên' : 'Tiếp tục học'} <ArrowRight size={18} /></Link>
+            {isFirstRun
+              ? <Link href="/placement" className="button-link secondary">Kiểm tra trình độ</Link>
+              : <span className="study-duration"><Clock3 size={16} /> {dueCard ? dueText(stats.due.length,locale) : countText(current.exercises.length,'question',locale)}</span>}
           </div>
         </div>
         <div className="garden-art"><span className="garden-seal" aria-hidden="true" lang="zh-Hans" translate="no">汉<br/>语</span><LearningGarden/></div>
@@ -50,7 +57,7 @@ export default function Home() {
       </section>
     </div>
 
-    <section className="study-stat-strip" aria-label="Tiến độ học tập">
+    <section className={`study-stat-strip ${isFirstRun ? 'is-onboarding' : ''}`} aria-label="Tiến độ học tập">
       <section className="daily-goal" aria-label="Mục tiêu hôm nay">
         <div className="daily-ring" style={{ '--value': `${percent}%` } as React.CSSProperties}>
           <div><Flame size={21}/></div>
@@ -58,8 +65,34 @@ export default function Home() {
         <div className="daily-goal-copy"><h3>Mục tiêu hôm nay</h3><p>{stats.todayCount}<span> / {data.profile.goal}</span><small>hoạt động</small></p><Link href="/settings" className="text-link">Điều chỉnh mục tiêu <ArrowUpRight size={12} /></Link></div>
         <span className="sr-only">{stats.todayCount >= data.profile.goal ? 'Bạn đã đạt mục tiêu hôm nay.' : goalRemaining(data.profile.goal - stats.todayCount,locale)}</span>
       </section>
-      {[{ value: hskModules.filter(u=>u.exercises.length&&u.exercises.every(e=>hsk.passed.has(e.id))).length, label: 'Phần HSK đã luyện' }, { value: data.cards.length, label: 'Từ đã lưu' }, { value: stats.xp, label: 'Điểm XP' }, { value: stats.due.length, label: 'Thẻ đến hạn' }].map(s => <div key={s.label}><strong>{ready ? s.value : <span className="skeleton-number" />}</strong><span>{s.label}</span></div>)}
-      <Link href="/progress" className="text-link" aria-label="Xem tiến bộ">Tiến độ <ArrowUpRight size={17} /></Link>
+      {isFirstRun ? (
+        <div className="onboarding-steps">
+          <Link href="/hsk/1/course" className="onboarding-step">
+            <strong>1. Học bài mở đầu</strong>
+            <span>Hội thoại ngắn, pinyin và âm thanh chuẩn</span>
+          </Link>
+          <Link href="/flashcards" className="onboarding-step">
+            <strong>2. Lưu từ muốn nhớ</strong>
+            <span>Tự động nhắc ôn theo lịch ngắt quãng</span>
+          </Link>
+          {!data.account ? (
+            <Link href="/login?mode=register" className="onboarding-step">
+              <strong>3. Tạo tài khoản</strong>
+              <span>Giữ tiến độ và học tiếp trên máy khác</span>
+            </Link>
+          ) : (
+            <Link href="/placement" className="onboarding-step">
+              <strong>3. Xếp trình độ nhanh</strong>
+              <span>16 câu đọc hiểu để chọn đúng bậc HSK</span>
+            </Link>
+          )}
+        </div>
+      ) : (
+        <>
+          {[{ value: hskModules.filter(u=>u.exercises.length&&u.exercises.every(e=>hsk.passed.has(e.id))).length, label: 'Phần HSK đã luyện' }, { value: data.cards.length, label: 'Từ đã lưu' }, { value: stats.xp, label: 'Điểm XP' }, { value: stats.due.length, label: 'Thẻ đến hạn' }].map(s => <div key={s.label}><strong>{ready ? s.value : <span className="skeleton-number" />}</strong><span>{s.label}</span></div>)}
+          <Link href="/progress" className="text-link" aria-label="Xem tiến bộ">Tiến độ <ArrowUpRight size={17} /></Link>
+        </>
+      )}
     </section>
 
     <div className="study-content-grid">
@@ -92,5 +125,8 @@ export default function Home() {
         <section className="library-feature"><BookOpen size={23} /><h3>Từ câu đầu tiên<br />đến ý tưởng của bạn.</h3><p>{grammar.length} điểm ngữ pháp, giải thích bằng tiếng Việt và ví dụ để luyện ngay.</p><Link href="/grammar" className="text-link">Mở kho ngữ pháp <ArrowRight size={16} /></Link></section>
       </aside>
     </div>
+    <footer className="content-note" style={{ margin: '28px 0 0', textAlign: 'center' }}>
+      <Link href="/chinh-sach-bao-mat">Chính sách quyền riêng tư</Link>
+    </footer>
   </main>}</Localize>;
 }

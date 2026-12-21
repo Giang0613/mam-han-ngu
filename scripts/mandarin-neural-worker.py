@@ -9,6 +9,8 @@ import re
 import sys
 from pathlib import Path
 import edge_tts
+from aiohttp import ClientConnectionError
+from edge_tts.exceptions import NoAudioReceived
 import numpy as np
 import soundfile as sf
 from pypinyin import Style, lazy_pinyin
@@ -64,41 +66,55 @@ async def render(text, reading, rate):
         start=max(0,round((boundary['offset']/10000000-.015)*sample_rate))
         end=min(len(waveform),round(((boundary['offset']+boundary['duration'])/10000000+.015)*sample_rate))
         waveform=waveform[start:end]
+    return prepare_waveform(waveform,sample_rate)
+
+def prepare_waveform(waveform,sample_rate):
     if not waveform.size or not np.all(np.isfinite(waveform)):raise ValueError('Invalid waveform')
     waveform-=np.mean(waveform)
     peak=float(np.max(abs(waveform)))
-    # Remove outside padding only. No deletion of pauses, syllables or breaths
-    # inside the utterance and no hard clipping / aggressive noise filter.
+    # Check for silence without trimming quiet initial/final consonants or
+    # breaths. Keep the provider's full utterance, including natural pauses.
     frame=max(1,round(sample_rate*.01))
     energy=np.array([np.sqrt(np.mean(waveform[i:i+frame]**2)) for i in range(0,len(waveform),frame)])
     active=np.flatnonzero(energy>max(.0002,peak*.005))
     if not active.size:raise ValueError('Silent synthesis')
-    start=max(0,round(active[0]*frame-sample_rate*.03))
-    end=min(len(waveform),round((active[-1]+1)*frame+sample_rate*.08))
-    waveform=waveform[start:end]
     audible=waveform[abs(waveform)>.01]
     rms=float(np.sqrt(np.mean(audible**2))) if audible.size else 0
     if not rms:raise ValueError('No audible voice')
     waveform*=min(2, .18/rms, .88/peak)
-    fade=min(round(sample_rate*.004),len(waveform)//2)
-    if fade:
-        ramp=np.linspace(0,1,fade,dtype=np.float32)
-        waveform[:fade]*=ramp;waveform[-fade:]*=ramp[::-1]
+    # Guard silence gives output devices time to wake up before the first
+    # syllable and prevents releasing playback immediately at the last sound.
+    waveform=np.pad(waveform,(round(sample_rate*.12),round(sample_rate*.18)))
     return waveform,sample_rate
 
-sys.stdin.reconfigure(encoding='utf-8')
-sys.stdout.reconfigure(encoding='utf-8')
-print(json.dumps({'ready':True}),flush=True)
-for line in sys.stdin:
-    request={}
-    try:
-        request=json.loads(line)
-        key,text=request['key'],request['text']
-        speed=float(request.get('rate',1))
-        if not re.fullmatch('[a-f0-9]{64}',key) or not .5<=speed<=1.2:raise ValueError('Invalid request')
-        waveform,sample_rate=asyncio.run(render(text,request.get('reading',''),speed))
-        temporary,target=cache/(key+'.tmp'),cache/(key+'.wav')
-        sf.write(temporary,waveform,sample_rate,format='WAV',subtype='PCM_16');temporary.replace(target)
-        print(json.dumps({'key':key,'ok':True}),flush=True)
-    except Exception as error:
-        print(json.dumps({'key':request.get('key',''),'error':type(error).__name__}),flush=True)
+async def synthesize(text,reading,rate):
+    # A transient disconnect or empty stream must not permanently mute a word.
+    # Retry once with a fresh stream; do not retry authentication/quota errors.
+    for attempt in range(2):
+        try:
+            return await render(text,reading,rate)
+        except (NoAudioReceived,ClientConnectionError,asyncio.TimeoutError):
+            if attempt:
+                raise
+            await asyncio.sleep(.25)
+
+def main():
+    sys.stdin.reconfigure(encoding='utf-8')
+    sys.stdout.reconfigure(encoding='utf-8')
+    print(json.dumps({'ready':True}),flush=True)
+    for line in sys.stdin:
+        request={}
+        try:
+            request=json.loads(line)
+            key,text=request['key'],request['text']
+            speed=float(request.get('rate',1))
+            if not re.fullmatch('[a-f0-9]{64}',key) or not .5<=speed<=1.2:raise ValueError('Invalid request')
+            waveform,sample_rate=asyncio.run(synthesize(text,request.get('reading',''),speed))
+            temporary,target=cache/(key+'.tmp'),cache/(key+'.wav')
+            sf.write(temporary,waveform,sample_rate,format='WAV',subtype='PCM_16');temporary.replace(target)
+            print(json.dumps({'key':key,'ok':True}),flush=True)
+        except Exception as error:
+            print(json.dumps({'key':request.get('key',''),'error':type(error).__name__}),flush=True)
+
+if __name__=='__main__':
+    main()

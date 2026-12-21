@@ -1,5 +1,4 @@
-import fs from 'node:fs';
-import path from 'node:path';
+import {publicDataStamp,readPublicJson} from '../server/public-data';
 import {searchKey,type Exercise} from '../course';
 import type {VocabularyEntry,VocabularyLesson,VocabularySource,LessonIndex} from './vocabulary-types';
 
@@ -17,9 +16,9 @@ function lexicalMeaning(w:VocabularyEntry){
 function meaningsOverlap(a:VocabularyEntry,b:VocabularyEntry){const left=lexicalMeaning(a),right=lexicalMeaning(b);return [...left].some(token=>right.has(token));}
 let cache:{entries:VocabularyEntry[];lessons:VocabularyLesson[];sources:VocabularySource[];byId:Map<string,VocabularyEntry>;byLesson:Map<string,VocabularyLesson>}|undefined;
 export function vocabularyCorpus(){
- const stamp=fs.statSync(path.resolve('data/hsk-vocabulary.json')).mtimeMs;
+ const stamp=publicDataStamp('hsk-vocabulary.json');
  if(cache&&stamp===cacheStamp)return cache;
- const read=<T,>(file:string)=>JSON.parse(fs.readFileSync(path.resolve('data',file),'utf8')) as T;
+ const read=readPublicJson;
  const entries=read<VocabularyEntry[]>('hsk-vocabulary.json'),lessons=read<VocabularyLesson[]>('hsk-vocabulary-lessons.json'),sources=read<VocabularySource[]>('hsk-vocabulary-sources.json');
  cache={entries,lessons,sources,byId:new Map(entries.map(w=>[w.id,w])),byLesson:new Map(lessons.map(l=>[l.id,l]))};
  cacheStamp=stamp;

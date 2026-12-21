@@ -79,8 +79,6 @@ const extra:Record<string,string>={
  ,'{0}: {1}. Hãy đối chiếu với thông tin và lập luận trong văn bản, không bổ sung giả định ngoài đoạn.':'{0}: {1}. Use information and reasoning from the text without adding outside assumptions.'
  ,'Điền chữ Hán còn thiếu: {0} ({1})':'Fill in the missing Chinese characters: {0} ({1})'
  ,'Luyện lại {0}: còn {1} lượt chưa đúng trong {2} lượt gần đây.':'Practice {0} again: {1} incorrect answers in your last {2} attempts.'
- ,'Hội thoại, từ mới, ngữ pháp và bài tập có pinyin, nút dịch tiếng Việt, luyện nói và luyện viết.':'Dialogues, vocabulary, grammar, and exercises with pinyin, English translations, speaking, and handwriting.'
- ,'Hội thoại, từ mới, ngữ pháp và bài tập trực tiếp trên web. Đọc với pinyin, nghe mẫu và mở nghĩa tiếng Việt khi cần.':'Study dialogues, vocabulary, grammar, and exercises here. Use pinyin, listen to samples, and reveal the English meaning when needed.'
 };
 Object.entries(extra).forEach(([vi,en])=>add(vi,en));
 fs.writeFileSync('src/lib/i18n/overrides.en.json',JSON.stringify(map,null,2)+'\n');

@@ -1,0 +1,691 @@
+{
+  "revision": "sprout-hsk3-passages-20261211-v1",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "scope": "Original contextual reading practice based on the core HSK 3 lexicon; not an official exam bank.",
+  "passages": [
+    {
+      "id": "hsk3-passage-v1-01",
+      "number": 1,
+      "stage": 1,
+      "title": {
+        "vi": "Dọn vào căn phòng thuê mới",
+        "en": "Moving Into a New Rental Room"
+      },
+      "text": "这个周末，小禾终于要{{1}}了。他提前联系好{{2}}，按约定的时间签了合同，交了两个月的{{3}}。搬东西那天，小区门口的{{4}}叔叔还热心地帮他推着行李小车进了楼道。推开房门，虽然屋子不算太大，但里面的{{5}}很齐全，有大床、木桌和一把舒服的椅子。小禾把带来的几十本中文书一本本摆在靠墙的{{6}}上，这样平时找书就方便多了。忙到中午，房间里有点闷热，他打开{{7}}吹了会儿凉风，又接着擦桌子、扫地。忙完一整个下午，屋里的东西都收拾得干干净净、十分{{8}}，小禾看着新家满意地笑了。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0013",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0188",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0190",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0017",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0331",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0677",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0421",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0892",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0013",
+        "hskpdf-3-0017",
+        "hskpdf-3-0188",
+        "hskpdf-3-0190",
+        "hskpdf-3-0205",
+        "hskpdf-3-0331",
+        "hskpdf-3-0421",
+        "hskpdf-3-0677",
+        "hskpdf-3-0707",
+        "hskpdf-3-0892"
+      ],
+      "characterCount": 201
+    },
+    {
+      "id": "hsk3-passage-v1-02",
+      "number": 2,
+      "stage": 1,
+      "title": {
+        "vi": "Chọn trang phục ở chợ cuối tuần",
+        "en": "Choosing Outfits at the Weekend Market"
+      },
+      "text": "星期天上午，安安和朋友去城南的大{{1}}逛街。她们先走进二楼卖{{2}}的区域，想挑几件换季衣服。安安看中了一件浅灰色的长袖{{3}}，试穿以后觉得大小刚好。接着，她又拿了一条米白色的半身{{4}}，配在一起很有精神。路过鞋区时，安安顺便买了一{{5}}轻便的布鞋。朋友夸这套衣服颜色大方，非常{{6}}她平时上班穿。安安看了看吊牌上的{{7}}，比商场便宜了不少。结账时，她发现自己没带够{{8}}，只好用手机扫码付了款。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0655",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0203",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0086",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0583",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0685",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0663",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0334",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0782",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0086",
+        "hskpdf-3-0203",
+        "hskpdf-3-0334",
+        "hskpdf-3-0405",
+        "hskpdf-3-0583",
+        "hskpdf-3-0655",
+        "hskpdf-3-0663",
+        "hskpdf-3-0685",
+        "hskpdf-3-0756",
+        "hskpdf-3-0782"
+      ],
+      "characterCount": 170
+    },
+    {
+      "id": "hsk3-passage-v1-03",
+      "number": 3,
+      "stage": 1,
+      "title": {
+        "vi": "Bữa cơm ấm áp ngày về thăm quê",
+        "en": "A Warm Meal Back in the Hometown"
+      },
+      "text": "放假时，阿文坐火车回到阔别半年的{{1}}看望亲友。第二天中午，他受邀到表哥家里{{2}}。一进门，表嫂就{{3}}地递来热毛巾，还拉着他聊近况，让他十分自在。厨房里早就备好了豆腐、蘑菇和几颗翠绿的大{{4}}。表哥系上围裙，煮了一大锅热腾腾的鸡肉蔬菜{{5}}。刚揭开锅盖，满屋子都飘着诱人的味道，闻起来实在太{{6}}了。表哥笑着说，这锅菜少油少盐，既鲜美又有{{7}}。饭后，大家坐在客厅泡了一壶清香的{{8}}，屋里充满欢声笑语。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0333",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0973",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0562",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0010",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0697",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0791",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0848",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0468",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0010",
+        "hskpdf-3-0298",
+        "hskpdf-3-0333",
+        "hskpdf-3-0468",
+        "hskpdf-3-0562",
+        "hskpdf-3-0608",
+        "hskpdf-3-0697",
+        "hskpdf-3-0791",
+        "hskpdf-3-0848",
+        "hskpdf-3-0973"
+      ],
+      "characterCount": 172
+    },
+    {
+      "id": "hsk3-passage-v1-04",
+      "number": 4,
+      "stage": 2,
+      "title": {
+        "vi": "Phương pháp học tập hiệu quả mỗi ngày",
+        "en": "Effective Daily Study Methods"
+      },
+      "text": "新学期开始后，小禾报了一门中级汉语{{1}}，希望提升语言能力。第一堂课上，老师发下了新{{2}}，里面的课文贴近生活，非常实用。为了跟上课堂节奏，小禾每晚都会先{{3}}第二天要学的生词。林老师常说，学语言最重要的是打好{{4}}，不能急着求快。于是小禾定下计划：早晨戴耳机做十五分钟{{5}}练习，熟悉不同语速；晚上花半小时练习{{6}}，用新词写一段日记。遇到不懂的语法，她就去{{7}}林老师，从不把疑问留到第二天。坚持一个月后，小禾有了明显的{{8}}。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0419",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0357",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0868",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0316",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0716",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0797",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0567",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0376",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0316",
+        "hskpdf-3-0357",
+        "hskpdf-3-0376",
+        "hskpdf-3-0419",
+        "hskpdf-3-0567",
+        "hskpdf-3-0716",
+        "hskpdf-3-0760",
+        "hskpdf-3-0797",
+        "hskpdf-3-0820",
+        "hskpdf-3-0868"
+      ],
+      "characterCount": 186
+    },
+    {
+      "id": "hsk3-passage-v1-05",
+      "number": 5,
+      "stage": 2,
+      "title": {
+        "vi": "Hoàn tất hồ sơ xin du học",
+        "en": "Completing Study Abroad Paperwork"
+      },
+      "text": "大学毕业前，安安决定申请去中国{{1}}一年，体验那里的校园生活。她最感兴趣的是中文教育{{2}}，于是挑了几所合适的学校。由于材料需要提前准备，她这周特地去办公室{{3}}相关的{{4}}。工作人员先给了她一张申请{{5}}，请她用黑色钢笔工整填好。接着，安安把自己的{{6}}和成绩单一起交给老师核对。老师检查后提醒她，原件自己留好，所有材料还要多{{7}}两份备用。下午回到宿舍，安安把扫描好的资料整理成电子版，准时{{8}}给了招生老师。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0461",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0948",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0015",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0671",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0047",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0623",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0209",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0177",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0015",
+        "hskpdf-3-0047",
+        "hskpdf-3-0177",
+        "hskpdf-3-0209",
+        "hskpdf-3-0313",
+        "hskpdf-3-0461",
+        "hskpdf-3-0623",
+        "hskpdf-3-0671",
+        "hskpdf-3-0870",
+        "hskpdf-3-0948"
+      ],
+      "characterCount": 183
+    },
+    {
+      "id": "hsk3-passage-v1-06",
+      "number": 6,
+      "stage": 2,
+      "title": {
+        "vi": "Phối hợp nhóm hoàn thành dự án mới",
+        "en": "Teamwork on a New Work Project"
+      },
+      "text": "月初，阿文所在的市场{{1}}接到了一个新项目。星期一上午，主任召集大家开了两小时的{{2}}，讨论具体做法。会上，主任根据每个人的特长，把工作合理地{{3}}给大家。阿文主动接下了最需要耐心的资料整理{{4}}。接下来的两周里，小组成员每天碰头沟通进度，彼此{{5}}得越来越默契。中途他们遇到数据不统一的{{6}}，但大家一起加班核对，很快解决了问题。周五下午，阿文代表全组写完总结{{7}}并交给主任。因为准备充分，团队提前完成了季度工作{{8}}，大家都松了口气。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0068",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0308",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0197",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0601",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0531",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0427",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0027",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0498",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0027",
+        "hskpdf-3-0068",
+        "hskpdf-3-0197",
+        "hskpdf-3-0251",
+        "hskpdf-3-0308",
+        "hskpdf-3-0427",
+        "hskpdf-3-0498",
+        "hskpdf-3-0531",
+        "hskpdf-3-0601",
+        "hskpdf-3-0929"
+      ],
+      "characterCount": 192
+    },
+    {
+      "id": "hsk3-passage-v1-07",
+      "number": 7,
+      "stage": 3,
+      "title": {
+        "vi": "Chuyến đi Trường Thành mùa thu",
+        "en": "An Autumn Trip to the Great Wall"
+      },
+      "text": "国庆节前，小禾和朋友通过一家口碑不错的{{1}}报了北京三日游。工作人员提前帮他们{{2}}好了来回的高铁票，省去排队的麻烦。到达北京那天，他们先打车去提前安排好的{{3}}办理入住。把沉重的{{4}}放进房间休息后，大家就轻装出门逛街了。晚上，导游在群里介绍了第二天的游览{{5}}和集合时间。次日清晨，他们终于登上了向往已久的{{6}}，站在城墙上望向远方。秋天山上的{{7}}美极了，红叶和古老城砖连成一片。小禾举起相机不停地{{8}}照片，想带回家给父母看。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0467",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0155",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0466",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0803",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0465",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0076",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0388",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0522",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0076",
+        "hskpdf-3-0155",
+        "hskpdf-3-0388",
+        "hskpdf-3-0428",
+        "hskpdf-3-0465",
+        "hskpdf-3-0466",
+        "hskpdf-3-0467",
+        "hskpdf-3-0522",
+        "hskpdf-3-0803",
+        "hskpdf-3-0819"
+      ],
+      "characterCount": 191
+    },
+    {
+      "id": "hsk3-passage-v1-08",
+      "number": 8,
+      "stage": 3,
+      "title": {
+        "vi": "Giải bóng đá và lời khuyên của bác sĩ",
+        "en": "A Soccer Match and a Doctor Visit"
+      },
+      "text": "为了迎接秋季运动会，阿文加入了系里的{{1}}队。每天放学后，王{{2}}都会在操场带着大家练习传球和射门。虽然高强度的{{3}}让大家常满头大汗，但没人想中途放弃。上场前，队长提醒所有人要互相信任、保持{{4}}，这样才能发挥最好水平。周六下午的{{5}}刚到一半就下起小雨，场上气氛依然热烈。经过九十分钟的拼搏，阿文的队伍终于以二比一{{6}}了对手。可惜赛后阿文淋了雨没及时换衣服，晚上就开始头晕、{{7}}了。次日他去校医院看病，{{8}}让他按时吃药并休息两天。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0968",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0358",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0821",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0732",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0039",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0849",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0220",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0130",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0039",
+        "hskpdf-3-0130",
+        "hskpdf-3-0220",
+        "hskpdf-3-0358",
+        "hskpdf-3-0537",
+        "hskpdf-3-0732",
+        "hskpdf-3-0821",
+        "hskpdf-3-0849",
+        "hskpdf-3-0932",
+        "hskpdf-3-0968"
+      ],
+      "characterCount": 192
+    },
+    {
+      "id": "hsk3-passage-v1-09",
+      "number": 9,
+      "stage": 3,
+      "title": {
+        "vi": "Công nghệ xanh giúp nông nghiệp phát triển",
+        "en": "Green Technology Helping Agriculture Grow"
+      },
+      "text": "暑假期间，小禾跟着调研小组来到一个风景秀丽的{{1}}参观。以前这里的{{2}}主要靠天吃饭，一遇干旱，收成就受很大影响。近几年，村里一边保护自然{{3}}，一边引入了现代化的种植方式。新的滴灌系统能根据土壤干湿自动控制水量，大大{{4}}了水资源。几位年轻的{{5}}还留在村里，手把手教村民操作智能系统。在他们帮助下，大棚里用上了能自动调温的新{{6}}。工作人员还在田边{{7}}了小型气象站，收集风雨信息。如今打开手机，屏幕就会清楚{{8}}每块地的湿度和温度，省心又高产。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0516",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0518",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0307",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0362",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0240",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0619",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0003",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0779",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0003",
+        "hskpdf-3-0240",
+        "hskpdf-3-0307",
+        "hskpdf-3-0362",
+        "hskpdf-3-0516",
+        "hskpdf-3-0518",
+        "hskpdf-3-0619",
+        "hskpdf-3-0706",
+        "hskpdf-3-0779",
+        "hskpdf-3-0861"
+      ],
+      "characterCount": 199
+    },
+    {
+      "id": "hsk3-passage-v1-10",
+      "number": 10,
+      "stage": 4,
+      "title": {
+        "vi": "Đêm thưởng thức Kinh kịch tại nhà hát",
+        "en": "An Evening of Peking Opera at the Theater"
+      },
+      "text": "周末晚上，安安和同学约好去市中心的老{{1}}看戏。这是她第一次现场欣赏中国传统的{{2}}，心里既好奇又兴奋。场灯暗下来后，演员穿着色彩艳丽的{{3}}服装上台，瞬间把人带回了几百年前。宽敞的{{4}}上只摆着简单桌椅，演员却能靠动作展现千军万马的气势。无论是细腻的眼神，还是高难度的翻身，整场{{5}}都十分到位。每到最{{6}}的唱段，台下总会响起欢呼声。旁边的许多年轻{{7}}也跟着节奏点头，看得入迷。谢幕时，全场响起持久而{{8}}的掌声，安安也爱上了这门艺术。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0399",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0380",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0257",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0769",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0051",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0385",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0265",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0586",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0051",
+        "hskpdf-3-0257",
+        "hskpdf-3-0265",
+        "hskpdf-3-0380",
+        "hskpdf-3-0385",
+        "hskpdf-3-0399",
+        "hskpdf-3-0578",
+        "hskpdf-3-0586",
+        "hskpdf-3-0769",
+        "hskpdf-3-0865"
+      ],
+      "characterCount": 194
+    },
+    {
+      "id": "hsk3-passage-v1-11",
+      "number": 11,
+      "stage": 4,
+      "title": {
+        "vi": "Làm bản tin khách quan ở câu lạc bộ báo chí",
+        "en": "Reporting Objectively at the Campus Media Club"
+      },
+      "text": "这学期，小禾加入了学校广播社，担任校园小{{1}}。培训课上，大家学习了新{{2}}如何快速准确地传递校园资讯。老师提醒他们，写稿不能只为吸引点击而把{{3}}写得太夸张。一篇好文章更重要的是{{4}}扎实、条理清楚，能回答大家关心的问题。为了写好校庆活动的新闻{{5}}，小禾采访了老师、毕业生和同学。发稿前，她认真核对名字和时间，希望让所有{{6}}看到可靠信息。林老师看过初稿后表扬说，文章细节非常{{7}}，很有现场感。他也鼓励小禾保持{{8}}的视角，既写亮点也看不足。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0323",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0478",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0044",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0506",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0026",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0160",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0886",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0418",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0026",
+        "hskpdf-3-0044",
+        "hskpdf-3-0160",
+        "hskpdf-3-0229",
+        "hskpdf-3-0323",
+        "hskpdf-3-0418",
+        "hskpdf-3-0478",
+        "hskpdf-3-0506",
+        "hskpdf-3-0712",
+        "hskpdf-3-0886"
+      ],
+      "characterCount": 195
+    },
+    {
+      "id": "hsk3-passage-v1-12",
+      "number": 12,
+      "stage": 4,
+      "title": {
+        "vi": "Trưởng thành từ chuyến tình nguyện mùa hè",
+        "en": "Growing Through Summer Volunteering"
+      },
+      "text": "今年夏天，阿文报名参加了文化节的青年{{1}}活动。他的任务是在入口{{2}}各国客人，提供引导和翻译帮助。第一天站在服务台前，阿文担心自己口语不够流利，心里特别{{3}}。好在外国朋友都很友善，即使他偶尔停顿，大家也会微笑着等他把意思{{4}}清楚。几天下来，阿文在一次次面对面的{{5}}中变得越来越自信。他还趁休息时间教客人们写毛笔字，让他们亲身{{6}}中国书法的乐趣。活动结束后，这段充实的经历让阿文收获了真正的{{7}}。他在本子上写下新的{{8}}：明年还要参加公益服务。",
+      "blanks": [
+        {
+          "wordId": "hskpdf-3-0922",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0360",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0375",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0046",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0352",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0705",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0095",
+          "accepted": []
+        },
+        {
+          "wordId": "hskpdf-3-0871",
+          "accepted": []
+        }
+      ],
+      "bank": [
+        "hskpdf-3-0046",
+        "hskpdf-3-0095",
+        "hskpdf-3-0180",
+        "hskpdf-3-0352",
+        "hskpdf-3-0360",
+        "hskpdf-3-0375",
+        "hskpdf-3-0705",
+        "hskpdf-3-0871",
+        "hskpdf-3-0875",
+        "hskpdf-3-0922"
+      ],
+      "characterCount": 202
+    }
+  ]
+}

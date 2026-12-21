@@ -8,10 +8,13 @@ const hash = (value: string) => createHash('sha256').update(value).digest('hex')
 export function profileForSession(db: Database.Database, token?: string) {
   if (!token || !/^[a-f0-9]{64}$/.test(token)) return null;
   const digest = hash(token);
-  const session = db.prepare('SELECT s.profile_id FROM study_sessions s JOIN study_profiles p ON p.id=s.profile_id WHERE s.token_hash=? AND s.expires_at>?').get(digest, new Date().toISOString()) as {profile_id: string} | undefined;
-  if (session) return session.profile_id;
-  // Existing installations used the session digest as the profile ID.
-  return db.prepare('SELECT id FROM study_profiles WHERE id=?').get(digest) ? digest : null;
+  const now = new Date();
+  const session = db.prepare('SELECT s.profile_id,s.expires_at FROM study_sessions s JOIN study_profiles p ON p.id=s.profile_id WHERE s.token_hash=?').get(digest) as {profile_id: string; expires_at: string} | undefined;
+  if (session) return session.expires_at > now.toISOString() ? session.profile_id : null;
+  // Older primary cookies used the digest as the profile ID. Honor their
+  // original lifetime without allowing an expired explicit session to fall back.
+  const cutoff = new Date(now.getTime() - SESSION_SECONDS * 1000).toISOString();
+  return db.prepare('SELECT id FROM study_profiles WHERE id=? AND created_at>?').get(digest, cutoff) ? digest : null;
 }
 
 export function createRecoveryCode(db: Database.Database, profile: string) {

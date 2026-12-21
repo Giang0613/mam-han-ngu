@@ -1,11 +1,73 @@
 {
   "source": "https://github.com/chanind/hanzi-writer-data",
   "version": "2.0.1",
-  "license": "Arphic Public License",
-  "characters": 3039,
-  "missing": [],
-  "vocabularySource": "data/hsk-vocabulary-sources.json",
-  "vocabularySha256": "f619117746fe7ff6e4d98852dd7d931b572961cf7528ec88ffcb109f662217c8",
-  "levelMeaning": "Characters occurring in the supplied vocabulary bands; not an official character-level syllabus.",
-  "readings": "Observed word readings filtered by pinyin-pro, with authored common-reading overrides. Erhua is not split into invented syllables."
+  "license": "Multiple data licenses; see sources and adjacent notices",
+  "characters": 14393,
+  "animated": 14333,
+  "sequenced": 49,
+  "missing": [
+    "〡",
+    "〢",
+    "〣",
+    "〤",
+    "〥",
+    "〦",
+    "〧",
+    "〨",
+    "〩",
+    "〸",
+    "〻"
+  ],
+  "sources": [
+    {
+      "id": "animcjk-hans",
+      "repo": "parsimonhi/animCJK",
+      "revision": "3e1253b341cc7be14c3540bb3c045e6163557777",
+      "file": "graphicsZhHans.txt",
+      "cache": "animcjk-graphicsZhHans.txt",
+      "license": "Arphic Public License",
+      "sha256": "0018c3604846ceddebab2275386f31da57c16b045d164f6b803318cf211b952c"
+    },
+    {
+      "id": "animcjk-hant",
+      "repo": "parsimonhi/animCJK",
+      "revision": "3e1253b341cc7be14c3540bb3c045e6163557777",
+      "file": "graphicsZhHant.txt",
+      "cache": "animcjk-graphicsZhHant.txt",
+      "license": "Arphic Public License",
+      "sha256": "678ef6bcf28bef54275eeb961c65a86e84c25be2d6a04d05d4fe3da7b0632e70"
+    },
+    {
+      "id": "stroke-order",
+      "repo": "takushun-wu/han-ideographs-stroke-order",
+      "revision": "3a512aacd613ea6246ff1257d7faa7b4d2c616c5",
+      "file": "order.tsv",
+      "cache": "stroke-order-order.tsv",
+      "license": "CC0-1.0",
+      "sha256": "82ace270fb45b6198e6fdc2e9baf97d1710dd340420bad9e04976bab952a0609"
+    },
+    {
+      "id": "rime-stroke",
+      "repo": "rime/rime-stroke",
+      "revision": "1e8fff9b9494ddec23b0cbc526bcfd8171a6fd48",
+      "file": "stroke.dict.yaml",
+      "cache": "rime-stroke.dict.yaml",
+      "license": "LGPL-3.0",
+      "sha256": "b3e93dce89c185f45c3d6e189b86b3a8626913352cc85e1094c786579a665791"
+    }
+  ],
+  "supplements": {
+    "url": "https://glyphwiki.org/dump.tar.gz",
+    "snapshot": "2026-10-25",
+    "archiveSha256": "c9b60d87ac6915ab0cf1b7a0f6c09d3d89248cc8bf87aa2d866bd018de60cfd1",
+    "license": "GlyphWiki data reuse grant; see GLYPHWIKI-LICENSE.txt",
+    "historicalReferences": "Versioned component references resolved from dump_all_versions.txt, not substituted with their latest versions.",
+    "characters": 4550,
+    "sourceSha256": "351a577cc101eed662948a3d7a1ffaad549e57546aa3c731556cb0692a2af077",
+    "method": "Chinese stroke templates positioned using GlyphWiki component geometry; remaining font fragments converted to outlines and medians. Counts and five-category sequence matched. Automatically derived references, not independently certified stroke-order pedagogy."
+  },
+  "vocabularySha256": "1b13ffb28ac76e4e8caa0d1ec594fde0dfd489e429239144df5a8bc6a25be70b",
+  "dictionarySha256": "7f0c2d02a740f0a7fb64388eb4b3e02f21b9a179c30d56822d11f3fd6ac59ba0",
+  "levelMeaning": "HSK bands apply only to supplied HSK vocabulary occurrences. Dictionary-only characters have no assigned HSK level.",
+  "sequenceMeaning": "Five-category stroke sequence only, not geometric paths or an assessed tracing model."
 }

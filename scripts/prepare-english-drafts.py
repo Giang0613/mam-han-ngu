@@ -65,7 +65,7 @@ def main():
   drafts[text]=''.join(result)
  output.write_text(json.dumps(drafts,ensure_ascii=False,indent=2),encoding='utf-8')
  (ROOT/'src/lib/i18n/content.en.json').write_text(json.dumps({s:known.get(s,drafts.get(s,s)) for s in public},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
- (ROOT/'data/materials.en.json').write_text(json.dumps({s:known.get(s,drafts.get(s,s)) for s in private},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ (ROOT/'data/i18n-private.en.json').write_text(json.dumps({s:known.get(s,drafts.get(s,s)) for s in private},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  (CACHE/'provenance.json').write_text(json.dumps({'model':'Helsinki-NLP/opus-mt-vi-en','conversion':'gaudi/opus-mt-vi-en-ctranslate2','conversionRevision':revision,'license':'Apache-2.0','modelSha256':hashlib.sha256((converted/'model.bin').read_bytes()).hexdigest(),'method':'local CTranslate2 int8 drafts; manual UI and core-course overrides','humanReview':'pending'},indent=2),encoding='utf-8')
  print('English drafts written. Manual overrides must be checked before release.',flush=True)
 if __name__=='__main__':main()

@@ -12,7 +12,7 @@ The AI tutor requests explanations in the selected language when configured.
 `src/lib/i18n/ui.en.json` contains interface copy. `lexicon.en.tsv` and `core.en.tsv`
 contain manually authored foundation vocabulary, lesson titles, and grammar.
 `npm run build:i18n` compiles overrides and regenerates the English offline pack.
-`npm run test:i18n` checks 648 interface strings, 189 vocabulary meanings, 48 lessons,
+`npm run test:i18n` checks current interface strings, 189 vocabulary meanings, 48 lessons,
 120 grammar entries, 798 exercises, answer IDs, Hanzi/pinyin, form values, and stable
 React keys. Run it with the study and HSK tests after changing content.
 
@@ -24,18 +24,17 @@ source release. The model is published under Apache-2.0:
 https://huggingface.co/Helsinki-NLP/opus-mt-vi-en
 
 Automated coverage is not linguistic certification. Advanced explanations and
-personal textbook translations need editorial review. Keep Chinese examples and
+vocabulary example translations need editorial review. Keep Chinese examples and
 the degree of certainty of each explanation intact when proposing corrections.
 Neither HSK alignment nor translation quality is certified by an exam authority.
 
 User names, written answers, drafts, and conversation history remain as entered.
 English localization does not rewrite stored learner work or change grading keys.
-The supplied book translations are now published in the server-side catalogs
-`data/materials.en.json` and `data/materials-overrides.en.json`, alongside the
-owner-requested course resources. These contain course content rather than saved
-learner answers or progress. Older local filenames remain supported for
-compatibility. English textbook lines retain the assisted-translation label
-until their English copy has been reviewed. See [credits](../CREDITS.md).
+The server-side vocabulary example catalogs retain translations for the independent
+vocabulary corpus. Book-only entries have been removed. Source exports use
+vocabulary-examples.en.json and vocabulary-example-overrides.en.json; older local
+i18n-private filenames remain supported. These files contain learning content,
+never saved learner answers or progress. See [credits](../CREDITS.md).
 
 Pinyin elements (`lang="zh-Latn"`, `.pinyin`, `.reading-pinyin`, and pinyin charts)
 are protected from UI translation, including unmarked neutral tones such as `ba`.

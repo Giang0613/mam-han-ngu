@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sprout-hsk4-v1-01-speaking",
+    "kind": "speaking",
+    "title": "Nói · Dọn vào nhà mới và đồ dùng hằng ngày",
+    "prompt": "Giới thiệu căn phòng bạn đang ở và kể 3 đồ dùng cá nhân bạn dùng mỗi sáng trong 4-5 câu.",
+    "model": "入住新家的第一天，小禾和安安认真检查了厨房、厕所和每扇窗户，把房间收拾得十分整洁。 傍晚风凉，他们穿上外套去楼下健身房看看，回家后再用新买来的毛巾和牙膏洗漱休息。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-01-writing",
+    "kind": "writing",
+    "title": "Viết · Dọn vào nhà mới và đồ dùng hằng ngày",
+    "prompt": "Viết đoạn văn khoảng 100 chữ Hán kể về lần bạn dọn vào phòng mới hoặc sắp xếp lại nhà cửa.",
+    "model": "入住新家的第一天，小禾和安安认真检查了厨房、厕所和每扇窗户，把房间收拾得十分整洁。 傍晚风凉，他们穿上外套去楼下健身房看看，回家后再用新买来的毛巾和牙膏洗漱休息。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-02-speaking",
+    "kind": "speaking",
+    "title": "Nói · Hương vị món ăn và bữa liên hoan cuối tuần",
+    "prompt": "Nói 4-5 câu về khẩu vị ăn uống của bạn và những món ăn vặt bạn thích mang theo khi đi làm hoặc đi học.",
+    "model": "周末聚餐时，厨师特意少放了盐，做出的菜既不咸也不辣，还端上了刚蒸好的馒头和特色小吃。 平时在食堂吃过饭，小禾常和朋友买些葡萄、饼干等零食，再泡上一壶茶叶，聊聊生活，十分轻松。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-02-writing",
+    "kind": "writing",
+    "title": "Viết · Hương vị món ăn và bữa liên hoan cuối tuần",
+    "prompt": "Viết đoạn văn khoảng 100 chữ Hán kể về một bữa liên hoan cùng bạn bè hoặc đồng nghiệp ở nhà hàng.",
+    "model": "周末聚餐时，厨师特意少放了盐，做出的菜既不咸也不辣，还端上了刚蒸好的馒头和特色小吃。 平时在食堂吃过饭，小禾常和朋友买些葡萄、饼干等零食，再泡上一壶茶叶，聊聊生活，十分轻松。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-03-speaking",
+    "kind": "speaking",
+    "title": "Nói · Khám sức khỏe và chăm sóc bản thân",
+    "prompt": "Đóng vai bệnh nhân kể lại 3 triệu chứng cảm cúm nhẹ và lời dặn của bác sĩ hoặc y tá.",
+    "model": "护士为安安认真量了体温，医生检查后说只是小感冒，不用打针，多喝水休息就能打败病毒。 安安顺便做完了年度体检，在走廊的打印机旁拿到报告，走之前还礼貌地跟护士打招呼道谢。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-03-writing",
+    "kind": "writing",
+    "title": "Viết · Khám sức khỏe và chăm sóc bản thân",
+    "prompt": "Viết đoạn văn khoảng 100 chữ Hán kể về một lần bạn đi khám bệnh hoặc kiểm tra sức khỏe định kỳ.",
+    "model": "护士为安安认真量了体温，医生检查后说只是小感冒，不用打针，多喝水休息就能打败病毒。 安安顺便做完了年度体检，在走廊的打印机旁拿到报告，走之前还礼貌地跟护士打招呼道谢。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-04-speaking",
+    "kind": "speaking",
+    "title": "Nói · Thời gian biểu, sự kiện và kỳ nghỉ lễ",
+    "prompt": "Kể lại kế hoạch của bạn cho một kỳ nghỉ lễ sắp tới, có dùng các từ 距离, 时间表, 准时.",
+    "model": "比赛当天，阿文因为找不到钥匙而暂时待在家里找了一圈，最后差点迟到，差几秒才准时赶到大厅。 尽管节假日人很多，两位朋友还是按时上台发言，赛后在休息区一起分吃月饼，总结这次大赛的收获。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-04-writing",
+    "kind": "writing",
+    "title": "Viết · Thời gian biểu, sự kiện và kỳ nghỉ lễ",
+    "prompt": "Viết đoạn văn khoảng 100 chữ Hán về thói quen quản lý thời gian hoặc một sự kiện đáng nhớ dịp lễ của bạn.",
+    "model": "比赛当天，阿文因为找不到钥匙而暂时待在家里找了一圈，最后差点迟到，差几秒才准时赶到大厅。 尽管节假日人很多，两位朋友还是按时上台发言，赛后在休息区一起分吃月饼，总结这次大赛的收获。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-1-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập Chặng 1: Nhịp sống đô thị và thói quen hằng ngày",
+    "prompt": "Tóm tắt một ngày cuối tuần lý tưởng của bạn, kết hợp đủ 4 chủ đề: nhà ở, ăn uống, sức khỏe và thời gian biểu.",
+    "model": "假日傍晚，大家准时回到客厅，推开窗户吹吹风，一边泡茶叶，一边吃葡萄和饼干。 只要平时注重按时体检、规律饮食，忙碌的生活距离轻松快乐的日子就不会太远。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-1-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập Chặng 1: Nhịp sống đô thị và thói quen hằng ngày",
+    "prompt": "Viết đoạn văn khoảng 120 chữ Hán kể về thói quen sinh hoạt lành mạnh của bạn trong dịp nghỉ lễ hoặc cuối tuần.",
+    "model": "假日傍晚，大家准时回到客厅，推开窗户吹吹风，一边泡茶叶，一边吃葡萄和饼干。 只要平时注重按时体检、规律饮食，忙碌的生活距离轻松快乐的日子就不会太远。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-05-speaking",
+    "kind": "speaking",
+    "title": "Nói · Từ kỳ thi đại học đến nghiên cứu sinh",
+    "prompt": "Kể lại trong một phút kế hoạch học tập sắp tới của bạn (tốt nghiệp đại học, thi viết hay học bổng), dùng ít nhất hai từ như 本科, 毕业, 奖学金, 阅读.",
+    "model": "安安刚参加完高考时就喜欢外语，本科期间常常帮教授做文献翻译。为了顺利入学研究生，她每天练习阅读、语法和口语。 考试那天她先通过了安检，接着认真完成了笔试。查到成绩和答案后，她不仅考上了，还拿到了奖学金，准备毕业后继续深造。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-05-writing",
+    "kind": "writing",
+    "title": "Viết · Từ kỳ thi đại học đến nghiên cứu sinh",
+    "prompt": "Viết một đoạn văn ngắn (tối thiểu 100 chữ Hán) kể về quá trình chuẩn bị cho một kỳ thi quan trọng và mục tiêu học tập của bạn, sử dụng mẫu 不仅……还…….",
+    "model": "安安刚参加完高考时就喜欢外语，本科期间常常帮教授做文献翻译。为了顺利入学研究生，她每天练习阅读、语法和口语。 考试那天她先通过了安检，接着认真完成了笔试。查到成绩和答案后，她不仅考上了，还拿到了奖学金，准备毕业后继续深造。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-06-speaking",
+    "kind": "speaking",
+    "title": "Nói · Gia đình, họ hàng và tình bạn cộng đồng",
+    "prompt": "Giới thiệu ngắn về một buổi họp mặt gia đình hoặc hoạt động cộng đồng mà bạn thích, sử dụng ít nhất ba từ như 亲戚, 友情, 负责人, 俩.",
+    "model": "周末社区举办儿童活动，负责人小禾忙着招呼父子、母女和带着孙子、孙女的老人，兄弟俩还把礼物放进袋子里。 现场还有父女、母子和许多亲戚。虽然大家来自各个国家、国籍不同，但这份真诚的友情让每个人感到温暖。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-06-writing",
+    "kind": "writing",
+    "title": "Viết · Gia đình, họ hàng và tình bạn cộng đồng",
+    "prompt": "Viết một đoạn văn ngắn (tối thiểu 100 chữ Hán) kể về một hoạt động gắn kết hàng xóm hoặc họ hàng, dùng ít nhất một lần đại từ 俩.",
+    "model": "周末社区举办儿童活动，负责人小禾忙着招呼父子、母女和带着孙子、孙女的老人，兄弟俩还把礼物放进袋子里。 现场还有父女、母子和许多亲戚。虽然大家来自各个国家、国籍不同，但这份真诚的友情让每个人感到温暖。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-07-speaking",
+    "kind": "speaking",
+    "title": "Nói · Công việc văn phòng và chi tiêu thông minh",
+    "prompt": "Chia sẻ cách bạn quản lý tiền lương hoặc tiền tiêu vặt và thói quen mua sắm khi giảm giá, dùng ít nhất ba từ trong bài như 奖金, 打折, 零花钱, 购买.",
+    "model": "阿文面试后开始在市中心办公，办事认真，偶尔加班还拿了奖金。冬天虽然寒冷，出行不便，但他干劲十足。 工作赚了钱，他只留点零花钱和零钱，从不高价乱买，总是趁打折或降价时以低价购买必需品。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-07-writing",
+    "kind": "writing",
+    "title": "Viết · Công việc văn phòng và chi tiêu thông minh",
+    "prompt": "Viết một đoạn văn ngắn (tối thiểu 100 chữ Hán) mô tả công việc mơ ước của bạn (phỏng vấn, làm việc văn phòng, tiền thưởng) và cách bạn chi tiêu hợp lý.",
+    "model": "阿文面试后开始在市中心办公，办事认真，偶尔加班还拿了奖金。冬天虽然寒冷，出行不便，但他干劲十足。 工作赚了钱，他只留点零花钱和零钱，从不高价乱买，总是趁打折或降价时以低价购买必需品。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-08-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tự học, tuyển dụng và kế hoạch cuối tháng",
+    "prompt": "Nói khoảng một phút về thói quen tự học và kế hoạch chuẩn bị cho kỳ tuyển dụng hoặc chuyến nghỉ dưỡng sắp tới, sử dụng 对于 và ít nhất ba từ mới trong bài.",
+    "model": "点名后，老师提醒大家对于招聘会要记清地址。小禾道歉后继续自习，并靠自学提高了水平。 虽然成绩不错，她并不得意。由于低温低于往年，她定好月底乘机度假，盼着假期到来并提前准备登机。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-08-writing",
+    "kind": "writing",
+    "title": "Viết · Tự học, tuyển dụng và kế hoạch cuối tháng",
+    "prompt": "Viết một đoạn văn ngắn (tối thiểu 100 chữ Hán) chia sẻ thái độ của bạn đối với việc tự học và kế hoạch cuối tháng, dùng cấu trúc 对于…….",
+    "model": "点名后，老师提醒大家对于招聘会要记清地址。小禾道歉后继续自习，并靠自学提高了水平。 虽然成绩不错，她并不得意。由于低温低于往年，她定好月底乘机度假，盼着假期到来并提前准备登机。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-2-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập Giai đoạn 2: Học tập, công việc và đời sống",
+    "prompt": "Tổng kết trong một đến hai phút về sự cân bằng giữa học tập, công việc và gia đình của bạn, dùng ít nhất bốn từ của Giai đoạn 2 như 毕业, 面试, 友情, 自学.",
+    "model": "大家从本科毕业、研究生笔试聊到招聘面试，既在自习室努力自学，也学会了认真办公与办事。 在亲戚和朋友的陪伴下，大家珍惜友情，懂得趁打折买低价物品，也提前定好行程迎接假期到来。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-2-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập Giai đoạn 2: Học tập, công việc và đời sống",
+    "prompt": "Viết một đoạn văn tổng hợp (tối thiểu 120 chữ Hán) về mục tiêu học tập hoặc nghề nghiệp trong năm nay, kết hợp các mẫu câu 不仅……还……, 既……也…… và 对于…….",
+    "model": "大家从本科毕业、研究生笔试聊到招聘面试，既在自习室努力自学，也学会了认真办公与办事。 在亲戚和朋友的陪伴下，大家珍惜友情，懂得趁打折买低价物品，也提前定好行程迎接假期到来。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-09-speaking",
+    "kind": "speaking",
+    "title": "Nói · Lên đường khám phá cảnh đẹp",
+    "prompt": "Hãy kể lại kế hoạch một chuyến đi chơi cuối tuần của bạn, nêu rõ bạn chọn phương tiện gì, có phải chuyển tuyến hay lo ngại tắc đường không.",
+    "model": "第二天上午，大家顺利乘动车抵达目的地，换乘大巴时一路畅通，没有遇到严重堵车。 走进景区入口后，导游带大家沿着安静的街道参观景点，沿途的自然风景让每个人都很惊喜。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-09-writing",
+    "kind": "writing",
+    "title": "Viết · Lên đường khám phá cảnh đẹp",
+    "prompt": "Viết một đoạn văn ngắn ít nhất 100 chữ Hán kể về trải nghiệm chuẩn bị và di chuyển tới một khu thắng cảnh, sử dụng các từ như 乘, 换乘, 堵车, 导游 và 风景.",
+    "model": "第二天上午，大家顺利乘动车抵达目的地，换乘大巴时一路畅通，没有遇到严重堵车。 走进景区入口后，导游带大家沿着安静的街道参观景点，沿途的自然风景让每个人都很惊喜。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-10-speaking",
+    "kind": "speaking",
+    "title": "Nói · Cảm xúc và sự tự tin cuối tuần",
+    "prompt": "Hãy kể một lần bạn cảm thấy chán nản hoặc lo lắng, nhưng nhờ tham gia một hoạt động cùng bạn bè mà tâm trạng trở nên nhẹ nhõm và tự tin hơn.",
+    "model": "虽然活动刚开始时大家有些紧张，但只要礼貌地微笑沟通，整场活动就会变得非常愉快。 忙碌了一整天后，阿文终于放下了心里的烦恼，在回家的路上感到格外轻松和自信。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-10-writing",
+    "kind": "writing",
+    "title": "Viết · Cảm xúc và sự tự tin cuối tuần",
+    "prompt": "Viết một đoạn văn ngắn ít nhất 100 chữ Hán chia sẻ về một hoạt động tình nguyện hoặc sự kiện cuối tuần tại khu nội thành, dùng các từ 市区, 爱心, 礼貌, 轻松 và 自信.",
+    "model": "虽然活动刚开始时大家有些紧张，但只要礼貌地微笑沟通，整场活动就会变得非常愉快。 忙碌了一整天后，阿文终于放下了心里的烦恼，在回家的路上感到格外轻松和自信。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-11-speaking",
+    "kind": "speaking",
+    "title": "Nói · Lên kế hoạch cho chuyến dã ngoại của lớp",
+    "prompt": "Hãy đóng vai lớp trưởng thông báo kế hoạch đi dã ngoại cho cả lớp, trong đó nêu rõ lịch trình chia buổi, lời khuyên trang phục và nhắc nhở giờ giấc.",
+    "model": "虽然天气突然变热让大家有些担心，但同学们没有放弃原计划，依然保持着兴奋的心情。 合理安排出行时间，不仅能让人彻底放松，也能避免因为准备不足而打扰整个团队的进度。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-11-writing",
+    "kind": "writing",
+    "title": "Viết · Lên kế hoạch cho chuyến dã ngoại của lớp",
+    "prompt": "Viết một đoạn văn ngắn ít nhất 100 chữ Hán về một chuyến đi chơi tập thể giúp bạn xả stress sau kỳ thi, sử dụng các từ 出行, 分为, 放松, 热闹 và 否则.",
+    "model": "虽然天气突然变热让大家有些担心，但同学们没有放弃原计划，依然保持着兴奋的心情。 合理安排出行时间，不仅能让人彻底放松，也能避免因为准备不足而打扰整个团队的进度。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-12-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tham quan triển lãm giữa ngày nắng nóng",
+    "prompt": "Hãy kể lại một lần bạn đi tham quan bảo tàng, triển lãm hoặc trung tâm mua sắm vào ngày thời tiết khắc nghiệt và cách bạn thích nghi.",
+    "model": "虽然夏季高温让人有些疲惫，但大家彼此鼓励，耐心排队买票，对工作人员也十分尊重。 这次参观完全符合预期，不仅欣赏到感人的艺术作品，还在购物中心买到了满意的纪念品。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-12-writing",
+    "kind": "writing",
+    "title": "Viết · Tham quan triển lãm giữa ngày nắng nóng",
+    "prompt": "Viết một đoạn văn ngắn ít nhất 100 chữ Hán miêu tả một tác phẩm nghệ thuật hoặc triển lãm khiến bạn ấn tượng, dùng các từ 幅, 感人, 符合, 鼓励 và 尊重.",
+    "model": "虽然夏季高温让人有些疲惫，但大家彼此鼓励，耐心排队买票，对工作人员也十分尊重。 这次参观完全符合预期，不仅欣赏到感人的艺术作品，还在购物中心买到了满意的纪念品。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-3-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập Chặng 3: Hành trình, cảm xúc và ứng biến",
+    "prompt": "Hãy tóm tắt một chuyến đi hoặc trải nghiệm đáng nhớ của bạn, nêu rõ phương tiện di chuyển, cảm xúc ban đầu khi gặp sự cố và cách bạn giữ thái độ tích cực để giải quyết.",
+    "model": "在这次旅行中，大家学会了把烦恼放在一边，用积极的心态面对堵车、高温和临时改期等小问题。 无论是欣赏风景、逛街道购物，还是与当地人交流，保持自信与爱心总能收获最美好的回忆。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-3-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập Chặng 3: Hành trình, cảm xúc và ứng biến",
+    "prompt": "Viết một bài ngắn ít nhất 120 chữ Hán kể lại một tình huống bất ngờ khi đi du lịch hoặc sinh hoạt hằng ngày và bài học tích cực rút ra, sử dụng ít nhất sáu từ trọng tâm của Chặng 3 như 换乘, 堵车, 烦恼, 勇敢, 自信, 鼓励, 放松.",
+    "model": "在这次旅行中，大家学会了把烦恼放在一边，用积极的心态面对堵车、高温和临时改期等小问题。 无论是欣赏风景、逛街道购物，还是与当地人交流，保持自信与爱心总能收获最美好的回忆。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-13-speaking",
+    "kind": "speaking",
+    "title": "Nói · Tiếng đàn nhà hát và sắc thu rừng cây",
+    "prompt": "Hãy giới thiệu một buổi biểu diễn văn hóa hoặc một công viên thiên nhiên mà bạn yêu thích bằng mẫu \"……的关键在于……\".",
+    "model": "保护自然环境的关键在于减少日常污染，让每一片森林、每一条大江和辽阔的海洋都能保持清澈与生机。 无论是剧场里的动人琴声，还是林间随风轻落的树叶，都提醒人们用心感受文化与自然的美好。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-13-writing",
+    "kind": "writing",
+    "title": "Viết · Tiếng đàn nhà hát và sắc thu rừng cây",
+    "prompt": "Viết đoạn văn ngắn khoảng 100 chữ Hán về thói quen bảo vệ môi trường và vẻ đẹp thiên nhiên quanh nơi bạn sống.",
+    "model": "保护自然环境的关键在于减少日常污染，让每一片森林、每一条大江和辽阔的海洋都能保持清澈与生机。 无论是剧场里的动人琴声，还是林间随风轻落的树叶，都提醒人们用心感受文化与自然的美好。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-14-speaking",
+    "kind": "speaking",
+    "title": "Nói · Nghiên cứu pháp luật và rèn luyện trên sân thể thao",
+    "prompt": "Kể về cách bạn sắp xếp việc học hoặc làm việc kết hợp với thể thao, sử dụng cấu trúc \"无论是……还是……，都……\".",
+    "model": "无论是学习法律还是参与体育比赛，守法意识与良好的身体素质都是大学生走向社会的重要基础。 有办法把繁重的工作和规律运动结合起来，才能在面对挑战时保持清晰思路与充沛精力。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-14-writing",
+    "kind": "writing",
+    "title": "Viết · Nghiên cứu pháp luật và rèn luyện trên sân thể thao",
+    "prompt": "Viết đoạn văn tối thiểu 100 chữ Hán về lợi ích của việc vận động thường xuyên đối với hiệu quả học tập và nghiên cứu.",
+    "model": "无论是学习法律还是参与体育比赛，守法意识与良好的身体素质都是大学生走向社会的重要基础。 有办法把繁重的工作和规律运动结合起来，才能在面对挑战时保持清晰思路与充沛精力。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-15-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chuẩn bị dự thi tiến sĩ và lễ tốt nghiệp",
+    "prompt": "Chia sẻ một mục tiêu học tập hoặc nghề nghiệp của bạn bằng cấu trúc \"不管……，都……\".",
+    "model": "毕业聚会上，大家举杯轻饮几口白酒庆祝友情，又互相拥抱祝福彼此，真觉得这届同学都很棒。 青春的成长从来不是靠运气，而是靠日复一日的积累，以及面对未来时那份坚定的勇气。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-15-writing",
+    "kind": "writing",
+    "title": "Viết · Chuẩn bị dự thi tiến sĩ và lễ tốt nghiệp",
+    "prompt": "Viết đoạn văn tối thiểu 100 chữ Hán kể về kế hoạch ôn thi hoặc một kỷ niệm đáng nhớ trong ngày tốt nghiệp.",
+    "model": "毕业聚会上，大家举杯轻饮几口白酒庆祝友情，又互相拥抱祝福彼此，真觉得这届同学都很棒。 青春的成长从来不是靠运气，而是靠日复一日的积累，以及面对未来时那份坚定的勇气。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-16-speaking",
+    "kind": "speaking",
+    "title": "Nói · Chuyến công tác và bài học từ sự cẩn thận",
+    "prompt": "Kể lại một lần bạn suýt trễ giờ hoặc suýt bỏ lỡ chuyến xe, dùng từ \"差点儿\" và \"错过\".",
+    "model": "此次经历不仅让这位旅客深刻反省自己，此外也让周围的人从中明白，出门在外必须仔细检查随身物品。 由此可见，诚实守信的社会风气与细致认真的个人习惯，往往能在关键时刻帮我们避免损失。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-16-writing",
+    "kind": "writing",
+    "title": "Viết · Chuyến công tác và bài học từ sự cẩn thận",
+    "prompt": "Viết đoạn văn tối thiểu 100 chữ Hán về một lần bạn nhận được sự giúp đỡ trung thực hoặc rút ra bài học từ sự bất cẩn.",
+    "model": "此次经历不仅让这位旅客深刻反省自己，此外也让周围的人从中明白，出门在外必须仔细检查随身物品。 由此可见，诚实守信的社会风气与细致认真的个人习惯，往往能在关键时刻帮我们避免损失。",
+    "minimum": 100,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-4-speaking",
+    "kind": "speaking",
+    "title": "Nói · Ôn tập chặng 4: Văn hóa, cộng đồng và trách nhiệm cá nhân",
+    "prompt": "Tổng kết những điều bạn học được trong chặng 4 về văn hóa, pháp luật và rèn luyện bản thân trong khoảng một phút.",
+    "model": "无论是保护海洋与大江不受污染，还是在公共生活中遵守法律、保持诚实，关键都在每个人的日常选择。 愿大家从此不再粗心大意，在文化滋养与理性思考中不断成长，带着勇气迎接每一次新的出发。",
+    "minimum": 0,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  },
+  {
+    "id": "sprout-hsk4-v1-review-4-writing",
+    "kind": "writing",
+    "title": "Viết · Ôn tập chặng 4: Văn hóa, cộng đồng và trách nhiệm cá nhân",
+    "prompt": "Viết bài văn ngắn tối thiểu 120 chữ Hán trình bày quan điểm cá nhân về mối liên hệ giữa văn hóa, môi trường và trách nhiệm công dân.",
+    "model": "无论是保护海洋与大江不受污染，还是在公共生活中遵守法律、保持诚实，关键都在每个人的日常选择。 愿大家从此不再粗心大意，在文化滋养与理性思考中不断成长，带着勇气迎接每一次新的出发。",
+    "minimum": 120,
+    "checklist": [
+      "Đủ yêu cầu về người, nơi chốn và thời gian.",
+      "Dùng từ mới trong câu, đọc đúng từ nhiều âm.",
+      "Tự nghe/đọc lại, chỉ ra một chỗ cần sửa."
+    ]
+  }
+]

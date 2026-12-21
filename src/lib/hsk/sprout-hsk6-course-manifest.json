@@ -1,0 +1,2985 @@
+{
+  "revision": "sprout-hsk6-20261211-v1",
+  "reviewStatus": "ai-draft-awaiting-teacher-review",
+  "alignment": "Edition 1 (Stages 1–4): 240 core HSK 6 entries from the local lexicon, excluding all HSK 1–5 overlaps. Original teaching sequence, not verified coverage of an official exam syllabus.",
+  "stages": [
+    {
+      "id": 1,
+      "title": {
+        "vi": "Xã hội đương đại, đô thị và chất lượng sống",
+        "en": "Contemporary society, cities and quality of life"
+      }
+    },
+    {
+      "id": 2,
+      "title": {
+        "vi": "Tài chính, quản trị và phân tích vấn đề phức tạp",
+        "en": "Finance, management and analyzing complex issues"
+      }
+    },
+    {
+      "id": 3,
+      "title": {
+        "vi": "Khoa học, truyền thông và đổi mới sáng tạo",
+        "en": "Science, media and innovation"
+      }
+    },
+    {
+      "id": 4,
+      "title": {
+        "vi": "Di sản văn hóa, tâm lý và lập luận học thuật",
+        "en": "Cultural heritage, psychology and formal argumentation"
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sprout-hsk6-v1-01",
+      "slug": "1",
+      "number": 1,
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Không gian sống và cải tạo đô thị",
+        "en": "Living spaces and urban renovation"
+      },
+      "goal": {
+        "vi": "Thảo luận về chất liệu nội thất, tiêu chuẩn an toàn công trình và sự đổi mới của khu dân cư đô thị.",
+        "en": "Discuss interior materials, building safety standards, and the renewal of urban residential neighborhoods."
+      },
+      "wordIds": [
+        "hskpdf-6-0042",
+        "hskpdf-6-0100",
+        "hskpdf-6-0129",
+        "hskpdf-6-0132",
+        "hskpdf-6-0134",
+        "hskpdf-6-0316",
+        "hskpdf-6-0398",
+        "hskpdf-6-0490",
+        "hskpdf-6-0630",
+        "hskpdf-6-0631",
+        "hskpdf-6-0633",
+        "hskpdf-6-0822",
+        "hskpdf-6-0850",
+        "hskpdf-6-0860",
+        "hskpdf-6-0921"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-01-read-1",
+        "sprout-hsk6-v1-01-read-2",
+        "sprout-hsk6-v1-01-listen",
+        "sprout-hsk6-v1-01-cloze",
+        "sprout-hsk6-v1-01-order",
+        "sprout-hsk6-v1-01-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-01-word-hskpdf-6-0042-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0042-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0100-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0100-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0129-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0129-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0132-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0132-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0134-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0134-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0316-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0316-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0398-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0398-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0490-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0490-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0630-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0630-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0631-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0631-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0633-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0633-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0822-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0822-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0850-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0850-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0860-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0860-r",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0921-m",
+        "sprout-hsk6-v1-01-word-hskpdf-6-0921-r"
+      ],
+      "prerequisite": null
+    },
+    {
+      "id": "sprout-hsk6-v1-02",
+      "slug": "2",
+      "number": 2,
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Y tế cộng đồng và phục hồi sức khỏe",
+        "en": "Community healthcare and recovery"
+      },
+      "goal": {
+        "vi": "Trao đổi về khám triệu chứng cơ thể, tiến bộ y dược trong phòng chống bệnh và quản lý sức khỏe hằng ngày.",
+        "en": "Discuss physical symptom checkups, medical advances in disease control, and daily health management."
+      },
+      "wordIds": [
+        "hskpdf-6-0023",
+        "hskpdf-6-0066",
+        "hskpdf-6-0204",
+        "hskpdf-6-0266",
+        "hskpdf-6-0349",
+        "hskpdf-6-0382",
+        "hskpdf-6-0480",
+        "hskpdf-6-0580",
+        "hskpdf-6-0617",
+        "hskpdf-6-0774",
+        "hskpdf-6-0899",
+        "hskpdf-6-1409",
+        "hskpdf-6-1472",
+        "hskpdf-6-1496",
+        "hskpdf-6-1540"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-02-read-1",
+        "sprout-hsk6-v1-02-read-2",
+        "sprout-hsk6-v1-02-listen",
+        "sprout-hsk6-v1-02-cloze",
+        "sprout-hsk6-v1-02-order",
+        "sprout-hsk6-v1-02-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-02-word-hskpdf-6-0023-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0023-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0066-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0066-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0204-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0204-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0266-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0266-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0349-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0349-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0382-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0382-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0480-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0480-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0580-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0580-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0617-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0617-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0774-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0774-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0899-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-0899-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1409-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1409-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1472-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1472-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1496-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1496-r",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1540-m",
+        "sprout-hsk6-v1-02-word-hskpdf-6-1540-r"
+      ],
+      "prerequisite": "1"
+    },
+    {
+      "id": "sprout-hsk6-v1-03",
+      "slug": "3",
+      "number": 3,
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Ẩm thực cân bằng và an toàn thực phẩm",
+        "en": "Balanced dining and food safety"
+      },
+      "goal": {
+        "vi": "Bàn luận về thói quen ăn uống lành mạnh, món ăn truyền thống dịp lễ và ý thức giám sát vệ sinh thực phẩm.",
+        "en": "Discuss healthy dining habits, traditional festive dishes, and awareness of food hygiene."
+      },
+      "wordIds": [
+        "hskpdf-6-0379",
+        "hskpdf-6-0404",
+        "hskpdf-6-0669",
+        "hskpdf-6-0733",
+        "hskpdf-6-0805",
+        "hskpdf-6-0879",
+        "hskpdf-6-1192",
+        "hskpdf-6-1266",
+        "hskpdf-6-1274",
+        "hskpdf-6-1539",
+        "hskpdf-6-1584",
+        "hskpdf-6-1624",
+        "hskpdf-6-1737",
+        "hskpdf-6-1791",
+        "hskpdf-6-0031"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-03-read-1",
+        "sprout-hsk6-v1-03-read-2",
+        "sprout-hsk6-v1-03-listen",
+        "sprout-hsk6-v1-03-cloze",
+        "sprout-hsk6-v1-03-order",
+        "sprout-hsk6-v1-03-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-03-word-hskpdf-6-0379-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0379-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0404-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0404-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0669-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0669-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0733-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0733-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0805-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0805-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0879-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0879-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1192-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1192-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1266-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1266-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1274-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1274-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1539-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1539-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1584-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1584-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1624-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1624-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1737-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1737-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1791-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-1791-r",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0031-m",
+        "sprout-hsk6-v1-03-word-hskpdf-6-0031-r"
+      ],
+      "prerequisite": "2"
+    },
+    {
+      "id": "sprout-hsk6-v1-04",
+      "slug": "4",
+      "number": 4,
+      "stage": 1,
+      "review": false,
+      "title": {
+        "vi": "Sinh thái ven biển và bảo vệ thiên nhiên",
+        "en": "Coastal ecology and nature conservation"
+      },
+      "goal": {
+        "vi": "Phỏng vấn và phân tích các giải pháp phục hồi vùng biển, phòng chống lũ lụt và phát triển du lịch bền vững.",
+        "en": "Interview and analyze solutions for marine restoration, flood prevention, and sustainable tourism."
+      },
+      "wordIds": [
+        "hskpdf-6-0326",
+        "hskpdf-6-0518",
+        "hskpdf-6-0519",
+        "hskpdf-6-0520",
+        "hskpdf-6-0521",
+        "hskpdf-6-0551",
+        "hskpdf-6-0938",
+        "hskpdf-6-0962",
+        "hskpdf-6-1097",
+        "hskpdf-6-1137",
+        "hskpdf-6-1138",
+        "hskpdf-6-1139",
+        "hskpdf-6-1173",
+        "hskpdf-6-1504",
+        "hskpdf-6-0032"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-04-read-1",
+        "sprout-hsk6-v1-04-read-2",
+        "sprout-hsk6-v1-04-listen",
+        "sprout-hsk6-v1-04-cloze",
+        "sprout-hsk6-v1-04-order",
+        "sprout-hsk6-v1-04-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-04-word-hskpdf-6-0326-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0326-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0518-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0518-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0519-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0519-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0520-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0520-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0521-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0521-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0551-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0551-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0938-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0938-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0962-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0962-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1097-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1097-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1137-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1137-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1138-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1138-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1139-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1139-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1173-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1173-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1504-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-1504-r",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0032-m",
+        "sprout-hsk6-v1-04-word-hskpdf-6-0032-r"
+      ],
+      "prerequisite": "3"
+    },
+    {
+      "id": "sprout-hsk6-v1-review-1",
+      "slug": "review-1",
+      "number": null,
+      "stage": 1,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập chặng 1: Đời sống đô thị, sức khỏe và sinh thái",
+        "en": "Stage 1 Review: Urban life, health and ecology"
+      },
+      "goal": {
+        "vi": "Tổng hợp vốn từ về không gian sống, y tế, ẩm thực an toàn và bảo vệ thiên nhiên trong một cuộc trao đổi tổng hợp.",
+        "en": "Synthesize vocabulary on living spaces, healthcare, safe dining, and nature conservation in an integrated discussion."
+      },
+      "wordIds": [],
+      "exerciseIds": [
+        "sprout-hsk6-v1-review-1-read-1",
+        "sprout-hsk6-v1-review-1-read-2",
+        "sprout-hsk6-v1-review-1-listen",
+        "sprout-hsk6-v1-review-1-cloze"
+      ],
+      "vocabularyExerciseIds": [],
+      "prerequisite": "4"
+    },
+    {
+      "id": "sprout-hsk6-v1-05",
+      "slug": "5",
+      "number": 5,
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Vượt qua mùa đông tài chính",
+        "en": "Navigating a Financial Winter"
+      },
+      "goal": {
+        "vi": "Thảo luận về biến động cổ phiếu, giá nhà, định giá doanh nghiệp và quản lý tài sản trong giai đoạn kinh tế thắt chặt.",
+        "en": "Discuss stock fluctuations, housing prices, corporate pricing, and asset management during tighter economic cycles."
+      },
+      "wordIds": [
+        "hskpdf-6-0005",
+        "hskpdf-6-0094",
+        "hskpdf-6-0098",
+        "hskpdf-6-0198",
+        "hskpdf-6-0307",
+        "hskpdf-6-0311",
+        "hskpdf-6-0373",
+        "hskpdf-6-0477",
+        "hskpdf-6-0506",
+        "hskpdf-6-0523",
+        "hskpdf-6-0601",
+        "hskpdf-6-0700",
+        "hskpdf-6-0702",
+        "hskpdf-6-0703",
+        "hskpdf-6-0727"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-05-read-1",
+        "sprout-hsk6-v1-05-read-2",
+        "sprout-hsk6-v1-05-listen",
+        "sprout-hsk6-v1-05-cloze",
+        "sprout-hsk6-v1-05-order",
+        "sprout-hsk6-v1-05-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-05-word-hskpdf-6-0005-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0005-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0094-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0094-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0098-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0098-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0198-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0198-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0307-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0307-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0311-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0311-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0373-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0373-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0477-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0477-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0506-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0506-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0523-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0523-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0601-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0601-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0700-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0700-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0702-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0702-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0703-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0703-r",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0727-m",
+        "sprout-hsk6-v1-05-word-hskpdf-6-0727-r"
+      ],
+      "prerequisite": "4"
+    },
+    {
+      "id": "sprout-hsk6-v1-06",
+      "slug": "6",
+      "number": 6,
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Vị thế mới nơi công sở",
+        "en": "Redefining Roles in the Workplace"
+      },
+      "goal": {
+        "vi": "Trao đổi về thị trường việc làm, áp lực ngành nghề, trách nhiệm công việc và cách thích nghi trước sự bùng nổ thông tin.",
+        "en": "Discuss the job market, industry pressures, workplace responsibilities, and adapting amid rapid information growth."
+      },
+      "wordIds": [
+        "hskpdf-6-0007",
+        "hskpdf-6-0137",
+        "hskpdf-6-0225",
+        "hskpdf-6-0429",
+        "hskpdf-6-0830",
+        "hskpdf-6-1071",
+        "hskpdf-6-1205",
+        "hskpdf-6-1311",
+        "hskpdf-6-1467",
+        "hskpdf-6-1534",
+        "hskpdf-6-1703",
+        "hskpdf-6-1704",
+        "hskpdf-6-0033",
+        "hskpdf-6-0034",
+        "hskpdf-6-0038"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-06-read-1",
+        "sprout-hsk6-v1-06-read-2",
+        "sprout-hsk6-v1-06-listen",
+        "sprout-hsk6-v1-06-cloze",
+        "sprout-hsk6-v1-06-order",
+        "sprout-hsk6-v1-06-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-06-word-hskpdf-6-0007-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0007-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0137-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0137-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0225-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0225-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0429-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0429-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0830-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0830-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1071-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1071-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1205-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1205-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1311-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1311-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1467-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1467-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1534-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1534-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1703-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1703-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1704-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-1704-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0033-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0033-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0034-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0034-r",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0038-m",
+        "sprout-hsk6-v1-06-word-hskpdf-6-0038-r"
+      ],
+      "prerequisite": "5"
+    },
+    {
+      "id": "sprout-hsk6-v1-07",
+      "slug": "7",
+      "number": 7,
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Thể chế, pháp luật và trật tự công",
+        "en": "Institutions, Law, and Public Order"
+      },
+      "goal": {
+        "vi": "Phân tích mối quan hệ giữa quyền lực, chính sách công, pháp quyền và cơ chế truyền tải thông tin minh bạch.",
+        "en": "Analyze the relationship among authority, public policy, the rule of law, and transparent information transmission."
+      },
+      "wordIds": [
+        "hskpdf-6-0083",
+        "hskpdf-6-0360",
+        "hskpdf-6-0452",
+        "hskpdf-6-0664",
+        "hskpdf-6-0757",
+        "hskpdf-6-0923",
+        "hskpdf-6-1017",
+        "hskpdf-6-1081",
+        "hskpdf-6-1096",
+        "hskpdf-6-1388",
+        "hskpdf-6-1664",
+        "hskpdf-6-1688",
+        "hskpdf-6-1800",
+        "hskpdf-6-0206",
+        "hskpdf-6-0638"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-07-read-1",
+        "sprout-hsk6-v1-07-read-2",
+        "sprout-hsk6-v1-07-listen",
+        "sprout-hsk6-v1-07-cloze",
+        "sprout-hsk6-v1-07-order",
+        "sprout-hsk6-v1-07-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-07-word-hskpdf-6-0083-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0083-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0360-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0360-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0452-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0452-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0664-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0664-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0757-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0757-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0923-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0923-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1017-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1017-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1081-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1081-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1096-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1096-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1388-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1388-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1664-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1664-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1688-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1688-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1800-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-1800-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0206-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0206-r",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0638-m",
+        "sprout-hsk6-v1-07-word-hskpdf-6-0638-r"
+      ],
+      "prerequisite": "6"
+    },
+    {
+      "id": "sprout-hsk6-v1-08",
+      "slug": "8",
+      "number": 8,
+      "stage": 2,
+      "review": false,
+      "title": {
+        "vi": "Giải mã mô hình và đầu tư thông minh",
+        "en": "Decoding Models and Smart Investing"
+      },
+      "goal": {
+        "vi": "Tìm hiểu cách phân tích mô hình đầu tư, tính toán lãi suất, miễn thuế, hoàn thuế và đánh giá tỷ lệ hiệu năng trên giá thành.",
+        "en": "Learn to interpret investment models, evaluate interest, tax exemptions, tax refunds, and assess cost-performance ratios."
+      },
+      "wordIds": [
+        "hskpdf-6-0694",
+        "hskpdf-6-0833",
+        "hskpdf-6-0935",
+        "hskpdf-6-1511",
+        "hskpdf-6-0751",
+        "hskpdf-6-0770",
+        "hskpdf-6-0797",
+        "hskpdf-6-0803",
+        "hskpdf-6-0831",
+        "hskpdf-6-0842",
+        "hskpdf-6-0909",
+        "hskpdf-6-1211",
+        "hskpdf-6-1321",
+        "hskpdf-6-1342",
+        "hskpdf-6-1478"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-08-read-1",
+        "sprout-hsk6-v1-08-read-2",
+        "sprout-hsk6-v1-08-listen",
+        "sprout-hsk6-v1-08-cloze",
+        "sprout-hsk6-v1-08-order",
+        "sprout-hsk6-v1-08-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-08-word-hskpdf-6-0694-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0694-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0833-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0833-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0935-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0935-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1511-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1511-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0751-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0751-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0770-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0770-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0797-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0797-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0803-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0803-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0831-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0831-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0842-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0842-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0909-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-0909-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1211-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1211-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1321-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1321-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1342-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1342-r",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1478-m",
+        "sprout-hsk6-v1-08-word-hskpdf-6-1478-r"
+      ],
+      "prerequisite": "7"
+    },
+    {
+      "id": "sprout-hsk6-v1-review-2",
+      "slug": "review-2",
+      "number": null,
+      "stage": 2,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập chặng 2: Tư duy tài chính, quản trị và chính sách",
+        "en": "Stage 2 Review: Finance, Management, and Policy Thinking"
+      },
+      "goal": {
+        "vi": "Tổng hợp kỹ năng phân tích vấn đề phức tạp từ kinh tế vĩ mô, quản trị công việc đến mô hình đầu tư và khung pháp lý.",
+        "en": "Synthesize complex issue analysis across macroeconomics, workplace management, investment models, and legal frameworks."
+      },
+      "wordIds": [],
+      "exerciseIds": [
+        "sprout-hsk6-v1-review-2-read-1",
+        "sprout-hsk6-v1-review-2-read-2",
+        "sprout-hsk6-v1-review-2-listen",
+        "sprout-hsk6-v1-review-2-cloze"
+      ],
+      "vocabularyExerciseIds": [],
+      "prerequisite": "8"
+    },
+    {
+      "id": "sprout-hsk6-v1-09",
+      "slug": "9",
+      "number": 9,
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Triển lãm công nghệ và truyền thông mới",
+        "en": "Tech Expo and New Media"
+      },
+      "goal": {
+        "vi": "Thảo luận về trí tuệ nhân tạo, năng lượng sạch và sự kết hợp giữa báo chí truyền thống với truyền thông mới.",
+        "en": "Discuss artificial intelligence, clean energy, and how traditional press integrates with new media."
+      },
+      "wordIds": [
+        "hskpdf-6-0119",
+        "hskpdf-6-0301",
+        "hskpdf-6-0303",
+        "hskpdf-6-0351",
+        "hskpdf-6-0437",
+        "hskpdf-6-0451",
+        "hskpdf-6-0611",
+        "hskpdf-6-0626",
+        "hskpdf-6-0954",
+        "hskpdf-6-1094",
+        "hskpdf-6-1305",
+        "hskpdf-6-1622",
+        "hskpdf-6-0029",
+        "hskpdf-6-1307",
+        "hskpdf-6-1464"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-09-read-1",
+        "sprout-hsk6-v1-09-read-2",
+        "sprout-hsk6-v1-09-listen",
+        "sprout-hsk6-v1-09-cloze",
+        "sprout-hsk6-v1-09-order",
+        "sprout-hsk6-v1-09-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-09-word-hskpdf-6-0119-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0119-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0301-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0301-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0303-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0303-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0351-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0351-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0437-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0437-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0451-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0451-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0611-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0611-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0626-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0626-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0954-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0954-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1094-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1094-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1305-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1305-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1622-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1622-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0029-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-0029-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1307-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1307-r",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1464-m",
+        "sprout-hsk6-v1-09-word-hskpdf-6-1464-r"
+      ],
+      "prerequisite": "8"
+    },
+    {
+      "id": "sprout-hsk6-v1-10",
+      "slug": "10",
+      "number": 10,
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Khóa học mới và phương pháp học tập",
+        "en": "New Courses and Study Methods"
+      },
+      "goal": {
+        "vi": "Trao đổi về việc mở khóa học bậc đại học, học bù, học hỏi liên ngành và tránh sao chép máy móc.",
+        "en": "Discuss college course offerings, making up classes, interdisciplinary learning, and avoiding plagiarism."
+      },
+      "wordIds": [
+        "hskpdf-6-0002",
+        "hskpdf-6-0053",
+        "hskpdf-6-0075",
+        "hskpdf-6-0077",
+        "hskpdf-6-0140",
+        "hskpdf-6-0432",
+        "hskpdf-6-0453",
+        "hskpdf-6-0479",
+        "hskpdf-6-0536",
+        "hskpdf-6-0651",
+        "hskpdf-6-0680",
+        "hskpdf-6-0697",
+        "hskpdf-6-0734",
+        "hskpdf-6-0764",
+        "hskpdf-6-0780"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-10-read-1",
+        "sprout-hsk6-v1-10-read-2",
+        "sprout-hsk6-v1-10-listen",
+        "sprout-hsk6-v1-10-cloze",
+        "sprout-hsk6-v1-10-order",
+        "sprout-hsk6-v1-10-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-10-word-hskpdf-6-0002-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0002-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0053-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0053-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0075-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0075-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0077-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0077-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0140-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0140-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0432-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0432-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0453-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0453-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0479-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0479-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0536-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0536-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0651-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0651-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0680-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0680-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0697-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0697-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0734-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0734-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0764-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0764-r",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0780-m",
+        "sprout-hsk6-v1-10-word-hskpdf-6-0780-r"
+      ],
+      "prerequisite": "9"
+    },
+    {
+      "id": "sprout-hsk6-v1-11",
+      "slug": "11",
+      "number": 11,
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Gia đình, thầy cô và sự gắn kết thế hệ",
+        "en": "Family, Mentors and Generational Ties"
+      },
+      "goal": {
+        "vi": "So sánh quan niệm của người xưa và thế hệ sau về hôn nhân, họ hàng, tiếng mẹ đẻ và hoạt động cộng đồng.",
+        "en": "Compare traditional and modern views on marriage, relatives, mother tongue, and community inclusion."
+      },
+      "wordIds": [
+        "hskpdf-6-0279",
+        "hskpdf-6-0474",
+        "hskpdf-6-0478",
+        "hskpdf-6-0554",
+        "hskpdf-6-0556",
+        "hskpdf-6-0560",
+        "hskpdf-6-0593",
+        "hskpdf-6-0639",
+        "hskpdf-6-0735",
+        "hskpdf-6-0892",
+        "hskpdf-6-0933",
+        "hskpdf-6-0939",
+        "hskpdf-6-1039",
+        "hskpdf-6-1050",
+        "hskpdf-6-1076"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-11-read-1",
+        "sprout-hsk6-v1-11-read-2",
+        "sprout-hsk6-v1-11-listen",
+        "sprout-hsk6-v1-11-cloze",
+        "sprout-hsk6-v1-11-order",
+        "sprout-hsk6-v1-11-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-11-word-hskpdf-6-0279-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0279-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0474-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0474-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0478-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0478-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0554-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0554-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0556-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0556-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0560-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0560-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0593-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0593-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0639-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0639-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0735-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0735-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0892-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0892-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0933-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0933-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0939-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-0939-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-1039-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-1039-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-1050-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-1050-r",
+        "sprout-hsk6-v1-11-word-hskpdf-6-1076-m",
+        "sprout-hsk6-v1-11-word-hskpdf-6-1076-r"
+      ],
+      "prerequisite": "10"
+    },
+    {
+      "id": "sprout-hsk6-v1-12",
+      "slug": "12",
+      "number": 12,
+      "stage": 3,
+      "review": false,
+      "title": {
+        "vi": "Xưởng sáng tạo và hành trình gây dựng thương hiệu",
+        "en": "Creative Studio and Brand Building"
+      },
+      "goal": {
+        "vi": "Diễn đạt quá trình thành lập xưởng thiết kế, sắp đặt sản phẩm, bảo quản nguyên liệu và phát triển bền vững.",
+        "en": "Describe founding a design studio, displaying goods, storing materials, and achieving sustainable output."
+      },
+      "wordIds": [
+        "hskpdf-6-0008",
+        "hskpdf-6-0009",
+        "hskpdf-6-0022",
+        "hskpdf-6-0024",
+        "hskpdf-6-0073",
+        "hskpdf-6-0122",
+        "hskpdf-6-0170",
+        "hskpdf-6-0175",
+        "hskpdf-6-0196",
+        "hskpdf-6-0213",
+        "hskpdf-6-0215",
+        "hskpdf-6-0242",
+        "hskpdf-6-0263",
+        "hskpdf-6-0362",
+        "hskpdf-6-0411"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-12-read-1",
+        "sprout-hsk6-v1-12-read-2",
+        "sprout-hsk6-v1-12-listen",
+        "sprout-hsk6-v1-12-cloze",
+        "sprout-hsk6-v1-12-order",
+        "sprout-hsk6-v1-12-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-12-word-hskpdf-6-0008-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0008-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0009-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0009-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0022-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0022-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0024-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0024-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0073-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0073-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0122-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0122-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0170-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0170-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0175-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0175-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0196-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0196-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0213-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0213-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0215-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0215-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0242-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0242-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0263-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0263-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0362-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0362-r",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0411-m",
+        "sprout-hsk6-v1-12-word-hskpdf-6-0411-r"
+      ],
+      "prerequisite": "11"
+    },
+    {
+      "id": "sprout-hsk6-v1-review-3",
+      "slug": "review-3",
+      "number": null,
+      "stage": 3,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập chặng 3: Tri thức, kết nối và sáng tạo",
+        "en": "Stage 3 Review: Knowledge, Connection and Creativity"
+      },
+      "goal": {
+        "vi": "Tổng hợp từ vựng về công nghệ, truyền thông, học thuật, quan hệ xã hội và hành động sáng tạo trong ngữ cảnh thực tế.",
+        "en": "Synthesize stage vocabulary across tech, media, higher education, relationships, and creative action."
+      },
+      "wordIds": [],
+      "exerciseIds": [
+        "sprout-hsk6-v1-review-3-read-1",
+        "sprout-hsk6-v1-review-3-read-2",
+        "sprout-hsk6-v1-review-3-listen",
+        "sprout-hsk6-v1-review-3-cloze"
+      ],
+      "vocabularyExerciseIds": [],
+      "prerequisite": "12"
+    },
+    {
+      "id": "sprout-hsk6-v1-13",
+      "slug": "13",
+      "number": 13,
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Di sản văn hóa và sức sống thể thao",
+        "en": "Cultural heritage and athletic vitality"
+      },
+      "goal": {
+        "vi": "Thảo luận về việc bảo tồn nghệ thuật truyền thống và phong trào thể thao học đường bằng từ vựng HSK 6.",
+        "en": "Discuss preserving traditional arts and campus sports using HSK 6 vocabulary."
+      },
+      "wordIds": [
+        "hskpdf-6-0442",
+        "hskpdf-6-0590",
+        "hskpdf-6-0627",
+        "hskpdf-6-1176",
+        "hskpdf-6-1294",
+        "hskpdf-6-1391",
+        "hskpdf-6-1404",
+        "hskpdf-6-1411",
+        "hskpdf-6-1544",
+        "hskpdf-6-0021",
+        "hskpdf-6-1284",
+        "hskpdf-6-1296",
+        "hskpdf-6-0040",
+        "hskpdf-6-0041",
+        "hskpdf-6-0043"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-13-read-1",
+        "sprout-hsk6-v1-13-read-2",
+        "sprout-hsk6-v1-13-listen",
+        "sprout-hsk6-v1-13-cloze",
+        "sprout-hsk6-v1-13-order",
+        "sprout-hsk6-v1-13-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-13-word-hskpdf-6-0442-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0442-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0590-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0590-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0627-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0627-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1176-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1176-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1294-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1294-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1391-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1391-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1404-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1404-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1411-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1411-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1544-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1544-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0021-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0021-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1284-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1284-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1296-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-1296-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0040-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0040-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0041-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0041-r",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0043-m",
+        "sprout-hsk6-v1-13-word-hskpdf-6-0043-r"
+      ],
+      "prerequisite": "12"
+    },
+    {
+      "id": "sprout-hsk6-v1-14",
+      "slug": "14",
+      "number": 14,
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Thấu hiểu cảm xúc và chăm sóc thân tâm",
+        "en": "Understanding emotions and caring for body and mind"
+      },
+      "goal": {
+        "vi": "Diễn đạt trạng thái tâm lý tinh tế, sự lo âu, nỗi nhớ và tinh thần sẻ chia ở trình độ HSK 6.",
+        "en": "Express nuanced psychological states, anxiety, longing, and empathy at the HSK 6 level."
+      },
+      "wordIds": [
+        "hskpdf-6-0315",
+        "hskpdf-6-0322",
+        "hskpdf-6-0344",
+        "hskpdf-6-0350",
+        "hskpdf-6-0390",
+        "hskpdf-6-0482",
+        "hskpdf-6-0489",
+        "hskpdf-6-0625",
+        "hskpdf-6-0671",
+        "hskpdf-6-0673",
+        "hskpdf-6-0790",
+        "hskpdf-6-0827",
+        "hskpdf-6-0971",
+        "hskpdf-6-1163",
+        "hskpdf-6-1240"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-14-read-1",
+        "sprout-hsk6-v1-14-read-2",
+        "sprout-hsk6-v1-14-listen",
+        "sprout-hsk6-v1-14-cloze",
+        "sprout-hsk6-v1-14-order",
+        "sprout-hsk6-v1-14-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-14-word-hskpdf-6-0315-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0315-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0322-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0322-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0344-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0344-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0350-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0350-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0390-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0390-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0482-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0482-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0489-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0489-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0625-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0625-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0671-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0671-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0673-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0673-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0790-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0790-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0827-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0827-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0971-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-0971-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-1163-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-1163-r",
+        "sprout-hsk6-v1-14-word-hskpdf-6-1240-m",
+        "sprout-hsk6-v1-14-word-hskpdf-6-1240-r"
+      ],
+      "prerequisite": "13"
+    },
+    {
+      "id": "sprout-hsk6-v1-15",
+      "slug": "15",
+      "number": 15,
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Giao thông đa phương thức và du lịch quốc tế",
+        "en": "Multimodal transit and international travel"
+      },
+      "goal": {
+        "vi": "Mô tả hành trình du lịch châu Đại Dương, phương tiện giao thông và quy hoạch tiếp cận không rào cản.",
+        "en": "Describe travel in Oceania, transport modes, and accessible transit planning."
+      },
+      "wordIds": [
+        "hskpdf-6-0192",
+        "hskpdf-6-0208",
+        "hskpdf-6-0253",
+        "hskpdf-6-0278",
+        "hskpdf-6-0491",
+        "hskpdf-6-0508",
+        "hskpdf-6-0512",
+        "hskpdf-6-0602",
+        "hskpdf-6-0605",
+        "hskpdf-6-0787",
+        "hskpdf-6-0814",
+        "hskpdf-6-0857",
+        "hskpdf-6-0876",
+        "hskpdf-6-0878",
+        "hskpdf-6-0934"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-15-read-1",
+        "sprout-hsk6-v1-15-read-2",
+        "sprout-hsk6-v1-15-listen",
+        "sprout-hsk6-v1-15-cloze",
+        "sprout-hsk6-v1-15-order",
+        "sprout-hsk6-v1-15-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-15-word-hskpdf-6-0192-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0192-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0208-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0208-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0253-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0253-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0278-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0278-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0491-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0491-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0508-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0508-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0512-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0512-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0602-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0602-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0605-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0605-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0787-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0787-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0814-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0814-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0857-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0857-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0876-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0876-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0878-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0878-r",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0934-m",
+        "sprout-hsk6-v1-15-word-hskpdf-6-0934-r"
+      ],
+      "prerequisite": "14"
+    },
+    {
+      "id": "sprout-hsk6-v1-16",
+      "slug": "16",
+      "number": 16,
+      "stage": 4,
+      "review": false,
+      "title": {
+        "vi": "Lập luận dữ liệu, trách nhiệm doanh nghiệp và đối thoại lý tính",
+        "en": "Data-driven argument, corporate accountability, and rational dialogue"
+      },
+      "goal": {
+        "vi": "Vận dụng từ vựng HSK 6 để phân tích số liệu, bảo vệ quyền lợi người tiêu dùng và phản bác thái độ cực đoan.",
+        "en": "Use HSK 6 vocabulary to analyze data, discuss consumer protection, and critique extreme reactions."
+      },
+      "wordIds": [
+        "hskpdf-6-0004",
+        "hskpdf-6-0006",
+        "hskpdf-6-0010",
+        "hskpdf-6-0011",
+        "hskpdf-6-0012",
+        "hskpdf-6-0013",
+        "hskpdf-6-0015",
+        "hskpdf-6-0017",
+        "hskpdf-6-0018",
+        "hskpdf-6-0020",
+        "hskpdf-6-0025",
+        "hskpdf-6-0026",
+        "hskpdf-6-0027",
+        "hskpdf-6-0028",
+        "hskpdf-6-0030"
+      ],
+      "exerciseIds": [
+        "sprout-hsk6-v1-16-read-1",
+        "sprout-hsk6-v1-16-read-2",
+        "sprout-hsk6-v1-16-listen",
+        "sprout-hsk6-v1-16-cloze",
+        "sprout-hsk6-v1-16-order",
+        "sprout-hsk6-v1-16-type"
+      ],
+      "vocabularyExerciseIds": [
+        "sprout-hsk6-v1-16-word-hskpdf-6-0004-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0004-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0006-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0006-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0010-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0010-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0011-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0011-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0012-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0012-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0013-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0013-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0015-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0015-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0017-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0017-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0018-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0018-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0020-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0020-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0025-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0025-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0026-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0026-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0027-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0027-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0028-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0028-r",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0030-m",
+        "sprout-hsk6-v1-16-word-hskpdf-6-0030-r"
+      ],
+      "prerequisite": "15"
+    },
+    {
+      "id": "sprout-hsk6-v1-review-4",
+      "slug": "review-4",
+      "number": null,
+      "stage": 4,
+      "review": true,
+      "title": {
+        "vi": "Ôn tập Chặng 4: Di sản, tâm lý và tư duy lập luận",
+        "en": "Stage 4 Review: Heritage, psychology, and formal reasoning"
+      },
+      "goal": {
+        "vi": "Tổng hợp từ vựng và cấu trúc lập luận của bốn bài để thảo luận sâu về văn hóa, sức khỏe tinh thần và trật tự xã hội.",
+        "en": "Synthesize vocabulary and argumentative structures from all four lessons to discuss culture, mental health, and civic order."
+      },
+      "wordIds": [],
+      "exerciseIds": [
+        "sprout-hsk6-v1-review-4-read-1",
+        "sprout-hsk6-v1-review-4-read-2",
+        "sprout-hsk6-v1-review-4-listen",
+        "sprout-hsk6-v1-review-4-cloze"
+      ],
+      "vocabularyExerciseIds": [],
+      "prerequisite": "16"
+    }
+  ],
+  "coverage": [
+    {
+      "wordId": "hskpdf-6-0042",
+      "hanzi": "备用",
+      "pinyin": "bèiyòng",
+      "lesson": "1",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0100",
+      "hanzi": "材质",
+      "pinyin": "cáizhì",
+      "lesson": "1",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0129",
+      "hanzi": "常温",
+      "pinyin": "chángwēn",
+      "lesson": "1",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0132",
+      "hanzi": "场馆",
+      "pinyin": "chǎngguǎn",
+      "lesson": "1",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0134",
+      "hanzi": "厂家",
+      "pinyin": "chǎngjiā",
+      "lesson": "1",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0316",
+      "hanzi": "栋",
+      "pinyin": "dòng",
+      "lesson": "1",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0398",
+      "hanzi": "服",
+      "pinyin": "fú",
+      "lesson": "1",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0490",
+      "hanzi": "官方",
+      "pinyin": "guānfāng",
+      "lesson": "1",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0630",
+      "hanzi": "家常",
+      "pinyin": "jiācháng",
+      "lesson": "1",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0631",
+      "hanzi": "家家户户",
+      "pinyin": "jiājiāhùhù",
+      "lesson": "1",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-0633",
+      "hanzi": "家居",
+      "pinyin": "jiājū",
+      "lesson": "1",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0822",
+      "hanzi": "牢",
+      "pinyin": "láo",
+      "lesson": "1",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0850",
+      "hanzi": "料",
+      "pinyin": "liào",
+      "lesson": "1",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0860",
+      "hanzi": "楼道",
+      "pinyin": "lóudào",
+      "lesson": "1",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0921",
+      "hanzi": "民宿",
+      "pinyin": "mínsù",
+      "lesson": "1",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0023",
+      "hanzi": "保健",
+      "pinyin": "bǎojiàn",
+      "lesson": "2",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-0066",
+      "hanzi": "脖子",
+      "pinyin": "bózi",
+      "lesson": "2",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0204",
+      "hanzi": "传染病",
+      "pinyin": "chuánrǎnbìng",
+      "lesson": "2",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0266",
+      "hanzi": "诞生",
+      "pinyin": "dànshēng",
+      "lesson": "2",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0349",
+      "hanzi": "发病",
+      "pinyin": "fābìng",
+      "lesson": "2",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0382",
+      "hanzi": "肺",
+      "pinyin": "fèi",
+      "lesson": "2",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0480",
+      "hanzi": "骨头",
+      "pinyin": "gǔtou",
+      "lesson": "2",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0580",
+      "hanzi": "患者",
+      "pinyin": "huànzhě",
+      "lesson": "2",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0617",
+      "hanzi": "急救",
+      "pinyin": "jíjiù",
+      "lesson": "2",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0774",
+      "hanzi": "康复",
+      "pinyin": "kāngfù",
+      "lesson": "2",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0899",
+      "hanzi": "美观",
+      "pinyin": "měiguān",
+      "lesson": "2",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-1409",
+      "hanzi": "细菌",
+      "pinyin": "xìjūn",
+      "lesson": "2",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1472",
+      "hanzi": "心脏",
+      "pinyin": "xīnzàng",
+      "lesson": "2",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1496",
+      "hanzi": "血液",
+      "pinyin": "xuèyè",
+      "lesson": "2",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1540",
+      "hanzi": "医药",
+      "pinyin": "yīyào",
+      "lesson": "2",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0379",
+      "hanzi": "肥",
+      "pinyin": "féi",
+      "lesson": "3",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0404",
+      "hanzi": "服用",
+      "pinyin": "fúyòng",
+      "lesson": "3",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0669",
+      "hanzi": "酱油",
+      "pinyin": "jiàngyóu",
+      "lesson": "3",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0733",
+      "hanzi": "酒水",
+      "pinyin": "jiǔshuǐ",
+      "lesson": "3",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0805",
+      "hanzi": "款",
+      "pinyin": "kuǎn",
+      "lesson": "3",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0879",
+      "hanzi": "轮子",
+      "pinyin": "lúnzi",
+      "lesson": "3",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-1192",
+      "hanzi": "食欲",
+      "pinyin": "shíyù",
+      "lesson": "3",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1266",
+      "hanzi": "汤圆",
+      "pinyin": "tāngyuán",
+      "lesson": "3",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1274",
+      "hanzi": "套餐",
+      "pinyin": "tàocān",
+      "lesson": "3",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1539",
+      "hanzi": "衣食住行",
+      "pinyin": "yī-shí-zhù-xíng",
+      "lesson": "3",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-1584",
+      "hanzi": "饮用水",
+      "pinyin": "yǐnyòngshuǐ",
+      "lesson": "3",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1624",
+      "hanzi": "元宵",
+      "pinyin": "yuán xiāo",
+      "lesson": "3",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1737",
+      "hanzi": "粥",
+      "pinyin": "zhōu",
+      "lesson": "3",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1791",
+      "hanzi": "粽子",
+      "pinyin": "zòng zi",
+      "lesson": "3",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0031",
+      "hanzi": "暴露",
+      "pinyin": "bàolù",
+      "lesson": "3",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0326",
+      "hanzi": "渡",
+      "pinyin": "dù",
+      "lesson": "4",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0518",
+      "hanzi": "海岸",
+      "pinyin": "hǎi’àn",
+      "lesson": "4",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0519",
+      "hanzi": "海拔",
+      "pinyin": "hǎibá",
+      "lesson": "4",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0520",
+      "hanzi": "海面",
+      "pinyin": "hǎimiàn",
+      "lesson": "4",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0521",
+      "hanzi": "海域",
+      "pinyin": "hǎiyù",
+      "lesson": "4",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0551",
+      "hanzi": "洪水",
+      "pinyin": "hóngshuǐ",
+      "lesson": "4",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0938",
+      "hanzi": "母",
+      "pinyin": "mǔ",
+      "lesson": "4",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-0962",
+      "hanzi": "农田",
+      "pinyin": "nóngtián",
+      "lesson": "4",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1097",
+      "hanzi": "人山人海",
+      "pinyin": "rénshān-rénhǎi",
+      "lesson": "4",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-1137",
+      "hanzi": "山顶",
+      "pinyin": "shāndǐng",
+      "lesson": "4",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1138",
+      "hanzi": "山峰",
+      "pinyin": "shānfēng",
+      "lesson": "4",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1139",
+      "hanzi": "山坡",
+      "pinyin": "shānpō",
+      "lesson": "4",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1173",
+      "hanzi": "生态",
+      "pinyin": "shēngtài",
+      "lesson": "4",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1504",
+      "hanzi": "沿海",
+      "pinyin": "yánhǎi",
+      "lesson": "4",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0032",
+      "hanzi": "报社",
+      "pinyin": "bàoshè",
+      "lesson": "4",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0005",
+      "hanzi": "昂贵",
+      "pinyin": "ángguì",
+      "lesson": "5",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0094",
+      "hanzi": "财产",
+      "pinyin": "cáichǎn",
+      "lesson": "5",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0098",
+      "hanzi": "财务",
+      "pinyin": "cáiwù",
+      "lesson": "5",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0198",
+      "hanzi": "储蓄",
+      "pinyin": "chǔxù",
+      "lesson": "5",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0307",
+      "hanzi": "跌",
+      "pinyin": "diē",
+      "lesson": "5",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0311",
+      "hanzi": "定价",
+      "pinyin": "dìngjià",
+      "lesson": "5",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0373",
+      "hanzi": "房价",
+      "pinyin": "fángjià",
+      "lesson": "5",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0477",
+      "hanzi": "股票",
+      "pinyin": "gǔpiào",
+      "lesson": "5",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0506",
+      "hanzi": "贵重",
+      "pinyin": "guìzhòng",
+      "lesson": "5",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0523",
+      "hanzi": "寒冬",
+      "pinyin": "hándōng",
+      "lesson": "5",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0601",
+      "hanzi": "货币",
+      "pinyin": "huòbì",
+      "lesson": "5",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0700",
+      "hanzi": "金额",
+      "pinyin": "jīn’é",
+      "lesson": "5",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0702",
+      "hanzi": "金钱",
+      "pinyin": "jīnqián",
+      "lesson": "5",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0703",
+      "hanzi": "金融",
+      "pinyin": "jīnróng",
+      "lesson": "5",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0727",
+      "hanzi": "净",
+      "pinyin": "jìng",
+      "lesson": "5",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0007",
+      "hanzi": "白领",
+      "pinyin": "báilǐng",
+      "lesson": "6",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0137",
+      "hanzi": "厂商",
+      "pinyin": "chǎngshāng",
+      "lesson": "6",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0225",
+      "hanzi": "从业",
+      "pinyin": "cóngyè",
+      "lesson": "6",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0429",
+      "hanzi": "岗位",
+      "pinyin": "gǎngwèi",
+      "lesson": "6",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0830",
+      "hanzi": "理",
+      "pinyin": "lǐ",
+      "lesson": "6",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1071",
+      "hanzi": "求职",
+      "pinyin": "qiúzhí",
+      "lesson": "6",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1205",
+      "hanzi": "事务",
+      "pinyin": "shìwù",
+      "lesson": "6",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1311",
+      "hanzi": "同行",
+      "pinyin": "tóngháng",
+      "lesson": "6",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-1467",
+      "hanzi": "薪水",
+      "pinyin": "xīnshuǐ",
+      "lesson": "6",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1534",
+      "hanzi": "业",
+      "pinyin": "yè",
+      "lesson": "6",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1703",
+      "hanzi": "职员",
+      "pinyin": "zhí yuán",
+      "lesson": "6",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1704",
+      "hanzi": "职责",
+      "pinyin": "zhí zé",
+      "lesson": "6",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0033",
+      "hanzi": "爆炸",
+      "pinyin": "bàozhà",
+      "lesson": "6",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0034",
+      "hanzi": "悲观",
+      "pinyin": "bēiguān",
+      "lesson": "6",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0038",
+      "hanzi": "北美洲",
+      "pinyin": "Běiměizhōu",
+      "lesson": "6",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0083",
+      "hanzi": "部队",
+      "pinyin": "bùduì",
+      "lesson": "7",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0360",
+      "hanzi": "法官",
+      "pinyin": "fǎguān",
+      "lesson": "7",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0452",
+      "hanzi": "公安",
+      "pinyin": "gōng’ān",
+      "lesson": "7",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0664",
+      "hanzi": "将军",
+      "pinyin": "jiāngjūn",
+      "lesson": "7",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0757",
+      "hanzi": "军队",
+      "pinyin": "jūnduì",
+      "lesson": "7",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0923",
+      "hanzi": "民主",
+      "pinyin": "mínzhǔ",
+      "lesson": "7",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1017",
+      "hanzi": "棋子",
+      "pinyin": "qízǐ",
+      "lesson": "7",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1081",
+      "hanzi": "权力",
+      "pinyin": "quánlì",
+      "lesson": "7",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1096",
+      "hanzi": "人均",
+      "pinyin": "rénjūn",
+      "lesson": "7",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1388",
+      "hanzi": "文科",
+      "pinyin": "wénkē",
+      "lesson": "7",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1664",
+      "hanzi": "战争",
+      "pinyin": "zhàn zhēng",
+      "lesson": "7",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1688",
+      "hanzi": "政策",
+      "pinyin": "zhèng cè",
+      "lesson": "7",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1800",
+      "hanzi": "罪",
+      "pinyin": "zuì",
+      "lesson": "7",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0206",
+      "hanzi": "传输",
+      "pinyin": "chuánshū",
+      "lesson": "7",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0638",
+      "hanzi": "假设",
+      "pinyin": "jiǎshè",
+      "lesson": "7",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0694",
+      "hanzi": "解读",
+      "pinyin": "jiědú",
+      "lesson": "8",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0833",
+      "hanzi": "理念",
+      "pinyin": "lǐniàn",
+      "lesson": "8",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0935",
+      "hanzi": "模型",
+      "pinyin": "móxíng",
+      "lesson": "8",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1511",
+      "hanzi": "研讨",
+      "pinyin": "yántǎo",
+      "lesson": "8",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0751",
+      "hanzi": "捐款",
+      "pinyin": "juānkuǎn",
+      "lesson": "8",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0770",
+      "hanzi": "看好",
+      "pinyin": "kànhǎo",
+      "lesson": "8",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0797",
+      "hanzi": "扣",
+      "pinyin": "kòu",
+      "lesson": "8",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0803",
+      "hanzi": "会计",
+      "pinyin": "kuàijì",
+      "lesson": "8",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0831",
+      "hanzi": "理财",
+      "pinyin": "lǐcái",
+      "lesson": "8",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0842",
+      "hanzi": "利息",
+      "pinyin": "lìxī",
+      "lesson": "8",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0909",
+      "hanzi": "免税",
+      "pinyin": "miǎnshuì",
+      "lesson": "8",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1211",
+      "hanzi": "收益",
+      "pinyin": "shōuyì",
+      "lesson": "8",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1321",
+      "hanzi": "投资",
+      "pinyin": "tóuzī",
+      "lesson": "8",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1342",
+      "hanzi": "退税",
+      "pinyin": "tuìshuì",
+      "lesson": "8",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1478",
+      "hanzi": "性价比",
+      "pinyin": "xìngjiàbǐ",
+      "lesson": "8",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0119",
+      "hanzi": "插座",
+      "pinyin": "chāzuò",
+      "lesson": "9",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0301",
+      "hanzi": "电力",
+      "pinyin": "diànlì",
+      "lesson": "9",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0303",
+      "hanzi": "电源",
+      "pinyin": "diànyuán",
+      "lesson": "9",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0351",
+      "hanzi": "发电",
+      "pinyin": "fādiàn",
+      "lesson": "9",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0437",
+      "hanzi": "高新技术",
+      "pinyin": "gāoxīn-jìshù",
+      "lesson": "9",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0451",
+      "hanzi": "宫",
+      "pinyin": "gōng",
+      "lesson": "9",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0611",
+      "hanzi": "机械",
+      "pinyin": "jīxiè",
+      "lesson": "9",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0626",
+      "hanzi": "技巧",
+      "pinyin": "jìqiǎo",
+      "lesson": "9",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0954",
+      "hanzi": "能源",
+      "pinyin": "néngyuán",
+      "lesson": "9",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1094",
+      "hanzi": "人工智能",
+      "pinyin": "réngōng zhìnéng",
+      "lesson": "9",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1305",
+      "hanzi": "通话",
+      "pinyin": "tōnghuà",
+      "lesson": "9",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1622",
+      "hanzi": "元素",
+      "pinyin": "yuán sù",
+      "lesson": "9",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-0029",
+      "hanzi": "报刊",
+      "pinyin": "bàokān",
+      "lesson": "9",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1307",
+      "hanzi": "通讯",
+      "pinyin": "tōngxùn",
+      "lesson": "9",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1464",
+      "hanzi": "新媒体",
+      "pinyin": "xīnméitǐ",
+      "lesson": "9",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0002",
+      "hanzi": "案例",
+      "pinyin": "ànlì",
+      "lesson": "10",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0053",
+      "hanzi": "必修",
+      "pinyin": "bìxiū",
+      "lesson": "10",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0075",
+      "hanzi": "补课",
+      "pinyin": "bǔkè",
+      "lesson": "10",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0077",
+      "hanzi": "补习",
+      "pinyin": "bǔxí",
+      "lesson": "10",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0140",
+      "hanzi": "抄",
+      "pinyin": "chāo",
+      "lesson": "10",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0432",
+      "hanzi": "高等",
+      "pinyin": "gāoděng",
+      "lesson": "10",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0453",
+      "hanzi": "工地",
+      "pinyin": "gōngdì",
+      "lesson": "10",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0479",
+      "hanzi": "股市",
+      "pinyin": "gǔshì",
+      "lesson": "10",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0536",
+      "hanzi": "好学",
+      "pinyin": "hàoxué",
+      "lesson": "10",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0651",
+      "hanzi": "检测",
+      "pinyin": "jiǎncè",
+      "lesson": "10",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0680",
+      "hanzi": "教训",
+      "pinyin": "jiàoxùn",
+      "lesson": "10",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0697",
+      "hanzi": "借鉴",
+      "pinyin": "jièjiàn",
+      "lesson": "10",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0734",
+      "hanzi": "就读",
+      "pinyin": "jiùdú",
+      "lesson": "10",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0764",
+      "hanzi": "开设",
+      "pinyin": "kāishè",
+      "lesson": "10",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0780",
+      "hanzi": "科幻",
+      "pinyin": "kēhuàn",
+      "lesson": "10",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-0279",
+      "hanzi": "导师",
+      "pinyin": "dǎoshī",
+      "lesson": "11",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0474",
+      "hanzi": "姑姑",
+      "pinyin": "gūgu",
+      "lesson": "11",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0478",
+      "hanzi": "古人",
+      "pinyin": "gǔrén",
+      "lesson": "11",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0554",
+      "hanzi": "后人",
+      "pinyin": "hòurén",
+      "lesson": "11",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0556",
+      "hanzi": "后者",
+      "pinyin": "hòuzhě",
+      "lesson": "11",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0560",
+      "hanzi": "户",
+      "pinyin": "hù",
+      "lesson": "11",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0593",
+      "hanzi": "婚姻",
+      "pinyin": "hūnyīn",
+      "lesson": "11",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0639",
+      "hanzi": "嫁",
+      "pinyin": "jià",
+      "lesson": "11",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0735",
+      "hanzi": "舅舅",
+      "pinyin": "jiùjiu",
+      "lesson": "11",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0892",
+      "hanzi": "盲人",
+      "pinyin": "mángrén",
+      "lesson": "11",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0933",
+      "hanzi": "模特儿",
+      "pinyin": "mótèr",
+      "lesson": "11",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0939",
+      "hanzi": "母语",
+      "pinyin": "mǔyǔ",
+      "lesson": "11",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1039",
+      "hanzi": "前者",
+      "pinyin": "qiánzhě",
+      "lesson": "11",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1050",
+      "hanzi": "亲属",
+      "pinyin": "qīnshǔ",
+      "lesson": "11",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1076",
+      "hanzi": "娶",
+      "pinyin": "qǔ",
+      "lesson": "11",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0008",
+      "hanzi": "摆",
+      "pinyin": "bǎi",
+      "lesson": "12",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0009",
+      "hanzi": "摆放",
+      "pinyin": "bǎifàng",
+      "lesson": "12",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0022",
+      "hanzi": "保管",
+      "pinyin": "bǎoguǎn",
+      "lesson": "12",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0024",
+      "hanzi": "保暖",
+      "pinyin": "bǎonuǎn",
+      "lesson": "12",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0073",
+      "hanzi": "捕",
+      "pinyin": "bǔ",
+      "lesson": "12",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0122",
+      "hanzi": "产出",
+      "pinyin": "chǎnchū",
+      "lesson": "12",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0170",
+      "hanzi": "持有",
+      "pinyin": "chíyǒu",
+      "lesson": "12",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0175",
+      "hanzi": "充实",
+      "pinyin": "chōngshí",
+      "lesson": "12",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0196",
+      "hanzi": "储存",
+      "pinyin": "chǔcún",
+      "lesson": "12",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0213",
+      "hanzi": "创建",
+      "pinyin": "chuàngjiàn",
+      "lesson": "12",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0215",
+      "hanzi": "创意",
+      "pinyin": "chuàngyì",
+      "lesson": "12",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0242",
+      "hanzi": "打造",
+      "pinyin": "dǎzào",
+      "lesson": "12",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0263",
+      "hanzi": "耽误",
+      "pinyin": "dānwu",
+      "lesson": "12",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0362",
+      "hanzi": "番",
+      "pinyin": "fān",
+      "lesson": "12",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0411",
+      "hanzi": "富裕",
+      "pinyin": "fùyù",
+      "lesson": "12",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0442",
+      "hanzi": "歌唱",
+      "pinyin": "gēchàng",
+      "lesson": "13",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0590",
+      "hanzi": "绘画",
+      "pinyin": "huìhuà",
+      "lesson": "13",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0627",
+      "hanzi": "技艺",
+      "pinyin": "jìyì",
+      "lesson": "13",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1176",
+      "hanzi": "诗词",
+      "pinyin": "shīcí",
+      "lesson": "13",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1294",
+      "hanzi": "天真",
+      "pinyin": "tiānzhēn",
+      "lesson": "13",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-1391",
+      "hanzi": "文物",
+      "pinyin": "wénwù",
+      "lesson": "13",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1404",
+      "hanzi": "习俗",
+      "pinyin": "xísú",
+      "lesson": "13",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1411",
+      "hanzi": "戏曲",
+      "pinyin": "xìqǔ",
+      "lesson": "13",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-1544",
+      "hanzi": "遗产",
+      "pinyin": "yíchǎn",
+      "lesson": "13",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0021",
+      "hanzi": "棒球",
+      "pinyin": "bàngqiú",
+      "lesson": "13",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1284",
+      "hanzi": "体操",
+      "pinyin": "tǐcāo",
+      "lesson": "13",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-1296",
+      "hanzi": "田径",
+      "pinyin": "tiánjìng",
+      "lesson": "13",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0040",
+      "hanzi": "被迫",
+      "pinyin": "bèipò",
+      "lesson": "13",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0041",
+      "hanzi": "背心",
+      "pinyin": "bèixīn",
+      "lesson": "13",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0043",
+      "hanzi": "倍增",
+      "pinyin": "bèizēng",
+      "lesson": "13",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0315",
+      "hanzi": "定制",
+      "pinyin": "dìngzhì",
+      "lesson": "14",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0322",
+      "hanzi": "逗",
+      "pinyin": "dòu",
+      "lesson": "14",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0344",
+      "hanzi": "恶心",
+      "pinyin": "ěxin",
+      "lesson": "14",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0350",
+      "hanzi": "发愁",
+      "pinyin": "fāchóu",
+      "lesson": "14",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0390",
+      "hanzi": "愤怒",
+      "pinyin": "fènnù",
+      "lesson": "14",
+      "line": 4
+    },
+    {
+      "wordId": "hskpdf-6-0482",
+      "hanzi": "顾",
+      "pinyin": "gù",
+      "lesson": "14",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0489",
+      "hanzi": "关爱",
+      "pinyin": "guān’ài",
+      "lesson": "14",
+      "line": 5
+    },
+    {
+      "wordId": "hskpdf-6-0625",
+      "hanzi": "寂寞",
+      "pinyin": "jìmò",
+      "lesson": "14",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0671",
+      "hanzi": "焦点",
+      "pinyin": "jiāodiǎn",
+      "lesson": "14",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0673",
+      "hanzi": "焦虑",
+      "pinyin": "jiāolǜ",
+      "lesson": "14",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0790",
+      "hanzi": "恐惧",
+      "pinyin": "kǒngjù",
+      "lesson": "14",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0827",
+      "hanzi": "乐于",
+      "pinyin": "lèyú",
+      "lesson": "14",
+      "line": 5
+    },
+    {
+      "wordId": "hskpdf-6-0971",
+      "hanzi": "盼望",
+      "pinyin": "pànwàng",
+      "lesson": "14",
+      "line": 5
+    },
+    {
+      "wordId": "hskpdf-6-1163",
+      "hanzi": "身心",
+      "pinyin": "shēnxīn",
+      "lesson": "14",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-1240",
+      "hanzi": "思念",
+      "pinyin": "sīniàn",
+      "lesson": "14",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0192",
+      "hanzi": "出游",
+      "pinyin": "chūyóu",
+      "lesson": "15",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0208",
+      "hanzi": "船只",
+      "pinyin": "chuánzhī",
+      "lesson": "15",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0253",
+      "hanzi": "大洋洲",
+      "pinyin": "Dàyángzhōu",
+      "lesson": "15",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0278",
+      "hanzi": "倒车",
+      "pinyin": "dǎochē",
+      "lesson": "15",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0491",
+      "hanzi": "观光",
+      "pinyin": "guānguāng",
+      "lesson": "15",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0508",
+      "hanzi": "国宝",
+      "pinyin": "guóbǎo",
+      "lesson": "15",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0512",
+      "hanzi": "国情",
+      "pinyin": "guóqíng",
+      "lesson": "15",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0602",
+      "hanzi": "货车",
+      "pinyin": "huòchē",
+      "lesson": "15",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0605",
+      "hanzi": "机动车",
+      "pinyin": "jīdòngchē",
+      "lesson": "15",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0787",
+      "hanzi": "客车",
+      "pinyin": "kèchē",
+      "lesson": "15",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0814",
+      "hanzi": "来往",
+      "pinyin": "láiwǎng",
+      "lesson": "15",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0857",
+      "hanzi": "流量",
+      "pinyin": "liúliàng",
+      "lesson": "15",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0876",
+      "hanzi": "轮船",
+      "pinyin": "lúnchuán",
+      "lesson": "15",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0878",
+      "hanzi": "轮椅",
+      "pinyin": "lúnyǐ",
+      "lesson": "15",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0934",
+      "hanzi": "摩托车",
+      "pinyin": "mótuōchē",
+      "lesson": "15",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0004",
+      "hanzi": "暗示",
+      "pinyin": "ànshì",
+      "lesson": "16",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0006",
+      "hanzi": "白白",
+      "pinyin": "báibái",
+      "lesson": "16",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0010",
+      "hanzi": "百分点",
+      "pinyin": "bǎifēndiǎn",
+      "lesson": "16",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0011",
+      "hanzi": "百货",
+      "pinyin": "bǎihuò",
+      "lesson": "16",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0012",
+      "hanzi": "摆脱",
+      "pinyin": "bǎituō",
+      "lesson": "16",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0013",
+      "hanzi": "败",
+      "pinyin": "bài",
+      "lesson": "16",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0015",
+      "hanzi": "拜年",
+      "pinyin": "bàinián",
+      "lesson": "16",
+      "line": 1
+    },
+    {
+      "wordId": "hskpdf-6-0017",
+      "hanzi": "版本",
+      "pinyin": "bǎnběn",
+      "lesson": "16",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0018",
+      "hanzi": "伴随",
+      "pinyin": "bànsuí",
+      "lesson": "16",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0020",
+      "hanzi": "榜样",
+      "pinyin": "bǎngyàng",
+      "lesson": "16",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0025",
+      "hanzi": "保修",
+      "pinyin": "bǎoxiū",
+      "lesson": "16",
+      "line": 0
+    },
+    {
+      "wordId": "hskpdf-6-0026",
+      "hanzi": "保障",
+      "pinyin": "bǎozhàng",
+      "lesson": "16",
+      "line": 2
+    },
+    {
+      "wordId": "hskpdf-6-0027",
+      "hanzi": "爆",
+      "pinyin": "bào",
+      "lesson": "16",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0028",
+      "hanzi": "爆发",
+      "pinyin": "bàofā",
+      "lesson": "16",
+      "line": 3
+    },
+    {
+      "wordId": "hskpdf-6-0030",
+      "hanzi": "暴力",
+      "pinyin": "bàolì",
+      "lesson": "16",
+      "line": 3
+    }
+  ],
+  "wordCount": 240,
+  "level": 6
+}

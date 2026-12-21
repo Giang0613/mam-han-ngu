@@ -18,6 +18,7 @@ export function expectedOrigin(req: Request) {
 }
 
 export function checkOrigin(req: Request) {
+  if (req.headers.get('sec-fetch-site') === 'cross-site') throw new StudyError(403, 'Nguồn yêu cầu không hợp lệ.');
   const origin = req.headers.get('origin');
   if (origin && origin !== expectedOrigin(req)) throw new StudyError(403, 'Nguồn yêu cầu không hợp lệ.');
 }
@@ -38,10 +39,10 @@ export function clientScope(req?: Request) {
   return 'ip:' + createHash('sha256').update(address).digest('hex');
 }
 
-function increment(db: Database.Database, scope: string, day: string, kind: string, limit: number) {
-  if (limit < 1) throw new StudyError(429, 'Bạn đã dùng hết lượt dịch vụ hôm nay. Hãy tiếp tục luyện theo mẫu.');
+function increment(db: Database.Database, scope: string, day: string, kind: string, limit: number, message = 'Bạn đã dùng hết lượt dịch vụ hôm nay. Hãy tiếp tục luyện theo mẫu.') {
+  if (limit < 1) throw new StudyError(429, message);
   const row = db.prepare('INSERT INTO study_usage_limits(scope,day,kind,count) VALUES(?,?,?,1) ON CONFLICT(scope,day,kind) DO UPDATE SET count=count+1 WHERE count < ? RETURNING count').get(scope, day, kind, limit);
-  if (!row) throw new StudyError(429, 'Bạn đã dùng hết lượt dịch vụ hôm nay. Hãy tiếp tục luyện theo mẫu.');
+  if (!row) throw new StudyError(429, message);
 }
 
 export function reserveServiceUsage(db: Database.Database, profile: string, kind: 'tutor' | 'speech', limit: number, req?: Request) {
@@ -66,5 +67,51 @@ export function reserveRecoveryAttempt(db: Database.Database, req: Request) {
   db.transaction(() => {
     increment(db, 'instance', hour, 'recovery', 120);
     increment(db, scope, hour, 'recovery', 30);
+  })();
+}
+
+export function reserveAuthAttempt(db: Database.Database, req: Request, normalizedEmail?: string) {
+  const hour = new Date().toISOString().slice(0, 13);
+  const scope = clientScope(req);
+  const message = 'Có quá nhiều lượt đăng nhập. Hãy đợi ít phút rồi thử lại.';
+  db.transaction(() => {
+    increment(db, 'instance', hour, 'auth', 150, message);
+    increment(db, scope, hour, 'auth', 25, message);
+    if (normalizedEmail) {
+      increment(
+        db,
+        'acct:' + createHash('sha256').update(normalizedEmail).digest('hex'),
+        hour,
+        'auth',
+        10,
+        'Tài khoản này vừa thử quá nhiều lần. Hãy đợi ít phút rồi thử lại.',
+      );
+    }
+  })();
+}
+
+export function reserveShadowingImport(db:Database.Database,profile:string){
+ const day=new Date().toISOString().slice(0,10);
+ db.transaction(()=>{
+  increment(db,'instance',day,'shadowing-import',30,'Hôm nay máy đã xử lý đủ video. Hãy quay lại ngày mai.');
+  increment(db,'profile:'+profile,day,'shadowing-import',8,'Bạn đã thêm đủ 8 video hôm nay.');
+ })();
+}
+export function reserveVoiceTranscription(db:Database.Database,profile:string){
+ const day=new Date().toISOString().slice(0,10);
+ db.transaction(()=>{increment(db,'instance',day,'voice-transcription',480);increment(db,'profile:'+profile,day,'voice-transcription',120);})();
+}
+
+// Public content, bootstrap and local speech still consume storage/CPU. Clearing
+// cookies or spoofing forwarding headers must not create a new quota bucket.
+export function reservePublicUsage(db: Database.Database, req: Request, kind: 'profile' | 'audio' | 'catalog') {
+  checkOrigin(req);
+  const now = new Date(), minute = now.toISOString().slice(0, 16);
+  const key = 'public-' + kind, scope = clientScope(req);
+  const limit = kind === 'profile' ? 30 : kind === 'audio' ? 120 : 240;
+  db.transaction(() => {
+    db.prepare("DELETE FROM study_usage_limits WHERE kind IN ('public-profile','public-audio','public-catalog') AND day<?").run(new Date(now.getTime() - 86400000).toISOString().slice(0,16));
+    increment(db, 'instance', minute, key, limit * 2, 'Có quá nhiều yêu cầu. Hãy thử lại sau một phút.');
+    increment(db, scope, minute, key, limit, 'Có quá nhiều yêu cầu. Hãy thử lại sau một phút.');
   })();
 }

@@ -1,0 +1,4100 @@
+[
+  {
+    "number": 1,
+    "slug": "1",
+    "stage": 1,
+    "review": false,
+    "title": {
+      "vi": "An toàn nhà cửa và ý thức phòng cháy",
+      "en": "Home Safety and Fire Prevention"
+    },
+    "goal": {
+      "vi": "Biết mô tả không gian sống, nhắc nhở an toàn phòng cháy và dùng cách diễn đạt ví von, tương hỗ.",
+      "en": "Describe living spaces, discuss home fire safety, and use expressions for analogies and mutual support."
+    },
+    "wordIds": [
+      "hskpdf-5-0013",
+      "hskpdf-5-0096",
+      "hskpdf-5-0273",
+      "hskpdf-5-0305",
+      "hskpdf-5-0352",
+      "hskpdf-5-0388",
+      "hskpdf-5-0765",
+      "hskpdf-5-0796",
+      "hskpdf-5-0800",
+      "hskpdf-5-0837",
+      "hskpdf-5-0947",
+      "hskpdf-5-0024",
+      "hskpdf-5-0026",
+      "hskpdf-5-0027",
+      "hskpdf-5-0028"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "安安，隔壁那位厂长刚提醒我们，老屋的客厅和卧室电线老化，必须严防火灾。",
+        "meaning": {
+          "vi": "An An à, bác giám đốc nhà máy bên cạnh vừa nhắc chúng mình dây điện phòng khách và phòng ngủ của căn nhà cũ đã xuống cấp, phải đề phòng hỏa hoạn.",
+          "en": "An'an, the factory director next door just reminded us that the wiring in the living room and bedroom of our old house is aging, so we must prevent fire disasters."
+        },
+        "pinyin": "ān ān， gé bì nà wèi chǎng zhǎng gāng tí xǐng wǒ men， lǎo wū de kè tīng hé wò shì diàn xiàn lǎo huà， bì xū yán fáng huǒ zāi。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "是啊！我把旧键盘放进柜子后，正好遇到消防员来讲解如何保卫社区安全。",
+        "meaning": {
+          "vi": "Đúng vậy! Sau khi cất bàn phím cũ vào tủ, mình vừa hay gặp nhân viên phòng cháy chữa cháy đến hướng dẫn cách bảo vệ an toàn khu dân cư.",
+          "en": "Yes! After I put the old keyboard into the cabinet, I ran into firefighters explaining how to safeguard community safety."
+        },
+        "pinyin": "shì a！ wǒ bǎ jiù jiàn pán fàng jìn guì zi hòu， zhèng hǎo yù dào xiāo fáng yuán lái jiǎng jiě rú hé bǎo wèi shè qū ān quán。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "本人很支持这种演练，打个比方，就像每天锁门一样，养成习惯才安心。",
+        "meaning": {
+          "vi": "Bản thân mình rất ủng hộ buổi diễn tập này, ví dụ như việc khóa cửa mỗi ngày vậy, tạo thành thói quen mới yên tâm được.",
+          "en": "I personally strongly support this kind of drill; for instance, just like locking the door every day, forming the habit brings peace of mind."
+        },
+        "pinyin": "běn rén hěn zhī chí zhè zhǒng yǎn liàn， dǎ gè bǐ fang， jiù xiàng měi tiān suǒ mén yī yàng， yǎng chéng xí guàn cái ān xīn。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "楼下阅览室还有宣传册，邻里彼此提醒，安全在生活中占很大比重。",
+        "meaning": {
+          "vi": "Phòng đọc sách dưới tầng vẫn còn sổ tay tuyên truyền đấy, hàng xóm nhắc nhở lẫn nhau, an toàn chiếm tỷ trọng rất lớn trong cuộc sống.",
+          "en": "The downstairs reading room also has brochures; neighbors remind one another, and safety takes up a large proportion of daily life."
+        },
+        "pinyin": "lóu xià yuè lǎn shì hái yǒu xuān chuán cè， lín lǐ bǐ cǐ tí xǐng， ān quán zài shēng huó zhōng zhàn hěn dà bǐ zhòng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "近年来，家庭防火与社区安全培训在物业工作中的比重明显提高。",
+        "meaning": {
+          "vi": "Những năm gần đây, tỷ trọng của công tác phòng cháy gia đình và tập huấn an toàn cộng đồng trong quản lý khu nhà đã tăng lên rõ rệt.",
+          "en": "In recent years, the proportion of home fire prevention and community safety training in property management has increased significantly."
+        },
+        "pinyin": "jìn nián lái， jiā tíng fáng huǒ yǔ shè qū ān quán péi xùn zài wù yè gōng zuò zhōng de bǐ zhòng míng xiǎn tí gāo。"
+      },
+      {
+        "speaker": "-",
+        "zh": "居民本人定期检查电器和柜子周围，邻里彼此守望，才能减少火灾发生。",
+        "meaning": {
+          "vi": "Bản thân cư dân định kỳ kiểm tra thiết bị điện và xung quanh tủ đồ, hàng xóm trông chừng lẫn nhau thì mới giảm thiểu được nguy cơ hỏa hoạn.",
+          "en": "Only when residents themselves regularly inspect appliances and areas around cabinets, and neighbors watch out for each other, can fire disasters be reduced."
+        },
+        "pinyin": "jū mín běn rén dìng qī jiǎn chá diàn qì hé guì zi zhōu wéi， lín lǐ bǐ cǐ shǒu wàng， cái néng jiǎn shǎo huǒ zāi fā shēng。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cụm từ 打个比方 (Lấy ví dụ / Ví von)",
+        "en": "Using 打个比方 to introduce an analogy"
+      },
+      "pattern": "打个比方 ＋ 句子",
+      "example": {
+        "zh": "打个比方，社区安全就像家门上的锁。",
+        "meaning": {
+          "vi": "Ví dụ nhé, an toàn khu dân cư cũng giống như ổ khóa trên cửa nhà vậy.",
+          "en": "For instance, community safety is just like the lock on your front door."
+        },
+        "pinyin": "dǎ gè bǐ fang， shè qū ān quán jiù xiàng jiā mén shàng de suǒ。"
+      },
+      "explanation": {
+        "vi": "Cụm từ 打个比方 dùng để mở đầu một phép so sánh hoặc ví dụ quen thuộc giúp người nghe dễ hình dung vấn đề hơn.",
+        "en": "The phrase 打个比方 introduces an everyday analogy or illustrative example so the listener can grasp an idea more easily."
+      },
+      "mistake": {
+        "vi": "Không dùng 比方 đứng một mình như động từ trực tiếp trước tân ngữ; thường dùng 打个比方 hoặc 作个比方.",
+        "en": "Avoid using 比方 alone as a direct transitive verb before an object; use 打个比方 or 作个比方 instead."
+      },
+      "tokens": [
+        "打个比方",
+        "社区",
+        "安全",
+        "就",
+        "像",
+        "家门",
+        "上",
+        "的",
+        "锁"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Vì sao bác giám đốc nhà máy bên cạnh nhắc Tiểu Hòa và An An đề phòng hỏa hoạn?",
+          "en": "Why did the factory director next door remind Xiaohe and An'an about fire prevention?"
+        },
+        "options": [
+          "老屋电线老化",
+          "客厅柜子坏了",
+          "阅览室关门了"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "Sổ tay tuyên truyền an toàn được đặt ở đâu?",
+          "en": "Where can the safety brochures be found?"
+        },
+        "options": [
+          "楼下阅览室",
+          "隔壁工厂",
+          "卧室柜子里"
+        ],
+        "evidence": 3
+      }
+    ],
+    "cloze": {
+      "zh": "邻居之间___互相照顾，住在这栋老屋里让人感到特别踏实。",
+      "answer": "彼此",
+      "distractors": [
+        "本人",
+        "比方"
+      ],
+      "explanation": {
+        "vi": "彼此 có nghĩa là lẫn nhau, đôi bên, phù hợp với ngữ cảnh hàng xóm quan tâm chăm sóc nhau.",
+        "en": "彼此 means each other or one another, which fits the context of neighbors caring for one another."
+      }
+    },
+    "speaking": {
+      "vi": "Kể về một thói quen kiểm tra an toàn điện hoặc phòng cháy ở nhà bạn, có dùng từ 柜子, 火灾 và 彼此.",
+      "en": "Talk about a home electrical or fire safety check habit using 柜子, 火灾, and 彼此."
+    },
+    "writing": {
+      "vi": "Viết một đoạn văn ngắn (tối thiểu 120 chữ Hán) chia sẻ cách phòng tránh hỏa hoạn và nâng cao ý thức an toàn trong khu dân cư.",
+      "en": "Write a short paragraph (at least 120 Chinese characters) sharing ways to prevent fire hazards and raise safety awareness in your neighborhood."
+    },
+    "id": "sprout-hsk5-v1-01",
+    "prerequisite": null,
+    "exerciseIds": [
+      "sprout-hsk5-v1-01-read-1",
+      "sprout-hsk5-v1-01-read-2",
+      "sprout-hsk5-v1-01-listen",
+      "sprout-hsk5-v1-01-cloze",
+      "sprout-hsk5-v1-01-order",
+      "sprout-hsk5-v1-01-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-01-word-hskpdf-5-0013-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0013-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0096-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0096-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0273-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0273-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0305-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0305-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0352-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0352-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0388-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0388-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0765-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0765-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0796-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0796-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0800-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0800-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0837-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0837-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0947-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0947-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0024-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0024-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0026-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0026-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0027-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0027-r",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0028-m",
+      "sprout-hsk5-v1-01-word-hskpdf-5-0028-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-01-speaking",
+      "sprout-hsk5-v1-01-writing"
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "2",
+    "stage": 1,
+    "review": false,
+    "title": {
+      "vi": "Chăm sóc sức khỏe và phòng trị bệnh tật",
+      "en": "Health Maintenance and Disease Prevention"
+    },
+    "goal": {
+      "vi": "Biết miêu tả triệu chứng cơ thể, trao đổi về chẩn đoán và giữ gìn sức khỏe với phó từ 毕竟.",
+      "en": "Describe physical symptoms, discuss medical diagnosis and health care, and use the adverb 毕竟."
+    },
+    "wordIds": [
+      "hskpdf-5-0014",
+      "hskpdf-5-0043",
+      "hskpdf-5-0184",
+      "hskpdf-5-0222",
+      "hskpdf-5-0234",
+      "hskpdf-5-0356",
+      "hskpdf-5-0435",
+      "hskpdf-5-0517",
+      "hskpdf-5-0846",
+      "hskpdf-5-0987",
+      "hskpdf-5-1025",
+      "hskpdf-5-0029",
+      "hskpdf-5-0030",
+      "hskpdf-5-0031",
+      "hskpdf-5-0032"
+    ],
+    "lines": [
+      {
+        "speaker": "安安",
+        "zh": "阿文，听完健康论坛的闭幕报告，你脸色怎么不太好，是不是太累了？",
+        "meaning": {
+          "vi": "A Văn à, nghe xong báo cáo bế mạc diễn đàn sức khỏe, sao sắc mặt cậu trông không tốt lắm, có phải mệt quá rồi không?",
+          "en": "Awen, after the closing report of the health forum, why do you look a bit unwell? Are you too tired?"
+        },
+        "pinyin": "ā wén， tīng wán jiàn kāng lùn tán de bì mù bào gào， nǐ liǎn sè zěn me bù tài hǎo， shì bù shì tài lèi le？"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "别提了，我最近耳朵总觉得发闷，肩膀肌肉也酸痛，医生诊断说是劳累加上轻微病毒感染。",
+        "meaning": {
+          "vi": "Đừng nhắc nữa, dạo này tai mình cứ thấy ù, cơ bắp ở vai cũng đau mỏi, bác sĩ chẩn đoán là do làm việc quá sức cộng với nhiễm vi-rút nhẹ.",
+          "en": "Don't mention it. Lately my ears have felt blocked and my shoulder muscles ache; the doctor diagnosed exhaustion plus a mild viral infection."
+        },
+        "pinyin": "bié tí le， wǒ zuì jìn ěr duo zǒng jué de fā mēn， jiān bǎng jī ròu yě suān tòng， yī shēng zhěn duàn shuō shì láo lěi jiā shàng qīng wēi bìng dú gǎn rǎn。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "听得真让人心疼！当前最关键的是防治结合，除了按时喝中药，也要坚持日常保养。",
+        "meaning": {
+          "vi": "Nghe mà xót xa thật đấy! Điều then chốt hiện tại là kết hợp phòng và chữa, ngoài việc uống thuốc Đông y đúng giờ, cũng phải kiên trì dưỡng sức hằng ngày.",
+          "en": "That makes me feel sorry for you! The most critical thing right now is combining prevention and treatment: besides taking traditional Chinese medicine on time, keep up daily care."
+        },
+        "pinyin": "tīng dé zhēn ràng rén xīn téng！ dāng qián zuì guān jiàn de shì fáng zhì jié hé， chú le àn shí hē zhōng yào， yě yào jiān chí rì cháng bǎo yǎng。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "你说得对，毕竟健康才是生活必需的基础。医生关切的目光提醒我，以后必定早睡早起。",
+        "meaning": {
+          "vi": "Cậu nói đúng, dù sao sức khỏe mới là nền tảng thiết yếu của cuộc sống. Ánh mắt ân cần của bác sĩ nhắc mình rằng sau này nhất định phải ngủ sớm dậy sớm.",
+          "en": "You're right; after all, health is the essential foundation of life. The doctor's caring gaze reminded me that from now on I will certainly go to bed early and wake up early."
+        },
+        "pinyin": "nǐ shuō dé duì， bì jìng jiàn kāng cái shì shēng huó bì xū de jī chǔ。 yī shēng guān qiè de mù guāng tí xǐng wǒ， yǐ hòu bì dìng zǎo shuì zǎo qǐ。"
+      },
+      {
+        "speaker": "-",
+        "zh": "面对当前紧张的工作节奏，每天适度运动，必要时吃一颗维生素，有助于保养身体。",
+        "meaning": {
+          "vi": "Trước nhịp độ công việc căng thẳng hiện tại, vận động điều độ mỗi ngày và uống một viên vitamin khi cần thiết sẽ giúp bồi bổ cơ thể.",
+          "en": "Facing today's intense work rhythm, moderate daily exercise and taking a vitamin pill when needed help maintain physical health."
+        },
+        "pinyin": "miàn duì dāng qián jǐn zhāng de gōng zuò jié zòu， měi tiān shì dù yùn dòng， bì yào shí chī yī kē wéi shēng sù， yǒu zhù yú bǎo yǎng shēn tǐ。"
+      },
+      {
+        "speaker": "-",
+        "zh": "科学的防治方法能帮我们远离病毒，毕竟拥有健康的身体才能从容应对每一天。",
+        "meaning": {
+          "vi": "Phương pháp phòng và chữa bệnh khoa học giúp chúng ta tránh xa vi-rút, dù sao có được cơ thể khỏe mạnh mới ung dung đón nhận từng ngày được.",
+          "en": "Scientific prevention and treatment help keep us away from viruses; after all, only with a healthy body can we face each day calmly."
+        },
+        "pinyin": "kē xué de fáng zhì fāng fǎ néng bāng wǒ men yuǎn lí bìng dú， bì jìng yōng yǒu jiàn kāng de shēn tǐ cái néng cóng róng yìng duì měi yī tiān。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Phó từ 毕竟 (Dù sao đi nữa / Suy cho cùng)",
+        "en": "Adverb 毕竟 (after all; when all is said and done)"
+      },
+      "pattern": "毕竟 ＋ 句子",
+      "example": {
+        "zh": "我们应该注意休息，毕竟健康才是工作必需的基础。",
+        "meaning": {
+          "vi": "Chúng ta nên chú ý nghỉ ngơi, dù sao sức khỏe mới là nền tảng thiết yếu cho công việc.",
+          "en": "We should make time to rest; after all, health is the essential foundation for work."
+        },
+        "pinyin": "wǒ men yīng gāi zhù yì xiū xi， bì jìng jiàn kāng cái shì gōng zuò bì xū de jī chǔ。"
+      },
+      "explanation": {
+        "vi": "毕竟 nhấn mạnh lý do cốt lõi hoặc kết luận cuối cùng không thể phủ nhận, thường đứng đầu vế giải thích hoặc trước động từ/tính từ.",
+        "en": "毕竟 highlights an undeniable core reason or final conclusion, usually placed at the start of an explanatory clause or before the predicate."
+      },
+      "mistake": {
+        "vi": "Không dùng 毕竟 để thay thế 所以 trong câu kết quả thuần túy; 毕竟 đưa ra nguyên nhân nền tảng phía sau.",
+        "en": "Do not use 毕竟 in place of 所以 for a pure result clause; 毕竟 introduces the underlying reason."
+      },
+      "tokens": [
+        "我们",
+        "应该",
+        "注意",
+        "休息",
+        "毕竟",
+        "健康",
+        "才",
+        "是",
+        "工作",
+        "必需",
+        "的",
+        "基础"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Bác sĩ chẩn đoán A Văn bị làm sao?",
+          "en": "What did the doctor diagnose Awen with?"
+        },
+        "options": [
+          "劳累和轻微病毒感染",
+          "只是天气太冷",
+          "喝错中药导致过敏"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "An An khuyên A Văn nên làm gì ngoài việc uống thuốc Đông y?",
+          "en": "What did An'an advise Awen to do besides taking traditional Chinese medicine?"
+        },
+        "options": [
+          "坚持日常保养",
+          "继续加班工作",
+          "不用再去医院检查"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "虽然工作很忙，但每天还是要坚持___身体，别等生病了才着急。",
+      "answer": "保养",
+      "distractors": [
+        "诊断",
+        "闭幕"
+      ],
+      "explanation": {
+        "vi": "保养身体 là cụm từ cố định mang nghĩa giữ gìn, bồi dưỡng sức khỏe.",
+        "en": "保养身体 is a common collocation meaning to take care of or maintain one's health."
+      }
+    },
+    "speaking": {
+      "vi": "Chia sẻ một kinh nghiệm giữ gìn sức khỏe của bản thân, sử dụng các từ 当前, 保养 và 毕竟.",
+      "en": "Share one of your personal health care habits using 当前, 保养, and 毕竟."
+    },
+    "writing": {
+      "vi": "Viết một đoạn văn (tối thiểu 120 chữ Hán) bàn về tầm quan trọng của việc phòng bệnh hơn chữa bệnh trong nhịp sống hiện đại.",
+      "en": "Write a paragraph (at least 120 Chinese characters) discussing why prevention is better than cure in modern life."
+    },
+    "id": "sprout-hsk5-v1-02",
+    "prerequisite": "1",
+    "exerciseIds": [
+      "sprout-hsk5-v1-02-read-1",
+      "sprout-hsk5-v1-02-read-2",
+      "sprout-hsk5-v1-02-listen",
+      "sprout-hsk5-v1-02-cloze",
+      "sprout-hsk5-v1-02-order",
+      "sprout-hsk5-v1-02-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-02-word-hskpdf-5-0014-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0014-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0043-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0043-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0184-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0184-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0222-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0222-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0234-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0234-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0356-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0356-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0435-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0435-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0517-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0517-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0846-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0846-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0987-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0987-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-1025-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-1025-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0029-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0029-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0030-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0030-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0031-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0031-r",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0032-m",
+      "sprout-hsk5-v1-02-word-hskpdf-5-0032-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-02-speaking",
+      "sprout-hsk5-v1-02-writing"
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "3",
+    "stage": 1,
+    "review": false,
+    "title": {
+      "vi": "Ẩm thực đường phố và thói quen ăn uống",
+      "en": "Dining Out and Healthy Eating Habits"
+    },
+    "goal": {
+      "vi": "Nói về món ăn, dịch vụ ăn uống, giấy nhắn tiện lợi và cách cân bằng chế độ dinh dưỡng.",
+      "en": "Discuss dishes, dining options, handy notes, and balancing a healthy diet."
+    },
+    "wordIds": [
+      "hskpdf-5-0041",
+      "hskpdf-5-0075",
+      "hskpdf-5-0077",
+      "hskpdf-5-0154",
+      "hskpdf-5-0180",
+      "hskpdf-5-0432",
+      "hskpdf-5-0462",
+      "hskpdf-5-0747",
+      "hskpdf-5-0768",
+      "hskpdf-5-0905",
+      "hskpdf-5-0906",
+      "hskpdf-5-0033",
+      "hskpdf-5-0034",
+      "hskpdf-5-0037",
+      "hskpdf-5-0038"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "安安，今晚美食节闭幕式结束后，咱们去边境小镇新开的那家餐馆吃烤肉吧？",
+        "meaning": {
+          "vi": "An An ơi, tối nay sau khi lễ bế mạc lễ hội ẩm thực kết thúc, mình đến quán ăn mới mở ở thị trấn biên giới ăn thịt nướng nhé?",
+          "en": "An'an, after tonight's food festival closing ceremony ends, shall we go eat barbecue at the newly opened restaurant in the border town?"
+        },
+        "pinyin": "ān ān， jīn wǎn měi shí jié bì mù shì jié shù hòu， zán men qù biān jìng xiǎo zhèn xīn kāi de nà jiā cān guǎn chī kǎo ròu ba？"
+      },
+      {
+        "speaker": "安安",
+        "zh": "太好了！我已经打扮好了，桌上的便条还写着，那条街交通非常便利，餐饮选择特别多。",
+        "meaning": {
+          "vi": "Tuyệt quá! Mình đã sửa soạn xong rồi, mẩu giấy nhắn trên bàn còn ghi con phố đó đi lại rất thuận tiện, lựa chọn ăn uống cực kỳ phong phú.",
+          "en": "Great! I'm already dressed up, and the note on the table says that street has very convenient transport and lots of dining choices."
+        },
+        "pinyin": "tài hǎo le！ wǒ yǐ jīng dǎ ban hǎo le， zhuō shàng de biàn tiáo hái xiě zhe， nà tiáo jiē jiāo tōng fēi cháng biàn lì， cān yǐn xuǎn zé tè bié duō。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "店里不仅有现烤的大饼和水果蛋糕，还有新鲜的脆梨和蜜桃，真是让人忍不住想偷尝一口！",
+        "meaning": {
+          "vi": "Trong quán không chỉ có bánh nướng nóng hổi và bánh kem trái cây, mà còn có lê giòn và đào ngọt tươi ngon, thật khiến người ta muốn nếm thử lén một miếng!",
+          "en": "The place not only has freshly baked flatbread and fruit cake, but also crisp pears and juicy peaches—it really makes you want to sneak a bite!"
+        },
+        "pinyin": "diàn lǐ bù jǐn yǒu xiàn kǎo de dà bǐng hé shuǐ guǒ dàn gāo， hái yǒu xīn xiān de cuì lí hé mì táo， zhēn shì ràng rén rěn bù zhù xiǎng tōu cháng yī kǒu！"
+      },
+      {
+        "speaker": "安安",
+        "zh": "哈哈，先忍住！不过吃烤肉时少喝含糖饮料，搭配清淡的水果，整体饮食才算健康平衡。",
+        "meaning": {
+          "vi": "Ha ha, nhịn chút đã! Nhưng khi ăn thịt nướng nên uống ít đồ uống có đường, kết hợp với hoa quả thanh mát thì chế độ ăn tổng thể mới lành mạnh và cân đối.",
+          "en": "Haha, hold on a second! Still, when eating barbecue we should drink fewer sugary beverages and pair it with light fruit so our overall diet stays balanced."
+        },
+        "pinyin": "hā hā， xiān rěn zhù！ bù guò chī kǎo ròu shí shǎo hē hán táng yǐn liào， dā pèi qīng dàn de shuǐ guǒ， zhěng tǐ yǐn shí cái suàn jiàn kāng píng héng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "如今的餐饮行业越来越重视健康搭配，许多餐馆在提供烤肉的同时，也会准备鲜梨和茶饮。",
+        "meaning": {
+          "vi": "Ngành dịch vụ ăn uống ngày nay ngày càng coi trọng sự kết hợp lành mạnh; nhiều nhà hàng vừa phục vụ thịt nướng vừa chuẩn bị lê tươi và trà.",
+          "en": "Today's catering industry pays increasing attention to healthy pairings; many restaurants offer fresh pears and tea alongside barbecue."
+        },
+        "pinyin": "rú jīn de cān yǐn háng yè yuè lái yuè zhòng shì jiàn kāng dā pèi， xǔ duō cān guǎn zài tí gōng kǎo ròu de tóng shí， yě huì zhǔn bèi xiān lí hé chá yǐn。"
+      },
+      {
+        "speaker": "-",
+        "zh": "便捷的街区不仅带来生活便利，也让人们在聚餐时能享受更丰富的饮食体验。",
+        "meaning": {
+          "vi": "Những khu phố tiện nghi không chỉ mang lại sự thuận tiện cho cuộc sống mà còn giúp mọi người tận hưởng trải nghiệm ẩm thực phong phú hơn khi tụ họp.",
+          "en": "Convenient neighborhoods not only bring daily convenience, but also let people enjoy richer dining experiences when gathering for meals."
+        },
+        "pinyin": "biàn jié de jiē qū bù jǐn dài lái shēng huó biàn lì， yě ràng rén men zài jù cān shí néng xiǎng shòu gèng fēng fù de yǐn shí tǐ yàn。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc 不仅……还…… (Không những... mà còn...)",
+        "en": "Correlative structure 不仅……还…… (not only... but also...)"
+      },
+      "pattern": "不仅 ＋ 短语A ＋ 还 ＋ 短语B",
+      "example": {
+        "zh": "这家餐馆不仅交通便利，还提供健康的饮食搭配。",
+        "meaning": {
+          "vi": "Nhà hàng này không những đi lại thuận tiện mà còn phục vụ thực đơn kết hợp lành mạnh.",
+          "en": "This restaurant is not only conveniently accessible, but also offers healthy meal pairings."
+        },
+        "pinyin": "zhè jiā cān guǎn bù jǐn jiāo tōng biàn lì， hái tí gōng jiàn kāng de yǐn shí dā pèi。"
+      },
+      "explanation": {
+        "vi": "不仅……还…… dùng để nối hai vế tăng tiến. Nếu hai vế cùng chủ ngữ, 不仅 đặt sau chủ ngữ; nếu khác chủ ngữ, 不仅 đặt trước chủ ngữ vế đầu.",
+        "en": "不仅……还…… links two progressive clauses. When both share a subject, place 不仅 after the subject; when subjects differ, place 不仅 before the first subject."
+      },
+      "mistake": {
+        "vi": "Tránh đặt 不仅 trước chủ ngữ khi cả hai vế dùng chung một chủ ngữ (nên nói 这家餐馆不仅…… chứ không nói 不仅这家餐馆……).",
+        "en": "Avoid placing 不仅 before the subject when both clauses share the same subject (say 这家餐馆不仅……, not 不仅这家餐馆……)."
+      },
+      "tokens": [
+        "这家",
+        "餐馆",
+        "不仅",
+        "交通",
+        "便利",
+        "还",
+        "提供",
+        "健康",
+        "的",
+        "饮食",
+        "搭配"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Tiểu Hòa và An An định đi ăn thịt nướng ở đâu sau lễ bế mạc?",
+          "en": "Where do Xiaohe and An'an plan to eat barbecue after the closing ceremony?"
+        },
+        "options": [
+          "边境小镇的新餐馆",
+          "学校阅览室旁边",
+          "医院对面的宾馆"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "An An gợi ý kết hợp thịt nướng với gì để chế độ ăn cân bằng hơn?",
+          "en": "What does An'an suggest pairing with barbecue for a balanced diet?"
+        },
+        "options": [
+          "清淡的水果",
+          "大量含糖饮料",
+          "只吃现烤大饼"
+        ],
+        "evidence": 3
+      }
+    ],
+    "cloze": {
+      "zh": "出门前，妈妈在餐桌上留了一张___，提醒我记得把水果带上。",
+      "answer": "便条",
+      "distractors": [
+        "饮料",
+        "烤肉"
+      ],
+      "explanation": {
+        "vi": "Lượng từ 张 đi với 便条 (mẩu giấy nhắn), phù hợp với ngữ cảnh để lại lời nhắc trên bàn ăn.",
+        "en": "The measure word 张 pairs with 便条 (short note), matching the context of leaving a reminder on the table."
+      }
+    },
+    "speaking": {
+      "vi": "Miêu tả một quán ăn bạn yêu thích và thói quen ăn uống lành mạnh của bạn bằng các từ 餐馆, 饮料 và 饮食.",
+      "en": "Describe a restaurant you like and your healthy eating habits using 餐馆, 饮料, and 饮食."
+    },
+    "writing": {
+      "vi": "Viết một đoạn văn (tối thiểu 120 chữ Hán) kể về một buổi đi ăn cùng bạn bè và cách lựa chọn món ăn cân bằng dinh dưỡng.",
+      "en": "Write a paragraph (at least 120 Chinese characters) about dining out with friends and choosing balanced dishes."
+    },
+    "id": "sprout-hsk5-v1-03",
+    "prerequisite": "2",
+    "exerciseIds": [
+      "sprout-hsk5-v1-03-read-1",
+      "sprout-hsk5-v1-03-read-2",
+      "sprout-hsk5-v1-03-listen",
+      "sprout-hsk5-v1-03-cloze",
+      "sprout-hsk5-v1-03-order",
+      "sprout-hsk5-v1-03-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-03-word-hskpdf-5-0041-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0041-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0075-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0075-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0077-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0077-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0154-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0154-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0180-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0180-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0432-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0432-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0462-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0462-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0747-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0747-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0768-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0768-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0905-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0905-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0906-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0906-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0033-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0033-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0034-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0034-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0037-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0037-r",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0038-m",
+      "sprout-hsk5-v1-03-word-hskpdf-5-0038-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-03-speaking",
+      "sprout-hsk5-v1-03-writing"
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "4",
+    "stage": 1,
+    "review": false,
+    "title": {
+      "vi": "Thiên nhiên, thời tiết và bảo vệ môi trường",
+      "en": "Nature, Weather and Environmental Protection"
+    },
+    "goal": {
+      "vi": "Trao đổi về địa hình tự nhiên, phòng tránh thiên tai và sử dụng năng lượng sạch với cấu trúc 既……也…….",
+      "en": "Discuss natural landscapes, disaster preparedness, and clean energy using 既……也……."
+    },
+    "wordIds": [
+      "hskpdf-5-0002",
+      "hskpdf-5-0078",
+      "hskpdf-5-0197",
+      "hskpdf-5-0477",
+      "hskpdf-5-0532",
+      "hskpdf-5-0578",
+      "hskpdf-5-0641",
+      "hskpdf-5-0643",
+      "hskpdf-5-0653",
+      "hskpdf-5-0739",
+      "hskpdf-5-0761",
+      "hskpdf-5-0823",
+      "hskpdf-5-0951",
+      "hskpdf-5-0040",
+      "hskpdf-5-0044"
+    ],
+    "lines": [
+      {
+        "speaker": "林老师",
+        "zh": "同学们，明天去水乡考察，我们先住河岸边的宾馆，能看到大河两岸的风光。",
+        "meaning": {
+          "vi": "Các em ơi, ngày mai đi khảo sát vùng sông nước, chúng ta sẽ ở khách sạn ven bờ sông trước, có thể ngắm phong cảnh hai bên bờ sông lớn.",
+          "en": "Class, tomorrow we're going on a field trip to the water town. We'll stay at a riverside hotel first, where you can see the scenery on both shores."
+        },
+        "pinyin": "tóng xué men， míng tiān qù shuǐ xiāng kǎo chá， wǒ men xiān zhù hé àn biān de bīn guǎn， néng kàn dào dà hé liǎng àn de fēng guāng。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "太好了，我喜欢透过玻璃窗看风景。刚查了气象预报，这几天应该没有台风。",
+        "meaning": {
+          "vi": "Tuyệt quá, em rất thích ngắm cảnh qua cửa kính. Em vừa xem dự báo khí tượng, mấy hôm nay chắc không có bão đâu ạ.",
+          "en": "Wonderful! I love looking at the scenery through glass windows. I just checked the weather forecast, and there shouldn't be any typhoons these few days."
+        },
+        "pinyin": "tài hǎo le， wǒ xǐ huan tòu guò bō li chuāng kàn fēng jǐng。 gāng chá le qì xiàng yù bào， zhè jǐ tiān yīng gāi méi yǒu tái fēng。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "对，天气晴朗。不过以后去山区和草原调研时，要注意防蛇，也要学习地震等灾害自救知识。",
+        "meaning": {
+          "vi": "Đúng vậy, trời quang mây tạnh. Nhưng sau này khi đi khảo sát vùng núi và thảo nguyên, các em phải chú ý phòng rắn và học kiến thức tự cứu khi gặp thiên tai như động đất.",
+          "en": "Right, the weather is clear. However, later when doing field research in mountainous areas and grasslands, watch out for snakes and learn survival skills for disasters like earthquakes."
+        },
+        "pinyin": "duì， tiān qì qíng lǎng。 bù guò yǐ hòu qù shān qū hé cǎo yuán diào yán shí， yào zhù yì fáng shé， yě yào xué xí dì zhèn děng zāi hài zì jiù zhī shi。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "听说当地改用天然气做饭后，环境变好了，连沙漠边缘的农产品也畅销起来。",
+        "meaning": {
+          "vi": "Nghe nói sau khi địa phương chuyển sang nấu ăn bằng khí thiên nhiên, môi trường tốt hẳn lên, ngay cả nông sản vùng rìa sa mạc cũng bán rất chạy.",
+          "en": "I heard that after the local area switched to natural gas for cooking, the environment improved, and even agricultural produce from the desert edge sells briskly."
+        },
+        "pinyin": "tīng shuō dāng dì gǎi yòng tiān rán qì zuò fàn hòu， huán jìng biàn hǎo le， lián shā mò biān yuán de nóng chǎn pǐn yě chàng xiāo qǐ lái。"
+      },
+      {
+        "speaker": "-",
+        "zh": "准确的气象预报能帮山区和河岸居民提前防范台风、地震等自然灾害。",
+        "meaning": {
+          "vi": "Dự báo khí tượng chính xác có thể giúp cư dân vùng núi và ven sông chủ động phòng tránh các thiên tai như bão lớn hay động đất.",
+          "en": "Accurate weather forecasts help residents in mountainous areas and along riverbanks prepare in advance for natural disasters like typhoons and earthquakes."
+        },
+        "pinyin": "zhǔn què de qì xiàng yù bào néng bāng shān qū hé hé àn jū mín tí qián fáng fàn tái fēng、 dì zhèn děng zì rán zāi hài。"
+      },
+      {
+        "speaker": "-",
+        "zh": "推广天然气让乡村天更蓝、水更清，也让绿色农产品走进更多家庭。",
+        "meaning": {
+          "vi": "Việc phổ cập khí thiên nhiên giúp bầu trời vùng quê xanh hơn, dòng nước trong hơn, đồng thời đưa nông sản sạch đến với nhiều gia đình hơn.",
+          "en": "Promoting natural gas makes countryside skies bluer and water clearer, and brings green agricultural produce into more households."
+        },
+        "pinyin": "tuī guǎng tiān rán qì ràng xiāng cūn tiān gèng lán、 shuǐ gèng qīng， yě ràng lǜ sè nóng chǎn pǐn zǒu jìn gèng duō jiā tíng。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc 既……也…… (Vừa... lại vừa...)",
+        "en": "Correlative structure 既……也…… (both... and...)"
+      },
+      "pattern": "既 ＋ 动词短语A ＋ 也 ＋ 动词短语B",
+      "example": {
+        "zh": "推广天然气既保护了乡村环境，也提升了农产品品质。",
+        "meaning": {
+          "vi": "Phổ cập khí thiên nhiên vừa bảo vệ môi trường vùng quê, vừa nâng cao chất lượng nông sản.",
+          "en": "Promoting natural gas both protects the rural environment and improves agricultural produce quality."
+        },
+        "pinyin": "tuī guǎng tiān rán qì jì bǎo hù le xiāng cūn huán jìng， yě tí shēng le nóng chǎn pǐn pǐn zhì。"
+      },
+      "explanation": {
+        "vi": "既……也…… (hoặc 既……又……) dùng để nêu hai mặt, hai tác dụng song song cùng tồn tại ở một sự vật hay hành động.",
+        "en": "既……也…… (or 既……又……) links two parallel qualities or positive effects that exist together."
+      },
+      "mistake": {
+        "vi": "Không ghép nhầm 既 với 还是; 既……也…… diễn đạt hai vế cùng đúng chứ không phải lựa chọn.",
+        "en": "Do not pair 既 with 还是; 既……也…… expresses two concurrent facts rather than an alternative."
+      },
+      "tokens": [
+        "推广",
+        "天然气",
+        "既",
+        "保护",
+        "了",
+        "乡村",
+        "环境",
+        "也",
+        "提升",
+        "了",
+        "农产品",
+        "品质"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Trong chuyến khảo sát ngày mai, thầy Lâm và học sinh sẽ nghỉ ở đâu trước?",
+          "en": "Where will Teacher Lin and the students stay first during tomorrow's field trip?"
+        },
+        "options": [
+          "河岸边的宾馆",
+          "草原上的帐篷",
+          "沙漠里的驿站"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "Thầy Lâm nhắc học sinh chú ý điều gì khi đi vùng núi và thảo nguyên?",
+          "en": "What does Teacher Lin remind students to pay attention to in mountainous areas and grasslands?"
+        },
+        "options": [
+          "防蛇和灾害自救",
+          "买玻璃和水果",
+          "找厂长修键盘"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "气象部门提前发布___预警，提醒沿海居民及时加固门窗。",
+      "answer": "台风",
+      "distractors": [
+        "草原",
+        "玻璃"
+      ],
+      "explanation": {
+        "vi": "台风预警 (cảnh báo bão) phù hợp với ngữ cảnh cơ quan khí tượng nhắc cư dân ven biển gia cố cửa sổ.",
+        "en": "台风预警 (typhoon warning) matches the weather bureau advising coastal residents to reinforce doors and windows."
+      }
+    },
+    "speaking": {
+      "vi": "Kể về một nơi thiên nhiên đẹp bạn từng đến và cách bảo vệ môi trường ở đó, dùng từ 河岸, 气象 và 天然气.",
+      "en": "Describe a natural place you visited and how its environment is protected using 河岸, 气象, and 天然气."
+    },
+    "writing": {
+      "vi": "Viết một đoạn văn (tối thiểu 120 chữ Hán) về mối liên hệ giữa việc sử dụng năng lượng sạch, phòng chống thiên tai và bảo vệ môi trường nông thôn.",
+      "en": "Write a paragraph (at least 120 Chinese characters) on the connection between clean energy, disaster prevention, and rural environmental protection."
+    },
+    "id": "sprout-hsk5-v1-04",
+    "prerequisite": "3",
+    "exerciseIds": [
+      "sprout-hsk5-v1-04-read-1",
+      "sprout-hsk5-v1-04-read-2",
+      "sprout-hsk5-v1-04-listen",
+      "sprout-hsk5-v1-04-cloze",
+      "sprout-hsk5-v1-04-order",
+      "sprout-hsk5-v1-04-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-04-word-hskpdf-5-0002-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0002-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0078-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0078-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0197-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0197-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0477-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0477-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0532-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0532-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0578-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0578-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0641-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0641-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0643-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0643-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0653-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0653-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0739-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0739-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0761-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0761-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0823-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0823-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0951-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0951-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0040-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0040-r",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0044-m",
+      "sprout-hsk5-v1-04-word-hskpdf-5-0044-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-04-speaking",
+      "sprout-hsk5-v1-04-writing"
+    ]
+  },
+  {
+    "slug": "review-1",
+    "stage": 1,
+    "review": true,
+    "title": {
+      "vi": "Ôn tập Chặng 1: Môi trường sống, sức khỏe và nhịp sống hiện đại",
+      "en": "Stage 1 Review: Living Environment, Health and Modern Rhythm"
+    },
+    "goal": {
+      "vi": "Tổng hợp từ vựng về nhà cửa an toàn, sức khỏe, ẩm thực và thiên nhiên cùng cấu trúc 无论……还是……都…….",
+      "en": "Consolidate vocabulary on home safety, health, dining, and nature with the pattern 无论……还是……都……."
+    },
+    "wordIds": [],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "最近社区办了好几场生活讲座，从老屋消防防火灾到日常饮食保养，内容真丰富！",
+        "meaning": {
+          "vi": "Dạo này khu dân cư tổ chức nhiều buổi chia sẻ về đời sống lắm, từ phòng cháy cho nhà cũ đến ăn uống giữ gìn sức khỏe hằng ngày, nội dung phong phú thật!",
+          "en": "Lately our neighborhood held several lifestyle talks, from fire safety for old houses to daily diet and health maintenance—the content was really rich!"
+        },
+        "pinyin": "zuì jìn shè qū bàn le hǎo jǐ chǎng shēng huó jiǎng zuò， cóng lǎo wū xiāo fáng fáng huǒ zāi dào rì cháng yǐn shí bǎo yǎng， nèi róng zhēn fēng fù！"
+      },
+      {
+        "speaker": "安安",
+        "zh": "是啊，我按医生建议少喝甜饮料、多吃鲜梨，还每天检查卧室和柜子周围的安全。",
+        "meaning": {
+          "vi": "Đúng vậy, mình nghe lời bác sĩ uống ít đồ ngọt, ăn nhiều lê tươi, lại còn kiểm tra an toàn phòng ngủ và quanh tủ đồ mỗi ngày.",
+          "en": "Yes! Following the doctor's advice, I drink fewer sweet beverages, eat more fresh pears, and check the safety of my bedroom and around cabinets daily."
+        },
+        "pinyin": "shì a， wǒ àn yī shēng jiàn yì shǎo hē tián yǐn liào、 duō chī xiān lí， hái měi tiān jiǎn chá wò shì hé guì zi zhōu wéi de ān quán。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "我周末去水乡宾馆小住，看到两岸改用天然气后空气真好，餐馆的农产品也很新鲜。",
+        "meaning": {
+          "vi": "Cuối tuần mình đến khách sạn vùng sông nước nghỉ ngơi, thấy hai bên bờ đổi sang dùng khí thiên nhiên nên không khí trong lành lắm, nông sản ở quán ăn cũng rất tươi.",
+          "en": "I stayed at a water-town hotel over the weekend; after both shores switched to natural gas, the air is great and the restaurants' agricultural produce is super fresh."
+        },
+        "pinyin": "wǒ zhōu mò qù shuǐ xiāng bīn guǎn xiǎo zhù， kàn dào liǎng àn gǎi yòng tiān rán qì hòu kōng qì zhēn hǎo， cān guǎn de nóng chǎn pǐn yě hěn xīn xiān。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "毕竟大家越来越重视生活品质，邻里彼此关照、关注气象预警，才能住得安心又健康。",
+        "meaning": {
+          "vi": "Dù sao mọi người cũng ngày càng coi trọng chất lượng cuộc sống; hàng xóm quan tâm lẫn nhau và theo dõi cảnh báo thời tiết thì mới sống an tâm và khỏe mạnh được.",
+          "en": "After all, everyone values quality of life more now; neighbors looking out for each other and following weather warnings help us live safely and healthily."
+        },
+        "pinyin": "bì jìng dà jiā yuè lái yuè zhòng shì shēng huó pǐn zhì， lín lǐ bǐ cǐ guān zhào、 guān zhù qì xiàng yù jǐng， cái néng zhù dé ān xīn yòu jiàn kāng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "无论是预防火灾和台风灾害，还是调节饮食、保养身体，好习惯都起着关键作用。",
+        "meaning": {
+          "vi": "Bất kể là phòng ngừa hỏa hoạn và thiên tai bão lũ, hay điều chỉnh ăn uống, giữ gìn cơ thể, những thói quen tốt đều đóng vai trò then chốt.",
+          "en": "Whether preventing fires and typhoon disasters or regulating diet and maintaining health, good habits always play a key role."
+        },
+        "pinyin": "wú lùn shì yù fáng huǒ zāi hé tái fēng zāi hài， hái shì tiáo jié yǐn shí、 bǎo yǎng shēn tǐ， hǎo xí guàn dōu qǐ zhe guān jiàn zuò yòng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "当我们既关心身边的安全细节，又爱护自然环境，现代生活就会更加从容美好。",
+        "meaning": {
+          "vi": "Khi chúng ta vừa quan tâm đến từng chi tiết an toàn quanh mình, vừa trân trọng môi trường tự nhiên, cuộc sống hiện đại sẽ trở nên ung dung và tốt đẹp hơn.",
+          "en": "When we both care about everyday safety details and cherish the natural environment, modern life becomes calmer and better."
+        },
+        "pinyin": "dāng wǒ men jì guān xīn shēn biān de ān quán xì jié， yòu ài hù zì rán huán jìng， xiàn dài shēng huó jiù huì gèng jiā cóng róng měi hǎo。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc 无论……还是……都…… (Dù là... hay là... đều...)",
+        "en": "Concessive structure 无论……还是……都…… (whether... or..., all...)"
+      },
+      "pattern": "无论 ＋ 选择A ＋ 还是 ＋ 选择B ＋ 都 ＋ 结论",
+      "example": {
+        "zh": "无论防治灾害还是保养身体，预防都起着关键作用。",
+        "meaning": {
+          "vi": "Dù là phòng chống thiên tai hay giữ gìn cơ thể, việc phòng ngừa đều đóng vai trò then chốt.",
+          "en": "Whether preventing disasters or caring for your health, prevention always plays a key role."
+        },
+        "pinyin": "wú lùn fáng zhì zāi hài hái shì bǎo yǎng shēn tǐ， yù fáng dōu qǐ zhe guān jiàn zuò yòng。"
+      },
+      "explanation": {
+        "vi": "无论……还是……都…… biểu thị kết quả ở vế sau không thay đổi trong mọi trường hợp được liệt kê ở vế trước.",
+        "en": "无论……还是……都…… shows that the conclusion in the second clause holds true across every option listed in the first clause."
+      },
+      "mistake": {
+        "vi": "Không quên từ 都 (hoặc 也) ở vế kết luận sau 无论……还是…….",
+        "en": "Do not omit 都 (or 也) in the result clause following 无论……还是……."
+      },
+      "tokens": [
+        "无论",
+        "防治",
+        "灾害",
+        "还是",
+        "保养",
+        "身体",
+        "预防",
+        "都",
+        "起着",
+        "关键",
+        "作用"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "An An đã thay đổi thói quen ăn uống thế nào theo lời khuyên của bác sĩ?",
+          "en": "How did An'an adjust her eating habits according to the doctor's advice?"
+        },
+        "options": [
+          "少喝饮料多吃梨",
+          "每天去餐馆吃烤肉",
+          "用键盘写便条"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "A Văn nhận thấy điều gì khi đến nghỉ ở vùng sông nước?",
+          "en": "What did Awen notice while staying in the water town?"
+        },
+        "options": [
+          "改用天然气后空气好",
+          "沙漠里建起了阅览室",
+          "隔壁厂长开了宾馆"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "出门旅行前多关注___变化，能帮助我们避开突发的恶劣天气。",
+      "answer": "气象",
+      "distractors": [
+        "键盘",
+        "蛋糕"
+      ],
+      "explanation": {
+        "vi": "气象变化 (biến đổi thời tiết, khí tượng) liên kết trực tiếp với việc tránh thời tiết xấu bất ngờ.",
+        "en": "气象变化 (weather changes) directly connects to avoiding sudden severe weather."
+      }
+    },
+    "speaking": {
+      "vi": "Tổng kết 3 thói quen giúp cuộc sống hiện đại vừa an toàn, khỏe mạnh vừa thân thiện với môi trường.",
+      "en": "Summarize three habits that make modern life safe, healthy, and environmentally friendly."
+    },
+    "writing": {
+      "vi": "Viết một bài ngắn (tối thiểu 160 chữ Hán) kết hợp chủ đề an toàn nhà ở, giữ gìn sức khỏe, ăn uống lành mạnh và bảo vệ thiên nhiên.",
+      "en": "Write a short passage (at least 160 Chinese characters) combining home safety, health maintenance, healthy dining, and nature conservation."
+    },
+    "number": null,
+    "id": "sprout-hsk5-v1-review-1",
+    "prerequisite": "4",
+    "exerciseIds": [
+      "sprout-hsk5-v1-review-1-read-1",
+      "sprout-hsk5-v1-review-1-read-2",
+      "sprout-hsk5-v1-review-1-listen",
+      "sprout-hsk5-v1-review-1-cloze"
+    ],
+    "vocabularyExerciseIds": [],
+    "taskIds": [
+      "sprout-hsk5-v1-review-1-speaking",
+      "sprout-hsk5-v1-review-1-writing"
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "5",
+    "stage": 2,
+    "review": false,
+    "title": {
+      "vi": "Chi phí, vốn và triển vọng thương mại",
+      "en": "Costs, Capital, and Trade Prospects"
+    },
+    "goal": {
+      "vi": "Thảo luận về vật giá, chi phí, nguồn vốn và chiến lược định giá trong kinh doanh.",
+      "en": "Discuss commodity prices, costs, funding options, and pricing strategy in business."
+    },
+    "wordIds": [
+      "hskpdf-5-0103",
+      "hskpdf-5-0148",
+      "hskpdf-5-0173",
+      "hskpdf-5-0176",
+      "hskpdf-5-0227",
+      "hskpdf-5-0346",
+      "hskpdf-5-0358",
+      "hskpdf-5-0371",
+      "hskpdf-5-0469",
+      "hskpdf-5-0497",
+      "hskpdf-5-0585",
+      "hskpdf-5-0586",
+      "hskpdf-5-0804",
+      "hskpdf-5-0848",
+      "hskpdf-5-0868"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "最近物价上涨，做国际贸易的成本也高了不少，你打算先动用自己的存款，还是向银行申请贷款？",
+        "meaning": {
+          "vi": "Dạo này vật giá tăng, chi phí làm thương mại quốc tế cũng cao lên nhiều, cậu định dùng tiền gửi của mình trước hay xin vay ngân hàng?",
+          "en": "Commodity prices rose recently, and international trade costs are much higher too. Will you use your own bank savings first or apply for a bank loan?"
+        },
+        "pinyin": "zuì jìn wù jià shàng zhǎng， zuò guó jì mào yì de chéng běn yě gāo le bù shǎo， nǐ dǎ suàn xiān dòng yòng zì jǐ de cún kuǎn， hái shì xiàng yín háng shēn qǐng dài kuǎn？"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "我先用一部分存款付仓库押金，再把刚收到的海外汇款转成流动资金，尽量不急着贷款。",
+        "meaning": {
+          "vi": "Mình dùng một phần tiền gửi trả tiền đặt cọc kho trước, rồi chuyển khoản tiền nước ngoài mới nhận thành vốn lưu động, cố gắng chưa vội vay.",
+          "en": "I will use part of my bank deposit for the warehouse security deposit, and convert the overseas remittance I just received into working capital instead of rushing into a loan."
+        },
+        "pinyin": "wǒ xiān yòng yī bù fen cún kuǎn fù cāng kù yā jīn， zài bǎ gāng shōu dào de hǎi wài huì kuǎn zhuǎn chéng liú dòng zī jīn， jǐn liàng bù jí zhe dài kuǎn。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "这样很稳妥。不过如果把商品定高价，客户未必买单；若盲目压价，又会牺牲利润。",
+        "meaning": {
+          "vi": "Như vậy rất chắc chắn. Nhưng nếu định giá hàng hóa quá cao, khách chưa chắc chịu mua; còn ép giá mù quáng lại hy sinh lợi nhuận.",
+          "en": "That is very prudent. Still, if we set a high price, clients may not buy; if we cut prices blindly, we sacrifice profit margins."
+        },
+        "pinyin": "zhè yàng hěn wěn tuǒ。 bù guò rú guǒ bǎ shāng pǐn dìng gāo jià， kè hù wèi bì mǎi dān； ruò máng mù yā jià， yòu huì xī shēng lì rùn。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "没错，控制风险是合作的前提，我们不能为了短期销量付出太大代价，更要看重长远前景。",
+        "meaning": {
+          "vi": "Đúng vậy, kiểm soát rủi ro là tiền đề của hợp tác, chúng ta không thể trả cái giá quá lớn vì doanh số ngắn hạn mà cần coi trọng triển vọng lâu dài.",
+          "en": "Right, controlling risk is the precondition for cooperation. We cannot pay too high a price for short-term sales and must value long-term prospects."
+        },
+        "pinyin": "méi cuò， kòng zhì fēng xiǎn shì hé zuò de qián tí， wǒ men bù néng wèi le duǎn qī xiāo liàng fù chū tài dà dài jià， gèng yào kàn zhòng cháng yuǎn qián jǐng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "听说业内一家文化基金很欣赏他们的环保包装方案，还准备联合发行联名纪念册。",
+        "meaning": {
+          "vi": "Nghe nói một quỹ đầu tư văn hóa trong ngành rất đánh giá cao phương án bao bì thân thiện môi trường của họ, còn định hợp tác phát hành sổ kỷ niệm chung.",
+          "en": "A cultural fund in the industry reportedly appreciated their eco-friendly packaging plan and offered to jointly issue a co-branded commemorative booklet."
+        },
+        "pinyin": "tīng shuō yè nèi yī jiā wén huà jī jīn hěn xīn shǎng tā men de huán bǎo bāo zhuāng fāng àn， hái zhǔn bèi lián hé fā xíng lián míng jì niàn cè。"
+      },
+      {
+        "speaker": "-",
+        "zh": "团队算清了各项成本与合理售价后，终于安心签下第一批订单，准备迎接新市场。",
+        "meaning": {
+          "vi": "Sau khi tính rõ các khoản chi phí và mức giá bán hợp lý, cả nhóm cuối cùng yên tâm ký lô đơn hàng đầu tiên, sẵn sàng đón thị trường mới.",
+          "en": "After calculating every production cost and a fair selling price, the team confidently signed their first batch of orders for the new market."
+        },
+        "pinyin": "tuán duì suàn qīng le gè xiàng chéng běn yǔ hé lǐ shòu jià hòu， zhōng yú ān xīn qiān xià dì yī pī dìng dān， zhǔn bèi yíng jiē xīn shì chǎng。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc '以……为前提' (Lấy ... làm tiền đề)",
+        "en": "Pattern '以...为前提' (With ... as the precondition)"
+      },
+      "pattern": "A ＋ 是 ＋ B ＋ 的前提 / 以 ＋ A ＋ 为前提",
+      "example": {
+        "zh": "控制成本与风险是双方长期合作的前提。",
+        "meaning": {
+          "vi": "Kiểm soát chi phí và rủi ro là tiền đề cho sự hợp tác lâu dài của hai bên.",
+          "en": "Controlling costs and risks is the precondition for long-term cooperation between both sides."
+        },
+        "pinyin": "kòng zhì chéng běn yǔ fēng xiǎn shì shuāng fāng cháng qī hé zuò de qián tí。"
+      },
+      "explanation": {
+        "vi": "'前提' dùng để chỉ điều kiện tiên quyết cần có trước khi thực hiện việc gì, thường đi với '是……的前提' hoặc '以……为前提'.",
+        "en": "'前提' refers to a necessary condition or prerequisite before something else can happen, commonly used in '是...的前提' or '以...为前提'."
+      },
+      "mistake": {
+        "vi": "Tránh nhầm '前提' (điều kiện tiên quyết) với '前景' (triển vọng tương lai) khi nói về kế hoạch kinh doanh.",
+        "en": "Do not confuse '前提' (precondition) with '前景' (future prospects) when discussing business plans."
+      },
+      "tokens": [
+        "控制",
+        "成本",
+        "与",
+        "风险",
+        "是",
+        "双方",
+        "长期",
+        "合作",
+        "的",
+        "前提"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "A Văn dự định dùng gì để trả tiền đặt cọc kho hàng?",
+          "en": "What does A Wen plan to use to pay the warehouse security deposit?"
+        },
+        "options": [
+          "一部分存款",
+          "银行贷款",
+          "文化基金"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "Quỹ văn hóa đánh giá cao điều gì ở nhóm của họ?",
+          "en": "What did the cultural fund appreciate about their team?"
+        },
+        "options": [
+          "环保包装方案",
+          "盲目压价策略",
+          "高价纪念册"
+        ],
+        "evidence": 4
+      }
+    ],
+    "cloze": {
+      "zh": "在国际贸易中，守住合理利润是保持良好发展___的关键。",
+      "answer": "前景",
+      "distractors": [
+        "押金",
+        "汇款"
+      ],
+      "explanation": {
+        "vi": "'发展前景' nghĩa là triển vọng phát triển, phù hợp với ngữ cảnh chiến lược kinh doanh dài hạn.",
+        "en": "'发展前景' means development prospects, fitting the context of long-term business strategy."
+      }
+    },
+    "speaking": {
+      "vi": "Hãy đóng vai chủ dự án khởi nghiệp, nói 4–5 câu giải thích cách cân bằng chi phí, tiền đặt cọc và lợi nhuận.",
+      "en": "Role-play as a startup founder and speak 4-5 sentences explaining how to balance costs, deposits, and profit margins."
+    },
+    "writing": {
+      "vi": "Viết một đoạn văn tối thiểu 120 chữ Hán trình bày kế hoạch kiểm soát chi phí và vốn cho một cửa hàng nhỏ.",
+      "en": "Write a paragraph of at least 120 Chinese characters outlining a cost and capital plan for a small business."
+    },
+    "id": "sprout-hsk5-v1-05",
+    "prerequisite": "4",
+    "exerciseIds": [
+      "sprout-hsk5-v1-05-read-1",
+      "sprout-hsk5-v1-05-read-2",
+      "sprout-hsk5-v1-05-listen",
+      "sprout-hsk5-v1-05-cloze",
+      "sprout-hsk5-v1-05-order",
+      "sprout-hsk5-v1-05-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-05-word-hskpdf-5-0103-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0103-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0148-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0148-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0173-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0173-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0176-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0176-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0227-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0227-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0346-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0346-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0358-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0358-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0371-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0371-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0469-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0469-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0497-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0497-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0585-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0585-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0586-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0586-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0804-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0804-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0848-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0848-r",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0868-m",
+      "sprout-hsk5-v1-05-word-hskpdf-5-0868-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-05-speaking",
+      "sprout-hsk5-v1-05-writing"
+    ]
+  },
+  {
+    "number": 6,
+    "slug": "6",
+    "stage": 2,
+    "review": false,
+    "title": {
+      "vi": "Tổ chức công việc và trách nhiệm nghề nghiệp",
+      "en": "Work Organization and Professional Responsibility"
+    },
+    "goal": {
+      "vi": "Trao đổi về việc chủ trì sự kiện, bàn giao chức vụ, đánh giá năng lực và giữ vững nguyên tắc.",
+      "en": "Discuss hosting events, role transitions, performance assessment, and upholding principles."
+    },
+    "wordIds": [
+      "hskpdf-5-0107",
+      "hskpdf-5-0131",
+      "hskpdf-5-0140",
+      "hskpdf-5-0805",
+      "hskpdf-5-0881",
+      "hskpdf-5-1009",
+      "hskpdf-5-1010",
+      "hskpdf-5-1033",
+      "hskpdf-5-1067",
+      "hskpdf-5-0092",
+      "hskpdf-5-0378",
+      "hskpdf-5-0431",
+      "hskpdf-5-0459",
+      "hskpdf-5-0468",
+      "hskpdf-5-0705"
+    ],
+    "lines": [
+      {
+        "speaker": "安安",
+        "zh": "林老师，咱们部门下周要主办一场健康长寿讲座，并由园区物业协同承办场地业务，我负责现场组织。",
+        "meaning": {
+          "vi": "Thầy Lâm ơi, bộ phận mình tuần tới sẽ chủ trì một buổi tọa đàm sống khỏe trường thọ, ban quản lý khu vực phối hợp đảm nhận địa điểm, em phụ trách tổ chức tại chỗ.",
+          "en": "Teacher Lin, our department is hosting a healthy longevity seminar next week, with property management co-undertaking the venue operations, and I am organizing on site."
+        },
+        "pinyin": "lín lǎo shī， zán men bù mén xià zhōu yào zhǔ bàn yī chǎng jiàn kāng cháng shòu jiǎng zuò， bìng yóu yuán qū wù yè xié tóng chéng bàn chǎng dì yè wù， wǒ fù zé xiàn chǎng zǔ zhī。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "太好了。你刚接任新职务，这次活动正好检验你的协调能力，也能作为季度考核的参考。",
+        "meaning": {
+          "vi": "Tốt quá. Em vừa nhận chức vụ mới, hoạt động lần này vừa hay kiểm nghiệm năng lực điều phối của em, cũng có thể làm căn cứ đánh giá quý.",
+          "en": "Great. You just took on a new duty, so this event will test your coordination skills and serve as a reference for the quarterly assessment."
+        },
+        "pinyin": "tài hǎo le。 nǐ gāng jiē rèn xīn zhí wù， zhè cì huó dòng zhèng hǎo jiǎn yàn nǐ de xié tiáo néng lì， yě néng zuò wéi jì dù kǎo hé de cān kǎo。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "可上一位同事临时辞职，他留下的职位还没补齐，我昨晚在书桌前整理资料到很晚。",
+        "meaning": {
+          "vi": "Nhưng đồng nghiệp trước đột ngột từ chức, vị trí anh ấy để lại vẫn chưa bổ sung người, tối qua em ngồi trước bàn làm việc sắp xếp tài liệu đến rất muộn.",
+          "en": "However, the previous colleague resigned suddenly and his position is not filled yet, so I worked late at my desk organizing materials last night."
+        },
+        "pinyin": "kě shàng yī wèi tóng shì lín shí cí zhí， tā liú xià de zhí wèi hái méi bǔ qí， wǒ zuó wǎn zài shū zhuō qián zhěng lǐ zī liào dào hěn wǎn。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "人手紧更要坚持原则立场，流程千万不能马虎，否则出现疏漏会受到严肃处分。",
+        "meaning": {
+          "vi": "Thiếu người càng phải giữ vững lập trường nguyên tắc, quy trình tuyệt đối không được qua loa, nếu để xảy ra sai sót sẽ bị xử lý kỷ luật nghiêm khắc.",
+          "en": "Being short-staffed makes it even more important to hold firm to your principles and never get sloppy, or mistakes could lead to serious disciplinary action."
+        },
+        "pinyin": "rén shǒu jǐn gèng yào jiān chí yuán zé lì chǎng， liú chéng qiān wàn bù néng mǎ hǔ， fǒu zé chū xiàn shū lòu huì shòu dào yán sù chǔ fèn。"
+      },
+      {
+        "speaker": "-",
+        "zh": "第二天早晨，安安站在讲台前反复朗读开场白，仔细核对每张桌上的发言稿和设备清单。",
+        "meaning": {
+          "vi": "Sáng hôm sau, An An đứng trước bục phát biểu đọc to nhiều lần lời mở đầu, cẩn thận đối chiếu bản phát biểu và danh sách thiết bị trên từng bàn.",
+          "en": "The next morning, An An stood before the podium reading the opening remarks aloud repeatedly and checking the scripts and equipment lists on every table."
+        },
+        "pinyin": "dì èr tiān zǎo chén， ān ān zhàn zài jiǎng tái qián fǎn fù lǎng dú kāi chǎng bái， zǐ xì hé duì měi zhāng zhuō shàng de fā yán gǎo hé shè bèi qīng dān。"
+      },
+      {
+        "speaker": "-",
+        "zh": "活动当天秩序井然，嘉宾与居民一致好评，安安也通过这场实战赢得了大家的信任。",
+        "meaning": {
+          "vi": "Ngày diễn ra sự kiện trật tự ngăn nắp, khách mời và cư dân đều khen ngợi, An An cũng qua trận thực chiến này mà giành được sự tin tưởng của mọi người.",
+          "en": "On event day everything ran smoothly, guests and residents gave unanimous praise, and An An earned everyone's trust through this real-world test."
+        },
+        "pinyin": "huó dòng dāng tiān zhì xù jǐng rán， jiā bīn yǔ jū mín yī zhì hǎo píng， ān ān yě tōng guò zhè chǎng shí zhàn yíng dé le dà jiā de xìn rèn。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Phân biệt '职务' (chức trách/chức vụ) và '职位' (vị trí tuyển dụng)",
+        "en": "Distinguishing '职务' (official duty/post) and '职位' (job position)"
+      },
+      "pattern": "担任 ＋ 职务 / 申请（补齐） ＋ 职位",
+      "example": {
+        "zh": "她担任这项新职务后认真履行职责。",
+        "meaning": {
+          "vi": "Sau khi đảm nhận chức vụ mới này, cô ấy nghiêm túc thực hiện trách nhiệm.",
+          "en": "After taking on this new post, she diligently fulfilled her duties."
+        },
+        "pinyin": "tā dān rèn zhè xiàng xīn zhí wù hòu rèn zhēn lǚ xíng zhí zé。"
+      },
+      "explanation": {
+        "vi": "'职务' nhấn mạnh chức trách, nhiệm vụ cụ thể được giao; còn '职位' nhấn mạnh vị trí biên chế hoặc chức danh công việc trong tổ chức.",
+        "en": "'职务' emphasizes specific assigned duties and responsibilities, while '职位' refers to an established seat or job opening in an organization."
+      },
+      "mistake": {
+        "vi": "Không dùng '辞职' cho việc nghỉ hưu đúng tuổi; '辞职' chỉ việc chủ động xin thôi việc.",
+        "en": "Do not use '辞职' for regular retirement; '辞职' specifically means voluntarily resigning from a job."
+      },
+      "tokens": [
+        "她",
+        "担任",
+        "这项",
+        "新",
+        "职务",
+        "后",
+        "认真",
+        "履行",
+        "职责"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Vì sao An An phải thức khuya sắp xếp tài liệu ở bàn làm việc?",
+          "en": "Why did An An stay up late organizing materials at his desk?"
+        },
+        "options": [
+          "上一位同事临时辞职",
+          "设备清单全部丢失",
+          "园区物业拒绝配合"
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": {
+          "vi": "Sáng hôm sau An An đã làm gì trước bục phát biểu?",
+          "en": "What did An An do before the podium the next morning?"
+        },
+        "options": [
+          "反复朗读开场白",
+          "提交辞职申请",
+          "申请延长考核"
+        ],
+        "evidence": 4
+      }
+    ],
+    "cloze": {
+      "zh": "无论工作多忙，我们都必须坚持公正的___，按规定完成每一步流程。",
+      "answer": "立场",
+      "distractors": [
+        "书桌",
+        "长寿"
+      ],
+      "explanation": {
+        "vi": "'坚持……立场' là cụm từ chuẩn mang nghĩa giữ vững lập trường, quan điểm công tâm.",
+        "en": "'坚持...立场' is the standard collocation meaning to hold firm to a fair standpoint."
+      }
+    },
+    "speaking": {
+      "vi": "Hãy kể lại trong 4–5 câu trải nghiệm chuẩn bị và tổ chức một hoạt động tập thể mà bạn từng tham gia.",
+      "en": "Describe in 4-5 sentences your experience preparing and organizing a group event you participated in."
+    },
+    "writing": {
+      "vi": "Viết một đoạn văn tối thiểu 120 chữ Hán về cách sắp xếp công việc và giữ tinh thần trách nhiệm khi thiếu nhân sự.",
+      "en": "Write a paragraph of at least 120 Chinese characters on organizing work and staying accountable when short-staffed."
+    },
+    "id": "sprout-hsk5-v1-06",
+    "prerequisite": "5",
+    "exerciseIds": [
+      "sprout-hsk5-v1-06-read-1",
+      "sprout-hsk5-v1-06-read-2",
+      "sprout-hsk5-v1-06-listen",
+      "sprout-hsk5-v1-06-cloze",
+      "sprout-hsk5-v1-06-order",
+      "sprout-hsk5-v1-06-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-06-word-hskpdf-5-0107-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0107-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0131-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0131-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0140-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0140-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0805-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0805-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0881-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0881-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1009-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1009-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1010-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1010-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1033-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1033-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1067-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-1067-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0092-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0092-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0378-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0378-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0431-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0431-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0459-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0459-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0468-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0468-r",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0705-m",
+      "sprout-hsk5-v1-06-word-hskpdf-5-0705-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-06-speaking",
+      "sprout-hsk5-v1-06-writing"
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "7",
+    "stage": 2,
+    "review": false,
+    "title": {
+      "vi": "Hội chợ văn hóa, hàng xóm và người dùng",
+      "en": "Cultural Fair, Neighbors, and Consumers"
+    },
+    "goal": {
+      "vi": "Kể chuyện tham quan triển lãm, giao lưu hàng xóm và chia sẻ cảm nhận với người tiêu dùng.",
+      "en": "Recount visiting an exposition, neighborly life, and sharing stories with consumers."
+    },
+    "wordIds": [
+      "hskpdf-5-0162",
+      "hskpdf-5-0167",
+      "hskpdf-5-0215",
+      "hskpdf-5-0221",
+      "hskpdf-5-0304",
+      "hskpdf-5-0476",
+      "hskpdf-5-0478",
+      "hskpdf-5-0552",
+      "hskpdf-5-0614",
+      "hskpdf-5-0619",
+      "hskpdf-5-0838",
+      "hskpdf-5-0869",
+      "hskpdf-5-0914",
+      "hskpdf-5-0045",
+      "hskpdf-5-0046"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "周末的国际文化博览会太热闹了，连我们社区的老邻居都带着儿女一起去逛，大伙儿聊得特别开心。",
+        "meaning": {
+          "vi": "Hội chợ triển lãm văn hóa quốc tế cuối tuần nhộn nhịp quá, ngay cả hàng xóm lâu năm ở khu mình cũng đưa con cái đi dạo cùng, mọi người trò chuyện rất vui.",
+          "en": "The weekend international cultural exposition was so lively; even long-time neighbors in our community brought their children along, and everyone chatted happily."
+        },
+        "pinyin": "zhōu mò de guó jì wén huà bó lǎn huì tài rè nào le， lián wǒ men shè qū de lǎo lín jū dōu dài zhe ér nǚ yī qǐ qù guàng， dà huǒ ér liáo dé tè bié kāi xīn。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "是啊！听说你家女儿正在恋爱，小伙子还挑了一对木雕小鸭子和一匹俊马送给她做礼物呢。",
+        "meaning": {
+          "vi": "Đúng vậy! Nghe nói con gái cậu đang hẹn hò, chàng trai còn chọn một đôi vịt gỗ điêu khắc và một chú ngựa đẹp tặng cô ấy làm quà nữa.",
+          "en": "Yes! I heard your daughter is in love, and her boyfriend even picked out a pair of carved wooden ducks and a handsome horse as gifts for her."
+        },
+        "pinyin": "shì a！ tīng shuō nǐ jiā nǚ ér zhèng zài liàn ài， xiǎo huǒ zǐ hái tiāo le yī duì mù diāo xiǎo yā zi hé yī pǐ jùn mǎ sòng gěi tā zuò lǐ wù ne。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "哈哈，展馆门口那只巨型木雕大象才抢镜，旁边还摆着几个扮鬼脸的民俗面具，吸引了不少群众拍照。",
+        "meaning": {
+          "vi": "Haha, chú voi gỗ khổng lồ trước cổng triển lãm mới thật hút mắt, bên cạnh còn bày mấy chiếc mặt nạ dân gian làm mặt quỷ tinh nghịch, thu hút đông đảo người dân chụp ảnh.",
+          "en": "Haha, the giant wooden elephant at the hall entrance really stole the show, with funny mischievous folk masks beside it that drew crowds to take photos."
+        },
+        "pinyin": "hā hā， zhǎn guǎn mén kǒu nà zhī jù xíng mù diāo dà xiàng cái qiǎng jìng， páng biān hái bǎi zhe jǐ gè bàn guǐ liǎn de mín sú miàn jù， xī yǐn le bù shǎo qún zhòng pāi zhào。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "我也在展台领了一堆文创手册，发现现在消费者和线上用户都很看重手作品背后的故事。",
+        "meaning": {
+          "vi": "Mình cũng nhận một đống sổ tay văn hóa sáng tạo ở quầy trưng bày, nhận ra người tiêu dùng và người dùng trực tuyến bây giờ rất coi trọng câu chuyện phía sau đồ thủ công.",
+          "en": "I also picked up a pile of creative culture brochures at the booth and noticed consumers and online users really value the stories behind handmade crafts."
+        },
+        "pinyin": "wǒ yě zài zhǎn tái lǐng le yī duī wén chuàng shǒu cè， fā xiàn xiàn zài xiāo fèi zhě hé xiàn shàng yòng hù dōu hěn kàn zhòng shǒu zuò pǐn bèi hòu de gù shì。"
+      },
+      {
+        "speaker": "-",
+        "zh": "回到家后，阿文立刻更新了自己的旅行博客，记录下博览会上那些充满人间温情的瞬间。",
+        "meaning": {
+          "vi": "Về đến nhà, A Văn lập tức cập nhật trang blog du lịch của mình, ghi lại những khoảnh khắc ấm áp tình người tại hội chợ triển lãm.",
+          "en": "After returning home, A Wen immediately updated his travel blog to record those moments full of human warmth from the exposition."
+        },
+        "pinyin": "huí dào jiā hòu， ā wén lì kè gēng xīn le zì jǐ de lǚ xíng bó kè， jì lù xià bó lǎn huì shàng nà xiē chōng mǎn rén jiān wēn qíng de shùn jiān。"
+      },
+      {
+        "speaker": "-",
+        "zh": "没过多久，评论区就挤满了热心网友的留言，大家纷纷相约明年再去逛展。",
+        "meaning": {
+          "vi": "Không lâu sau, mục bình luận đã đầy ắp tin nhắn của cư dân mạng nhiệt tình, mọi người rủ nhau năm sau lại đi tham quan triển lãm.",
+          "en": "Before long, the comment section filled with messages from enthusiastic readers, all making plans to visit the fair again next year."
+        },
+        "pinyin": "méi guò duō jiǔ， píng lùn qū jiù jǐ mǎn le rè xīn wǎng yǒu de liú yán， dà jiā fēn fēn xiāng yuē míng nián zài qù guàng zhǎn。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Từ chỉ đại từ khẩu ngữ '大伙儿' và lượng từ '匹 / 堆'",
+        "en": "Colloquial pronoun '大伙儿' and classifiers '匹 / 堆'"
+      },
+      "pattern": "大伙儿 ＋ 一起 ＋ V / 一 ＋ 匹（堆） ＋ N",
+      "example": {
+        "zh": "大伙儿在展馆里聊得非常开心。",
+        "meaning": {
+          "vi": "Mọi người trò chuyện vô cùng vui vẻ trong nhà triển lãm.",
+          "en": "Everyone chatted very happily inside the exhibition hall."
+        },
+        "pinyin": "dà huǒ ér zài zhǎn guǎn lǐ liáo dé fēi cháng kāi xīn。"
+      },
+      "explanation": {
+        "vi": "'大伙儿' là đại từ thân mật chỉ mọi người có mặt; '匹' dùng cho ngựa hoặc cuộn vải, còn '堆' chỉ một đống hoặc một nhóm vật tụ lại.",
+        "en": "'大伙儿' is a warm colloquial pronoun meaning everyone present; '匹' measures horses or bolts of cloth, while '堆' denotes a pile or heap of items."
+      },
+      "mistake": {
+        "vi": "Không dùng '匹' cho voi hay vịt; voi dùng '头/只', vịt dùng '只', còn ngựa mới dùng '匹'.",
+        "en": "Do not use '匹' for elephants or ducks; use '头/只' for elephants, '只' for ducks, and '匹' for horses."
+      },
+      "tokens": [
+        "大伙儿",
+        "在",
+        "展馆",
+        "里",
+        "聊得",
+        "非常",
+        "开心"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Trên quầy triển lãm có những tác phẩm gỗ nào được nhắc đến ở cổng và gian hàng?",
+          "en": "Which wooden pieces were mentioned in the gifts and at the hall entrance?"
+        },
+        "options": [
+          "木雕大象和木雕小鸭子",
+          "纯金骏马和石狮子",
+          "塑料面具和旧书桌"
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": {
+          "vi": "Về nhà xong, A Văn đã làm gì để chia sẻ trải nghiệm?",
+          "en": "What did A Wen do after returning home to share the experience?"
+        },
+        "options": [
+          "更新旅行博客",
+          "向银行申请贷款",
+          "朗读会议发言稿"
+        ],
+        "evidence": 4
+      }
+    ],
+    "cloze": {
+      "zh": "越来越多的___喜欢在购买手工艺品前先了解设计师的创作故事。",
+      "answer": "消费者",
+      "distractors": [
+        "大象",
+        "邻居"
+      ],
+      "explanation": {
+        "vi": "'消费者' (người tiêu dùng) phù hợp với hành động mua sản phẩm thủ công mỹ nghệ.",
+        "en": "'消费者' (consumer) matches the action of purchasing handicrafts."
+      }
+    },
+    "speaking": {
+      "vi": "Hãy nói 4–5 câu giới thiệu một hội chợ hoặc sự kiện cộng đồng mà bạn và hàng xóm từng tham gia.",
+      "en": "Speak 4-5 sentences introducing a fair or community event you and your neighbors attended."
+    },
+    "writing": {
+      "vi": "Viết một bài đăng blog tối thiểu 120 chữ Hán kể lại một buổi tham quan triển lãm thú vị và phản hồi của mọi người.",
+      "en": "Write a blog post of at least 120 Chinese characters recounting an engaging exhibition visit and everyone's reactions."
+    },
+    "id": "sprout-hsk5-v1-07",
+    "prerequisite": "6",
+    "exerciseIds": [
+      "sprout-hsk5-v1-07-read-1",
+      "sprout-hsk5-v1-07-read-2",
+      "sprout-hsk5-v1-07-listen",
+      "sprout-hsk5-v1-07-cloze",
+      "sprout-hsk5-v1-07-order",
+      "sprout-hsk5-v1-07-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-07-word-hskpdf-5-0162-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0162-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0167-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0167-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0215-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0215-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0221-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0221-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0304-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0304-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0476-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0476-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0478-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0478-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0552-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0552-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0614-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0614-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0619-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0619-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0838-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0838-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0869-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0869-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0914-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0914-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0045-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0045-r",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0046-m",
+      "sprout-hsk5-v1-07-word-hskpdf-5-0046-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-07-speaking",
+      "sprout-hsk5-v1-07-writing"
+    ]
+  },
+  {
+    "number": 8,
+    "slug": "8",
+    "stage": 2,
+    "review": false,
+    "title": {
+      "vi": "Học thuật, chi tiêu và tích lũy vốn quý",
+      "en": "Scholarship, Expenses, and Precious Capital"
+    },
+    "goal": {
+      "vi": "Nói về việc chọn môn học, khắc phục nền tảng yếu, quản lý chi tiêu và tích lũy tri thức.",
+      "en": "Talk about choosing electives, strengthening weak foundations, managing expenses, and building intellectual capital."
+    },
+    "wordIds": [
+      "hskpdf-5-0762",
+      "hskpdf-5-0862",
+      "hskpdf-5-0863",
+      "hskpdf-5-0864",
+      "hskpdf-5-0865",
+      "hskpdf-5-0976",
+      "hskpdf-5-0977",
+      "hskpdf-5-0981",
+      "hskpdf-5-0997",
+      "hskpdf-5-0998",
+      "hskpdf-5-1003",
+      "hskpdf-5-1053",
+      "hskpdf-5-1054",
+      "hskpdf-5-0049",
+      "hskpdf-5-0051"
+    ],
+    "lines": [
+      {
+        "speaker": "安安",
+        "zh": "林老师，我选修了天文课，但数理基础还比较薄弱，听说这门学科拿学位可不容易。",
+        "meaning": {
+          "vi": "Thầy Lâm ơi, em đăng ký môn tự chọn thiên văn học, nhưng nền tảng toán lý còn khá yếu, nghe nói ngành học này lấy học vị không hề dễ.",
+          "en": "Teacher Lin, I took astronomy as an elective, though my math and physics foundation is still quite weak, and I heard earning a degree in this discipline is tough."
+        },
+        "pinyin": "lín lǎo shī， wǒ xuǎn xiū le tiān wén kè， dàn shù lǐ jī chǔ hái bǐ jiào bó ruò， tīng shuō zhè mén xué kē ná xué wèi kě bù róng yì。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "别怕，老一辈学者当年条件更苦，照样不顾风雪坚持观测，才积累下珍贵的数据。",
+        "meaning": {
+          "vi": "Đừng sợ, các học giả thế hệ trước ngày xưa điều kiện còn vất vả hơn, vẫn bất chấp gió tuyết kiên trì quan trắc mới tích lũy được dữ liệu quý giá.",
+          "en": "Do not worry. Earlier scholars faced even harder conditions yet kept observing regardless of wind and snow to gather precious data."
+        },
+        "pinyin": "bié pà， lǎo yī bèi xué zhě dāng nián tiáo jiàn gèng kǔ， zhào yàng bù gù fēng xuě jiān chí guān cè， cái jī lěi xià zhēn guì de shù jù。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "您说得对。最近房租和教材都涨价了，我一边兼职挣钱，一边努力减少不必要的支出。",
+        "meaning": {
+          "vi": "Thầy nói đúng lắm. Dạo này tiền nhà và giáo trình đều tăng giá, em vừa làm thêm kiếm tiền vừa cố gắng giảm các khoản chi tiêu không cần thiết.",
+          "en": "You are right. Rent and textbooks both went up in price recently, so I work part-time to make money while cutting unnecessary expenses."
+        },
+        "pinyin": "nín shuō dé duì。 zuì jìn fáng zū hé jiào cái dōu zhǎng jià le， wǒ yī biān jiān zhí zhèng qián， yī biān nǔ lì jiǎn shǎo bù bì yào de zhī chū。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "靠自己勤工俭学挣来的每一分钱都很踏实，知识与眼界才是青年最核心的资本。",
+        "meaning": {
+          "vi": "Từng đồng tiền tự mình vừa học vừa làm kiếm được đều rất vững vàng, tri thức và tầm nhìn mới là nguồn vốn cốt lõi nhất của tuổi trẻ.",
+          "en": "Every cent you earn through work-study feels solid, and knowledge plus vision are a young person's most essential capital."
+        },
+        "pinyin": "kào zì jǐ qín gōng jiǎn xué zhèng lái de měi yī fēn qián dōu hěn tà shí， zhī shi yǔ yǎn jiè cái shì qīng nián zuì hé xīn de zī běn。"
+      },
+      {
+        "speaker": "-",
+        "zh": "安安在笔记本上认真记下老师的话，把每月花销和学习计划分成两栏仔细对照。",
+        "meaning": {
+          "vi": "An An ghi chép cẩn thận lời thầy vào sổ tay, chia khoản chi tiêu hàng tháng và kế hoạch học tập thành hai cột đối chiếu kỹ càng.",
+          "en": "An An carefully wrote down the teacher's words in a notebook, splitting monthly spending and study plans into two columns for review."
+        },
+        "pinyin": "ān ān zài bǐ jì běn shàng rèn zhēn jì xià lǎo shī de huà， bǎ měi yuè huā xiāo hé xué xí jì huà fēn chéng liǎng lán zǐ xì duì zhào。"
+      },
+      {
+        "speaker": "-",
+        "zh": "渐渐地，他的专业成绩见涨，还把整理好的课堂笔记当成自己最宝贵的精神资产。",
+        "meaning": {
+          "vi": "Dần dần, điểm số chuyên ngành của cậu tăng lên, cậu còn coi tập ghi chép trên lớp được hệ thống kỹ càng là tài sản tinh thần quý báu nhất của mình.",
+          "en": "Gradually, his major grades rose, and he treated his well-organized class notes as his most valuable intellectual asset."
+        },
+        "pinyin": "jiàn jiàn dì， tā de zhuān yè chéng jì jiàn zhǎng， hái bǎ zhěng lǐ hǎo de kè táng bǐ jì dàng chéng zì jǐ zuì bǎo guì de jīng shén zī chǎn。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Giới từ/Động từ '不顾' (Bất chấp, không màng tới)",
+        "en": "Verb '不顾' (Regardless of; in spite of)"
+      },
+      "pattern": "不顾 ＋ 名词/短语 ＋ 坚持 ＋ V",
+      "example": {
+        "zh": "前辈学者不顾严寒坚持完成观测任务。",
+        "meaning": {
+          "vi": "Các học giả tiền bối bất chấp giá rét kiên trì hoàn thành nhiệm vụ quan trắc.",
+          "en": "Senior scholars persisted in completing their observation tasks regardless of the severe cold."
+        },
+        "pinyin": "qián bèi xué zhě bù gù yán hán jiān chí wán chéng guān cè rèn wu。"
+      },
+      "explanation": {
+        "vi": "'不顾' biểu thị không để ý đến khó khăn, rủi ro hay phản đối để tiếp tục làm việc gì đó có chủ đích.",
+        "en": "'不顾' indicates paying no heed to hardship, risk, or opposition in order to press ahead with an action."
+      },
+      "mistake": {
+        "vi": "Sau '不顾' thường là danh từ hoặc cụm danh từ chỉ trở ngại ('不顾疲劳', '不顾风险'), không dùng như liên từ đứng một mình đầu câu.",
+        "en": "'不顾' takes a noun or noun phrase representing an obstacle ('不顾疲劳', '不顾风险') rather than standing alone as a clause-initial conjunction."
+      },
+      "tokens": [
+        "前辈",
+        "学者",
+        "不顾",
+        "严寒",
+        "坚持",
+        "完成",
+        "观测",
+        "任务"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Khi mới chọn môn thiên văn học, An An lo lắng điều gì?",
+          "en": "What worried An An when choosing the astronomy elective?"
+        },
+        "options": [
+          "数理基础比较薄弱",
+          "教材全部卖完了",
+          "老师不让兼职"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "Đối mặt với việc tiền nhà và giáo trình tăng giá, An An đã làm gì?",
+          "en": "How did An An respond to rising rent and textbook prices?"
+        },
+        "options": [
+          "兼职挣钱并减少支出",
+          "放弃选修课去打工",
+          "向同学借钱买书"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "青年时期积累下的专业知识与工作经验，将是你未来最___的资本。",
+      "answer": "珍贵",
+      "distractors": [
+        "薄弱",
+        "涨价"
+      ],
+      "explanation": {
+        "vi": "'珍贵' (quý giá) là tính từ phù hợp để bổ nghĩa cho '资本' (nguồn vốn).",
+        "en": "'珍贵' (precious) is the fitting adjective modifying '资本' (capital)."
+      }
+    },
+    "speaking": {
+      "vi": "Hãy nói 4–5 câu về một môn học khó mà bạn từng chọn và cách bạn cân bằng thời gian học với chi tiêu.",
+      "en": "Speak 4-5 sentences about a challenging subject you chose and how you balanced study time with expenses."
+    },
+    "writing": {
+      "vi": "Viết một đoạn văn tối thiểu 120 chữ Hán chia sẻ quan điểm của bạn về tri thức như một loại tài sản dài hạn.",
+      "en": "Write a paragraph of at least 120 Chinese characters sharing your view on knowledge as a long-term asset."
+    },
+    "id": "sprout-hsk5-v1-08",
+    "prerequisite": "7",
+    "exerciseIds": [
+      "sprout-hsk5-v1-08-read-1",
+      "sprout-hsk5-v1-08-read-2",
+      "sprout-hsk5-v1-08-listen",
+      "sprout-hsk5-v1-08-cloze",
+      "sprout-hsk5-v1-08-order",
+      "sprout-hsk5-v1-08-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-08-word-hskpdf-5-0762-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0762-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0862-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0862-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0863-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0863-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0864-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0864-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0865-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0865-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0976-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0976-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0977-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0977-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0981-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0981-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0997-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0997-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0998-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0998-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-1003-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-1003-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-1053-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-1053-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-1054-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-1054-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0049-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0049-r",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0051-m",
+      "sprout-hsk5-v1-08-word-hskpdf-5-0051-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-08-speaking",
+      "sprout-hsk5-v1-08-writing"
+    ]
+  },
+  {
+    "slug": "review-2",
+    "stage": 2,
+    "review": true,
+    "title": {
+      "vi": "Tổng kết chặng 2: Kinh tế, tổ chức và hợp tác",
+      "en": "Stage 2 Review: Economy, Organization, and Collaboration"
+    },
+    "goal": {
+      "vi": "Hệ thống hóa từ vựng kinh tế, quản lý công việc, giao tiếp cộng đồng và tư duy tích lũy dài hạn.",
+      "en": "Consolidate vocabulary across economics, work organization, community interaction, and long-term growth."
+    },
+    "wordIds": [],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "这学期咱们一边帮社区博览会主办单位做方案，一边核算业务成本与利润，收获真大。",
+        "meaning": {
+          "vi": "Học kỳ này chúng mình vừa giúp đơn vị chủ trì hội chợ triển lãm cộng đồng lên phương án, vừa hạch toán chi phí nghiệp vụ và lợi nhuận, thu hoạch thật lớn.",
+          "en": "This term we helped the community exposition host prepare plans while calculating operational costs and profits, gaining so much experience."
+        },
+        "pinyin": "zhè xué qī zán men yī biān bāng shè qū bó lǎn huì zhǔ bàn dān wèi zuò fāng àn， yī biān hé suàn yè wù chéng běn yǔ lì rùn， shōu huò zhēn dà。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "是呀，刚接手组织工作时我经验还比较薄弱，多亏大伙儿和邻居帮忙才顺利通过考核。",
+        "meaning": {
+          "vi": "Đúng vậy, lúc mới nhận công việc tổ chức kinh nghiệm của mình còn khá yếu, nhờ mọi người và hàng xóm giúp đỡ mới vượt qua đánh giá thuận lợi.",
+          "en": "Yes, when I first took over the organizing work my experience was weak, and thanks to everyone and our neighbors I passed the assessment smoothly."
+        },
+        "pinyin": "shì ya， gāng jiē shǒu zǔ zhī gōng zuò shí wǒ jīng yàn hái bǐ jiào bó ruò， duō kuī dà huǒ ér hé lín jū bāng máng cái shùn lì tōng guò kǎo hé。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "咱们不仅没有让支出超标，还听取消费者和用户的反馈，把产品定价调整得更合理了。",
+        "meaning": {
+          "vi": "Chúng mình không những không để chi tiêu vượt mức mà còn lắng nghe phản hồi của người tiêu dùng và người dùng để điều chỉnh giá sản phẩm hợp lý hơn.",
+          "en": "Not only did we keep expenses within budget, we also listened to consumers and users to adjust product pricing more reasonably."
+        },
+        "pinyin": "zán men bù jǐn méi yǒu ràng zhī chū chāo biāo， hái tīng qǔ xiāo fèi zhě hé yòng hù de fǎn kuì， bǎ chǎn pǐn dìng jià tiáo zhěng dé gèng hé lǐ le。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "你们能不顾辛苦、守住服务立场，这份珍贵的实践积累，就是未来发展最大的资本。",
+        "meaning": {
+          "vi": "Các em có thể bất chấp vất vả, giữ vững lập trường phục vụ, sự tích lũy thực tiễn quý giá này chính là nguồn vốn lớn nhất cho tương lai.",
+          "en": "Because you worked tirelessly regardless of hardship and upheld your service principles, this precious practical experience is your greatest capital for the future."
+        },
+        "pinyin": "nǐ men néng bù gù xīn kǔ、 shǒu zhù fú wù lì chǎng， zhè fèn zhēn guì de shí jiàn jī lěi， jiù shì wèi lái fā zhǎn zuì dà de zī běn。"
+      },
+      {
+        "speaker": "-",
+        "zh": "晚上回到书桌前，小禾把展会的前景分析写成博客，与更多关心行业的人交流。",
+        "meaning": {
+          "vi": "Buổi tối quay về bàn làm việc, Tiểu Hòa viết bài phân tích triển vọng của triển lãm thành blog để giao lưu với nhiều người quan tâm đến ngành hơn.",
+          "en": "Back at her desk that evening, Xiao He wrote an analysis of the fair's prospects into a blog post to share with others following the industry."
+        },
+        "pinyin": "wǎn shàng huí dào shū zhuō qián， xiǎo hé bǎ zhǎn huì de qián jǐng fēn xī xiě chéng bó kè， yǔ gèng duō guān xīn háng yè de rén jiāo liú。"
+      },
+      {
+        "speaker": "-",
+        "zh": "这场跨界合作让大家明白，扎实做事是赢得信任的前提，也能带来长远的价值回报。",
+        "meaning": {
+          "vi": "Cuộc hợp tác liên ngành này giúp mọi người hiểu rằng làm việc chắc chắn là tiền đề để giành được niềm tin và mang lại giá trị lâu dài.",
+          "en": "This cross-disciplinary collaboration showed everyone that solid work is the precondition for earning trust and brings lasting value."
+        },
+        "pinyin": "zhè chǎng kuà jiè hé zuò ràng dà jiā míng bái， zhā shi zuò shì shì yíng dé xìn rèn de qián tí， yě néng dài lái cháng yuǎn de jià zhí huí bào。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Liên kết câu '不仅……，还……' trong tổng kết dự án",
+        "en": "Coordinating '不仅..., 还...' in project summaries"
+      },
+      "pattern": "不仅 ＋ Clause A ＋ ，还 ＋ Clause B",
+      "example": {
+        "zh": "团队不仅控制了支出，还赢得了用户信任。",
+        "meaning": {
+          "vi": "Nhóm không chỉ kiểm soát được chi tiêu mà còn giành được sự tin tưởng của người dùng.",
+          "en": "The team not only controlled expenses, but also earned user trust."
+        },
+        "pinyin": "tuán duì bù jǐn kòng zhì le zhī chū， hái yíng dé le yòng hù xìn rèn。"
+      },
+      "explanation": {
+        "vi": "Dùng '不仅……，还……' để nối hai kết quả tăng tiến; khi cùng chủ ngữ, đặt chủ ngữ trước '不仅'.",
+        "en": "Use '不仅..., 还...' to connect two progressive achievements; when both clauses share a subject, place the subject before '不仅'."
+      },
+      "mistake": {
+        "vi": "Khi hai vế có cùng một chủ ngữ, tránh đặt chủ ngữ sau '不仅' ('不仅我们……' sẽ lệch cấu trúc nếu vế sau không đổi chủ ngữ).",
+        "en": "When both clauses share the same subject, avoid placing the subject after '不仅'."
+      },
+      "tokens": [
+        "团队",
+        "不仅",
+        "控制",
+        "了",
+        "支出",
+        "还",
+        "赢得",
+        "了",
+        "用户",
+        "信任"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Vì sao nhóm điều chỉnh được mức giá sản phẩm hợp lý hơn?",
+          "en": "Why was the team able to adjust product pricing more reasonably?"
+        },
+        "options": [
+          "听取消费者和用户的反馈",
+          "向银行申请大额贷款",
+          "减少了所有宣传活动"
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": {
+          "vi": "Theo thầy Lâm, đâu là nguồn vốn lớn nhất cho sự phát triển tương lai của nhóm?",
+          "en": "According to Teacher Lin, what is the team's greatest capital for future development?"
+        },
+        "options": [
+          "珍贵的实践积累",
+          "高昂的仓库押金",
+          "临时的博客流量"
+        ],
+        "evidence": 3
+      }
+    ],
+    "cloze": {
+      "zh": "认真调研市场并倾听客户声音，是提升产品竞争力的重要___。",
+      "answer": "前提",
+      "distractors": [
+        "处分",
+        "鸭子"
+      ],
+      "explanation": {
+        "vi": "'重要前提' nghĩa là tiền đề quan trọng, hợp ngữ cảnh phương pháp làm việc chuyên nghiệp.",
+        "en": "'重要前提' means an important precondition, fitting the professional workflow context."
+      }
+    },
+    "speaking": {
+      "vi": "Hãy tổng kết bằng 5–6 câu về một dự án nhóm bạn từng làm: chi phí, phân công tổ chức, khó khăn và bài học rút ra.",
+      "en": "Summarize a group project in 5-6 sentences covering costs, organization, challenges, and key takeaways."
+    },
+    "writing": {
+      "vi": "Viết một bài báo cáo ngắn tối thiểu 160 chữ Hán tổng kết quá trình tổ chức một sự kiện hoặc dự án kinh doanh nhỏ.",
+      "en": "Write a short report of at least 160 Chinese characters summarizing how you organized an event or small business project."
+    },
+    "number": null,
+    "id": "sprout-hsk5-v1-review-2",
+    "prerequisite": "8",
+    "exerciseIds": [
+      "sprout-hsk5-v1-review-2-read-1",
+      "sprout-hsk5-v1-review-2-read-2",
+      "sprout-hsk5-v1-review-2-listen",
+      "sprout-hsk5-v1-review-2-cloze"
+    ],
+    "vocabularyExerciseIds": [],
+    "taskIds": [
+      "sprout-hsk5-v1-review-2-speaking",
+      "sprout-hsk5-v1-review-2-writing"
+    ]
+  },
+  {
+    "number": 9,
+    "slug": "9",
+    "stage": 3,
+    "review": false,
+    "title": {
+      "vi": "Xuất bản số, truyền thông và thiết bị công nghệ",
+      "en": "Digital publishing, media, and tech gear"
+    },
+    "goal": {
+      "vi": "Trao đổi về quy trình biên tập, in ấn, xuất bản điện tử và xử lý sự cố phần cứng, phần mềm.",
+      "en": "Discuss editing, printing, digital publishing, and troubleshooting hardware and software."
+    },
+    "wordIds": [
+      "hskpdf-5-0035",
+      "hskpdf-5-0086",
+      "hskpdf-5-0122",
+      "hskpdf-5-0288",
+      "hskpdf-5-0472",
+      "hskpdf-5-0556",
+      "hskpdf-5-0907",
+      "hskpdf-5-0202",
+      "hskpdf-5-0203",
+      "hskpdf-5-0204",
+      "hskpdf-5-0279",
+      "hskpdf-5-0635",
+      "hskpdf-5-0710",
+      "hskpdf-5-0910",
+      "hskpdf-5-0052"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "阿文，排版软件总卡住，连鼠标也不太灵，这样对明天出版很不利。",
+        "meaning": {
+          "vi": "A Văn, phần mềm dàn trang cứ bị đơ suốt, ngay cả chuột máy tính cũng không nhạy lắm, thế này rất bất lợi cho việc xuất bản ngày mai.",
+          "en": "Awen, the layout software keeps freezing, and even the mouse is unresponsive; this is really unfavorable for tomorrow's publication."
+        },
+        "pinyin": "ā wén， pái bǎn ruǎn jiàn zǒng kǎ zhù， lián shǔ biāo yě bù tài líng， zhè yàng duì míng tiān chū bǎn hěn bù lì。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "我刚联络过编辑，他说老电脑硬件跟不上，旧电池也该换了，先用备用机吧。",
+        "meaning": {
+          "vi": "Tớ vừa liên lạc với biên tập viên rồi, anh ấy nói phần cứng máy cũ không theo kịp, pin cũ cũng nên thay rồi, mình dùng tạm máy dự phòng đi.",
+          "en": "I just contacted the editor; he said the old computer's hardware cannot keep up and the old battery needs replacing, so let us use the backup machine first."
+        },
+        "pinyin": "wǒ gāng lián luò guò biān jí， tā shuō lǎo diàn nǎo yìng jiàn gēn bù shàng， jiù diàn chí yě gāi huàn le， xiān yòng bèi yòng jī ba。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "好，我再去查询印刷厂的工艺要求，顺便把电子版的细节和对方沟通清楚。",
+        "meaning": {
+          "vi": "Được, tớ đi tra cứu lại yêu cầu kỹ thuật của xưởng in, tiện thể trao đổi rõ ràng với họ các chi tiết của bản điện tử.",
+          "en": "Okay, I will look up the printing plant's process requirements and clarify the digital edition details with them."
+        },
+        "pinyin": "hǎo， wǒ zài qù chá xún yìn shuā chǎng de gōng yì yāo qiú， shùn biàn bǎ diàn zǐ bǎn de xì jié hé duì fāng gōu tōng qīng chǔ。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "行，今晚我还想看科技频道的节目，顺便用智能电饭锅炖汤给大家加餐。",
+        "meaning": {
+          "vi": "Được đấy, tối nay tớ còn muốn xem chương trình trên kênh công nghệ, tiện thể dùng nồi cơm điện thông minh hầm canh cho mọi người ăn thêm.",
+          "en": "Sounds good; tonight I also want to watch the tech channel program and use the smart electric rice cooker to make soup for everyone's late snack."
+        },
+        "pinyin": "xíng， jīn wǎn wǒ hái xiǎng kàn kē jì pín dào de jié mù， shùn biàn yòng zhì néng diàn fàn guō dùn tāng gěi dà jiā jiā cān。"
+      },
+      {
+        "speaker": "-",
+        "zh": "面对出版前的突发状况，团队迅速沟通并升级硬件与软件，及时化解了不利局面。",
+        "meaning": {
+          "vi": "Trước sự cố bất ngờ sát giờ xuất bản, cả nhóm nhanh chóng trao đổi và nâng cấp phần cứng lẫn phần mềm, kịp thời hóa giải tình thế bất lợi.",
+          "en": "Facing an unexpected pre-publication issue, the team communicated quickly and upgraded both hardware and software, resolving the unfavorable situation in time."
+        },
+        "pinyin": "miàn duì chū bǎn qián de tū fā zhuàng kuàng， tuán duì xùn sù gōu tōng bìng shēng jí yìng jiàn yǔ ruǎn jiàn， jí shí huà jiě le bù lì jú miàn。"
+      },
+      {
+        "speaker": "-",
+        "zh": "传统印刷工艺与数字频道相辅相成，让读者能随时查询最新电子版内容。",
+        "meaning": {
+          "vi": "Kỹ thuật in ấn truyền thống và kênh số bổ trợ lẫn nhau, giúp độc giả có thể tra cứu nội dung bản điện tử mới nhất bất cứ lúc nào.",
+          "en": "Traditional printing craftsmanship and digital channels complement each other, allowing readers to look up the latest digital edition anytime."
+        },
+        "pinyin": "chuán tǒng yìn shuā gōng yì yǔ shù zì pín dào xiāng fǔ xiāng chéng， ràng dú zhě néng suí shí chá xún zuì xīn diàn zǐ bǎn nèi róng。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc nhấn mạnh: 连……也……",
+        "en": "Emphatic construction: lian ... ye ..."
+      },
+      "pattern": "连 ＋ 名词／小句 ＋ 也……",
+      "example": {
+        "zh": "排版软件总卡住，连鼠标也不太灵了。",
+        "meaning": {
+          "vi": "Phần mềm dàn trang cứ đơ suốt, đến cả chuột máy tính cũng không nhạy nữa rồi.",
+          "en": "The layout software keeps freezing; even the mouse is barely working anymore."
+        },
+        "pinyin": "pái bǎn ruǎn jiàn zǒng kǎ zhù， lián shǔ biāo yě bù tài líng le。"
+      },
+      "explanation": {
+        "vi": "Dùng 连……也／都…… để nhấn mạnh trường hợp cực đoan nhất, cho thấy ngay cả điều cơ bản hay ít ngờ tới nhất cũng chịu ảnh hưởng.",
+        "en": "Use lian ... ye/dou ... to highlight an extreme example, showing that even the most basic or unexpected item is affected."
+      },
+      "mistake": {
+        "vi": "Không lược bỏ 也 hoặc 都 ở vế sau khi đã dùng 连 ở trước.",
+        "en": "Do not omit ye or dou in the predicate after introducing a noun phrase with lian."
+      },
+      "tokens": [
+        "排版",
+        "软件",
+        "总",
+        "卡住",
+        "连",
+        "鼠标",
+        "也",
+        "不",
+        "太",
+        "灵",
+        "了"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Biên tập viên đề nghị dùng máy dự phòng vì lý do gì?",
+          "en": "Why did the editor suggest using the backup computer?"
+        },
+        "options": [
+          "老电脑硬件跟不上且旧电池该换了",
+          "印刷厂还没确认电子版的格式",
+          "科技频道今晚临时取消了直播"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "Tiểu Hòa dự định kiểm tra điều gì với xưởng in?",
+          "en": "What does Xiaohe plan to check with the printing plant?"
+        },
+        "options": [
+          "查询印刷工艺要求并沟通电子版细节",
+          "购买新的智能电饭锅和无线鼠标",
+          "联系编辑部申请推迟下期出版"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "这篇报道的内容还需要认真核对，才能正式___发行。",
+      "answer": "出版",
+      "distractors": [
+        "频道",
+        "电池"
+      ],
+      "explanation": {
+        "vi": "Bản tin cần kiểm tra kỹ trước khi chính thức xuất bản (出版) phát hành, không thể ghép với kênh hay pin.",
+        "en": "A report must be verified before it is officially published (chuban), whereas channel and battery do not fit."
+      }
+    },
+    "speaking": {
+      "vi": "Kể lại một lần thiết bị hoặc phần mềm của bạn gặp sự cố sát hạn chót và cách bạn liên lạc, xử lý vấn đề trong 4-5 câu.",
+      "en": "Describe a time your hardware or software failed right before a deadline and how you communicated to solve it in 4-5 sentences."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn khoảng 120 chữ Hán so sánh trải nghiệm đọc bản in truyền thống và bản điện tử hiện đại.",
+      "en": "Write a paragraph of about 120 Chinese characters comparing the reading experience of printed books and digital editions."
+    },
+    "id": "sprout-hsk5-v1-09",
+    "prerequisite": "8",
+    "exerciseIds": [
+      "sprout-hsk5-v1-09-read-1",
+      "sprout-hsk5-v1-09-read-2",
+      "sprout-hsk5-v1-09-listen",
+      "sprout-hsk5-v1-09-cloze",
+      "sprout-hsk5-v1-09-order",
+      "sprout-hsk5-v1-09-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-09-word-hskpdf-5-0035-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0035-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0086-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0086-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0122-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0122-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0288-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0288-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0472-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0472-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0556-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0556-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0907-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0907-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0202-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0202-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0203-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0203-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0204-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0204-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0279-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0279-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0635-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0635-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0710-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0710-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0910-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0910-r",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0052-m",
+      "sprout-hsk5-v1-09-word-hskpdf-5-0052-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-09-speaking",
+      "sprout-hsk5-v1-09-writing"
+    ]
+  },
+  {
+    "number": 10,
+    "slug": "10",
+    "stage": 3,
+    "review": false,
+    "title": {
+      "vi": "Phân tích dữ liệu, đề tài nghiên cứu và tư duy logic",
+      "en": "Data analysis, research topics, and logical thinking"
+    },
+    "goal": {
+      "vi": "Biết cách phân tách vấn đề nghiên cứu, đánh giá chỉ tiêu bằng dữ liệu khách quan và tránh suy đoán chủ quan.",
+      "en": "Break down research problems, evaluate metrics with objective data, and avoid subjective bias."
+    },
+    "wordIds": [
+      "hskpdf-5-0238",
+      "hskpdf-5-0241",
+      "hskpdf-5-0445",
+      "hskpdf-5-0450",
+      "hskpdf-5-0487",
+      "hskpdf-5-0527",
+      "hskpdf-5-0563",
+      "hskpdf-5-0875",
+      "hskpdf-5-1013",
+      "hskpdf-5-1035",
+      "hskpdf-5-0053",
+      "hskpdf-5-0055",
+      "hskpdf-5-0056",
+      "hskpdf-5-0057",
+      "hskpdf-5-0058"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "林老师，这份年度研究课题的数据库太庞大了，我分析半天还没理出逻辑。",
+        "meaning": {
+          "vi": "Thưa thầy Lâm, cơ sở dữ liệu của đề tài nghiên cứu thường niên này đồ sộ quá, em phân tích mãi mà vẫn chưa rút ra được logic.",
+          "en": "Teacher Lin, the database for this annual research topic is huge; I have analyzed it for ages and still cannot work out the logic."
+        },
+        "pinyin": "lín lǎo shī， zhè fèn nián dù yán jiū kè tí de shù jù kù tài páng dà le， wǒ fēn xī bàn tiān hái méi lǐ chū luó ji。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "先别不耐烦，做科研本就不易，把大问题分解成几个小指标再逐一评估。",
+        "meaning": {
+          "vi": "Đừng sốt ruột vội, làm nghiên cứu vốn chẳng dễ dàng, hãy phân tách vấn đề lớn thành vài chỉ tiêu nhỏ rồi đánh giá từng mục một.",
+          "en": "Do not lose patience; research is never easy—break the big problem down into smaller metrics and evaluate them one by one."
+        },
+        "pinyin": "xiān bié bù nài fán， zuò kē yán běn jiù bù yì， bǎ dà wèn tí fēn jiě chéng jǐ gè xiǎo zhǐ biāo zài zhú yī píng gū。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "明白！以前我不曾注意样本偏差，光凭主观印象下结论，结果差了很多。",
+        "meaning": {
+          "vi": "Em hiểu rồi! Trước đây em chưa từng để ý đến sai lệch mẫu, cứ dựa vào ấn tượng chủ quan mà kết luận nên kết quả sai lệch nhiều.",
+          "en": "Got it! Before, I had never paid attention to sample bias and drew conclusions from subjective impressions, which threw the results way off."
+        },
+        "pinyin": "míng bái！ yǐ qián wǒ bù céng zhù yì yàng běn piān chā， guāng píng zhǔ guān yìn xiàng xià jié lùn， jié guǒ chà le hěn duō。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "对，研究所还为调查团队发放了交通补贴，并给了受访者一点时间补偿。",
+        "meaning": {
+          "vi": "Đúng vậy, viện nghiên cứu còn cấp phụ cấp đi lại cho nhóm khảo sát và gửi chút bù đắp thời gian cho người tham gia phỏng vấn.",
+          "en": "Right, the research institute also provided a travel allowance for the survey team and a small time compensation for interviewees."
+        },
+        "pinyin": "duì， yán jiū suǒ hái wèi diào chá tuán duì fā fàng le jiāo tōng bǔ tiē， bìng gěi le shòu fǎng zhě yī diǎn shí jiān bǔ cháng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "在研究所的年度评估中，小禾学会了先分解任务再分析数据，逻辑比从前严谨多了。",
+        "meaning": {
+          "vi": "Trong kỳ đánh giá thường niên của viện nghiên cứu, Tiểu Hòa đã học được cách phân tách nhiệm vụ trước rồi mới phân tích dữ liệu, lập luận chặt chẽ hơn trước nhiều.",
+          "en": "During the institute's annual evaluation, Xiaohe learned to break down tasks before analyzing data, making her reasoning far more rigorous."
+        },
+        "pinyin": "zài yán jiū suǒ de nián dù píng gū zhōng， xiǎo hé xué huì le xiān fēn jiě rèn wu zài fēn xī shù jù， luó ji bǐ cóng qián yán jǐn duō le。"
+      },
+      {
+        "speaker": "-",
+        "zh": "科学课题从来不易，既要靠完整的数据库支撑，也绝不能掺杂过多主观猜测。",
+        "meaning": {
+          "vi": "Đề tài khoa học xưa nay vốn không dễ, vừa phải dựa vào cơ sở dữ liệu đầy đủ hỗ trợ, vừa tuyệt đối không được lẫn quá nhiều suy đoán chủ quan.",
+          "en": "Scientific projects are never simple; they require solid database support and must never be clouded by excessive subjective guesswork."
+        },
+        "pinyin": "kē xué kè tí cóng lái bù yì， jì yào kào wán zhěng de shù jù kù zhī chēng， yě jué bù néng chān zá guò duō zhǔ guān cāi cè。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Phó từ khẳng định bản chất: 本就……",
+        "en": "Adverbial emphasis: benjiu ..."
+      },
+      "pattern": "主语 ＋ 本就 ＋ 形容词／动词",
+      "example": {
+        "zh": "做科研本就不易，需要保持耐心。",
+        "meaning": {
+          "vi": "Làm nghiên cứu khoa học vốn dĩ không dễ dàng, cần phải giữ sự kiên nhẫn.",
+          "en": "Doing scientific research is inherently not easy and requires patience."
+        },
+        "pinyin": "zuò kē yán běn jiù bù yì， xū yào bǎo chí nài xīn。"
+      },
+      "explanation": {
+        "vi": "本就 mang nghĩa vốn dĩ đã như vậy, dùng để nhấn mạnh tính chất tự nhiên hoặc lẽ đương nhiên của sự việc trước khi đưa ra lời khuyên.",
+        "en": "Benjiu means inherently or from the outset, used to emphasize the natural state of a situation before offering advice."
+      },
+      "mistake": {
+        "vi": "Tránh đặt 本就 sau từ phủ định 不 (nói 本就不易, không nói 不本就易).",
+        "en": "Do not place benjiu after bu; put benjiu before the negative marker, as in benjiu buyi."
+      },
+      "tokens": [
+        "做",
+        "科研",
+        "本",
+        "就",
+        "不易",
+        "需要",
+        "保持",
+        "耐心"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Thầy Lâm khuyên Tiểu Hòa xử lý cơ sở dữ liệu khổng lồ bằng cách nào?",
+          "en": "How did Teacher Lin advise Xiaohe to handle the huge database?"
+        },
+        "options": [
+          "把大问题分解成小指标逐一评估",
+          "直接凭主观经验写出研究结论",
+          "向研究所申请更多年度经费补贴"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "Viện nghiên cứu đã hỗ trợ nhóm khảo sát và người được phỏng vấn những gì?",
+          "en": "What support did the research institute provide to the survey team and interviewees?"
+        },
+        "options": [
+          "发放交通补贴并给受访者时间补偿",
+          "免费开放所有软件和硬件实验室",
+          "提前公布年度考核的全部核心指标"
+        ],
+        "evidence": 3
+      }
+    ],
+    "cloze": {
+      "zh": "这份报告只靠个人猜测，观点太___，缺乏可靠的数据支持。",
+      "answer": "主观",
+      "distractors": [
+        "年度",
+        "补贴"
+      ],
+      "explanation": {
+        "vi": "Báo cáo chỉ dựa vào suy đoán cá nhân nên quan điểm quá chủ quan (主观), không hợp với chữ hằng năm hay trợ cấp.",
+        "en": "A report relying on personal guesses is too subjective (zhuguan), unlike annual or subsidy."
+      }
+    },
+    "speaking": {
+      "vi": "Chia sẻ cách bạn lập kế hoạch và phân nhỏ một đề tài học tập hoặc công việc phức tạp để đánh giá tiến độ.",
+      "en": "Share how you plan and break down a complex study or work project to evaluate progress."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn khoảng 120 chữ Hán bàn về tầm quan trọng của tư duy logic và dữ liệu khách quan khi đánh giá một vấn đề.",
+      "en": "Write a paragraph of about 120 Chinese characters on the importance of logical thinking and objective data when evaluating an issue."
+    },
+    "id": "sprout-hsk5-v1-10",
+    "prerequisite": "9",
+    "exerciseIds": [
+      "sprout-hsk5-v1-10-read-1",
+      "sprout-hsk5-v1-10-read-2",
+      "sprout-hsk5-v1-10-listen",
+      "sprout-hsk5-v1-10-cloze",
+      "sprout-hsk5-v1-10-order",
+      "sprout-hsk5-v1-10-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-10-word-hskpdf-5-0238-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0238-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0241-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0241-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0445-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0445-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0450-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0450-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0487-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0487-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0527-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0527-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0563-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0563-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0875-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0875-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-1013-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-1013-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-1035-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-1035-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0053-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0053-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0055-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0055-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0056-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0056-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0057-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0057-r",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0058-m",
+      "sprout-hsk5-v1-10-word-hskpdf-5-0058-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-10-speaking",
+      "sprout-hsk5-v1-10-writing"
+    ]
+  },
+  {
+    "number": 11,
+    "slug": "11",
+    "stage": 3,
+    "review": false,
+    "title": {
+      "vi": "Ứng phó sự cố, cập nhật hệ thống và thay đổi",
+      "en": "Handling glitches, system updates, and changes"
+    },
+    "goal": {
+      "vi": "Mô tả quá trình phát hiện lỗi kỹ thuật, tự tay tháo lắp, cập nhật và thích nghi với biến động công việc.",
+      "en": "Describe spotting technical glitches, fixing gear hands-on, updating systems, and adapting to plan changes."
+    },
+    "wordIds": [
+      "hskpdf-5-0005",
+      "hskpdf-5-0036",
+      "hskpdf-5-0054",
+      "hskpdf-5-0159",
+      "hskpdf-5-0174",
+      "hskpdf-5-0208",
+      "hskpdf-5-0259",
+      "hskpdf-5-0270",
+      "hskpdf-5-0271",
+      "hskpdf-5-0277",
+      "hskpdf-5-0278",
+      "hskpdf-5-0313",
+      "hskpdf-5-0365",
+      "hskpdf-5-0419",
+      "hskpdf-5-0455"
+    ],
+    "lines": [
+      {
+        "speaker": "安安",
+        "zh": "真不幸，系统突然更新后一直受网络干扰，害我整晚被这个故障困扰。",
+        "meaning": {
+          "vi": "Thật không may, sau khi hệ thống đột ngột cập nhật thì cứ bị nhiễu mạng suốt, hại tớ cả tối cứ bứt rứt vì lỗi này.",
+          "en": "How unfortunate—after the sudden system update, network interference kept troubling me with this glitch all night."
+        },
+        "pinyin": "zhēn bù xìng， xì tǒng tū rán gēng xīn hòu yī zhí shòu wǎng luò gān rǎo， hài wǒ zhěng wǎn bèi zhè ge gù zhàng kùn rǎo。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "别急，先拔掉电源重启，再更换旧网线。这事我来动手搞定，免得耽误进度。",
+        "meaning": {
+          "vi": "Đừng vội, rút nguồn điện khởi động lại trước rồi thay dây mạng cũ. Việc này để tớ tự tay xử lý cho xong, kẻo lỡ tiến độ.",
+          "en": "Do not worry; unplug the power to restart first, then replace the old network cable. I will handle this myself so we do not delay progress."
+        },
+        "pinyin": "bié jí， xiān bá diào diàn yuán chóng qǐ， zài gēng huàn jiù wǎng xiàn。 zhè shì wǒ lái dòng shǒu gǎo dìng， miǎn de dān wù jìn dù。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "最近代理商的供货计划也有变动，连带实验用的加热设备都得重新调试。",
+        "meaning": {
+          "vi": "Gần đây kế hoạch cung ứng của bên đại lý cũng có biến động, kéo theo thiết bị gia nhiệt dùng trong thí nghiệm cũng phải hiệu chỉnh lại.",
+          "en": "Lately the agent's supply schedule has also changed, so even the lab's heating equipment has to be recalibrated."
+        },
+        "pinyin": "zuì jìn dài lǐ shāng de gòng huò jì huà yě yǒu biàn dòng， lián dài shí yàn yòng de jiā rè shè bèi dōu dé chóng xīn tiáo shì。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "我看你刚才那几个检查举动很有经验。大胆试新方案吧，搞好测试就不怕了。",
+        "meaning": {
+          "vi": "Tớ thấy mấy động tác kiểm tra lúc nãy của cậu rất có kinh nghiệm. Cứ mạnh dạn thử phương án mới đi, làm tốt khâu thử nghiệm là không sợ nữa.",
+          "en": "Those inspection moves you made just now looked very experienced. Be bold and try the new plan; once the test is done well, there is nothing to worry about."
+        },
+        "pinyin": "wǒ kàn nǐ gāng cái nà jǐ gè jiǎn chá jǔ dòng hěn yǒu jīng yàn。 dà dàn shì xīn fāng àn ba， gǎo hǎo cè shì jiù bù pà le。"
+      },
+      {
+        "speaker": "-",
+        "zh": "面对设备更新和供应变动带来的困扰，安安不再慌张，而是冷静地动手排除干扰。",
+        "meaning": {
+          "vi": "Trước những phiền toái do cập nhật thiết bị và biến động nguồn cung mang lại, An An không còn hoảng hốt nữa mà bình tĩnh bắt tay loại bỏ nhiễu.",
+          "en": "Facing the trouble caused by device updates and supply changes, Anan stopped panicking and calmly set about removing the interference."
+        },
+        "pinyin": "miàn duì shè bèi gēng xīn hé gōng yìng biàn dòng dài lái de kùn rǎo， ān ān bù zài huāng zhāng， ér shì lěng jìng dì dòng shǒu pái chú gān rǎo。"
+      },
+      {
+        "speaker": "-",
+        "zh": "看似大胆的更换举动背后，其实是对细节的反复确认，最终才把难题顺利搞好。",
+        "meaning": {
+          "vi": "Đằng sau hành động thay thế tưởng chừng táo bạo ấy thực ra là sự kiểm chứng chi tiết nhiều lần, nhờ vậy mới xử lý ổn thỏa được bài toán khó.",
+          "en": "Behind the seemingly bold replacement move lay repeated checks of every detail, which ultimately solved the difficult issue smoothly."
+        },
+        "pinyin": "kàn sì dà dàn de gēng huàn jǔ dòng bèi hòu， qí shí shì duì xì jié de fǎn fù què rèn， zuì zhōng cái bǎ nán tí shùn lì gǎo hǎo。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Câu mục đích phòng tránh: ……，免得……",
+        "en": "Preventive clause: ..., miande ..."
+      },
+      "pattern": "动作／措施，免得 ＋ 不好的结果",
+      "example": {
+        "zh": "先拔掉电源再更换网线，免得发生故障。",
+        "meaning": {
+          "vi": "Rút nguồn điện trước rồi mới thay dây mạng, tránh để xảy ra sự cố.",
+          "en": "Unplug the power before replacing the network cable so as to avoid a malfunction."
+        },
+        "pinyin": "xiān bá diào diàn yuán zài gēng huàn wǎng xiàn， miǎn de fā shēng gù zhàng。"
+      },
+      "explanation": {
+        "vi": "免得 đứng đầu vế sau để nêu kết quả xấu muốn phòng tránh bằng hành động ở vế trước, tương đương kẻo, tránh cho.",
+        "en": "Miande introduces an undesirable outcome at the start of the second clause that the first action aims to prevent."
+      },
+      "mistake": {
+        "vi": "Không dùng câu mệnh lệnh trực tiếp sau 免得; sau 免得 là kết quả tiêu cực có thể xảy ra.",
+        "en": "Do not place a direct command after miande; follow it with the unwanted consequence being avoided."
+      },
+      "tokens": [
+        "先",
+        "拔",
+        "掉",
+        "电源",
+        "再",
+        "更换",
+        "网线",
+        "免得",
+        "发生",
+        "故障"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Vì sao An An bị làm phiền suốt cả tối?",
+          "en": "Why was Anan troubled all night?"
+        },
+        "options": [
+          "系统更新后一直受到网络干扰",
+          "代理商突然取消了全部订单",
+          "实验室的加热设备彻底损坏了"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "Ngoài lỗi mạng, công việc còn gặp biến động gì khác?",
+          "en": "Besides the network glitch, what other change affected their work?"
+        },
+        "options": [
+          "代理商的供货计划发生变动",
+          "办公室临时更换了新地址",
+          "旧电池在测试中突然没电了"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "这台老机器噪音太大，最近一直___着周围的同事。",
+      "answer": "困扰",
+      "distractors": [
+        "加热",
+        "代理"
+      ],
+      "explanation": {
+        "vi": "Tiếng ồn của máy cũ quấy rầy, làm phiền (困扰) đồng nghiệp xung quanh; làm nóng hay đại lý không hợp ngữ cảnh.",
+        "en": "The loud noise from the old machine keeps troubling (kunrao) nearby colleagues; heating and agent do not fit."
+      }
+    },
+    "speaking": {
+      "vi": "Kể lại cách bạn từng tự tay sửa một món đồ hoặc ứng phó với thay đổi kế hoạch đột xuất trong 4-5 câu.",
+      "en": "Describe how you fixed something hands-on or adapted to a sudden schedule change in 4-5 sentences."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn khoảng 120 chữ Hán kể về một lần bạn mạnh dạn thay đổi cách làm để giải quyết rắc rối kỹ thuật hoặc công việc.",
+      "en": "Write a paragraph of about 120 Chinese characters about a time you boldly changed your approach to resolve a technical or work issue."
+    },
+    "id": "sprout-hsk5-v1-11",
+    "prerequisite": "10",
+    "exerciseIds": [
+      "sprout-hsk5-v1-11-read-1",
+      "sprout-hsk5-v1-11-read-2",
+      "sprout-hsk5-v1-11-listen",
+      "sprout-hsk5-v1-11-cloze",
+      "sprout-hsk5-v1-11-order",
+      "sprout-hsk5-v1-11-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-11-word-hskpdf-5-0005-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0005-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0036-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0036-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0054-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0054-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0159-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0159-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0174-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0174-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0208-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0208-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0259-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0259-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0270-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0270-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0271-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0271-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0277-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0277-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0278-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0278-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0313-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0313-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0365-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0365-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0419-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0419-r",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0455-m",
+      "sprout-hsk5-v1-11-word-hskpdf-5-0455-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-11-speaking",
+      "sprout-hsk5-v1-11-writing"
+    ]
+  },
+  {
+    "number": 12,
+    "slug": "12",
+    "stage": 3,
+    "review": false,
+    "title": {
+      "vi": "Tư duy phản biện, quy tắc và đánh giá thông tin",
+      "en": "Critical thinking, standards, and evaluating media"
+    },
+    "goal": {
+      "vi": "Thảo luận về nội dung do công nghệ tạo ra, nhận diện thông tin xấu hại và giữ thói quen kiểm chứng.",
+      "en": "Discuss AI-generated content, identify harmful information, and maintain verification habits."
+    },
+    "wordIds": [
+      "hskpdf-5-0482",
+      "hskpdf-5-0673",
+      "hskpdf-5-0688",
+      "hskpdf-5-0689",
+      "hskpdf-5-0735",
+      "hskpdf-5-0781",
+      "hskpdf-5-0783",
+      "hskpdf-5-0784",
+      "hskpdf-5-0797",
+      "hskpdf-5-0059",
+      "hskpdf-5-0060",
+      "hskpdf-5-0061",
+      "hskpdf-5-0062",
+      "hskpdf-5-0063",
+      "hskpdf-5-0064"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "林老师，现在人工智能一键就能生成文章，效率高得不得了，不过也令人担心。",
+        "meaning": {
+          "vi": "Thưa thầy Lâm, hiện nay trí tuệ nhân tạo chỉ một bấm là tạo ra bài viết, hiệu suất cao cực kỳ, nhưng cũng khiến người ta lo lắng.",
+          "en": "Teacher Lin, AI can now generate articles in one click with sky-high efficiency, yet it also causes concern."
+        },
+        "pinyin": "lín lǎo shī， xiàn zài rén gōng zhì néng yī jiàn jiù néng shēng chéng wén zhāng， xiào lǜ gāo dé bù dé liǎo， bù guò yě lìng rén dān xīn。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "确实，如果不加辨别，不良信息就会损害公众信任，我们在使用时不能不谨慎。",
+        "meaning": {
+          "vi": "Quả thực vậy, nếu không phân biệt kỹ thì thông tin xấu hại sẽ làm tổn hại lòng tin của công chúng, khi sử dụng chúng ta không thể không thận trọng.",
+          "en": "Indeed; without careful screening, harmful information damages public trust, so we cannot but be cautious when using it."
+        },
+        "pinyin": "què shí， rú guǒ bù jiā biàn bié， bù liáng xìn xī jiù huì sǔn hài gōng zhòng xìn rèn， wǒ men zài shǐ yòng shí bù néng bù jǐn shèn。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "没错，到目前为止，大家还是以人工核查为主，写稿时不免还要反复查证事实。",
+        "meaning": {
+          "vi": "Đúng thế, cho đến hiện nay mọi người vẫn lấy kiểm tra thủ công làm chính, khi viết bài khó tránh khỏi phải xác minh sự thật nhiều lần.",
+          "en": "True; up until now everyone still relies mainly on manual checks, and when writing drafts it is inevitable to verify facts repeatedly."
+        },
+        "pinyin": "méi cuò， dào mù qián wéi zhǐ， dà jiā hái shì yǐ rén gōng hé chá wéi zhǔ， xiě gǎo shí bù miǎn hái yào fǎn fù chá zhèng shì shí。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "你做得非常扎实！刚才你示范怎么核实来源，使得新同事少走了不少弯路。",
+        "meaning": {
+          "vi": "Em làm rất chắc chắn! Lúc nãy em làm mẫu cách xác minh nguồn tin khiến các đồng nghiệp mới đỡ đi đường vòng bao nhiêu.",
+          "en": "Your work is very solid! Demonstrating how to verify sources just now saved our new colleagues from many detours."
+        },
+        "pinyin": "nǐ zuò dé fēi cháng zhā shi！ gāng cái nǐ shì fàn zěn me hé shí lái yuán， shǐ de xīn tóng shì shǎo zǒu le bù shǎo wān lù。"
+      },
+      {
+        "speaker": "-",
+        "zh": "小禾笑着摆手说不敢当，随即握紧手中的笔，又针对几处令人为难的细节展开讨论。",
+        "meaning": {
+          "vi": "Tiểu Hòa cười xua tay nói không dám nhận, rồi nắm chặt cây bút trên tay, tiếp tục thảo luận về vài chi tiết khiến mọi người khó xử.",
+          "en": "Xiaohe smiled and waved modestly, saying she did not deserve the praise, then gripped her pen and resumed discussing a few tricky details."
+        },
+        "pinyin": "xiǎo hé xiào zhe bǎi shǒu shuō bù gǎn dāng， suí jí wò jǐn shǒu zhōng de bǐ， yòu zhēn duì jǐ chù lìng rén wéi nán de xì jié zhǎn kāi tǎo lùn。"
+      },
+      {
+        "speaker": "-",
+        "zh": "技术不时更新换代，但只要坚持以独立思考为主，就不会被虚假信息损害判断力。",
+        "meaning": {
+          "vi": "Công nghệ thỉnh thoảng lại đổi mới thế hệ, nhưng chỉ cần kiên trì lấy tư duy độc lập làm chính thì sẽ không bị tin giả làm tổn hại khả năng phán đoán.",
+          "en": "Technology keeps evolving from time to time, yet as long as we prioritize independent thinking, false claims will not impair our judgment."
+        },
+        "pinyin": "jì shù bù shí gēng xīn huàn dài， dàn zhǐ yào jiān chí yǐ dú lì sī kǎo wéi zhǔ， jiù bù huì bèi xū jiǎ xìn xī sǔn hài pàn duàn lì。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc xác định trọng tâm: 以……为主",
+        "en": "Focus frame: yi ... weizhu"
+      },
+      "pattern": "主语 ＋ 以 ＋ 名词／动词短语 ＋ 为主",
+      "example": {
+        "zh": "到目前为止，我们核实信息还是以人工查证为主。",
+        "meaning": {
+          "vi": "Cho đến hiện tại, việc xác minh thông tin của chúng tôi vẫn lấy kiểm chứng thủ công làm chính.",
+          "en": "Up to now, our information verification still relies mainly on manual fact-checking."
+        },
+        "pinyin": "dào mù qián wéi zhǐ， wǒ men hé shí xìn xī hái shì yǐ rén gōng chá zhèng wéi zhǔ。"
+      },
+      "explanation": {
+        "vi": "以……为主 dùng để nêu phương thức, nội dung hoặc nguyên tắc đóng vai trò chủ đạo trong một hoạt động.",
+        "en": "Yi ... weizhu indicates the primary method, component, or principle of an activity."
+      },
+      "mistake": {
+        "vi": "Không quên chữ 以 ở trước thành phần trọng tâm (phải nói 以人工为主, không nói 人工为主 mà thiếu 以 khi đứng làm vị ngữ).",
+        "en": "Do not drop yi before the main element when forming the full predicate frame yi ... weizhu."
+      },
+      "tokens": [
+        "到",
+        "目前",
+        "为止",
+        "我们",
+        "核实",
+        "信息",
+        "还是",
+        "以",
+        "人工",
+        "查证",
+        "为主"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Theo thầy Lâm, vì sao mọi người phải thận trọng với nội dung công nghệ tạo ra?",
+          "en": "Why does Teacher Lin say people must be cautious with generated content?"
+        },
+        "options": [
+          "不良信息如果不加辨别会损害公众信任",
+          "生成文章的速度太慢影响正常出版",
+          "到目前为止人工查证费用实在太高"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "Tiểu Hòa đã giúp các đồng nghiệp mới bằng cách nào?",
+          "en": "How did Xiaohe help the new colleagues?"
+        },
+        "options": [
+          "示范如何核实信息来源",
+          "帮大家生成了全部新闻初稿",
+          "建议大家停止使用所有办公软件"
+        ],
+        "evidence": 3
+      }
+    ],
+    "cloze": {
+      "zh": "面对网络上的各种消息，我们___保持清醒的判断。",
+      "answer": "不能不",
+      "distractors": [
+        "不敢当",
+        "不得了"
+      ],
+      "explanation": {
+        "vi": "Trước muôn vàn tin tức trên mạng, chúng ta không thể không (不能不) giữ sự phán đoán tỉnh táo.",
+        "en": "Facing all kinds of online news, we cannot but (bunengbu) maintain clear judgment."
+      }
+    },
+    "speaking": {
+      "vi": "Nêu quan điểm của bạn về việc dùng công cụ tạo nội dung tự động và cách kiểm chứng tin tức trong 4-5 câu.",
+      "en": "Share your view on using automated content generation tools and how to verify news in 4-5 sentences."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn khoảng 120 chữ Hán trình bày thói quen giúp bạn đánh giá độ tin cậy của thông tin trên mạng xã hội.",
+      "en": "Write a paragraph of about 120 Chinese characters explaining habits that help you judge the reliability of social media information."
+    },
+    "id": "sprout-hsk5-v1-12",
+    "prerequisite": "11",
+    "exerciseIds": [
+      "sprout-hsk5-v1-12-read-1",
+      "sprout-hsk5-v1-12-read-2",
+      "sprout-hsk5-v1-12-listen",
+      "sprout-hsk5-v1-12-cloze",
+      "sprout-hsk5-v1-12-order",
+      "sprout-hsk5-v1-12-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-12-word-hskpdf-5-0482-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0482-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0673-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0673-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0688-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0688-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0689-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0689-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0735-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0735-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0781-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0781-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0783-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0783-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0784-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0784-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0797-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0797-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0059-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0059-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0060-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0060-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0061-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0061-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0062-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0062-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0063-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0063-r",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0064-m",
+      "sprout-hsk5-v1-12-word-hskpdf-5-0064-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-12-speaking",
+      "sprout-hsk5-v1-12-writing"
+    ]
+  },
+  {
+    "slug": "review-3",
+    "stage": 3,
+    "review": true,
+    "title": {
+      "vi": "Ôn tập Chặng 3: Truyền thông, công nghệ và tư duy phản biện",
+      "en": "Stage 3 Review: Media, technology and critical thinking"
+    },
+    "goal": {
+      "vi": "Tổng hợp từ vựng và mẫu câu về xuất bản số, phân tích dữ liệu, xử lý sự cố và kiểm chứng thông tin.",
+      "en": "Consolidate vocabulary and structures on digital media, data analysis, troubleshooting, and fact-checking."
+    },
+    "wordIds": [],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "这个季度研究所的新媒体频道终于上线了，团队不仅更新了硬件和软件，还推出电子版特刊。",
+        "meaning": {
+          "vi": "Quý này kênh truyền thông mới của viện nghiên cứu cuối cùng cũng ra mắt rồi, cả nhóm không chỉ cập nhật phần cứng và phần mềm mà còn phát hành số đặc biệt bản điện tử.",
+          "en": "This quarter the institute's new media channel finally launched; the team not only updated hardware and software, but also released a digital special issue."
+        },
+        "pinyin": "zhè ge jì dù yán jiū suǒ de xīn méi tǐ pín dào zhōng yú shàng xiàn le， tuán duì bù jǐn gēng xīn le yìng jiàn hé ruǎn jiàn， hái tuī chū diàn zǐ bǎn tè kān。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "多亏你们提前分解课题、分析指标，连最令人困扰的后台故障也很快动手搞好了。",
+        "meaning": {
+          "vi": "Nhờ các cậu phân tách đề tài và phân tích chỉ tiêu từ trước, ngay cả lỗi hệ thống gây phiền toái nhất cũng nhanh chóng tự tay xử lý ổn thỏa rồi.",
+          "en": "Thanks to you breaking down the topic and analyzing metrics early, even the most troublesome backend glitch was quickly fixed hands-on."
+        },
+        "pinyin": "duō kuī nǐ men tí qián fēn jiě kè tí、 fēn xī zhǐ biāo， lián zuì lìng rén kùn rǎo de hòu tái gù zhàng yě hěn kuài dòng shǒu gǎo hǎo le。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "过程其实不易，代理商变动差点耽误出版，幸好大家密切沟通，才没有损害整体进度。",
+        "meaning": {
+          "vi": "Quá trình thực ra không dễ dàng, biến động từ bên đại lý suýt làm trễ việc xuất bản, may mà mọi người trao đổi sát sao nên không làm tổn hại tiến độ chung.",
+          "en": "The process was not easy; the agent's change nearly delayed publication, and fortunately everyone stayed in close communication so overall progress was not harmed."
+        },
+        "pinyin": "guò chéng qí shí bù yì， dài lǐ shāng biàn dòng chà diǎn dān wù chū bǎn， xìng hǎo dà jiā mì qiè gōu tōng， cái méi yǒu sǔn hài zhěng tǐ jìn dù。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "你们的逻辑评估很扎实，到目前为止，读者的正面反馈多得不得了，真是难能可贵。",
+        "meaning": {
+          "vi": "Đánh giá logic của các em rất vững vàng, cho đến nay phản hồi tích cực của độc giả nhiều vô kể, thật sự rất đáng quý.",
+          "en": "Your logical assessment is solid; up to now, positive reader feedback has been tremendous, which is truly commendable."
+        },
+        "pinyin": "nǐ men de luó ji píng gū hěn zhā shi， dào mù qián wéi zhǐ， dú zhě de zhèng miàn fǎn kuì duō dé bù dé liǎo， zhēn shì nán néng kě guì。"
+      },
+      {
+        "speaker": "-",
+        "zh": "面对技术工具生成的海量信息，编辑们不时核对数据库，坚持以客观查证为主，绝不凭主观下结论。",
+        "meaning": {
+          "vi": "Trước lượng thông tin khổng lồ do công cụ công nghệ tạo ra, các biên tập viên liên tục đối chiếu cơ sở dữ liệu, kiên trì lấy kiểm chứng khách quan làm chính và tuyệt đối không kết luận chủ quan.",
+          "en": "Facing huge volumes of tech-generated content, the editors check the database regularly, prioritize objective verification, and never jump to subjective conclusions."
+        },
+        "pinyin": "miàn duì jì shù gōng jù shēng chéng de hǎi liàng xìn xī， biān jí men bù shí hé duì shù jù kù， jiān chí yǐ kè guān chá zhèng wéi zhǔ， jué bù píng zhǔ guān xià jié lùn。"
+      },
+      {
+        "speaker": "-",
+        "zh": "只要保持大胆探索又严谨求证的态度，无论环境如何变动，团队都能顺利应对各种新挑战。",
+        "meaning": {
+          "vi": "Chỉ cần giữ thái độ vừa mạnh dạn khám phá vừa kiểm chứng nghiêm túc, dù môi trường biến động thế nào, cả nhóm đều có thể ứng phó suôn sẻ với mọi thử thách mới.",
+          "en": "As long as they keep a mindset of bold exploration paired with rigorous verification, the team can smoothly meet any new challenge regardless of how things change."
+        },
+        "pinyin": "zhǐ yào bǎo chí dà dàn tàn suǒ yòu yán jǐn qiú zhèng de tài dù， wú lùn huán jìng rú hé biàn dòng， tuán duì dōu néng shùn lì yìng duì gè zhǒng xīn tiǎo zhàn。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Nhấn mạnh trách nhiệm tất yếu: 不能不……",
+        "en": "Double negation for necessity: bunengbu ..."
+      },
+      "pattern": "主语 ＋ 不能不 ＋ 动词短语",
+      "example": {
+        "zh": "面对海量网络信息，我们不能不认真核实来源。",
+        "meaning": {
+          "vi": "Trước biển thông tin trên mạng, chúng ta không thể không nghiêm túc xác minh nguồn gốc.",
+          "en": "Facing vast online information, we cannot help but carefully verify the sources."
+        },
+        "pinyin": "miàn duì hǎi liàng wǎng luò xìn xī， wǒ men bù néng bù rèn zhēn hé shí lái yuán。"
+      },
+      "explanation": {
+        "vi": "不能不 là cấu trúc phủ định kép nhằm nhấn mạnh việc buộc phải làm hoặc không thể né tránh trong hoàn cảnh nhất định.",
+        "en": "Bunengbu uses double negation to stress an obligation or unavoidable action under the circumstances."
+      },
+      "mistake": {
+        "vi": "Không dùng nhầm 不能不 với nghĩa cấm đoán; muốn diễn đạt cấm đoán phải dùng 不能.",
+        "en": "Do not confuse bunengbu with prohibition; bunengbu means must, whereas buneng means cannot or must not."
+      },
+      "tokens": [
+        "面对",
+        "海量",
+        "网络",
+        "信息",
+        "我们",
+        "不能不",
+        "认真",
+        "核实",
+        "来源"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Kênh truyền thông mới của viện nghiên cứu đã ra mắt kèm theo nâng cấp nào?",
+          "en": "What upgrades accompanied the launch of the institute's new media channel?"
+        },
+        "options": [
+          "更新了硬件和软件并推出电子版特刊",
+          "全面取消了纸质出版和印刷工序",
+          "更换了全部电脑鼠标和办公家具"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "Nhờ đâu mà sự thay đổi từ bên đại lý không làm ảnh hưởng tiến độ chung?",
+          "en": "Why did the agent's change fail to hurt overall progress?"
+        },
+        "options": [
+          "因为大家密切沟通应对了变动",
+          "因为研究所取消了年度评估指标",
+          "因为编辑用软件自动生成了全部稿件"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "这份年度___显示，新媒体频道的读者数量比去年翻了一倍。",
+      "answer": "评估",
+      "distractors": [
+        "鼠标",
+        "补贴"
+      ],
+      "explanation": {
+        "vi": "Báo cáo đánh giá (评估) hằng năm cho thấy số lượng độc giả tăng gấp đôi, không hợp với chuột máy tính hay trợ cấp.",
+        "en": "The annual assessment (pinggu) shows reader numbers doubled from last year, whereas mouse and subsidy do not fit."
+      }
+    },
+    "speaking": {
+      "vi": "Tổng kết một dự án nhóm hoặc nghiên cứu mà bạn tự hào, nêu rõ cách phân tích số liệu, xử lý sự cố và kiểm chứng thông tin.",
+      "en": "Summarize a team or research project you are proud of, covering data analysis, troubleshooting, and fact-checking."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn khoảng 160 chữ Hán trình bày cách kết hợp công nghệ mới và tư duy phản biện để tạo ra sản phẩm truyền thông hoặc học tập chất lượng.",
+      "en": "Write a paragraph of about 160 Chinese characters on combining new technology and critical thinking to produce high-quality media or study work."
+    },
+    "number": null,
+    "id": "sprout-hsk5-v1-review-3",
+    "prerequisite": "12",
+    "exerciseIds": [
+      "sprout-hsk5-v1-review-3-read-1",
+      "sprout-hsk5-v1-review-3-read-2",
+      "sprout-hsk5-v1-review-3-listen",
+      "sprout-hsk5-v1-review-3-cloze"
+    ],
+    "vocabularyExerciseIds": [],
+    "taskIds": [
+      "sprout-hsk5-v1-review-3-speaking",
+      "sprout-hsk5-v1-review-3-writing"
+    ]
+  },
+  {
+    "number": 13,
+    "slug": "13",
+    "stage": 4,
+    "review": false,
+    "title": {
+      "vi": "Nghệ thuật bảo tàng và tinh thần thể thao",
+      "en": "Museum arts and sportsmanship"
+    },
+    "goal": {
+      "vi": "Trò chuyện về trải nghiệm thưởng thức nghệ thuật truyền thống và các môn thi đấu thể thao.",
+      "en": "Discuss experiences appreciating traditional arts and participating in sports competitions."
+    },
+    "wordIds": [
+      "hskpdf-5-0048",
+      "hskpdf-5-0272",
+      "hskpdf-5-0680",
+      "hskpdf-5-0703",
+      "hskpdf-5-0803",
+      "hskpdf-5-0812",
+      "hskpdf-5-0114",
+      "hskpdf-5-0298",
+      "hskpdf-5-0412",
+      "hskpdf-5-0660",
+      "hskpdf-5-0870",
+      "hskpdf-5-0923",
+      "hskpdf-5-0930",
+      "hskpdf-5-0065",
+      "hskpdf-5-0066"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "周末我去市博物馆参观，那里不仅展出古代书法和诗歌，小剧场还循环播放经典戏剧与地方歌曲。",
+        "meaning": {
+          "vi": "Cuối tuần mình đến tham quan bảo tàng thành phố, ở đó không chỉ trưng bày thư pháp và thơ ca cổ đại mà nhà hát nhỏ còn phát lặp lại kịch nghệ kinh điển cùng các bài hát địa phương.",
+          "en": "I visited the city museum over the weekend; not only did it exhibit ancient calligraphy and poetry, the small theater also looped classic drama and regional songs."
+        },
+        "pinyin": "zhōu mò wǒ qù shì bó wù guǎn cān guān， nà lǐ bù jǐn zhǎn chū gǔ dài shū fǎ hé shī gē， xiǎo jù chǎng hái xún huán bō fàng jīng diǎn xì jù yǔ dì fāng gē qǔ。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "听说展厅旁边的广场还有民间舞表演，大家不停地鼓掌，不过馆内规定不许大声喧哗或拍照。",
+        "meaning": {
+          "vi": "Nghe nói quảng trường cạnh phòng triển lãm còn có biểu diễn múa dân gian, mọi người vỗ tay không ngừng, nhưng bên trong bảo tàng quy định không được phép nói lớn hoặc chụp ảnh.",
+          "en": "I heard there was also a folk dance performance on the plaza next to the gallery and everyone applauded incessantly, though inside the museum loud talking or photography is not allowed."
+        },
+        "pinyin": "tīng shuō zhǎn tīng páng biān de guǎng chǎng hái yǒu mín jiān wǔ biǎo yǎn， dà jiā bù tíng de gǔ zhǎng， bù guò guǎn nèi guī dìng bù xǔ dà shēng xuān huá huò pāi zhào。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "昨天学校举办体育竞赛，我在羽毛球比赛里得了亚军，而林敏在射击项目上拿到了冠军。",
+        "meaning": {
+          "vi": "Hôm qua trường tổ chức thi đấu thể thao, mình giành giải á quân ở môn cầu lông, còn Lâm Mẫn đạt giải quán quân ở nội dung bắn súng.",
+          "en": "Yesterday the school held a sports competition; I won runner-up in the badminton match, while Lin Min took the champion title in the shooting event."
+        },
+        "pinyin": "zuó tiān xué xiào jǔ bàn tǐ yù jìng sài， wǒ zài yǔ máo qiú bǐ sài lǐ dé le yà jūn， ér lín mǐn zài shè jī xiàng mù shàng ná dào le guàn jūn。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "比赛结束后记得去游泳池旁边的温泉池子放松一下，别让肌肉一直紧张，好好休息才行。",
+        "meaning": {
+          "vi": "Sau khi thi đấu xong nhớ ra hồ suối nước nóng cạnh bể bơi thư giãn một chút, đừng để cơ bắp căng thẳng mãi, phải nghỉ ngơi thật tốt mới được.",
+          "en": "Remember to relax in the hot-spring pool next to the swimming pool after the match; do not keep your muscles tense, and make sure to rest well."
+        },
+        "pinyin": "bǐ sài jié shù hòu jì de qù yóu yǒng chí páng biān de wēn quán chí zǐ fàng sōng yī xià， bié ràng jī ròu yī zhí jǐn zhāng， hǎo hǎo xiū xi cái xíng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "无论是走进安静的博物馆感受艺术气息，还是在赛场上拼搏到底，青年人都需要保持热爱与自律。",
+        "meaning": {
+          "vi": "Dù là bước vào bảo tàng yên tĩnh cảm nhận hơi thở nghệ thuật hay dốc sức trên sân đấu, người trẻ đều cần giữ vững niềm đam mê và tính kỷ luật.",
+          "en": "Whether stepping into a quiet museum to feel the artistic atmosphere or striving to the end on the sports field, young people need to maintain passion and self-discipline."
+        },
+        "pinyin": "wú lùn shì zǒu jìn ān jìng de bó wù guǎn gǎn shòu yì shù qì xī， hái shì zài sài chǎng shàng pīn bó dào dǐ， qīng nián rén dōu xū yào bǎo chí rè ài yǔ zì lǜ。"
+      },
+      {
+        "speaker": "-",
+        "zh": "文化涵养让心灵更丰富，规律运动让体魄更强健，两者结合才能带来真正平衡而充实的生活。",
+        "meaning": {
+          "vi": "Vốn văn hóa giúp tâm hồn thêm phong phú, vận động đều đặn giúp thể chất cường tráng hơn, kết hợp cả hai mới mang lại cuộc sống cân bằng và trọn vẹn thực sự.",
+          "en": "Cultural cultivation enriches the mind and regular exercise strengthens the body; combining the two brings a truly balanced and fulfilling life."
+        },
+        "pinyin": "wén huà hán yǎng ràng xīn líng gèng fēng fù， guī lǜ yùn dòng ràng tǐ pò gèng qiáng jiàn， liǎng zhě jié hé cái néng dài lái zhēn zhèng píng héng ér chōng shí de shēng huó。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Phó từ chỉ sự liên tục: \"不停地 + Động từ\"",
+        "en": "Adverbial of continuous action: \"buting de + Verb\""
+      },
+      "pattern": "不停地＋Verb",
+      "example": {
+        "zh": "观众不停地鼓掌，表达对演出的喜爱。",
+        "meaning": {
+          "vi": "Khán giả vỗ tay không ngừng để bày tỏ sự yêu thích đối với buổi biểu diễn.",
+          "en": "The audience applauded incessantly to express their fondness for the performance."
+        },
+        "pinyin": "guān zhòng bù tíng de gǔ zhǎng， biǎo dá duì yǎn chū de xǐ ài。"
+      },
+      "explanation": {
+        "vi": "\"不停地\" đứng trước động từ để nhấn mạnh hành động diễn ra liên tục, gần như không ngắt quãng.",
+        "en": "\"Buting de\" precedes a verb to emphasize that an action continues repeatedly without pause."
+      },
+      "mistake": {
+        "vi": "Không đặt \"不停地\" sau động từ chính như một bổ ngữ kết quả; hãy dùng dạng \"Động từ + 个不停\" nếu đặt phía sau.",
+        "en": "Do not place \"buting de\" after the main verb; use \"Verb + ge buting\" if placing it after the verb."
+      },
+      "tokens": [
+        "观众",
+        "不停",
+        "地",
+        "鼓掌",
+        "表达",
+        "对",
+        "演出",
+        "的",
+        "喜爱"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Theo An An, bên trong bảo tàng không cho phép làm điều gì?",
+          "en": "According to An An, what is not allowed inside the museum?"
+        },
+        "options": [
+          "大声喧哗或拍照",
+          "观看民间舞表演",
+          "参观古代书法展"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "A Văn đã đạt thành tích nào trong cuộc thi thể thao của trường?",
+          "en": "What result did A Wen achieve in the school sports competition?"
+        },
+        "options": [
+          "羽毛球亚军",
+          "射击项目冠军",
+          "游泳比赛亚军"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "图书馆和博物馆里___吃东西，请大家遵守规定。",
+      "answer": "不许",
+      "distractors": [
+        "不停",
+        "不止"
+      ],
+      "explanation": {
+        "vi": "\"不许\" mang nghĩa không cho phép hoặc cấm đoán, phù hợp với nội quy nơi công cộng.",
+        "en": "\"Buxu\" means not allowed or forbidden, which fits public venue regulations."
+      }
+    },
+    "speaking": {
+      "vi": "Kể trong một phút về một lần bạn tham quan bảo tàng hoặc tham gia một cuộc thi thể thao đáng nhớ.",
+      "en": "Speak for one minute about a memorable museum visit or a sports competition you joined."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn tối thiểu 120 chữ Hán chia sẻ cảm nhận của bạn về sự kết hợp giữa thưởng thức nghệ thuật và rèn luyện thể thao.",
+      "en": "Write a paragraph of at least 120 Hanzi characters sharing your thoughts on combining art appreciation with sports training."
+    },
+    "id": "sprout-hsk5-v1-13",
+    "prerequisite": "12",
+    "exerciseIds": [
+      "sprout-hsk5-v1-13-read-1",
+      "sprout-hsk5-v1-13-read-2",
+      "sprout-hsk5-v1-13-listen",
+      "sprout-hsk5-v1-13-cloze",
+      "sprout-hsk5-v1-13-order",
+      "sprout-hsk5-v1-13-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-13-word-hskpdf-5-0048-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0048-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0272-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0272-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0680-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0680-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0703-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0703-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0803-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0803-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0812-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0812-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0114-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0114-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0298-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0298-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0412-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0412-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0660-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0660-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0870-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0870-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0923-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0923-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0930-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0930-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0065-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0065-r",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0066-m",
+      "sprout-hsk5-v1-13-word-hskpdf-5-0066-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-13-speaking",
+      "sprout-hsk5-v1-13-writing"
+    ]
+  },
+  {
+    "number": 14,
+    "slug": "14",
+    "stage": 4,
+    "review": false,
+    "title": {
+      "vi": "Hành trình nông thôn và nguyên tắc an toàn đường dài",
+      "en": "Countryside journey and road safety"
+    },
+    "goal": {
+      "vi": "Mô tả chuyến đi về vùng quê, phương tiện di chuyển và cách quan sát cẩn thận trên đường.",
+      "en": "Describe countryside trips, modes of transport, and careful observation on the road."
+    },
+    "wordIds": [
+      "hskpdf-5-0074",
+      "hskpdf-5-0100",
+      "hskpdf-5-0110",
+      "hskpdf-5-0372",
+      "hskpdf-5-0373",
+      "hskpdf-5-0489",
+      "hskpdf-5-0515",
+      "hskpdf-5-0824",
+      "hskpdf-5-0851",
+      "hskpdf-5-0067",
+      "hskpdf-5-0068",
+      "hskpdf-5-0069",
+      "hskpdf-5-0071",
+      "hskpdf-5-0072",
+      "hskpdf-5-0073"
+    ],
+    "lines": [
+      {
+        "speaker": "安安",
+        "zh": "周末我们从老码头乘车去乡村采购农产品，沿途风景不止美，车流也不算多。",
+        "meaning": {
+          "vi": "Cuối tuần chúng mình lên xe từ bến tàu cũ về vùng nông thôn thu mua nông sản, cảnh sắc dọc đường không chỉ đẹp mà xe cộ cũng không quá đông.",
+          "en": "Over the weekend we took a car from the old wharf to the countryside to purchase farm produce; the scenery along the way was more than beautiful, and traffic was light."
+        },
+        "pinyin": "zhōu mò wǒ men cóng lǎo mǎ tóu chéng chē qù xiāng cūn cǎi gòu nóng chǎn pǐn， yán tú fēng jǐng bù zhǐ měi， chē liú yě bù suàn duō。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "那位摩托车主虽然有驾照，但在窄路上驾驶行驶时，依然仔细检查车轮等关键部位。",
+        "meaning": {
+          "vi": "Chủ chiếc xe mô tô kia tuy đã có bằng lái xe, nhưng khi lái xe chạy trên đường hẹp vẫn kiểm tra kỹ lưỡng lốp xe và các bộ phận then chốt.",
+          "en": "Although that motorcycle owner has a driver's license, when driving along narrow roads he still carefully checked key parts such as the wheels."
+        },
+        "pinyin": "nà wèi mó tuō chē zhǔ suī rán yǒu jià zhào， dàn zài zhǎi lù shang jià shǐ xíng shǐ shí， yī rán zǐ xì jiǎn chá chē lún děng guān jiàn bù wèi。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "路边小店排起长队，我猜测大家都在买彩票，结果老板说只是来领取村运会裁判发的纪念品。",
+        "meaning": {
+          "vi": "Cửa hàng ven đường xếp hàng dài, mình đoán mọi người đều đang mua vé số, ai ngờ ông chủ nói chỉ là đến nhận quà lưu niệm do trọng tài hội thao làng phát.",
+          "en": "A long line formed at a roadside shop; I guessed everyone was buying lottery tickets, yet the owner said they were only picking up souvenirs handed out by the village games referee."
+        },
+        "pinyin": "lù biān xiǎo diàn pái qǐ cháng duì， wǒ cāi cè dà jiā dōu zài mǎi cǎi piào， jié guǒ lǎo bǎn shuō zhǐ shì lái lǐng qǔ cūn yùn huì cái pàn fā de jì niàn pǐn。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "出门经验不足的时候，宁可放慢速度多问路，也不要凭直觉盲目赶时间。",
+        "meaning": {
+          "vi": "Khi kinh nghiệm đi xa còn thiếu, thà giảm tốc độ và hỏi đường nhiều hơn chứ đừng dựa vào cảm tính mà vội vàng chạy đua với thời gian.",
+          "en": "When you lack travel experience, it is better to slow down and ask for directions than to rush blindly by intuition."
+        },
+        "pinyin": "chū mén jīng yàn bù zú de shí hòu， nìng kě fàng màn sù dù duō wèn lù， yě bù yào píng zhí jué máng mù gǎn shí jiān。"
+      },
+      {
+        "speaker": "-",
+        "zh": "深入乡村旅行能让人看到城市以外的生活节奏，但安全永远是每一次出发的前提。",
+        "meaning": {
+          "vi": "Du lịch sâu vào vùng quê giúp con người nhìn thấy nhịp sống bên ngoài đô thị, nhưng an toàn luôn là tiền đề cho mọi chuyến khởi hành.",
+          "en": "In-depth countryside travel lets people see a pace of life beyond the city, yet safety is always the prerequisite for every departure."
+        },
+        "pinyin": "shēn rù xiāng cūn lǚ xíng néng ràng rén kàn dào chéng shì yǐ wài de shēng huó jié zòu， dàn ān quán yǒng yuǎn shì měi yī cì chū fā de qián tí。"
+      },
+      {
+        "speaker": "-",
+        "zh": "提前了解路况并尊重当地秩序，哪怕路途再远，也能收获安心而难忘的回忆。",
+        "meaning": {
+          "vi": "Tìm hiểu trước tình hình đường sá và tôn trọng trật tự địa phương thì dù hành trình có xa đến đâu cũng thu về những ký ức bình an và khó quên.",
+          "en": "Learning about road conditions in advance and respecting local order ensures safe and unforgettable memories, no matter how far the journey."
+        },
+        "pinyin": "tí qián liǎo jiě lù kuàng bìng zūn zhòng dāng dì zhì xù， nǎ pà lù tú zài yuǎn， yě néng shōu huò ān xīn ér nán wàng de huí yì。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Phó từ phạm vi: \"不止 + Danh từ / Cụm từ\"",
+        "en": "Scope adverb: \"buzhi + Noun / Phrase\" (more than / not just)"
+      },
+      "pattern": "不止＋Noun/Phrase",
+      "example": {
+        "zh": "乡村旅行的收获不止这些美丽的风景。",
+        "meaning": {
+          "vi": "Những gì thu hoạch được từ chuyến du lịch nông thôn không chỉ có những phong cảnh tuyệt đẹp này.",
+          "en": "The gains from countryside travel are not limited to these beautiful landscapes."
+        },
+        "pinyin": "xiāng cūn lǚ xíng de shōu huò bù zhǐ zhè xiē měi lì de fēng jǐng。"
+      },
+      "explanation": {
+        "vi": "\"不止\" biểu thị mức độ hoặc số lượng vượt quá phạm vi được nhắc tới, thường dịch là \"không chỉ\" hoặc \"hơn thế\".",
+        "en": "\"Buzhi\" indicates that a degree or quantity exceeds the scope mentioned, meaning more than or not limited to."
+      },
+      "mistake": {
+        "vi": "Phân biệt \"不止\" (không dừng lại ở đó, vượt hơn) với \"不只\" (không chỉ là, thường đi cùng 而且/还).",
+        "en": "Distinguish \"buzhi\" (more than/exceeding) from the homophone meaning \"not only\" paired with conjunctive clauses."
+      },
+      "tokens": [
+        "乡村",
+        "旅行",
+        "的",
+        "收获",
+        "不止",
+        "这些",
+        "美丽",
+        "的",
+        "风景"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Nhóm bạn của An An đi xe từ bến tàu cũ về nông thôn để làm gì?",
+          "en": "Why did An An's group ride from the old wharf to the countryside?"
+        },
+        "options": [
+          "采购农产品",
+          "考取驾照",
+          "参加运动会"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "Mọi người xếp hàng dài ở cửa hàng ven đường thực chất là để làm gì?",
+          "en": "What were the people queuing at the roadside shop actually doing?"
+        },
+        "options": [
+          "领取纪念品",
+          "抢购彩票",
+          "修理摩托车"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "他去年才拿到___，所以上高速时开得非常小心。",
+      "answer": "驾照",
+      "distractors": [
+        "彩票",
+        "码头"
+      ],
+      "explanation": {
+        "vi": "\"驾照\" (bằng lái xe) là giấy phép cần thiết khi lái xe lên đường cao tốc.",
+        "en": "\"Jiazhao\" (driver's license) fits the context of driving carefully on the highway."
+      }
+    },
+    "speaking": {
+      "vi": "Mô tả trong một phút một chuyến đi về vùng quê hoặc một lưu ý an toàn khi tự lái xe đường dài.",
+      "en": "Describe a countryside trip or an important road-safety habit during long-distance driving in one minute."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn tối thiểu 120 chữ Hán kể về trải nghiệm di chuyển đến một vùng đất mới và điều bạn chuẩn bị để chuyến đi an toàn.",
+      "en": "Write a paragraph of at least 120 Hanzi characters about traveling to a new place and how you prepared for a safe trip."
+    },
+    "id": "sprout-hsk5-v1-14",
+    "prerequisite": "13",
+    "exerciseIds": [
+      "sprout-hsk5-v1-14-read-1",
+      "sprout-hsk5-v1-14-read-2",
+      "sprout-hsk5-v1-14-listen",
+      "sprout-hsk5-v1-14-cloze",
+      "sprout-hsk5-v1-14-order",
+      "sprout-hsk5-v1-14-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-14-word-hskpdf-5-0074-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0074-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0100-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0100-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0110-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0110-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0372-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0372-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0373-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0373-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0489-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0489-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0515-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0515-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0824-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0824-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0851-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0851-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0067-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0067-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0068-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0068-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0069-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0069-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0071-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0071-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0072-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0072-r",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0073-m",
+      "sprout-hsk5-v1-14-word-hskpdf-5-0073-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-14-speaking",
+      "sprout-hsk5-v1-14-writing"
+    ]
+  },
+  {
+    "number": 15,
+    "slug": "15",
+    "stage": 4,
+    "review": false,
+    "title": {
+      "vi": "Pháp luật, cộng đồng và sự công bằng xã hội",
+      "en": "Law, community, and social fairness"
+    },
+    "goal": {
+      "vi": "Thảo luận về quy định pháp luật, giải quyết tranh chấp trong cộng đồng và cảm xúc trước bất công.",
+      "en": "Discuss legal regulations, community dispute resolution, and emotional responses to unfairness."
+    },
+    "wordIds": [
+      "hskpdf-5-0130",
+      "hskpdf-5-0229",
+      "hskpdf-5-0230",
+      "hskpdf-5-0284",
+      "hskpdf-5-0309",
+      "hskpdf-5-0425",
+      "hskpdf-5-0658",
+      "hskpdf-5-0691",
+      "hskpdf-5-0780",
+      "hskpdf-5-0785",
+      "hskpdf-5-0842",
+      "hskpdf-5-0884",
+      "hskpdf-5-0020",
+      "hskpdf-5-0119",
+      "hskpdf-5-0144"
+    ],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "刚才我在微博上看到一则消息，有商家因违法销售假货被依法处罚并高额罚款。",
+        "meaning": {
+          "vi": "Vừa nãy mình thấy một tin trên Weibo, có cửa hàng vì bán hàng giả trái phép nên đã bị xử phạt theo pháp luật và phạt tiền rất nặng.",
+          "en": "I just saw a post on Weibo saying a merchant was penalized according to law and heavily fined for illegally selling fake goods."
+        },
+        "pinyin": "gāng cái wǒ zài wēi bó shàng kàn dào yī zé xiāo xī， yǒu shāng jiā yīn wéi fǎ xiāo shòu jiǎ huò bèi yī fǎ chǔ fá bìng gāo é fá kuǎn。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "幸好退伍军人和社区志愿者及时出面，按照签订的协议帮助老人挽回损失，大家不再那么愁了。",
+        "meaning": {
+          "vi": "May mà các cựu quân nhân và tình nguyện viên khu dân cư kịp thời đứng ra, giúp người cao tuổi thu hồi thiệt hại theo đúng thỏa thuận đã ký, mọi người không còn buồn phiền như trước nữa.",
+          "en": "Thankfully retired soldiers and community volunteers stepped in promptly to help the elderly recover their losses under the signed agreement, so everyone stopped worrying so much."
+        },
+        "pinyin": "xìng hǎo tuì wǔ jūn rén hé shè qū zhì yuàn zhě jí shí chū miàn， àn zhào qiān dìng de xié yì bāng zhù lǎo rén wǎn huí sǔn shī， dà jiā bù zài nà me chóu le。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "遇到不公时心里难免悲伤，但只有熟悉法规并收集证据，才能让公正真正站在普通国民这边。",
+        "meaning": {
+          "vi": "Khi gặp chuyện bất công trong lòng khó tránh khỏi đau buồn, nhưng chỉ khi nắm rõ pháp quy và thu thập chứng cứ thì sự công bằng mới thực sự đứng về phía công dân bình thường.",
+          "en": "Feeling sad when facing unfairness is natural, yet only by knowing regulations and gathering evidence can fairness truly stand on the side of ordinary citizens."
+        },
+        "pinyin": "yù dào bù gōng shí xīn lǐ nán miǎn bēi shāng， dàn zhǐ yǒu shú xī fǎ guī bìng shōu jí zhèng jù， cái néng ràng gōng zhèng zhēn zhèng zhàn zài pǔ tōng guó mín zhè biān。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "真正的聪明不是逃避规则，而是懂得在复杂势力面前用法律保护自己与他人。",
+        "meaning": {
+          "vi": "Sự thông minh thực sự không phải là né tránh quy tắc, mà là biết dùng pháp luật để bảo vệ bản thân và người khác trước những thế lực phức tạp.",
+          "en": "True cleverness is not evading rules, but knowing how to use the law to protect yourself and others in the face of complex forces."
+        },
+        "pinyin": "zhēn zhèng de cōng ming bù shì táo bì guī zé， ér shì dǒng de zài fù zá shì lì miàn qián yòng fǎ lǜ bǎo hù zì jǐ yǔ tā rén。"
+      },
+      {
+        "speaker": "-",
+        "zh": "健全的法规需要每一位国民共同维护，任何试图绕开底线的行为最终都会承担代价。",
+        "meaning": {
+          "vi": "Hệ thống pháp quy hoàn chỉnh cần mỗi công dân cùng chung tay gìn giữ, mọi hành vi tìm cách vượt qua giới hạn cuối cùng đều phải trả giá.",
+          "en": "Sound regulations require every citizen to uphold them together, and any attempt to bypass ethical and legal boundaries will eventually pay a price."
+        },
+        "pinyin": "jiàn quán de fǎ guī xū yào měi yī wèi guó mín gòng tóng wéi hù， rèn hé shì tú rào kāi dǐ xiàn de xíng wéi zuì zhōng dōu huì chéng dān dài jià。"
+      },
+      {
+        "speaker": "-",
+        "zh": "当社区充满信任与公平，人们在面对困难时也就多了一份底气和温暖。",
+        "meaning": {
+          "vi": "Khi cộng đồng tràn đầy sự tin tưởng và công bằng, con người khi đối mặt với khó khăn cũng có thêm sự vững tâm và hơi ấm.",
+          "en": "When a community is filled with trust and fairness, people gain extra confidence and warmth when facing difficulties."
+        },
+        "pinyin": "dāng shè qū chōng mǎn xìn rèn yǔ gōng píng， rén men zài miàn duì kùn nán shí yě jiù duō le yī fèn dǐ qì hé wēn nuǎn。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Phó từ trang trọng: \"依法 + Động từ\"",
+        "en": "Formal adverbial: \"yifa + Verb\" (according to law)"
+      },
+      "pattern": "依法＋Verb",
+      "example": {
+        "zh": "相关部门应当依法处理这起违法案件。",
+        "meaning": {
+          "vi": "Các cơ quan liên quan cần xử lý vụ việc vi phạm pháp luật này theo đúng quy định pháp luật.",
+          "en": "The relevant authorities should handle this illegal case according to law."
+        },
+        "pinyin": "xiāng guān bù mén yīng dāng yī fǎ chǔ lǐ zhè qǐ wéi fǎ àn jiàn。"
+      },
+      "explanation": {
+        "vi": "\"依法\" dùng trước động từ trong văn phong báo chí và hành chính để nhấn mạnh hành động căn cứ vào luật pháp.",
+        "en": "\"Yifa\" precedes a verb in news and formal contexts to emphasize acting in accordance with the law."
+      },
+      "mistake": {
+        "vi": "\"依法\" là trạng ngữ, không dùng làm vị ngữ độc lập đứng cuối câu thay cho tính từ.",
+        "en": "\"Yifa\" functions as an adverbial modifier and cannot stand alone as a predicate adjective at the end of a clause."
+      },
+      "tokens": [
+        "相关",
+        "部门",
+        "应当",
+        "依法",
+        "处理",
+        "这",
+        "起",
+        "违法",
+        "案件"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Trong tin tức trên Weibo, cửa hàng kia bị xử phạt và phạt tiền vì lý do gì?",
+          "en": "In the Weibo news, why was the merchant penalized and fined?"
+        },
+        "options": [
+          "违法销售假货",
+          "未签订社区协议",
+          "泄露国民信息"
+        ],
+        "evidence": 0
+      },
+      {
+        "prompt": {
+          "vi": "Những ai đã đứng ra giúp người cao tuổi thu hồi thiệt hại?",
+          "en": "Who stepped forward to help the elderly recover their losses?"
+        },
+        "options": [
+          "退伍军人和社区志愿者",
+          "市场管理员和律师",
+          "微博网友和商家"
+        ],
+        "evidence": 1
+      }
+    ],
+    "cloze": {
+      "zh": "面对复杂的纠纷，法官必须坚持___办案，不能偏袒任何一方。",
+      "answer": "公正",
+      "distractors": [
+        "悲伤",
+        "聪明"
+      ],
+      "explanation": {
+        "vi": "\"公正\" (công bằng, công chính) phù hợp với nguyên tắc xét xử không thiên vị bên nào.",
+        "en": "\"Gongzheng\" (fair and impartial) matches the principle of judging without favoring either side."
+      }
+    },
+    "speaking": {
+      "vi": "Trình bày trong một phút vai trò của pháp luật và tinh thần cộng đồng trong việc bảo vệ quyền lợi người dân.",
+      "en": "Explain for one minute how laws and community spirit protect residents' rights."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn tối thiểu 120 chữ Hán bàn về tầm quan trọng của việc hiểu biết pháp luật và giữ sự công bằng trong đời sống.",
+      "en": "Write a paragraph of at least 120 Hanzi characters discussing the importance of legal awareness and fairness in daily life."
+    },
+    "id": "sprout-hsk5-v1-15",
+    "prerequisite": "14",
+    "exerciseIds": [
+      "sprout-hsk5-v1-15-read-1",
+      "sprout-hsk5-v1-15-read-2",
+      "sprout-hsk5-v1-15-listen",
+      "sprout-hsk5-v1-15-cloze",
+      "sprout-hsk5-v1-15-order",
+      "sprout-hsk5-v1-15-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-15-word-hskpdf-5-0130-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0130-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0229-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0229-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0230-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0230-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0284-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0284-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0309-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0309-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0425-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0425-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0658-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0658-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0691-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0691-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0780-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0780-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0785-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0785-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0842-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0842-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0884-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0884-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0020-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0020-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0119-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0119-r",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0144-m",
+      "sprout-hsk5-v1-15-word-hskpdf-5-0144-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-15-speaking",
+      "sprout-hsk5-v1-15-writing"
+    ]
+  },
+  {
+    "number": 16,
+    "slug": "16",
+    "stage": 4,
+    "review": false,
+    "title": {
+      "vi": "Sự sẻ chia, chủ động và thái độ sống tích cực",
+      "en": "Empathy, initiative, and positive living"
+    },
+    "goal": {
+      "vi": "Diễn đạt cách an ủi người thân, ứng phó chủ động trước rủi ro và tránh thái độ than phiền thụ động.",
+      "en": "Express how to comfort loved ones, respond proactively to emergencies, and avoid passive complaining."
+    },
+    "wordIds": [
+      "hskpdf-5-0001",
+      "hskpdf-5-0003",
+      "hskpdf-5-0004",
+      "hskpdf-5-0007",
+      "hskpdf-5-0008",
+      "hskpdf-5-0009",
+      "hskpdf-5-0011",
+      "hskpdf-5-0012",
+      "hskpdf-5-0015",
+      "hskpdf-5-0016",
+      "hskpdf-5-0017",
+      "hskpdf-5-0019",
+      "hskpdf-5-0021",
+      "hskpdf-5-0022",
+      "hskpdf-5-0023"
+    ],
+    "lines": [
+      {
+        "speaker": "阿文",
+        "zh": "昨晚我看了那部讲北极探险的舞台剧，新版演出中主角扮演得太真实，结局却是个悲剧。",
+        "meaning": {
+          "vi": "Tối qua mình xem vở kịch sân khấu kể về chuyến thám hiểm Bắc Cực, trong phiên bản mới vai chính nhập vai chân thực quá, tiếc là kết cục lại là một bi kịch.",
+          "en": "Last night I watched that stage play about an Arctic expedition; the lead role in the new edition was acted so realistically, though the ending was a tragedy."
+        },
+        "pinyin": "zuó wǎn wǒ kàn le nà bù jiǎng běi jí tàn xiǎn de wǔ tái jù， xīn bǎn yǎn chū zhōng zhǔ jué bàn yǎn de tài zhēn shí， jié jú què shì gè bēi jù。"
+      },
+      {
+        "speaker": "小禾",
+        "zh": "散场后我一边帮奶奶按摩肩膀，一边安慰她别太难过，长辈一辈子操心，我们总想好好报答。",
+        "meaning": {
+          "vi": "Sau khi tan vở diễn mình vừa xoa bóp vai cho bà vừa an ủi bà đừng buồn quá, thế hệ đi trước vất vả cả đời, chúng mình luôn muốn báo đáp thật tốt.",
+          "en": "After the show I massaged my grandma's shoulders while comforting her not to feel too sad; our elders worry for a lifetime, and we always want to repay them well."
+        },
+        "pinyin": "sàn chǎng hòu wǒ yī biān bāng nǎi nai àn mó jiān bǎng， yī biān ān wèi tā bié tài nán guò， zhǎng bèi yī bèi zi cāo xīn， wǒ men zǒng xiǎng hǎo hǎo bào dá。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "上次我去拜访朋友时，看到小船被风浪包围，岸上的人立刻报警，多亏大家没有被动等待。",
+        "meaning": {
+          "vi": "Lần trước khi đi thăm bạn, mình thấy chiếc thuyền nhỏ bị sóng gió bao vây, người trên bờ lập tức báo cảnh sát, may mà mọi người không thụ động chờ đợi.",
+          "en": "Last time I went to visit a friend, I saw a small boat surrounded by wind and waves; people ashore called the police right away instead of waiting passively."
+        },
+        "pinyin": "shàng cì wǒ qù bài fǎng péng yǒu shí， kàn dào xiǎo chuán bèi fēng làng bāo wéi， àn shàng de rén lì kè bào jǐng， duō kuī dà jiā méi yǒu bèi dòng děng dài。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "遇到问题与其不停抱怨，不如像换个精美包装那样换个思路，主动寻找解决的办法。",
+        "meaning": {
+          "vi": "Gặp vấn đề thì thà đừng phàn nàn không ngừng, hãy đổi góc nhìn giống như thay một lớp bao bì tinh tế rồi chủ động tìm cách giải quyết.",
+          "en": "When facing a problem, rather than complaining non-stop, it is better to shift perspective like changing into nicer packaging and actively find a solution."
+        },
+        "pinyin": "yù dào wèn tí yǔ qí bù tíng bào yuàn， bù rú xiàng huàn gè jīng měi bāo zhuāng nà yàng huàn gè sī lù， zhǔ dòng xún zhǎo jiě jué de bàn fǎ。"
+      },
+      {
+        "speaker": "-",
+        "zh": "人这一辈难免经历低谷，朋友一句真诚的安慰往往比长篇大道理更有力量。",
+        "meaning": {
+          "vi": "Đời người khó tránh khỏi những lúc thăng trầm, một lời an ủi chân thành của bạn bè thường có sức mạnh hơn nhiều so với những bài giảng đạo lý dài dòng.",
+          "en": "In one's lifetime it is hard to avoid low points, and a sincere word of comfort from a friend often carries more strength than long lectures."
+        },
+        "pinyin": "rén zhè yī bèi nán miǎn jīng lì dī gǔ， péng yǒu yī jù zhēn chéng de ān wèi wǎng wǎng bǐ cháng piān dà dào lǐ gèng yǒu lì liàng。"
+      },
+      {
+        "speaker": "-",
+        "zh": "少一分埋怨，多一分行动，我们就能把被动的局面变成成长的起点。",
+        "meaning": {
+          "vi": "Bớt đi một phần oán trách, thêm một phần hành động, chúng ta sẽ biến được cục diện bị động thành điểm khởi đầu cho sự trưởng thành.",
+          "en": "With a bit less resentment and a bit more action, we can turn a passive situation into the starting point for growth."
+        },
+        "pinyin": "shǎo yī fēn mán yuàn， duō yī fēn xíng dòng， wǒ men jiù néng bǎ bèi dòng de jú miàn biàn chéng chéng zhǎng de qǐ diǎn。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc so sánh lựa chọn: \"与其 A，不如 B\"",
+        "en": "Comparative preference: \"yuqi A, buru B\" (rather than A, better B)"
+      },
+      "pattern": "与其＋Clause A，不如＋Clause B",
+      "example": {
+        "zh": "与其一直抱怨，不如主动想办法解决问题。",
+        "meaning": {
+          "vi": "Thà đừng mãi phàn nàn, chi bằng chủ động nghĩ cách giải quyết vấn đề.",
+          "en": "Rather than complaining all the time, it is better to proactively figure out a solution."
+        },
+        "pinyin": "yǔ qí yī zhí bào yuàn， bù rú zhǔ dòng xiǎng bàn fǎ jiě jué wèn tí。"
+      },
+      "explanation": {
+        "vi": "\"与其 A，不如 B\" dùng để gạt bỏ phương án A kém hợp lý và khuyến nghị lựa chọn phương án B tích cực hơn.",
+        "en": "\"Yuqi A, buru B\" rejects option A as less desirable and recommends option B as the better choice."
+      },
+      "mistake": {
+        "vi": "Đặt lựa chọn KHÔNG được chọn sau \"与其\" và lựa chọn TỐT HƠN sau \"不如\", không đảo ngược thứ tự.",
+        "en": "Always place the rejected option after \"yuqi\" and the preferred option after \"buru\"; do not reverse them."
+      },
+      "tokens": [
+        "与其",
+        "一直",
+        "抱怨",
+        "不如",
+        "主动",
+        "想",
+        "办法",
+        "解决",
+        "问题"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Khi thấy chiếc thuyền nhỏ bị sóng gió bao vây, người trên bờ đã làm gì?",
+          "en": "What did the people ashore do when the small boat was surrounded by wind and waves?"
+        },
+        "options": [
+          "立刻报警求助",
+          "等待风浪停下",
+          "抱怨天气不好"
+        ],
+        "evidence": 2
+      },
+      {
+        "prompt": {
+          "vi": "Vì sao Tiểu Hòa vừa xoa bóp vai vừa an ủi bà sau buổi diễn?",
+          "en": "Why did Xiaohe massage her grandma's shoulders and comfort her after the show?"
+        },
+        "options": [
+          "想报答长辈的操心",
+          "奶奶在剧场迷路了",
+          "新版演出取消了"
+        ],
+        "evidence": 1
+      }
+    ],
+    "cloze": {
+      "zh": "面对突发情况不能只是___等待，必须尽快采取行动。",
+      "answer": "被动",
+      "distractors": [
+        "悲剧",
+        "抱怨"
+      ],
+      "explanation": {
+        "vi": "\"被动\" (bị động) kết hợp tự nhiên với \"等待\" để chỉ thái độ chờ đợi thiếu chủ động.",
+        "en": "\"Beidong\" (passive) pairs naturally with waiting to describe a lack of initiative."
+      }
+    },
+    "speaking": {
+      "vi": "Kể trong một phút một lần bạn an ủi người thân hoặc chủ động xử lý tình huống bất ngờ thay vì phàn nàn.",
+      "en": "Share for one minute a time you comforted a family member or handled an unexpected situation proactively instead of complaining."
+    },
+    "writing": {
+      "vi": "Viết đoạn văn tối thiểu 120 chữ Hán trình bày suy nghĩ về thái độ sống chủ động và cách báo đáp công ơn của thế hệ đi trước.",
+      "en": "Write a paragraph of at least 120 Hanzi characters reflecting on living proactively and repaying the care of older generations."
+    },
+    "id": "sprout-hsk5-v1-16",
+    "prerequisite": "15",
+    "exerciseIds": [
+      "sprout-hsk5-v1-16-read-1",
+      "sprout-hsk5-v1-16-read-2",
+      "sprout-hsk5-v1-16-listen",
+      "sprout-hsk5-v1-16-cloze",
+      "sprout-hsk5-v1-16-order",
+      "sprout-hsk5-v1-16-type"
+    ],
+    "vocabularyExerciseIds": [
+      "sprout-hsk5-v1-16-word-hskpdf-5-0001-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0001-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0003-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0003-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0004-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0004-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0007-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0007-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0008-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0008-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0009-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0009-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0011-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0011-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0012-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0012-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0015-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0015-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0016-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0016-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0017-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0017-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0019-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0019-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0021-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0021-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0022-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0022-r",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0023-m",
+      "sprout-hsk5-v1-16-word-hskpdf-5-0023-r"
+    ],
+    "taskIds": [
+      "sprout-hsk5-v1-16-speaking",
+      "sprout-hsk5-v1-16-writing"
+    ]
+  },
+  {
+    "slug": "review-4",
+    "stage": 4,
+    "review": true,
+    "title": {
+      "vi": "Ôn tập chặng 4: Văn hóa, hành trình và trách nhiệm công dân",
+      "en": "Stage 4 Review: Culture, journeys, and civic duty"
+    },
+    "goal": {
+      "vi": "Tổng hợp từ vựng và mẫu câu HSK 5 chặng 4 qua đối thoại phản tư về nghệ thuật, đi lại, pháp luật và ứng xử.",
+      "en": "Synthesize Stage 4 vocabulary and patterns through reflective dialogue on arts, travel, law, and conduct."
+    },
+    "wordIds": [],
+    "lines": [
+      {
+        "speaker": "小禾",
+        "zh": "这个月我不仅逛了博物馆欣赏书法和戏剧，还跟同学去打羽毛球，虽然只拿到亚军也很开心。",
+        "meaning": {
+          "vi": "Tháng này mình không chỉ dạo bảo tàng thưởng thức thư pháp và hí kịch mà còn đi đánh cầu lông với bạn học, tuy chỉ giành hạng nhì nhưng vẫn rất vui.",
+          "en": "This month I not only visited the museum to enjoy calligraphy and drama, I also played badminton with classmates and felt happy even with second place."
+        },
+        "pinyin": "zhè ge yuè wǒ bù jǐn guàng le bó wù guǎn xīn shǎng shū fǎ hé xì jù， hái gēn tóng xué qù dǎ yǔ máo qiú， suī rán zhī ná dào yà jūn yě hěn kāi xīn。"
+      },
+      {
+        "speaker": "安安",
+        "zh": "上周末我和家人乘车去乡村码头采购特产，路上车主严格按照法规行驶，完全不许超速。",
+        "meaning": {
+          "vi": "Cuối tuần trước mình cùng gia đình ngồi xe về bến tàu vùng quê thu mua đặc sản, dọc đường chủ xe chạy đúng theo quy định luật giao thông, tuyệt đối không cho vượt tốc độ.",
+          "en": "Last weekend my family and I rode a car to a rural wharf to buy local specialties; along the way the driver strictly followed traffic laws and never allowed speeding."
+        },
+        "pinyin": "shàng zhōu mò wǒ hé jiā rén chéng chē qù xiāng cūn mǎ tóu cǎi gòu tè chǎn， lù shang chē zhǔ yán gé àn zhào fǎ guī xíng shǐ， wán quán bù xǔ chāo sù。"
+      },
+      {
+        "speaker": "阿文",
+        "zh": "我在微博看到社区和军人一起帮居民解决纠纷的新闻，依法签订协议比一味抱怨或悲伤有效多了。",
+        "meaning": {
+          "vi": "Mình thấy trên Weibo tin tức khu dân cư cùng các quân nhân giúp cư dân giải quyết tranh chấp, ký kết thỏa thuận theo pháp luật hiệu quả hơn hẳn việc chỉ biết phàn nàn hay đau buồn.",
+          "en": "I saw news on Weibo about a community working with soldiers to resolve residents' disputes; signing an agreement according to law is far more effective than merely complaining or grieving."
+        },
+        "pinyin": "wǒ zài wēi bó kàn dào shè qū hé jūn rén yī qǐ bāng jū mín jiě jué jiū fēn de xīn wén， yī fǎ qiān dìng xié yì bǐ yī wèi bào yuàn huò bēi shāng yǒu xiào duō le。"
+      },
+      {
+        "speaker": "林老师",
+        "zh": "无论面对竞赛还是生活难题，都要保持聪明与公正，不能被动等待，而要像长辈那样懂得报答社会。",
+        "meaning": {
+          "vi": "Dù đối mặt với thi đấu hay nan đề cuộc sống cũng đều phải giữ sự sáng suốt và công tâm, không thể thụ động chờ đợi mà phải biết đền đáp xã hội như các bậc trưởng bối.",
+          "en": "Whether facing a contest or life's challenges, keep wisdom and fairness, do not wait passively, and learn to repay society just as elders do."
+        },
+        "pinyin": "wú lùn miàn duì jìng sài hái shì shēng huó nán tí， dōu yào bǎo chí cōng ming yǔ gōng zhèng， bù néng bèi dòng děng dài， ér yào xiàng zhǎng bèi nà yàng dǒng de bào dá shè huì。"
+      },
+      {
+        "speaker": "-",
+        "zh": "从文化艺术的熏陶到乡村旅行的见闻，每一次出发都在拓宽我们对世界与他人的理解。",
+        "meaning": {
+          "vi": "Từ sự bồi đắp của văn hóa nghệ thuật đến những điều mắt thấy tai nghe khi về vùng quê, mỗi chuyến đi đều mở rộng sự thấu hiểu của chúng ta về thế giới và con người.",
+          "en": "From cultural and artistic nourishment to insights gained in countryside travel, every journey broadens our understanding of the world and others."
+        },
+        "pinyin": "cóng wén huà yì shù de xūn táo dào xiāng cūn lǚ xíng de jiàn wén， měi yī cì chū fā dōu zài tuò kuān wǒ men duì shì jiè yǔ tā rén de lǐ jiě。"
+      },
+      {
+        "speaker": "-",
+        "zh": "当个人修养与法治意识同行，我们不仅能保护自己，也能把温暖与安慰传递给身边每个人。",
+        "meaning": {
+          "vi": "Khi tu dưỡng cá nhân song hành cùng ý thức thượng tôn pháp luật, chúng ta không chỉ bảo vệ được bản thân mà còn lan tỏa hơi ấm và sự an ủi đến mọi người xung quanh.",
+          "en": "When personal cultivation walks hand in hand with legal awareness, we can not only protect ourselves but also pass warmth and comfort to everyone around us."
+        },
+        "pinyin": "dāng gè rén xiū yǎng yǔ fǎ zhì yì shí tóng háng， wǒ men bù jǐn néng bǎo hù zì jǐ， yě néng bǎ wēn nuǎn yǔ ān wèi chuán dì gěi shēn biān měi gè rén。"
+      }
+    ],
+    "grammar": {
+      "title": {
+        "vi": "Cấu trúc tổng quát: \"无论 A 还是 B，都……\"",
+        "en": "Inclusive structure: \"wulun A haishi B, dou ...\""
+      },
+      "pattern": "无论＋A＋还是＋B，都……",
+      "example": {
+        "zh": "无论面对竞赛还是生活难题，都要主动思考。",
+        "meaning": {
+          "vi": "Dù đối mặt với cuộc thi hay nan đề trong cuộc sống thì cũng đều phải chủ động suy nghĩ.",
+          "en": "Whether facing a competition or a life difficulty, one must think proactively."
+        },
+        "pinyin": "wú lùn miàn duì jìng sài hái shì shēng huó nán tí， dōu yào zhǔ dòng sī kǎo。"
+      },
+      "explanation": {
+        "vi": "\"无论……还是……，都……\" nhấn mạnh kết quả hoặc nguyên tắc ở vế sau luôn đúng trong mọi hoàn cảnh được nêu ra.",
+        "en": "\"Wulun ... haishi ..., dou ...\" stresses that the principle in the main clause holds true under all listed circumstances."
+      },
+      "mistake": {
+        "vi": "Nhớ đi kèm phó từ \"都\" hoặc \"也\" ở vế kết luận để câu tự nhiên và trọn nghĩa.",
+        "en": "Remember to include \"dou\" or \"ye\" in the concluding clause so the sentence sounds complete and natural."
+      },
+      "tokens": [
+        "无论",
+        "面对",
+        "竞赛",
+        "还是",
+        "生活",
+        "难题",
+        "都",
+        "要",
+        "主动",
+        "思考"
+      ],
+      "accepted": []
+    },
+    "questions": [
+      {
+        "prompt": {
+          "vi": "Trên đường về bến tàu vùng quê, chủ xe đã lái xe như thế nào?",
+          "en": "How did the vehicle owner drive on the way to the rural wharf?"
+        },
+        "options": [
+          "严格按照法规行驶",
+          "不停地超速赶路",
+          "中途停车买彩票"
+        ],
+        "evidence": 1
+      },
+      {
+        "prompt": {
+          "vi": "Theo A Văn, cách nào hiệu quả hơn việc chỉ biết phàn nàn hay đau buồn?",
+          "en": "According to A Wen, what is more effective than merely complaining or feeling sad?"
+        },
+        "options": [
+          "依法签订协议",
+          "在微博上争吵",
+          "独自被动等待"
+        ],
+        "evidence": 2
+      }
+    ],
+    "cloze": {
+      "zh": "无论生活多忙碌，多读书和参加体育___都能让我们保持活力。",
+      "answer": "竞赛",
+      "distractors": [
+        "罚款",
+        "悲剧"
+      ],
+      "explanation": {
+        "vi": "\"竞赛\" (thi đấu thể thao) kết hợp hợp lý với \"参加体育\" để chỉ hoạt động nâng cao sức khỏe và tinh thần.",
+        "en": "\"Jingsai\" (sports contest) pairs naturally with participating in athletics to stay energetic."
+      }
+    },
+    "speaking": {
+      "vi": "Tổng kết trong hơn một phút những bài học tâm đắc nhất của bạn ở chặng 4 về nghệ thuật, du lịch, pháp luật và cách đối nhân xử thế.",
+      "en": "Summarize in over one minute your biggest takeaways from Stage 4 on arts, travel, law, and interpersonal conduct."
+    },
+    "writing": {
+      "vi": "Viết bài văn ngắn tối thiểu 160 chữ Hán liên kết trải nghiệm văn hóa, an toàn đi lại và tinh thần sống có trách nhiệm trong xã hội hiện đại.",
+      "en": "Write a short essay of at least 160 Hanzi characters connecting cultural experiences, travel safety, and responsible living in modern society."
+    },
+    "number": null,
+    "id": "sprout-hsk5-v1-review-4",
+    "prerequisite": "16",
+    "exerciseIds": [
+      "sprout-hsk5-v1-review-4-read-1",
+      "sprout-hsk5-v1-review-4-read-2",
+      "sprout-hsk5-v1-review-4-listen",
+      "sprout-hsk5-v1-review-4-cloze"
+    ],
+    "vocabularyExerciseIds": [],
+    "taskIds": [
+      "sprout-hsk5-v1-review-4-speaking",
+      "sprout-hsk5-v1-review-4-writing"
+    ]
+  }
+]

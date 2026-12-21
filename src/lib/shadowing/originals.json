@@ -1,0 +1,998 @@
+[
+  {
+    "id": "game-night",
+    "title": "Rủ bạn chơi game",
+    "titleEn": "Game night with friends",
+    "zhTitle": "一起玩游戏",
+    "description": "Hội thoại hoạt hình: rủ bạn chơi game. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: game night with friends. Synthetic voices and six sentences for shadowing practice.",
+    "level": "beginner",
+    "category": "animation",
+    "topic": "Rủ bạn chơi game",
+    "topicEn": "Game night with friends",
+    "video": "/shadowing/game-night.mp4",
+    "poster": "/shadowing/game-night.jpg",
+    "captions": "/shadowing/game-night.zh.vtt",
+    "duration": 21.184,
+    "source": {
+      "kind": "original-animation",
+      "title": "一起玩游戏",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#game-night",
+      "originalUrl": "/shadowing/ORIGINALS.md#game-night",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "game-night-1",
+        "start": 0.7,
+        "end": 3.516,
+        "zh": "今天晚上你有空吗？",
+        "py": "jīn tiān wǎn shàng nǐ yǒu kōng ma？",
+        "vi": "Tối nay bạn có rảnh không?",
+        "en": "Are you free tonight?"
+      },
+      {
+        "id": "game-night-2",
+        "start": 4.166,
+        "end": 7.318,
+        "zh": "有空，你想做什么？",
+        "py": "yǒu kōng， nǐ xiǎng zuò shén me？",
+        "vi": "Có, bạn muốn làm gì?",
+        "en": "Yes. What would you like to do?"
+      },
+      {
+        "id": "game-night-3",
+        "start": 7.968,
+        "end": 10.376,
+        "zh": "我们一起玩游戏吧。",
+        "py": "wǒ men yì qǐ wán yóu xì ba。",
+        "vi": "Chúng mình cùng chơi game nhé.",
+        "en": "Let's play a game together."
+      },
+      {
+        "id": "game-night-4",
+        "start": 11.026,
+        "end": 14.034,
+        "zh": "好啊，几点开始？",
+        "py": "hǎo a， jǐ diǎn kāi shǐ？",
+        "vi": "Được đó, mấy giờ bắt đầu?",
+        "en": "Sounds good. What time do we start?"
+      },
+      {
+        "id": "game-night-5",
+        "start": 14.684,
+        "end": 17.02,
+        "zh": "八点，可以吗？",
+        "py": "bā diǎn， kě yǐ ma？",
+        "vi": "Tám giờ được không?",
+        "en": "Is eight o'clock okay?"
+      },
+      {
+        "id": "game-night-6",
+        "start": 17.67,
+        "end": 20.534,
+        "zh": "可以，到时候见！",
+        "py": "kě yǐ， dào shí hou jiàn！",
+        "vi": "Được, hẹn gặp bạn lúc đó!",
+        "en": "Yes. See you then!"
+      }
+    ]
+  },
+  {
+    "id": "bubble-tea",
+    "title": "Gọi trà sữa cùng bạn",
+    "titleEn": "Ordering bubble tea",
+    "zhTitle": "你想喝什么",
+    "description": "Hội thoại hoạt hình: gọi trà sữa cùng bạn. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: ordering bubble tea. Synthetic voices and six sentences for shadowing practice.",
+    "level": "beginner",
+    "category": "animation",
+    "topic": "Gọi trà sữa cùng bạn",
+    "topicEn": "Ordering bubble tea",
+    "video": "/shadowing/bubble-tea.mp4",
+    "poster": "/shadowing/bubble-tea.jpg",
+    "captions": "/shadowing/bubble-tea.zh.vtt",
+    "duration": 19.504,
+    "source": {
+      "kind": "original-animation",
+      "title": "你想喝什么",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#bubble-tea",
+      "originalUrl": "/shadowing/ORIGINALS.md#bubble-tea",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "bubble-tea-1",
+        "start": 0.7,
+        "end": 2.772,
+        "zh": "你想喝什么？",
+        "py": "nǐ xiǎng hē shén me？",
+        "vi": "Bạn muốn uống gì?",
+        "en": "What would you like to drink?"
+      },
+      {
+        "id": "bubble-tea-2",
+        "start": 3.422,
+        "end": 6.166,
+        "zh": "我想喝一杯奶茶。",
+        "py": "wǒ xiǎng hē yì bēi nǎi chá。",
+        "vi": "Tôi muốn uống một cốc trà sữa.",
+        "en": "I'd like a cup of milk tea."
+      },
+      {
+        "id": "bubble-tea-3",
+        "start": 6.816,
+        "end": 8.888,
+        "zh": "要加冰吗？",
+        "py": "yào jiā bīng ma？",
+        "vi": "Có thêm đá không?",
+        "en": "Would you like ice?"
+      },
+      {
+        "id": "bubble-tea-4",
+        "start": 9.538,
+        "end": 12.186,
+        "zh": "少冰，谢谢。",
+        "py": "shǎo bīng， xiè xiè。",
+        "vi": "Ít đá thôi, cảm ơn.",
+        "en": "Less ice, please. Thank you."
+      },
+      {
+        "id": "bubble-tea-5",
+        "start": 12.836,
+        "end": 14.908,
+        "zh": "还要别的吗？",
+        "py": "hái yào bié de ma？",
+        "vi": "Bạn còn muốn gì nữa không?",
+        "en": "Would you like anything else?"
+      },
+      {
+        "id": "bubble-tea-6",
+        "start": 15.558,
+        "end": 18.854,
+        "zh": "不用了，一共多少钱？",
+        "py": "bú yòng le， yí gòng duō shǎo qián？",
+        "vi": "Không cần nữa, tổng cộng bao nhiêu tiền?",
+        "en": "No, thank you. How much is it altogether?"
+      }
+    ]
+  },
+  {
+    "id": "comic-club",
+    "title": "Hẹn ở câu lạc bộ truyện tranh",
+    "titleEn": "At the comics club",
+    "zhTitle": "漫画社见",
+    "description": "Hội thoại hoạt hình: hẹn ở câu lạc bộ truyện tranh. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: at the comics club. Synthetic voices and six sentences for shadowing practice.",
+    "level": "beginner",
+    "category": "animation",
+    "topic": "Hẹn ở câu lạc bộ truyện tranh",
+    "topicEn": "At the comics club",
+    "video": "/shadowing/comic-club.mp4",
+    "poster": "/shadowing/comic-club.jpg",
+    "captions": "/shadowing/comic-club.zh.vtt",
+    "duration": 20.8,
+    "source": {
+      "kind": "original-animation",
+      "title": "漫画社见",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#comic-club",
+      "originalUrl": "/shadowing/ORIGINALS.md#comic-club",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "comic-club-1",
+        "start": 0.7,
+        "end": 3.108,
+        "zh": "你喜欢看漫画吗？",
+        "py": "nǐ xǐ huan kàn màn huà ma？",
+        "vi": "Bạn có thích đọc truyện tranh không?",
+        "en": "Do you like reading comics?"
+      },
+      {
+        "id": "comic-club-2",
+        "start": 3.758,
+        "end": 6.382,
+        "zh": "喜欢，你呢？",
+        "py": "xǐ huan， nǐ ne？",
+        "vi": "Có, còn bạn?",
+        "en": "Yes. How about you?"
+      },
+      {
+        "id": "comic-club-3",
+        "start": 7.032,
+        "end": 9.176,
+        "zh": "我也喜欢画画。",
+        "py": "wǒ yě xǐ huan huà huà。",
+        "vi": "Tôi còn thích vẽ nữa.",
+        "en": "I also like drawing."
+      },
+      {
+        "id": "comic-club-4",
+        "start": 9.826,
+        "end": 12.81,
+        "zh": "我们学校有漫画社。",
+        "py": "wǒ men xué xiào yǒu màn huà shè。",
+        "vi": "Trường chúng mình có câu lạc bộ truyện tranh.",
+        "en": "Our school has a comics club."
+      },
+      {
+        "id": "comic-club-5",
+        "start": 13.46,
+        "end": 16.54,
+        "zh": "太好了，星期五一起去吧！",
+        "py": "tài hǎo le， xīng qī wǔ yī qǐ qù ba！",
+        "vi": "Hay quá, thứ Sáu cùng đi nhé!",
+        "en": "Great! Let's go together on Friday!"
+      },
+      {
+        "id": "comic-club-6",
+        "start": 17.19,
+        "end": 20.15,
+        "zh": "好，下课以后见。",
+        "py": "hǎo， xià kè yǐ hòu jiàn。",
+        "vi": "Được, hẹn gặp sau giờ học.",
+        "en": "Okay. See you after class."
+      }
+    ]
+  },
+  {
+    "id": "concert-plan",
+    "title": "Lên kế hoạch đi concert",
+    "titleEn": "Planning a concert outing",
+    "zhTitle": "一起去听演唱会",
+    "description": "Hội thoại hoạt hình: lên kế hoạch đi concert. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: planning a concert outing. Synthetic voices and six sentences for shadowing practice.",
+    "level": "intermediate",
+    "category": "animation",
+    "topic": "Lên kế hoạch đi concert",
+    "topicEn": "Planning a concert outing",
+    "video": "/shadowing/concert-plan.mp4",
+    "poster": "/shadowing/concert-plan.jpg",
+    "captions": "/shadowing/concert-plan.zh.vtt",
+    "duration": 26.872,
+    "source": {
+      "kind": "original-animation",
+      "title": "一起去听演唱会",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#concert-plan",
+      "originalUrl": "/shadowing/ORIGINALS.md#concert-plan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "concert-plan-1",
+        "start": 0.7,
+        "end": 5.1,
+        "zh": "你听说了吗？我们喜欢的乐队要来了。",
+        "py": "nǐ tīng shuō le ma？ wǒ men xǐ huan de yuè duì yào lái le。",
+        "vi": "Bạn nghe tin chưa? Ban nhạc chúng mình thích sắp đến rồi.",
+        "en": "Have you heard? Our favorite band is coming."
+      },
+      {
+        "id": "concert-plan-2",
+        "start": 5.75,
+        "end": 9.742,
+        "zh": "真的吗？演唱会是什么时候？",
+        "py": "zhēn de ma？ yǎn chàng huì shì shén me shí hou？",
+        "vi": "Thật à? Concert diễn ra khi nào?",
+        "en": "Really? When is the concert?"
+      },
+      {
+        "id": "concert-plan-3",
+        "start": 10.392,
+        "end": 13.904,
+        "zh": "下个星期六晚上，在体育馆。",
+        "py": "xià gè xīng qī liù wǎn shàng， zài tǐ yù guǎn。",
+        "vi": "Tối thứ Bảy tuần sau, ở nhà thi đấu.",
+        "en": "Next Saturday evening, at the arena."
+      },
+      {
+        "id": "concert-plan-4",
+        "start": 14.554,
+        "end": 18.186,
+        "zh": "我想去，可是还没买票。",
+        "py": "wǒ xiǎng qù， kě shì hái méi mǎi piào。",
+        "vi": "Tôi muốn đi nhưng vẫn chưa mua vé.",
+        "en": "I'd like to go, but I haven't bought a ticket yet."
+      },
+      {
+        "id": "concert-plan-5",
+        "start": 18.836,
+        "end": 22.108,
+        "zh": "我们先看看还有没有票吧。",
+        "py": "wǒ men xiān kàn kàn hái yǒu méi yǒu piào ba。",
+        "vi": "Chúng mình xem còn vé không đã nhé.",
+        "en": "Let's check whether there are any tickets left."
+      },
+      {
+        "id": "concert-plan-6",
+        "start": 22.758,
+        "end": 26.222,
+        "zh": "好啊，别忘了带上充电宝。",
+        "py": "hǎo a， bié wàng le dài shàng chōng diàn bǎo。",
+        "vi": "Được đó, đừng quên mang sạc dự phòng.",
+        "en": "Good idea. Don't forget a power bank."
+      }
+    ]
+  },
+  {
+    "id": "study-together",
+    "title": "Học nhóm ở thư viện",
+    "titleEn": "A library study group",
+    "zhTitle": "一起复习",
+    "description": "Hội thoại hoạt hình: học nhóm ở thư viện. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: a library study group. Synthetic voices and six sentences for shadowing practice.",
+    "level": "beginner",
+    "category": "animation",
+    "topic": "Học nhóm ở thư viện",
+    "topicEn": "A library study group",
+    "video": "/shadowing/study-together.mp4",
+    "poster": "/shadowing/study-together.jpg",
+    "captions": "/shadowing/study-together.zh.vtt",
+    "duration": 23.032,
+    "source": {
+      "kind": "original-animation",
+      "title": "一起复习",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#study-together",
+      "originalUrl": "/shadowing/ORIGINALS.md#study-together",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "study-together-1",
+        "start": 0.7,
+        "end": 4.068,
+        "zh": "明天有考试，你准备好了吗？",
+        "py": "míng tiān yǒu kǎo shì， nǐ zhǔn bèi hǎo le ma？",
+        "vi": "Ngày mai có bài thi, bạn chuẩn bị xong chưa?",
+        "en": "There's an exam tomorrow. Are you ready?"
+      },
+      {
+        "id": "study-together-2",
+        "start": 4.718,
+        "end": 8.278,
+        "zh": "还没有，我想再复习一下。",
+        "py": "hái méi yǒu， wǒ xiǎng zài fù xí yí xià。",
+        "vi": "Chưa, tôi muốn ôn thêm một chút.",
+        "en": "Not yet. I'd like to review a little more."
+      },
+      {
+        "id": "study-together-3",
+        "start": 8.928,
+        "end": 11.6,
+        "zh": "我们一起去图书馆吧。",
+        "py": "wǒ men yì qǐ qù tú shū guǎn ba。",
+        "vi": "Chúng mình cùng đến thư viện nhé.",
+        "en": "Let's go to the library together."
+      },
+      {
+        "id": "study-together-4",
+        "start": 12.25,
+        "end": 15.714,
+        "zh": "好，我带书，你带笔。",
+        "py": "hǎo， wǒ dài shū， nǐ dài bǐ。",
+        "vi": "Được, tôi mang sách, bạn mang bút.",
+        "en": "Okay. I'll bring the books; you bring the pens."
+      },
+      {
+        "id": "study-together-5",
+        "start": 16.364,
+        "end": 18.82,
+        "zh": "三点在门口见。",
+        "py": "sān diǎn zài mén kǒu jiàn。",
+        "vi": "Ba giờ gặp ở cửa nhé.",
+        "en": "Let's meet at the entrance at three."
+      },
+      {
+        "id": "study-together-6",
+        "start": 19.47,
+        "end": 22.382,
+        "zh": "没问题，一会儿见！",
+        "py": "méi wèn tí， yí huì er jiàn！",
+        "vi": "Không vấn đề gì, lát nữa gặp nhé!",
+        "en": "No problem. See you soon!"
+      }
+    ]
+  },
+  {
+    "id": "first-vlog",
+    "title": "Quay vlog đầu tiên",
+    "titleEn": "Making a first vlog",
+    "zhTitle": "我的第一个视频",
+    "description": "Hội thoại hoạt hình: quay vlog đầu tiên. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: making a first vlog. Synthetic voices and six sentences for shadowing practice.",
+    "level": "intermediate",
+    "category": "animation",
+    "topic": "Quay vlog đầu tiên",
+    "topicEn": "Making a first vlog",
+    "video": "/shadowing/first-vlog.mp4",
+    "poster": "/shadowing/first-vlog.jpg",
+    "captions": "/shadowing/first-vlog.zh.vtt",
+    "duration": 27.352,
+    "source": {
+      "kind": "original-animation",
+      "title": "我的第一个视频",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#first-vlog",
+      "originalUrl": "/shadowing/ORIGINALS.md#first-vlog",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "first-vlog-1",
+        "start": 0.7,
+        "end": 4.068,
+        "zh": "我想拍一个介绍校园的视频。",
+        "py": "wǒ xiǎng pāi yí gè jiè shào xiào yuán de shì pín。",
+        "vi": "Tôi muốn quay một video giới thiệu trường.",
+        "en": "I'd like to make a video introducing our campus."
+      },
+      {
+        "id": "first-vlog-2",
+        "start": 4.718,
+        "end": 9.07,
+        "zh": "听起来不错，你打算从哪里开始？",
+        "py": "tīng qǐ lái bú cuò， nǐ dǎ suàn cóng nǎ lǐ kāi shǐ？",
+        "vi": "Nghe hay đó, bạn định bắt đầu từ đâu?",
+        "en": "That sounds good. Where will you start?"
+      },
+      {
+        "id": "first-vlog-3",
+        "start": 9.72,
+        "end": 13.112,
+        "zh": "先拍图书馆，再去食堂。",
+        "py": "xiān pāi tú shū guǎn， zài qù shí táng。",
+        "vi": "Quay thư viện trước, rồi đến căng tin.",
+        "en": "The library first, then the cafeteria."
+      },
+      {
+        "id": "first-vlog-4",
+        "start": 13.762,
+        "end": 17.85,
+        "zh": "拍到别人的时候，记得先问一下。",
+        "py": "pāi dào bié rén de shí hou， jì de xiān wèn yí xià。",
+        "vi": "Khi quay người khác, nhớ hỏi họ trước nhé.",
+        "en": "Remember to ask first when filming other people."
+      },
+      {
+        "id": "first-vlog-5",
+        "start": 18.5,
+        "end": 22.492,
+        "zh": "当然，我也不想让背景音乐太吵。",
+        "py": "dāng rán， wǒ yě bù xiǎng ràng bèi jǐng yīn yuè tài chǎo。",
+        "vi": "Tất nhiên, tôi cũng không muốn nhạc nền quá ồn.",
+        "en": "Of course. I don't want the background music to be too loud either."
+      },
+      {
+        "id": "first-vlog-6",
+        "start": 23.142,
+        "end": 26.702,
+        "zh": "剪完以后，发给我看看吧！",
+        "py": "jiǎn wán yǐ hòu， fā gěi wǒ kàn kàn ba！",
+        "vi": "Dựng xong thì gửi tôi xem nhé!",
+        "en": "Send it to me when you've finished editing!"
+      }
+    ]
+  },
+  {
+    "id": "weekend-camping",
+    "title": "Rủ nhau cắm trại cuối tuần",
+    "titleEn": "A weekend camping plan",
+    "zhTitle": "周末去露营",
+    "description": "Hội thoại hoạt hình: rủ nhau cắm trại cuối tuần. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: a weekend camping plan. Synthetic voices and six sentences for shadowing practice.",
+    "level": "intermediate",
+    "category": "animation",
+    "topic": "Rủ nhau cắm trại cuối tuần",
+    "topicEn": "A weekend camping plan",
+    "video": "/shadowing/weekend-camping.mp4",
+    "poster": "/shadowing/weekend-camping.jpg",
+    "captions": "/shadowing/weekend-camping.zh.vtt",
+    "duration": 26.416,
+    "source": {
+      "kind": "original-animation",
+      "title": "周末去露营",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#weekend-camping",
+      "originalUrl": "/shadowing/ORIGINALS.md#weekend-camping",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "weekend-camping-1",
+        "start": 0.7,
+        "end": 4.524,
+        "zh": "这个周末天气不错，我们去露营吧。",
+        "py": "zhè ge zhōu mò tiān qì bú cuò， wǒ men qù lù yíng ba。",
+        "vi": "Cuối tuần này thời tiết đẹp, chúng mình đi cắm trại nhé.",
+        "en": "The weather looks nice this weekend. Let's go camping."
+      },
+      {
+        "id": "weekend-camping-2",
+        "start": 5.174,
+        "end": 8.494,
+        "zh": "好啊，不过我没有帐篷。",
+        "py": "hǎo a， bú guò wǒ méi yǒu zhàng péng。",
+        "vi": "Được đó, nhưng tôi không có lều.",
+        "en": "Sounds good, but I don't have a tent."
+      },
+      {
+        "id": "weekend-camping-3",
+        "start": 9.144,
+        "end": 12.776,
+        "zh": "没关系，我的帐篷够两个人住。",
+        "py": "méi guān xì， wǒ de zhàng péng gòu liǎng gè rén zhù。",
+        "vi": "Không sao, lều của tôi đủ cho hai người.",
+        "en": "That's okay. My tent is big enough for two."
+      },
+      {
+        "id": "weekend-camping-4",
+        "start": 13.426,
+        "end": 16.602,
+        "zh": "那我负责准备吃的和喝的。",
+        "py": "nà wǒ fù zé zhǔn bèi chī de hé hē de。",
+        "vi": "Vậy tôi phụ trách chuẩn bị đồ ăn và nước uống.",
+        "en": "Then I'll take care of the food and drinks."
+      },
+      {
+        "id": "weekend-camping-5",
+        "start": 17.252,
+        "end": 20.572,
+        "zh": "出发前再查一下天气预报。",
+        "py": "chū fā qián zài chá yí xià tiān qì yù bào。",
+        "vi": "Trước khi đi, kiểm tra dự báo thời tiết lần nữa nhé.",
+        "en": "Let's check the weather forecast again before leaving."
+      },
+      {
+        "id": "weekend-camping-6",
+        "start": 21.222,
+        "end": 25.766,
+        "zh": "好，走的时候也要把垃圾带走。",
+        "py": "hǎo， zǒu de shí hou yě yào bǎ lā jī dài zǒu。",
+        "vi": "Được, lúc về cũng phải mang rác đi.",
+        "en": "Yes, and we should take our rubbish with us when we leave."
+      }
+    ]
+  },
+  {
+    "id": "quick-noodles",
+    "title": "Cùng nấu một bát mì",
+    "titleEn": "Cooking noodles together",
+    "zhTitle": "今天自己做饭",
+    "description": "Hội thoại hoạt hình: cùng nấu một bát mì. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: cooking noodles together. Synthetic voices and six sentences for shadowing practice.",
+    "level": "beginner",
+    "category": "animation",
+    "topic": "Cùng nấu một bát mì",
+    "topicEn": "Cooking noodles together",
+    "video": "/shadowing/quick-noodles.mp4",
+    "poster": "/shadowing/quick-noodles.jpg",
+    "captions": "/shadowing/quick-noodles.zh.vtt",
+    "duration": 21.76,
+    "source": {
+      "kind": "original-animation",
+      "title": "今天自己做饭",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#quick-noodles",
+      "originalUrl": "/shadowing/ORIGINALS.md#quick-noodles",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "quick-noodles-1",
+        "start": 0.7,
+        "end": 3.588,
+        "zh": "我饿了，今天吃什么？",
+        "py": "wǒ è le， jīn tiān chī shén me？",
+        "vi": "Tôi đói rồi, hôm nay ăn gì?",
+        "en": "I'm hungry. What are we eating today?"
+      },
+      {
+        "id": "quick-noodles-2",
+        "start": 4.238,
+        "end": 6.79,
+        "zh": "我们煮面条吧。",
+        "py": "wǒ men zhǔ miàn tiáo ba。",
+        "vi": "Chúng mình nấu mì nhé.",
+        "en": "Let's cook some noodles."
+      },
+      {
+        "id": "quick-noodles-3",
+        "start": 7.44,
+        "end": 10.04,
+        "zh": "冰箱里还有鸡蛋吗？",
+        "py": "bīng xiāng lǐ hái yǒu jī dàn ma？",
+        "vi": "Trong tủ lạnh còn trứng không?",
+        "en": "Are there any eggs left in the fridge?"
+      },
+      {
+        "id": "quick-noodles-4",
+        "start": 10.69,
+        "end": 13.89,
+        "zh": "有，还有一些青菜。",
+        "py": "yǒu， hái yǒu yì xiē qīng cài。",
+        "vi": "Có, còn có ít rau nữa.",
+        "en": "Yes, and there are some vegetables too."
+      },
+      {
+        "id": "quick-noodles-5",
+        "start": 14.54,
+        "end": 17.308,
+        "zh": "你洗菜，我来煮面。",
+        "py": "nǐ xǐ cài， wǒ lái zhǔ miàn。",
+        "vi": "Bạn rửa rau, để tôi nấu mì.",
+        "en": "You wash the vegetables; I'll cook the noodles."
+      },
+      {
+        "id": "quick-noodles-6",
+        "start": 17.958,
+        "end": 21.11,
+        "zh": "好，吃完以后我洗碗。",
+        "py": "hǎo， chī wán yǐ hòu wǒ xǐ wǎn。",
+        "vi": "Được, ăn xong tôi rửa bát.",
+        "en": "Okay. I'll wash the dishes afterward."
+      }
+    ]
+  },
+  {
+    "id": "online-friends",
+    "title": "Kết bạn qua cộng đồng học tập",
+    "titleEn": "Friends in a learning community",
+    "zhTitle": "网上认识的新朋友",
+    "description": "Hội thoại hoạt hình: kết bạn qua cộng đồng học tập. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: friends in a learning community. Synthetic voices and six sentences for shadowing practice.",
+    "level": "intermediate",
+    "category": "animation",
+    "topic": "Kết bạn qua cộng đồng học tập",
+    "topicEn": "Friends in a learning community",
+    "video": "/shadowing/online-friends.mp4",
+    "poster": "/shadowing/online-friends.jpg",
+    "captions": "/shadowing/online-friends.zh.vtt",
+    "duration": 26.2,
+    "source": {
+      "kind": "original-animation",
+      "title": "网上认识的新朋友",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#online-friends",
+      "originalUrl": "/shadowing/ORIGINALS.md#online-friends",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "online-friends-1",
+        "start": 0.7,
+        "end": 3.996,
+        "zh": "你最近怎么每天都在练中文？",
+        "py": "nǐ zuì jìn zěn me měi tiān dōu zài liàn zhōng wén？",
+        "vi": "Sao gần đây ngày nào bạn cũng luyện tiếng Trung vậy?",
+        "en": "How come you've been practicing Chinese every day lately?"
+      },
+      {
+        "id": "online-friends-2",
+        "start": 4.646,
+        "end": 7.846,
+        "zh": "我加入了一个语言学习群。",
+        "py": "wǒ jiā rù le yí gè yǔ yán xué xí qún。",
+        "vi": "Tôi đã tham gia một nhóm học ngôn ngữ.",
+        "en": "I joined a language-learning group."
+      },
+      {
+        "id": "online-friends-3",
+        "start": 8.496,
+        "end": 11.84,
+        "zh": "群里的人会互相改句子吗？",
+        "py": "qún lǐ de rén huì hù xiāng gǎi jù zi ma？",
+        "vi": "Mọi người trong nhóm có sửa câu cho nhau không?",
+        "en": "Do people in the group help correct each other's sentences?"
+      },
+      {
+        "id": "online-friends-4",
+        "start": 12.49,
+        "end": 16.338,
+        "zh": "会，我们还会约时间练口语。",
+        "py": "huì， wǒ men hái huì yuē shí jiān liàn kǒu yǔ。",
+        "vi": "Có, chúng tôi còn hẹn giờ luyện nói nữa.",
+        "en": "Yes, and we also arrange times to practice speaking."
+      },
+      {
+        "id": "online-friends-5",
+        "start": 16.988,
+        "end": 20.668,
+        "zh": "听起来很有意思，我也想试试。",
+        "py": "tīng qǐ lái hěn yǒu yì sī， wǒ yě xiǎng shì shì。",
+        "vi": "Nghe thú vị quá, tôi cũng muốn thử.",
+        "en": "That sounds interesting. I'd like to try it too."
+      },
+      {
+        "id": "online-friends-6",
+        "start": 21.318,
+        "end": 25.55,
+        "zh": "可以，不过不要随便分享个人信息。",
+        "py": "kě yǐ， bú guò bú yào suí biàn fēn xiǎng gè rén xìn xī。",
+        "vi": "Được, nhưng đừng tùy tiện chia sẻ thông tin cá nhân.",
+        "en": "Sure, but don't share personal information carelessly."
+      }
+    ]
+  },
+  {
+    "id": "first-internship",
+    "title": "Ngày đầu đi thực tập",
+    "titleEn": "The first day of an internship",
+    "zhTitle": "实习第一天",
+    "description": "Hội thoại hoạt hình: ngày đầu đi thực tập. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: the first day of an internship. Synthetic voices and six sentences for shadowing practice.",
+    "level": "advanced",
+    "category": "animation",
+    "topic": "Ngày đầu đi thực tập",
+    "topicEn": "The first day of an internship",
+    "video": "/shadowing/first-internship.mp4",
+    "poster": "/shadowing/first-internship.jpg",
+    "captions": "/shadowing/first-internship.zh.vtt",
+    "duration": 32.92,
+    "source": {
+      "kind": "original-animation",
+      "title": "实习第一天",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#first-internship",
+      "originalUrl": "/shadowing/ORIGINALS.md#first-internship",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "first-internship-1",
+        "start": 0.7,
+        "end": 4.884,
+        "zh": "明天是我第一天实习，心里有点紧张。",
+        "py": "míng tiān shì wǒ dì yī tiān shí xí， xīn lǐ yǒu diǎn jǐn zhāng。",
+        "vi": "Ngày mai là ngày đầu tôi thực tập, trong lòng hơi lo.",
+        "en": "Tomorrow is my first day as an intern, and I'm a little nervous."
+      },
+      {
+        "id": "first-internship-2",
+        "start": 5.534,
+        "end": 10.774,
+        "zh": "正常，提前了解一下工作内容会安心一些。",
+        "py": "zhèng cháng， tí qián liǎo jiě yí xià gōng zuò nèi róng huì ān xīn yì xiē。",
+        "vi": "Bình thường mà, tìm hiểu công việc trước sẽ yên tâm hơn.",
+        "en": "That's normal. Learning about the work beforehand may help you feel more at ease."
+      },
+      {
+        "id": "first-internship-3",
+        "start": 11.424,
+        "end": 15.68,
+        "zh": "如果遇到不会做的事情，应该马上问吗？",
+        "py": "rú guǒ yù dào bú huì zuò de shì qíng， yīng gāi mǎ shàng wèn ma？",
+        "vi": "Nếu gặp việc không biết làm thì có nên hỏi ngay không?",
+        "en": "If I run into something I don't know how to do, should I ask right away?"
+      },
+      {
+        "id": "first-internship-4",
+        "start": 16.33,
+        "end": 21.714,
+        "zh": "可以先想想办法，再带着具体的问题请教同事。",
+        "py": "kě yǐ xiān xiǎng xiǎng bàn fǎ， zài dài zhe jù tǐ de wèn tí qǐng jiào tóng shì。",
+        "vi": "Bạn có thể nghĩ cách trước, rồi mang câu hỏi cụ thể đến hỏi đồng nghiệp.",
+        "en": "You can think through possible solutions first, then ask a colleague specific questions."
+      },
+      {
+        "id": "first-internship-5",
+        "start": 22.364,
+        "end": 26.38,
+        "zh": "我明白了，也要把重要的事情记下来。",
+        "py": "wǒ míng bái le， yě yào bǎ zhòng yào de shì qíng jì xià lái。",
+        "vi": "Tôi hiểu rồi, cũng cần ghi lại những việc quan trọng.",
+        "en": "I see. I should write down the important things too."
+      },
+      {
+        "id": "first-internship-6",
+        "start": 27.03,
+        "end": 32.27,
+        "zh": "对，不用急着证明自己，认真学习就好。",
+        "py": "duì， bú yòng jí zhe zhèng míng zì jǐ， rèn zhēn xué xí jiù hǎo。",
+        "vi": "Đúng, không cần vội chứng tỏ bản thân, cứ nghiêm túc học hỏi là được.",
+        "en": "Right. Don't rush to prove yourself; focus on learning carefully."
+      }
+    ]
+  },
+  {
+    "id": "photo-walk",
+    "title": "Đi dạo và chụp ảnh đường phố",
+    "titleEn": "A street photography walk",
+    "zhTitle": "用照片记录生活",
+    "description": "Hội thoại hoạt hình: đi dạo và chụp ảnh đường phố. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: a street photography walk. Synthetic voices and six sentences for shadowing practice.",
+    "level": "advanced",
+    "category": "animation",
+    "topic": "Đi dạo và chụp ảnh đường phố",
+    "topicEn": "A street photography walk",
+    "video": "/shadowing/photo-walk.mp4",
+    "poster": "/shadowing/photo-walk.jpg",
+    "captions": "/shadowing/photo-walk.zh.vtt",
+    "duration": 31.888,
+    "source": {
+      "kind": "original-animation",
+      "title": "用照片记录生活",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#photo-walk",
+      "originalUrl": "/shadowing/ORIGINALS.md#photo-walk",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "photo-walk-1",
+        "start": 0.7,
+        "end": 4.788,
+        "zh": "你拍的照片为什么总是这么有故事感？",
+        "py": "nǐ pāi de zhào piàn wèi shén me zǒng shì zhè me yǒu gù shì gǎn？",
+        "vi": "Sao ảnh bạn chụp lúc nào cũng gợi cảm giác có một câu chuyện vậy?",
+        "en": "Why do your photos always seem to tell a story?"
+      },
+      {
+        "id": "photo-walk-2",
+        "start": 5.438,
+        "end": 9.718,
+        "zh": "我喜欢观察那些容易被忽略的小细节。",
+        "py": "wǒ xǐ huan guān chá nà xiē róng yì bèi hū lüè de xiǎo xì jié。",
+        "vi": "Tôi thích quan sát những chi tiết nhỏ dễ bị bỏ qua.",
+        "en": "I like observing small details that are easy to overlook."
+      },
+      {
+        "id": "photo-walk-3",
+        "start": 10.368,
+        "end": 14.552,
+        "zh": "比如街角的光，或者等车的人的表情？",
+        "py": "bǐ rú jiē jiǎo de guāng， huò zhě děng chē de rén de biǎo qíng？",
+        "vi": "Ví dụ như ánh sáng ở góc phố hay nét mặt của người chờ xe?",
+        "en": "Like the light at a street corner, or the expressions of people waiting for a bus?"
+      },
+      {
+        "id": "photo-walk-4",
+        "start": 15.202,
+        "end": 20.73,
+        "zh": "对，不过拍人物之前，我会先征求对方的同意。",
+        "py": "duì， bú guò pāi rén wù zhī qián， wǒ huì xiān zhēng qiú duì fāng de tóng yì。",
+        "vi": "Đúng, nhưng trước khi chụp người, tôi sẽ xin phép họ.",
+        "en": "Yes, but before photographing a person, I ask for their permission."
+      },
+      {
+        "id": "photo-walk-5",
+        "start": 21.38,
+        "end": 25.564,
+        "zh": "原来好的照片不一定需要昂贵的相机。",
+        "py": "yuán lái hǎo de zhào piàn bù yí dìng xū yào áng guì de xiàng jī。",
+        "vi": "Hóa ra ảnh đẹp không nhất thiết phải có máy ảnh đắt tiền.",
+        "en": "So a good photo doesn't necessarily require an expensive camera."
+      },
+      {
+        "id": "photo-walk-6",
+        "start": 26.214,
+        "end": 31.238,
+        "zh": "没错，愿意停下来观察，比器材更重要。",
+        "py": "méi cuò， yuàn yì tíng xià lái guān chá， bǐ qì cái gèng zhòng yào。",
+        "vi": "Đúng vậy, sẵn lòng dừng lại quan sát quan trọng hơn thiết bị.",
+        "en": "Exactly. Being willing to stop and observe matters more than the equipment."
+      }
+    ]
+  },
+  {
+    "id": "city-trip",
+    "title": "Đi tàu điện khám phá thành phố",
+    "titleEn": "Exploring the city by metro",
+    "zhTitle": "坐地铁去看看",
+    "description": "Hội thoại hoạt hình: đi tàu điện khám phá thành phố. Giọng tổng hợp, sáu câu ngắn để luyện nói theo.",
+    "descriptionEn": "Animated dialogue: exploring the city by metro. Synthetic voices and six sentences for shadowing practice.",
+    "level": "intermediate",
+    "category": "animation",
+    "topic": "Đi tàu điện khám phá thành phố",
+    "topicEn": "Exploring the city by metro",
+    "video": "/shadowing/city-trip.mp4",
+    "poster": "/shadowing/city-trip.jpg",
+    "captions": "/shadowing/city-trip.zh.vtt",
+    "duration": 27.568,
+    "source": {
+      "kind": "original-animation",
+      "title": "坐地铁去看看",
+      "author": "Mầm Hán Ngữ / Mandarin Sprout",
+      "url": "/shadowing/ORIGINALS.md#city-trip",
+      "originalUrl": "/shadowing/ORIGINALS.md#city-trip",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "published": "2026-10-24",
+      "reviewed": "2026-10-24"
+    },
+    "cues": [
+      {
+        "id": "city-trip-1",
+        "start": 0.7,
+        "end": 4.596,
+        "zh": "今天我们坐地铁去老城区，怎么样？",
+        "py": "jīn tiān wǒ men zuò dì tiě qù lǎo chéng qū， zěn me yàng？",
+        "vi": "Hôm nay chúng mình đi tàu điện đến khu phố cổ nhé?",
+        "en": "How about taking the metro to the old town today?"
+      },
+      {
+        "id": "city-trip-2",
+        "start": 5.246,
+        "end": 8.782,
+        "zh": "好啊，我想去那边的夜市。",
+        "py": "hǎo a， wǒ xiǎng qù nà biān de yè shì。",
+        "vi": "Được đó, tôi muốn đến chợ đêm bên ấy.",
+        "en": "Sounds good. I'd like to visit the night market there."
+      },
+      {
+        "id": "city-trip-3",
+        "start": 9.432,
+        "end": 12.968,
+        "zh": "先坐二号线，再换三号线。",
+        "py": "xiān zuò èr hào xiàn， zài huàn sān hào xiàn。",
+        "vi": "Đi tuyến số hai trước, rồi đổi sang tuyến số ba.",
+        "en": "Take Line Two first, then change to Line Three."
+      },
+      {
+        "id": "city-trip-4",
+        "start": 13.618,
+        "end": 17.226,
+        "zh": "到了以后，我们先找点吃的吧。",
+        "py": "dào le yǐ hòu， wǒ men xiān zhǎo diǎn chī de ba。",
+        "vi": "Đến nơi rồi, chúng mình tìm gì ăn trước nhé.",
+        "en": "Let's find something to eat when we get there."
+      },
+      {
+        "id": "city-trip-5",
+        "start": 17.876,
+        "end": 21.94,
+        "zh": "没问题，不过要注意末班车的时间。",
+        "py": "méi wèn tí， bú guò yào zhù yì mò bān chē de shí jiān。",
+        "vi": "Không vấn đề gì, nhưng phải chú ý giờ chuyến tàu cuối.",
+        "en": "No problem, but let's keep an eye on the time of the last train."
+      },
+      {
+        "id": "city-trip-6",
+        "start": 22.59,
+        "end": 26.918,
+        "zh": "我已经查好了，晚上十点半以前回来就行。",
+        "py": "wǒ yǐ jīng chá hǎo le， wǎn shàng shí diǎn bàn yǐ qián huí lái jiù xíng。",
+        "vi": "Tôi tra rồi, quay về trước mười giờ rưỡi tối là được.",
+        "en": "I've already checked. We just need to come back before ten thirty."
+      }
+    ]
+  }
+]

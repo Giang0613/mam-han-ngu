@@ -1,5 +1,6 @@
 import {pinyin,customPinyin} from 'pinyin-pro';
-import {words,grammar,scenarios} from './course';
+import {words,grammar} from './course';
+import {scenarios} from './conversation-scenarios';
 import {stories} from './reading-data';
 import {hskTexts} from './hsk/texts';
 

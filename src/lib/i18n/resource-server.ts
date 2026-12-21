@@ -1,6 +1,5 @@
 import 'server-only';
-import fs from 'node:fs';
-import path from 'node:path';
+import {hasPublicData,publicDataStamp,readPublicJson} from '../server/public-data';
 import {translate,hasEnglish} from './translate';
 import type {Locale} from './types';
 import {dictionaryEnglish} from '../dictionary-server';
@@ -9,16 +8,16 @@ import vocabularyEnglish from './vocabulary.en.json';
 
 let cached:Record<string,string>={},stamp=-1;
 function privateCatalog(){
- const published=fs.existsSync(path.join(process.cwd(),'data/materials.en.json'));
- const file=path.join(process.cwd(),'data',published?'materials.en.json':'i18n-private.en.json');
- if(!fs.existsSync(file))return cached;
- const overrides=path.join(process.cwd(),'data',published?'materials-overrides.en.json':'i18n-private-overrides.en.json');
- const current=fs.statSync(file).mtimeMs+(fs.existsSync(overrides)?fs.statSync(overrides).mtimeMs:0);
- if(stamp!==current){cached={...JSON.parse(fs.readFileSync(file,'utf8')),...(fs.existsSync(overrides)?JSON.parse(fs.readFileSync(overrides,'utf8')):{})};stamp=current;}
+ const published=hasPublicData('vocabulary-examples.en.json');
+ const file=published?'vocabulary-examples.en.json':'i18n-private.en.json';
+ if(!hasPublicData(file))return cached;
+ const overrides=published?'vocabulary-example-overrides.en.json':'i18n-private-overrides.en.json';
+ const current=publicDataStamp(file)+(hasPublicData(overrides)?publicDataStamp(overrides):0);
+ if(stamp!==current){cached={...readPublicJson<Record<string,string>>(file),...(hasPublicData(overrides)?readPublicJson<Record<string,string>>(overrides):{})};stamp=current;}
  return cached;
 }
 const fields=new Set(['meaning','meaningEn','exampleMeaning','partOfSpeech','vi','title','description','prompt','explanation','goal','note','context','label','source','topicTitle','lessonTitle','error','message','hint','text','translation','instruction']);
-const learnerFields=new Set(['profile','draft','answers','submissions','history','messages','input','output','notes']);
+const learnerFields=new Set(['profile','account','draft','answers','submissions','history','messages','input','output','notes']);
 /** Localize display fields, never answer keys, IDs, pinyin, or learner text. */
 export function localizeResource<T>(value:T,locale:Locale,key=''):T{
  if(locale==='vi')return value;

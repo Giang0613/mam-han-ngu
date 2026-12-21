@@ -65,3 +65,14 @@ __pycache__/
 
 # Container learner data must never be published.
 /storage/
+
+# Local security evidence and runtime diagnostics
+/security/scans/
+/outputs/writing-geometry/
+/dist/
+.vinext/
+.wrangler/
+
+# Rebuilt from public learning data; never use these paths for learner exports.
+/cloudflare/catalog.sql
+/cloudflare/generated/

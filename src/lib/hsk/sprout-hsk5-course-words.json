@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "hskpdf-5-0001",
+    "hanzi": "安慰",
+    "pinyin": "ānwèi",
+    "meaning": {
+      "vi": "An ủi, vỗ về",
+      "en": "to comfort; to console"
+    }
+  },
+  {
+    "id": "hskpdf-5-0002",
+    "hanzi": "岸",
+    "pinyin": "àn",
+    "meaning": {
+      "vi": "Bờ sông, bờ biển",
+      "en": "bank; shore"
+    }
+  },
+  {
+    "id": "hskpdf-5-0003",
+    "hanzi": "岸上",
+    "pinyin": "ànshàng",
+    "meaning": {
+      "vi": "Trên bờ",
+      "en": "ashore; on the bank"
+    }
+  },
+  {
+    "id": "hskpdf-5-0004",
+    "hanzi": "按摩",
+    "pinyin": "ànmó",
+    "meaning": {
+      "vi": "Xoa bóp, mát xa",
+      "en": "to massage; massage"
+    }
+  },
+  {
+    "id": "hskpdf-5-0005",
+    "hanzi": "拔",
+    "pinyin": "bá",
+    "meaning": {
+      "vi": "Rút ra, nhổ lên",
+      "en": "to pull out; to unplug"
+    }
+  },
+  {
+    "id": "hskpdf-5-0007",
+    "hanzi": "拜访",
+    "pinyin": "bàifǎng",
+    "meaning": {
+      "vi": "Đến thăm, bái phỏng",
+      "en": "to pay a visit"
+    }
+  },
+  {
+    "id": "hskpdf-5-0008",
+    "hanzi": "版",
+    "pinyin": "bǎn",
+    "meaning": {
+      "vi": "Phiên bản, bản in",
+      "en": "edition; version"
+    }
+  },
+  {
+    "id": "hskpdf-5-0009",
+    "hanzi": "扮演",
+    "pinyin": "bànyǎn",
+    "meaning": {
+      "vi": "Đóng vai, nhập vai",
+      "en": "to play a role"
+    }
+  },
+  {
+    "id": "hskpdf-5-0011",
+    "hanzi": "包围",
+    "pinyin": "bāowéi",
+    "meaning": {
+      "vi": "Bao vây, vây kín",
+      "en": "to surround; to encircle"
+    }
+  },
+  {
+    "id": "hskpdf-5-0012",
+    "hanzi": "包装",
+    "pinyin": "bāozhuāng",
+    "meaning": {
+      "vi": "Đóng gói, bao bì",
+      "en": "to package; packaging"
+    }
+  },
+  {
+    "id": "hskpdf-5-0013",
+    "hanzi": "保卫",
+    "pinyin": "bǎowèi",
+    "meaning": {
+      "vi": "Bảo vệ, phòng thủ",
+      "en": "to defend; to safeguard"
+    }
+  },
+  {
+    "id": "hskpdf-5-0014",
+    "hanzi": "保养",
+    "pinyin": "bǎoyǎng",
+    "meaning": {
+      "vi": "Bảo dưỡng, giữ gìn sức khỏe",
+      "en": "to maintain; to look after one's health"
+    }
+  },
+  {
+    "id": "hskpdf-5-0015",
+    "hanzi": "报答",
+    "pinyin": "bàodá",
+    "meaning": {
+      "vi": "Báo đáp, đền ơn",
+      "en": "to repay kindness"
+    }
+  },
+  {
+    "id": "hskpdf-5-0016",
+    "hanzi": "报警",
+    "pinyin": "bàojǐng",
+    "meaning": {
+      "vi": "Báo cảnh sát",
+      "en": "to report to the police"
+    }
+  },
+  {
+    "id": "hskpdf-5-0017",
+    "hanzi": "抱怨",
+    "pinyin": "bàoyuàn",
+    "meaning": {
+      "vi": "Phàn nàn, oán trách",
+      "en": "to complain; to grumble"
+    }
+  },
+  {
+    "id": "hskpdf-5-0019",
+    "hanzi": "悲剧",
+    "pinyin": "bēijù",
+    "meaning": {
+      "vi": "Bi kịch",
+      "en": "tragedy"
+    }
+  },
+  {
+    "id": "hskpdf-5-0020",
+    "hanzi": "悲伤",
+    "pinyin": "bēishāng",
+    "meaning": {
+      "vi": "Đau buồn, bi thương",
+      "en": "sad; sorrowful"
+    }
+  },
+  {
+    "id": "hskpdf-5-0021",
+    "hanzi": "北极",
+    "pinyin": "běijí",
+    "meaning": {
+      "vi": "Bắc Cực",
+      "en": "North Pole"
+    }
+  },
+  {
+    "id": "hskpdf-5-0022",
+    "hanzi": "被动",
+    "pinyin": "bèidòng",
+    "meaning": {
+      "vi": "Bị động",
+      "en": "passive"
+    }
+  },
+  {
+    "id": "hskpdf-5-0023",
+    "hanzi": "辈",
+    "pinyin": "bèi",
+    "meaning": {
+      "vi": "Thế hệ, đời người",
+      "en": "generation; lifetime"
+    }
+  },
+  {
+    "id": "hskpdf-5-0024",
+    "hanzi": "本人",
+    "pinyin": "běnrén",
+    "meaning": {
+      "vi": "Bản thân, chính tôi",
+      "en": "oneself; I myself"
+    }
+  },
+  {
+    "id": "hskpdf-5-0026",
+    "hanzi": "比方",
+    "pinyin": "bǐfang",
+    "meaning": {
+      "vi": "Ví dụ, thí dụ",
+      "en": "analogy; for instance"
+    }
+  },
+  {
+    "id": "hskpdf-5-0027",
+    "hanzi": "比重",
+    "pinyin": "bǐzhòng",
+    "meaning": {
+      "vi": "Tỷ trọng, tỷ lệ",
+      "en": "proportion; specific gravity"
+    }
+  },
+  {
+    "id": "hskpdf-5-0028",
+    "hanzi": "彼此",
+    "pinyin": "bǐcǐ",
+    "meaning": {
+      "vi": "Lẫn nhau, đôi bên",
+      "en": "each other; one another"
+    }
+  },
+  {
+    "id": "hskpdf-5-0029",
+    "hanzi": "必",
+    "pinyin": "bì",
+    "meaning": {
+      "vi": "Nhất định, tất yếu",
+      "en": "certainly; must"
+    }
+  },
+  {
+    "id": "hskpdf-5-0030",
+    "hanzi": "必需",
+    "pinyin": "bìxū",
+    "meaning": {
+      "vi": "Thiết yếu, cần có",
+      "en": "essential; indispensable"
+    }
+  },
+  {
+    "id": "hskpdf-5-0031",
+    "hanzi": "毕竟",
+    "pinyin": "bìjìng",
+    "meaning": {
+      "vi": "Dù sao đi nữa, suy cho cùng",
+      "en": "after all; all in all"
+    }
+  },
+  {
+    "id": "hskpdf-5-0032",
+    "hanzi": "闭幕",
+    "pinyin": "bìmù",
+    "meaning": {
+      "vi": "Bế mạc, hạ màn",
+      "en": "to close a meeting; curtain falls"
+    }
+  },
+  {
+    "id": "hskpdf-5-0033",
+    "hanzi": "闭幕式",
+    "pinyin": "bìmùshì",
+    "meaning": {
+      "vi": "Lễ bế mạc",
+      "en": "closing ceremony"
+    }
+  },
+  {
+    "id": "hskpdf-5-0034",
+    "hanzi": "边境",
+    "pinyin": "biānjìng",
+    "meaning": {
+      "vi": "Vùng biên giới",
+      "en": "border; frontier"
+    }
+  },
+  {
+    "id": "hskpdf-5-0035",
+    "hanzi": "编辑",
+    "pinyin": "biānjí",
+    "meaning": {
+      "vi": "Biên tập, biên tập viên",
+      "en": "to edit; editor"
+    }
+  },
+  {
+    "id": "hskpdf-5-0036",
+    "hanzi": "变动",
+    "pinyin": "biàndòng",
+    "meaning": {
+      "vi": "Biến động, thay đổi",
+      "en": "to fluctuate; change"
+    }
+  },
+  {
+    "id": "hskpdf-5-0037",
+    "hanzi": "便利",
+    "pinyin": "biànlì",
+    "meaning": {
+      "vi": "Thuận tiện, tiện lợi",
+      "en": "convenient; handy"
+    }
+  },
+  {
+    "id": "hskpdf-5-0038",
+    "hanzi": "便条",
+    "pinyin": "biàntiáo",
+    "meaning": {
+      "vi": "Giấy nhắn, mẩu ghi chú",
+      "en": "short note; memo"
+    }
+  },
+  {
+    "id": "hskpdf-5-0040",
+    "hanzi": "宾馆",
+    "pinyin": "bīnguǎn",
+    "meaning": {
+      "vi": "Khách sạn, nhà khách",
+      "en": "hotel; guesthouse"
+    }
+  },
+  {
+    "id": "hskpdf-5-0041",
+    "hanzi": "饼",
+    "pinyin": "bǐng",
+    "meaning": {
+      "vi": "Bánh nướng dẹt",
+      "en": "flatbread; round cake"
+    }
+  },
+  {
+    "id": "hskpdf-5-0043",
+    "hanzi": "病毒",
+    "pinyin": "bìngdú",
+    "meaning": {
+      "vi": "Vi-rút gây bệnh",
+      "en": "virus"
+    }
+  },
+  {
+    "id": "hskpdf-5-0044",
+    "hanzi": "玻璃",
+    "pinyin": "bōli",
+    "meaning": {
+      "vi": "Thủy tinh, tấm kính",
+      "en": "glass"
+    }
+  },
+  {
+    "id": "hskpdf-5-0045",
+    "hanzi": "博客",
+    "pinyin": "bókè",
+    "meaning": {
+      "vi": "trang nhật ký trực tuyến",
+      "en": "blog; blogger"
+    }
+  },
+  {
+    "id": "hskpdf-5-0046",
+    "hanzi": "博览会",
+    "pinyin": "bólǎnhuì",
+    "meaning": {
+      "vi": "hội chợ triển lãm",
+      "en": "exposition; trade fair"
+    }
+  },
+  {
+    "id": "hskpdf-5-0048",
+    "hanzi": "博物馆",
+    "pinyin": "bówùguǎn",
+    "meaning": {
+      "vi": "Bảo tàng",
+      "en": "museum"
+    }
+  },
+  {
+    "id": "hskpdf-5-0049",
+    "hanzi": "薄弱",
+    "pinyin": "bóruò",
+    "meaning": {
+      "vi": "yếu kém, mỏng manh",
+      "en": "weak; fragile"
+    }
+  },
+  {
+    "id": "hskpdf-5-0051",
+    "hanzi": "不顾",
+    "pinyin": "bùgù",
+    "meaning": {
+      "vi": "bất chấp, không màng",
+      "en": "regardless of"
+    }
+  },
+  {
+    "id": "hskpdf-5-0052",
+    "hanzi": "不利",
+    "pinyin": "bùlì",
+    "meaning": {
+      "vi": "Bất lợi, không thuận lợi",
+      "en": "unfavorable; disadvantageous"
+    }
+  },
+  {
+    "id": "hskpdf-5-0053",
+    "hanzi": "不耐烦",
+    "pinyin": "bùnàifán",
+    "meaning": {
+      "vi": "Mất kiên nhẫn, sốt ruột",
+      "en": "impatient; to lose patience"
+    }
+  },
+  {
+    "id": "hskpdf-5-0054",
+    "hanzi": "不幸",
+    "pinyin": "bùxìng",
+    "meaning": {
+      "vi": "Không may, bất hạnh",
+      "en": "unfortunate; misfortune"
+    }
+  },
+  {
+    "id": "hskpdf-5-0055",
+    "hanzi": "不易",
+    "pinyin": "bùyì",
+    "meaning": {
+      "vi": "Không dễ dàng",
+      "en": "not easy; difficult"
+    }
+  },
+  {
+    "id": "hskpdf-5-0056",
+    "hanzi": "补偿",
+    "pinyin": "bǔcháng",
+    "meaning": {
+      "vi": "Bồi thường, bù đắp",
+      "en": "to compensate; compensation"
+    }
+  },
+  {
+    "id": "hskpdf-5-0057",
+    "hanzi": "补贴",
+    "pinyin": "bǔtiē",
+    "meaning": {
+      "vi": "Trợ cấp, phụ cấp",
+      "en": "subsidy; allowance"
+    }
+  },
+  {
+    "id": "hskpdf-5-0058",
+    "hanzi": "不曾",
+    "pinyin": "bùcéng",
+    "meaning": {
+      "vi": "Chưa từng",
+      "en": "never yet; has not ever"
+    }
+  },
+  {
+    "id": "hskpdf-5-0059",
+    "hanzi": "不得了",
+    "pinyin": "bùdéliǎo",
+    "meaning": {
+      "vi": "Cực kỳ, ghê gớm",
+      "en": "extremely; terribly"
+    }
+  },
+  {
+    "id": "hskpdf-5-0060",
+    "hanzi": "不敢当",
+    "pinyin": "bùgǎndāng",
+    "meaning": {
+      "vi": "Không dám nhận (khiêm tốn)",
+      "en": "you flatter me; I do not deserve it"
+    }
+  },
+  {
+    "id": "hskpdf-5-0061",
+    "hanzi": "不良",
+    "pinyin": "bùliáng",
+    "meaning": {
+      "vi": "Xấu, có hại",
+      "en": "harmful; unhealthy; bad"
+    }
+  },
+  {
+    "id": "hskpdf-5-0062",
+    "hanzi": "不免",
+    "pinyin": "bùmiǎn",
+    "meaning": {
+      "vi": "Khó tránh khỏi",
+      "en": "inevitably; unavoidably"
+    }
+  },
+  {
+    "id": "hskpdf-5-0063",
+    "hanzi": "不能不",
+    "pinyin": "bùnéngbù",
+    "meaning": {
+      "vi": "Không thể không, buộc phải",
+      "en": "cannot but; have to"
+    }
+  },
+  {
+    "id": "hskpdf-5-0064",
+    "hanzi": "不时",
+    "pinyin": "bùshí",
+    "meaning": {
+      "vi": "Thỉnh thoảng, liên tục",
+      "en": "from time to time; now and then"
+    }
+  },
+  {
+    "id": "hskpdf-5-0065",
+    "hanzi": "不停",
+    "pinyin": "bùtíng",
+    "meaning": {
+      "vi": "Không ngừng, liên tục",
+      "en": "incessantly; non-stop"
+    }
+  },
+  {
+    "id": "hskpdf-5-0066",
+    "hanzi": "不许",
+    "pinyin": "bùxǔ",
+    "meaning": {
+      "vi": "Không được phép, cấm",
+      "en": "not to allow; must not"
+    }
+  },
+  {
+    "id": "hskpdf-5-0067",
+    "hanzi": "不止",
+    "pinyin": "bùzhǐ",
+    "meaning": {
+      "vi": "Không chỉ, vượt quá",
+      "en": "more than; not limited to"
+    }
+  },
+  {
+    "id": "hskpdf-5-0068",
+    "hanzi": "不足",
+    "pinyin": "bùzú",
+    "meaning": {
+      "vi": "Không đủ, thiếu hụt",
+      "en": "insufficient; lacking"
+    }
+  },
+  {
+    "id": "hskpdf-5-0069",
+    "hanzi": "部位",
+    "pinyin": "bùwèi",
+    "meaning": {
+      "vi": "Bộ phận, vị trí",
+      "en": "part; section"
+    }
+  },
+  {
+    "id": "hskpdf-5-0071",
+    "hanzi": "猜测",
+    "pinyin": "cāicè",
+    "meaning": {
+      "vi": "Phỏng đoán, suy đoán",
+      "en": "to guess; to surmise"
+    }
+  },
+  {
+    "id": "hskpdf-5-0072",
+    "hanzi": "裁判",
+    "pinyin": "cáipàn",
+    "meaning": {
+      "vi": "Trọng tài, phán quyết",
+      "en": "referee; to judge"
+    }
+  },
+  {
+    "id": "hskpdf-5-0073",
+    "hanzi": "采购",
+    "pinyin": "cǎigòu",
+    "meaning": {
+      "vi": "Thu mua, mua sắm",
+      "en": "to procure; to purchase"
+    }
+  },
+  {
+    "id": "hskpdf-5-0074",
+    "hanzi": "彩票",
+    "pinyin": "cǎipiào",
+    "meaning": {
+      "vi": "Vé số",
+      "en": "lottery ticket"
+    }
+  },
+  {
+    "id": "hskpdf-5-0075",
+    "hanzi": "餐馆",
+    "pinyin": "cānguǎn",
+    "meaning": {
+      "vi": "Quán ăn, nhà hàng",
+      "en": "restaurant"
+    }
+  },
+  {
+    "id": "hskpdf-5-0077",
+    "hanzi": "餐饮",
+    "pinyin": "cānyǐn",
+    "meaning": {
+      "vi": "Dịch vụ ăn uống",
+      "en": "food and beverage; catering"
+    }
+  },
+  {
+    "id": "hskpdf-5-0078",
+    "hanzi": "草原",
+    "pinyin": "cǎoyuán",
+    "meaning": {
+      "vi": "Thảo nguyên",
+      "en": "grassland; prairie"
+    }
+  },
+  {
+    "id": "hskpdf-5-0086",
+    "hanzi": "查询",
+    "pinyin": "cháxún",
+    "meaning": {
+      "vi": "Tra cứu, tìm hỏi",
+      "en": "to look up; to inquire"
+    }
+  },
+  {
+    "id": "hskpdf-5-0092",
+    "hanzi": "长寿",
+    "pinyin": "chángshòu",
+    "meaning": {
+      "vi": "trường thọ, sống lâu",
+      "en": "longevity; long life"
+    }
+  },
+  {
+    "id": "hskpdf-5-0096",
+    "hanzi": "厂长",
+    "pinyin": "chǎngzhǎng",
+    "meaning": {
+      "vi": "Giám đốc nhà máy",
+      "en": "factory director"
+    }
+  },
+  {
+    "id": "hskpdf-5-0100",
+    "hanzi": "车主",
+    "pinyin": "chēzhǔ",
+    "meaning": {
+      "vi": "Chủ xe",
+      "en": "vehicle owner"
+    }
+  },
+  {
+    "id": "hskpdf-5-0103",
+    "hanzi": "成本",
+    "pinyin": "chéngběn",
+    "meaning": {
+      "vi": "chi phí sản xuất",
+      "en": "production cost"
+    }
+  },
+  {
+    "id": "hskpdf-5-0107",
+    "hanzi": "承办",
+    "pinyin": "chéngbàn",
+    "meaning": {
+      "vi": "đảm nhận tổ chức",
+      "en": "to undertake an event"
+    }
+  },
+  {
+    "id": "hskpdf-5-0110",
+    "hanzi": "乘车",
+    "pinyin": "chéngchē",
+    "meaning": {
+      "vi": "Đi xe, ngồi xe",
+      "en": "to ride a vehicle"
+    }
+  },
+  {
+    "id": "hskpdf-5-0114",
+    "hanzi": "池子",
+    "pinyin": "chízǐ",
+    "meaning": {
+      "vi": "Bể nước, ao hồ",
+      "en": "pool; pond"
+    }
+  },
+  {
+    "id": "hskpdf-5-0119",
+    "hanzi": "愁",
+    "pinyin": "chóu",
+    "meaning": {
+      "vi": "Buồn rầu, lo âu",
+      "en": "to worry; anxious"
+    }
+  },
+  {
+    "id": "hskpdf-5-0122",
+    "hanzi": "出版",
+    "pinyin": "chūbǎn",
+    "meaning": {
+      "vi": "Xuất bản, phát hành",
+      "en": "to publish"
+    }
+  },
+  {
+    "id": "hskpdf-5-0130",
+    "hanzi": "处罚",
+    "pinyin": "chǔfá",
+    "meaning": {
+      "vi": "Xử phạt, trừng phạt",
+      "en": "to penalize; punishment"
+    }
+  },
+  {
+    "id": "hskpdf-5-0131",
+    "hanzi": "处分",
+    "pinyin": "chǔfèn",
+    "meaning": {
+      "vi": "xử lý kỷ luật",
+      "en": "disciplinary action"
+    }
+  },
+  {
+    "id": "hskpdf-5-0140",
+    "hanzi": "辞职",
+    "pinyin": "cízhí",
+    "meaning": {
+      "vi": "từ chức, nghỉ việc",
+      "en": "to resign from a job"
+    }
+  },
+  {
+    "id": "hskpdf-5-0144",
+    "hanzi": "聪明",
+    "pinyin": "cōngming",
+    "meaning": {
+      "vi": "Thông minh, lanh lợi",
+      "en": "clever; intelligent"
+    }
+  },
+  {
+    "id": "hskpdf-5-0148",
+    "hanzi": "存款",
+    "pinyin": "cúnkuǎn",
+    "meaning": {
+      "vi": "tiền gửi ngân hàng",
+      "en": "bank deposit"
+    }
+  },
+  {
+    "id": "hskpdf-5-0154",
+    "hanzi": "打扮",
+    "pinyin": "dǎban",
+    "meaning": {
+      "vi": "Ăn diện, trang điểm",
+      "en": "to dress up; to decorate"
+    }
+  },
+  {
+    "id": "hskpdf-5-0159",
+    "hanzi": "大胆",
+    "pinyin": "dàdàn",
+    "meaning": {
+      "vi": "Mạnh dạn, táo bạo",
+      "en": "bold; daring"
+    }
+  },
+  {
+    "id": "hskpdf-5-0162",
+    "hanzi": "大伙儿",
+    "pinyin": "dàhuǒr",
+    "meaning": {
+      "vi": "mọi người, cả nhà",
+      "en": "everyone; everybody"
+    }
+  },
+  {
+    "id": "hskpdf-5-0167",
+    "hanzi": "大象",
+    "pinyin": "dàxiàng",
+    "meaning": {
+      "vi": "loài voi, con voi",
+      "en": "elephant"
+    }
+  },
+  {
+    "id": "hskpdf-5-0173",
+    "hanzi": "代价",
+    "pinyin": "dàijià",
+    "meaning": {
+      "vi": "cái giá phải trả",
+      "en": "price paid; sacrifice"
+    }
+  },
+  {
+    "id": "hskpdf-5-0174",
+    "hanzi": "代理",
+    "pinyin": "dàilǐ",
+    "meaning": {
+      "vi": "Đại lý, đại diện",
+      "en": "agent; proxy; to act on behalf of"
+    }
+  },
+  {
+    "id": "hskpdf-5-0176",
+    "hanzi": "贷款",
+    "pinyin": "dàikuǎn",
+    "meaning": {
+      "vi": "khoản vay ngân hàng",
+      "en": "bank loan"
+    }
+  },
+  {
+    "id": "hskpdf-5-0180",
+    "hanzi": "蛋糕",
+    "pinyin": "dàngāo",
+    "meaning": {
+      "vi": "Bánh kem, bánh ga tô",
+      "en": "cake; birthday cake"
+    }
+  },
+  {
+    "id": "hskpdf-5-0184",
+    "hanzi": "当前",
+    "pinyin": "dāngqián",
+    "meaning": {
+      "vi": "Hiện tại, trước mắt",
+      "en": "at present; current"
+    }
+  },
+  {
+    "id": "hskpdf-5-0197",
+    "hanzi": "地震",
+    "pinyin": "dìzhèn",
+    "meaning": {
+      "vi": "Động đất",
+      "en": "earthquake"
+    }
+  },
+  {
+    "id": "hskpdf-5-0202",
+    "hanzi": "电池",
+    "pinyin": "diànchí",
+    "meaning": {
+      "vi": "Pin, ắc quy",
+      "en": "battery; electric cell"
+    }
+  },
+  {
+    "id": "hskpdf-5-0203",
+    "hanzi": "电饭锅",
+    "pinyin": "diànfànguō",
+    "meaning": {
+      "vi": "Nồi cơm điện",
+      "en": "electric rice cooker"
+    }
+  },
+  {
+    "id": "hskpdf-5-0204",
+    "hanzi": "电子版",
+    "pinyin": "diànzǐbǎn",
+    "meaning": {
+      "vi": "Bản điện tử",
+      "en": "digital edition"
+    }
+  },
+  {
+    "id": "hskpdf-5-0208",
+    "hanzi": "动手",
+    "pinyin": "dòngshǒu",
+    "meaning": {
+      "vi": "Tự tay làm, bắt tay vào",
+      "en": "to get started; to do personally"
+    }
+  },
+  {
+    "id": "hskpdf-5-0215",
+    "hanzi": "堆",
+    "pinyin": "duī",
+    "meaning": {
+      "vi": "đống, chất đống",
+      "en": "pile; heap"
+    }
+  },
+  {
+    "id": "hskpdf-5-0221",
+    "hanzi": "儿女",
+    "pinyin": "érnǚ",
+    "meaning": {
+      "vi": "con cái trong nhà",
+      "en": "sons and daughters"
+    }
+  },
+  {
+    "id": "hskpdf-5-0222",
+    "hanzi": "耳朵",
+    "pinyin": "ěrduo",
+    "meaning": {
+      "vi": "Đôi tai",
+      "en": "ear"
+    }
+  },
+  {
+    "id": "hskpdf-5-0227",
+    "hanzi": "发行",
+    "pinyin": "fāxíng",
+    "meaning": {
+      "vi": "phát hành",
+      "en": "to publish; to issue"
+    }
+  },
+  {
+    "id": "hskpdf-5-0229",
+    "hanzi": "罚款",
+    "pinyin": "fákuǎn",
+    "meaning": {
+      "vi": "Phạt tiền, tiền phạt",
+      "en": "to fine; monetary penalty"
+    }
+  },
+  {
+    "id": "hskpdf-5-0230",
+    "hanzi": "法规",
+    "pinyin": "fǎguī",
+    "meaning": {
+      "vi": "Pháp quy, quy định luật",
+      "en": "statute; regulations"
+    }
+  },
+  {
+    "id": "hskpdf-5-0234",
+    "hanzi": "防治",
+    "pinyin": "fángzhì",
+    "meaning": {
+      "vi": "Phòng và chữa bệnh",
+      "en": "to prevent and treat"
+    }
+  },
+  {
+    "id": "hskpdf-5-0238",
+    "hanzi": "分解",
+    "pinyin": "fēnjiě",
+    "meaning": {
+      "vi": "Phân giải, tách nhỏ",
+      "en": "to break down; to decompose"
+    }
+  },
+  {
+    "id": "hskpdf-5-0241",
+    "hanzi": "分析",
+    "pinyin": "fēnxī",
+    "meaning": {
+      "vi": "Phân tích",
+      "en": "to analyze; analysis"
+    }
+  },
+  {
+    "id": "hskpdf-5-0259",
+    "hanzi": "干扰",
+    "pinyin": "gānrǎo",
+    "meaning": {
+      "vi": "Gây nhiễu, cản trở",
+      "en": "to interfere; interference"
+    }
+  },
+  {
+    "id": "hskpdf-5-0270",
+    "hanzi": "搞",
+    "pinyin": "gǎo",
+    "meaning": {
+      "vi": "Làm, xoay xở",
+      "en": "to do; to manage; to sort out"
+    }
+  },
+  {
+    "id": "hskpdf-5-0271",
+    "hanzi": "搞好",
+    "pinyin": "gǎohǎo",
+    "meaning": {
+      "vi": "Làm tốt, xử lý ổn thỏa",
+      "en": "to do well; to handle properly"
+    }
+  },
+  {
+    "id": "hskpdf-5-0272",
+    "hanzi": "歌曲",
+    "pinyin": "gēqǔ",
+    "meaning": {
+      "vi": "Bài hát, ca khúc",
+      "en": "song"
+    }
+  },
+  {
+    "id": "hskpdf-5-0273",
+    "hanzi": "隔壁",
+    "pinyin": "gébì",
+    "meaning": {
+      "vi": "Nhà bên cạnh, phòng bên",
+      "en": "next door; neighbor"
+    }
+  },
+  {
+    "id": "hskpdf-5-0277",
+    "hanzi": "更换",
+    "pinyin": "gēnghuàn",
+    "meaning": {
+      "vi": "Thay thế, đổi mới",
+      "en": "to replace; to swap out"
+    }
+  },
+  {
+    "id": "hskpdf-5-0278",
+    "hanzi": "更新",
+    "pinyin": "gēngxīn",
+    "meaning": {
+      "vi": "Cập nhật, làm mới",
+      "en": "to update; to renew"
+    }
+  },
+  {
+    "id": "hskpdf-5-0279",
+    "hanzi": "工艺",
+    "pinyin": "gōngyì",
+    "meaning": {
+      "vi": "Kỹ nghệ, quy trình chế tác",
+      "en": "craftsmanship; industrial process"
+    }
+  },
+  {
+    "id": "hskpdf-5-0284",
+    "hanzi": "公正",
+    "pinyin": "gōngzhèng",
+    "meaning": {
+      "vi": "Công bằng, công chính",
+      "en": "fair; impartial"
+    }
+  },
+  {
+    "id": "hskpdf-5-0288",
+    "hanzi": "沟通",
+    "pinyin": "gōutōng",
+    "meaning": {
+      "vi": "Trao đổi, giao tiếp",
+      "en": "to communicate; to connect"
+    }
+  },
+  {
+    "id": "hskpdf-5-0298",
+    "hanzi": "冠军",
+    "pinyin": "guànjūn",
+    "meaning": {
+      "vi": "Quán quân, nhà vô địch",
+      "en": "champion"
+    }
+  },
+  {
+    "id": "hskpdf-5-0304",
+    "hanzi": "鬼",
+    "pinyin": "guǐ",
+    "meaning": {
+      "vi": "ma quỷ, tinh nghịch",
+      "en": "ghost; mischievous"
+    }
+  },
+  {
+    "id": "hskpdf-5-0305",
+    "hanzi": "柜子",
+    "pinyin": "guìzi",
+    "meaning": {
+      "vi": "Tủ đựng đồ",
+      "en": "cupboard; cabinet"
+    }
+  },
+  {
+    "id": "hskpdf-5-0309",
+    "hanzi": "国民",
+    "pinyin": "guómín",
+    "meaning": {
+      "vi": "Quốc dân, công dân",
+      "en": "citizen; national"
+    }
+  },
+  {
+    "id": "hskpdf-5-0313",
+    "hanzi": "害",
+    "pinyin": "hài",
+    "meaning": {
+      "vi": "Làm hại, khiến gặp rắc rối",
+      "en": "to harm; to cause trouble for"
+    }
+  },
+  {
+    "id": "hskpdf-5-0346",
+    "hanzi": "汇款",
+    "pinyin": "huìkuǎn",
+    "meaning": {
+      "vi": "chuyển khoản tiền",
+      "en": "to remit money"
+    }
+  },
+  {
+    "id": "hskpdf-5-0352",
+    "hanzi": "火灾",
+    "pinyin": "huǒzāi",
+    "meaning": {
+      "vi": "Hỏa hoạn, cháy lớn",
+      "en": "fire disaster"
+    }
+  },
+  {
+    "id": "hskpdf-5-0356",
+    "hanzi": "肌肉",
+    "pinyin": "jīròu",
+    "meaning": {
+      "vi": "Cơ bắp",
+      "en": "muscle"
+    }
+  },
+  {
+    "id": "hskpdf-5-0358",
+    "hanzi": "基金",
+    "pinyin": "jījīn",
+    "meaning": {
+      "vi": "quỹ đầu tư",
+      "en": "investment fund"
+    }
+  },
+  {
+    "id": "hskpdf-5-0365",
+    "hanzi": "加热",
+    "pinyin": "jiārè",
+    "meaning": {
+      "vi": "Làm nóng, gia nhiệt",
+      "en": "to heat up; heating"
+    }
+  },
+  {
+    "id": "hskpdf-5-0371",
+    "hanzi": "价",
+    "pinyin": "jià",
+    "meaning": {
+      "vi": "giá cả, đơn giá",
+      "en": "price; unit rate"
+    }
+  },
+  {
+    "id": "hskpdf-5-0372",
+    "hanzi": "驾驶",
+    "pinyin": "jiàshǐ",
+    "meaning": {
+      "vi": "Lái xe, điều khiển xe",
+      "en": "to drive; to pilot"
+    }
+  },
+  {
+    "id": "hskpdf-5-0373",
+    "hanzi": "驾照",
+    "pinyin": "jiàzhào",
+    "meaning": {
+      "vi": "Bằng lái xe",
+      "en": "driver's license"
+    }
+  },
+  {
+    "id": "hskpdf-5-0378",
+    "hanzi": "检验",
+    "pinyin": "jiǎnyàn",
+    "meaning": {
+      "vi": "kiểm nghiệm, kiểm tra",
+      "en": "to test; to inspect"
+    }
+  },
+  {
+    "id": "hskpdf-5-0388",
+    "hanzi": "键盘",
+    "pinyin": "jiànpán",
+    "meaning": {
+      "vi": "Bàn phím",
+      "en": "keyboard"
+    }
+  },
+  {
+    "id": "hskpdf-5-0412",
+    "hanzi": "竞赛",
+    "pinyin": "jìngsài",
+    "meaning": {
+      "vi": "Cuộc thi đấu",
+      "en": "contest; competition"
+    }
+  },
+  {
+    "id": "hskpdf-5-0419",
+    "hanzi": "举动",
+    "pinyin": "jǔdòng",
+    "meaning": {
+      "vi": "Cử chỉ, hành động",
+      "en": "move; action; behavior"
+    }
+  },
+  {
+    "id": "hskpdf-5-0425",
+    "hanzi": "军人",
+    "pinyin": "jūnrén",
+    "meaning": {
+      "vi": "Quân nhân, người lính",
+      "en": "soldier; serviceman"
+    }
+  },
+  {
+    "id": "hskpdf-5-0431",
+    "hanzi": "考核",
+    "pinyin": "kǎohé",
+    "meaning": {
+      "vi": "đánh giá năng lực",
+      "en": "performance assessment"
+    }
+  },
+  {
+    "id": "hskpdf-5-0432",
+    "hanzi": "烤肉",
+    "pinyin": "kǎoròu",
+    "meaning": {
+      "vi": "Thịt nướng",
+      "en": "barbecued meat; roast meat"
+    }
+  },
+  {
+    "id": "hskpdf-5-0435",
+    "hanzi": "颗",
+    "pinyin": "kē",
+    "meaning": {
+      "vi": "Hạt, viên (lượng từ)",
+      "en": "classifier for small round things"
+    }
+  },
+  {
+    "id": "hskpdf-5-0445",
+    "hanzi": "课题",
+    "pinyin": "kètí",
+    "meaning": {
+      "vi": "Đề tài nghiên cứu",
+      "en": "research topic; project"
+    }
+  },
+  {
+    "id": "hskpdf-5-0450",
+    "hanzi": "库",
+    "pinyin": "kù",
+    "meaning": {
+      "vi": "Kho lưu trữ, cơ sở dữ liệu",
+      "en": "warehouse; repository"
+    }
+  },
+  {
+    "id": "hskpdf-5-0455",
+    "hanzi": "困扰",
+    "pinyin": "kùnrǎo",
+    "meaning": {
+      "vi": "Làm phiền, gây bối rối",
+      "en": "to trouble; to perplex"
+    }
+  },
+  {
+    "id": "hskpdf-5-0459",
+    "hanzi": "朗读",
+    "pinyin": "lǎngdú",
+    "meaning": {
+      "vi": "đọc thành tiếng",
+      "en": "to read aloud"
+    }
+  },
+  {
+    "id": "hskpdf-5-0462",
+    "hanzi": "梨",
+    "pinyin": "lí",
+    "meaning": {
+      "vi": "Quả lê",
+      "en": "pear"
+    }
+  },
+  {
+    "id": "hskpdf-5-0468",
+    "hanzi": "立场",
+    "pinyin": "lìchǎng",
+    "meaning": {
+      "vi": "lập trường, quan điểm",
+      "en": "standpoint; principle"
+    }
+  },
+  {
+    "id": "hskpdf-5-0469",
+    "hanzi": "利润",
+    "pinyin": "lìrùn",
+    "meaning": {
+      "vi": "lợi nhuận",
+      "en": "profit margin"
+    }
+  },
+  {
+    "id": "hskpdf-5-0472",
+    "hanzi": "联络",
+    "pinyin": "liánluò",
+    "meaning": {
+      "vi": "Liên lạc, giữ liên hệ",
+      "en": "to contact; to keep in touch"
+    }
+  },
+  {
+    "id": "hskpdf-5-0476",
+    "hanzi": "恋爱",
+    "pinyin": "liàn’ài",
+    "meaning": {
+      "vi": "yêu đương, hẹn hò",
+      "en": "romantic love"
+    }
+  },
+  {
+    "id": "hskpdf-5-0477",
+    "hanzi": "两岸",
+    "pinyin": "liǎng’àn",
+    "meaning": {
+      "vi": "Hai bên bờ",
+      "en": "both shores; both sides"
+    }
+  },
+  {
+    "id": "hskpdf-5-0478",
+    "hanzi": "邻居",
+    "pinyin": "línjū",
+    "meaning": {
+      "vi": "hàng xóm láng giềng",
+      "en": "neighbor"
+    }
+  },
+  {
+    "id": "hskpdf-5-0482",
+    "hanzi": "令",
+    "pinyin": "lìng",
+    "meaning": {
+      "vi": "Khiến cho, làm cho",
+      "en": "to cause; to make (formal)"
+    }
+  },
+  {
+    "id": "hskpdf-5-0487",
+    "hanzi": "逻辑",
+    "pinyin": "luóji",
+    "meaning": {
+      "vi": "Lô-gic, lập luận",
+      "en": "logic; logical reasoning"
+    }
+  },
+  {
+    "id": "hskpdf-5-0489",
+    "hanzi": "码头",
+    "pinyin": "mǎtóu",
+    "meaning": {
+      "vi": "Bến tàu, cầu cảng",
+      "en": "wharf; dock"
+    }
+  },
+  {
+    "id": "hskpdf-5-0497",
+    "hanzi": "贸易",
+    "pinyin": "màoyì",
+    "meaning": {
+      "vi": "thương mại",
+      "en": "commercial trade"
+    }
+  },
+  {
+    "id": "hskpdf-5-0515",
+    "hanzi": "摩托",
+    "pinyin": "mótuō",
+    "meaning": {
+      "vi": "Xe mô tô, xe máy",
+      "en": "motorcycle"
+    }
+  },
+  {
+    "id": "hskpdf-5-0517",
+    "hanzi": "目光",
+    "pinyin": "mùguāng",
+    "meaning": {
+      "vi": "Ánh mắt, tầm nhìn",
+      "en": "gaze; attention"
+    }
+  },
+  {
+    "id": "hskpdf-5-0527",
+    "hanzi": "年度",
+    "pinyin": "niándù",
+    "meaning": {
+      "vi": "Hằng năm, theo năm",
+      "en": "annual; fiscal year"
+    }
+  },
+  {
+    "id": "hskpdf-5-0532",
+    "hanzi": "农产品",
+    "pinyin": "nóngchǎnpǐn",
+    "meaning": {
+      "vi": "Nông sản",
+      "en": "agricultural produce"
+    }
+  },
+  {
+    "id": "hskpdf-5-0552",
+    "hanzi": "匹",
+    "pinyin": "pǐ",
+    "meaning": {
+      "vi": "con (ngựa), cuộn (vải)",
+      "en": "measure word for horses"
+    }
+  },
+  {
+    "id": "hskpdf-5-0556",
+    "hanzi": "频道",
+    "pinyin": "píndào",
+    "meaning": {
+      "vi": "Kênh phát sóng",
+      "en": "channel; frequency"
+    }
+  },
+  {
+    "id": "hskpdf-5-0563",
+    "hanzi": "评估",
+    "pinyin": "pínggū",
+    "meaning": {
+      "vi": "Đánh giá, thẩm định",
+      "en": "to evaluate; assessment"
+    }
+  },
+  {
+    "id": "hskpdf-5-0578",
+    "hanzi": "气象",
+    "pinyin": "qìxiàng",
+    "meaning": {
+      "vi": "Khí tượng, thời tiết",
+      "en": "meteorology; weather condition"
+    }
+  },
+  {
+    "id": "hskpdf-5-0585",
+    "hanzi": "前景",
+    "pinyin": "qiánjǐng",
+    "meaning": {
+      "vi": "triển vọng tương lai",
+      "en": "future prospects"
+    }
+  },
+  {
+    "id": "hskpdf-5-0586",
+    "hanzi": "前提",
+    "pinyin": "qiántí",
+    "meaning": {
+      "vi": "tiền đề, điều kiện tiên quyết",
+      "en": "precondition; premise"
+    }
+  },
+  {
+    "id": "hskpdf-5-0614",
+    "hanzi": "群众",
+    "pinyin": "qúnzhòng",
+    "meaning": {
+      "vi": "quần chúng, đông đảo người dân",
+      "en": "the general public"
+    }
+  },
+  {
+    "id": "hskpdf-5-0619",
+    "hanzi": "人间",
+    "pinyin": "rénjiān",
+    "meaning": {
+      "vi": "nhân gian, cõi đời",
+      "en": "human world"
+    }
+  },
+  {
+    "id": "hskpdf-5-0635",
+    "hanzi": "软件",
+    "pinyin": "ruǎnjiàn",
+    "meaning": {
+      "vi": "Phần mềm",
+      "en": "software"
+    }
+  },
+  {
+    "id": "hskpdf-5-0641",
+    "hanzi": "沙漠",
+    "pinyin": "shāmò",
+    "meaning": {
+      "vi": "Sa mạc",
+      "en": "desert"
+    }
+  },
+  {
+    "id": "hskpdf-5-0643",
+    "hanzi": "山区",
+    "pinyin": "shānqū",
+    "meaning": {
+      "vi": "Vùng núi",
+      "en": "mountainous area"
+    }
+  },
+  {
+    "id": "hskpdf-5-0653",
+    "hanzi": "蛇",
+    "pinyin": "shé",
+    "meaning": {
+      "vi": "Con rắn",
+      "en": "snake"
+    }
+  },
+  {
+    "id": "hskpdf-5-0658",
+    "hanzi": "社区",
+    "pinyin": "shèqū",
+    "meaning": {
+      "vi": "Khu dân cư, cộng đồng",
+      "en": "community; neighborhood"
+    }
+  },
+  {
+    "id": "hskpdf-5-0660",
+    "hanzi": "射击",
+    "pinyin": "shèjī",
+    "meaning": {
+      "vi": "Bắn súng",
+      "en": "to shoot; shooting sport"
+    }
+  },
+  {
+    "id": "hskpdf-5-0673",
+    "hanzi": "生成",
+    "pinyin": "shēngchéng",
+    "meaning": {
+      "vi": "Tạo ra, sinh thành",
+      "en": "to generate; to produce"
+    }
+  },
+  {
+    "id": "hskpdf-5-0680",
+    "hanzi": "诗歌",
+    "pinyin": "shīgē",
+    "meaning": {
+      "vi": "Thơ ca",
+      "en": "poetry; poem"
+    }
+  },
+  {
+    "id": "hskpdf-5-0688",
+    "hanzi": "使得",
+    "pinyin": "shǐde",
+    "meaning": {
+      "vi": "Làm cho, dẫn đến",
+      "en": "to render; to result in"
+    }
+  },
+  {
+    "id": "hskpdf-5-0689",
+    "hanzi": "示范",
+    "pinyin": "shìfàn",
+    "meaning": {
+      "vi": "Làm mẫu, hướng dẫn trực tiếp",
+      "en": "to demonstrate; demonstration"
+    }
+  },
+  {
+    "id": "hskpdf-5-0691",
+    "hanzi": "势力",
+    "pinyin": "shìlì",
+    "meaning": {
+      "vi": "Thế lực, ảnh hưởng",
+      "en": "power; influence"
+    }
+  },
+  {
+    "id": "hskpdf-5-0703",
+    "hanzi": "书法",
+    "pinyin": "shūfǎ",
+    "meaning": {
+      "vi": "Thư pháp",
+      "en": "calligraphy"
+    }
+  },
+  {
+    "id": "hskpdf-5-0705",
+    "hanzi": "书桌",
+    "pinyin": "shūzhuō",
+    "meaning": {
+      "vi": "bàn học, bàn làm việc",
+      "en": "study desk"
+    }
+  },
+  {
+    "id": "hskpdf-5-0710",
+    "hanzi": "鼠标",
+    "pinyin": "shǔbiāo",
+    "meaning": {
+      "vi": "Chuột máy tính",
+      "en": "computer mouse"
+    }
+  },
+  {
+    "id": "hskpdf-5-0735",
+    "hanzi": "损害",
+    "pinyin": "sǔnhài",
+    "meaning": {
+      "vi": "Tổn hại, làm hư hại",
+      "en": "to damage; to impair"
+    }
+  },
+  {
+    "id": "hskpdf-5-0739",
+    "hanzi": "台风",
+    "pinyin": "táifēng",
+    "meaning": {
+      "vi": "Cơn bão lớn",
+      "en": "typhoon"
+    }
+  },
+  {
+    "id": "hskpdf-5-0747",
+    "hanzi": "桃",
+    "pinyin": "táo",
+    "meaning": {
+      "vi": "Quả đào",
+      "en": "peach"
+    }
+  },
+  {
+    "id": "hskpdf-5-0761",
+    "hanzi": "天然气",
+    "pinyin": "tiānránqì",
+    "meaning": {
+      "vi": "Khí thiên nhiên",
+      "en": "natural gas"
+    }
+  },
+  {
+    "id": "hskpdf-5-0762",
+    "hanzi": "天文",
+    "pinyin": "tiānwén",
+    "meaning": {
+      "vi": "thiên văn học",
+      "en": "astronomy"
+    }
+  },
+  {
+    "id": "hskpdf-5-0765",
+    "hanzi": "厅",
+    "pinyin": "tīng",
+    "meaning": {
+      "vi": "Phòng khách, đại sảnh",
+      "en": "hall; living room"
+    }
+  },
+  {
+    "id": "hskpdf-5-0768",
+    "hanzi": "偷",
+    "pinyin": "tōu",
+    "meaning": {
+      "vi": "Ăn trộm, lén lút",
+      "en": "to steal; secretly"
+    }
+  },
+  {
+    "id": "hskpdf-5-0780",
+    "hanzi": "微博",
+    "pinyin": "wēibó",
+    "meaning": {
+      "vi": "Mạng xã hội Weibo",
+      "en": "Weibo social media"
+    }
+  },
+  {
+    "id": "hskpdf-5-0781",
+    "hanzi": "为难",
+    "pinyin": "wéinán",
+    "meaning": {
+      "vi": "Làm khó, khó xử",
+      "en": "to embarrass; to put in a spot"
+    }
+  },
+  {
+    "id": "hskpdf-5-0783",
+    "hanzi": "为止",
+    "pinyin": "wéizhǐ",
+    "meaning": {
+      "vi": "Cho đến, làm mốc dừng",
+      "en": "until; up to a point"
+    }
+  },
+  {
+    "id": "hskpdf-5-0784",
+    "hanzi": "为主",
+    "pinyin": "wéizhǔ",
+    "meaning": {
+      "vi": "Lấy làm chính, chủ yếu",
+      "en": "to rely mainly on; primary"
+    }
+  },
+  {
+    "id": "hskpdf-5-0785",
+    "hanzi": "违法",
+    "pinyin": "wéifǎ",
+    "meaning": {
+      "vi": "Vi phạm pháp luật",
+      "en": "illegal; to break the law"
+    }
+  },
+  {
+    "id": "hskpdf-5-0796",
+    "hanzi": "卧室",
+    "pinyin": "wòshì",
+    "meaning": {
+      "vi": "Phòng ngủ",
+      "en": "bedroom"
+    }
+  },
+  {
+    "id": "hskpdf-5-0797",
+    "hanzi": "握",
+    "pinyin": "wò",
+    "meaning": {
+      "vi": "Nắm chặt, cầm",
+      "en": "to grasp; to hold firmly"
+    }
+  },
+  {
+    "id": "hskpdf-5-0800",
+    "hanzi": "屋",
+    "pinyin": "wū",
+    "meaning": {
+      "vi": "Căn nhà, gian phòng",
+      "en": "house; room"
+    }
+  },
+  {
+    "id": "hskpdf-5-0803",
+    "hanzi": "舞",
+    "pinyin": "wǔ",
+    "meaning": {
+      "vi": "Nhảy múa, điệu múa",
+      "en": "to dance; dance"
+    }
+  },
+  {
+    "id": "hskpdf-5-0804",
+    "hanzi": "物价",
+    "pinyin": "wùjià",
+    "meaning": {
+      "vi": "mức vật giá",
+      "en": "commodity prices"
+    }
+  },
+  {
+    "id": "hskpdf-5-0805",
+    "hanzi": "物业",
+    "pinyin": "wùyè",
+    "meaning": {
+      "vi": "ban quản lý tòa nhà",
+      "en": "property management"
+    }
+  },
+  {
+    "id": "hskpdf-5-0812",
+    "hanzi": "戏剧",
+    "pinyin": "xìjù",
+    "meaning": {
+      "vi": "Hí kịch, kịch nghệ",
+      "en": "drama; theater"
+    }
+  },
+  {
+    "id": "hskpdf-5-0823",
+    "hanzi": "乡",
+    "pinyin": "xiāng",
+    "meaning": {
+      "vi": "Quê hương, vùng quê",
+      "en": "countryside; home village"
+    }
+  },
+  {
+    "id": "hskpdf-5-0824",
+    "hanzi": "乡村",
+    "pinyin": "xiāngcūn",
+    "meaning": {
+      "vi": "Nông thôn, làng quê",
+      "en": "countryside; village"
+    }
+  },
+  {
+    "id": "hskpdf-5-0837",
+    "hanzi": "消防",
+    "pinyin": "xiāofáng",
+    "meaning": {
+      "vi": "Phòng cháy chữa cháy",
+      "en": "firefighting; fire safety"
+    }
+  },
+  {
+    "id": "hskpdf-5-0838",
+    "hanzi": "消费者",
+    "pinyin": "xiāofèizhě",
+    "meaning": {
+      "vi": "người tiêu dùng",
+      "en": "consumer"
+    }
+  },
+  {
+    "id": "hskpdf-5-0842",
+    "hanzi": "协议",
+    "pinyin": "xiéyì",
+    "meaning": {
+      "vi": "Hiệp nghị, thỏa thuận",
+      "en": "agreement; pact"
+    }
+  },
+  {
+    "id": "hskpdf-5-0846",
+    "hanzi": "心疼",
+    "pinyin": "xīnténg",
+    "meaning": {
+      "vi": "Xót xa, thương xót",
+      "en": "to feel sorry for; to love dearly"
+    }
+  },
+  {
+    "id": "hskpdf-5-0848",
+    "hanzi": "欣赏",
+    "pinyin": "xīnshǎng",
+    "meaning": {
+      "vi": "đánh giá cao, thưởng thức",
+      "en": "to appreciate; to admire"
+    }
+  },
+  {
+    "id": "hskpdf-5-0851",
+    "hanzi": "行驶",
+    "pinyin": "xíngshǐ",
+    "meaning": {
+      "vi": "Lưu thông, chạy xe",
+      "en": "to travel along a route"
+    }
+  },
+  {
+    "id": "hskpdf-5-0862",
+    "hanzi": "选修",
+    "pinyin": "xuǎnxiū",
+    "meaning": {
+      "vi": "học môn tự chọn",
+      "en": "elective course"
+    }
+  },
+  {
+    "id": "hskpdf-5-0863",
+    "hanzi": "学科",
+    "pinyin": "xuékē",
+    "meaning": {
+      "vi": "môn học, ngành học",
+      "en": "academic discipline"
+    }
+  },
+  {
+    "id": "hskpdf-5-0864",
+    "hanzi": "学位",
+    "pinyin": "xuéwèi",
+    "meaning": {
+      "vi": "học vị, bằng cấp",
+      "en": "academic degree"
+    }
+  },
+  {
+    "id": "hskpdf-5-0865",
+    "hanzi": "学者",
+    "pinyin": "xuézhě",
+    "meaning": {
+      "vi": "học giả, nhà nghiên cứu",
+      "en": "scholar"
+    }
+  },
+  {
+    "id": "hskpdf-5-0868",
+    "hanzi": "押金",
+    "pinyin": "yājīn",
+    "meaning": {
+      "vi": "tiền đặt cọc",
+      "en": "security deposit"
+    }
+  },
+  {
+    "id": "hskpdf-5-0869",
+    "hanzi": "鸭子",
+    "pinyin": "yāzi",
+    "meaning": {
+      "vi": "con vịt",
+      "en": "duck"
+    }
+  },
+  {
+    "id": "hskpdf-5-0870",
+    "hanzi": "亚军",
+    "pinyin": "yàjūn",
+    "meaning": {
+      "vi": "Á quân, hạng nhì",
+      "en": "runner-up; second place"
+    }
+  },
+  {
+    "id": "hskpdf-5-0875",
+    "hanzi": "研究所",
+    "pinyin": "yánjiūsuǒ",
+    "meaning": {
+      "vi": "Viện nghiên cứu",
+      "en": "research institute"
+    }
+  },
+  {
+    "id": "hskpdf-5-0881",
+    "hanzi": "业务",
+    "pinyin": "yèwù",
+    "meaning": {
+      "vi": "nghiệp vụ chuyên môn",
+      "en": "business operations"
+    }
+  },
+  {
+    "id": "hskpdf-5-0884",
+    "hanzi": "依法",
+    "pinyin": "yīfǎ",
+    "meaning": {
+      "vi": "Theo đúng pháp luật",
+      "en": "according to law"
+    }
+  },
+  {
+    "id": "hskpdf-5-0905",
+    "hanzi": "饮料",
+    "pinyin": "yǐnliào",
+    "meaning": {
+      "vi": "Đồ uống, nước giải khát",
+      "en": "beverage; drink"
+    }
+  },
+  {
+    "id": "hskpdf-5-0906",
+    "hanzi": "饮食",
+    "pinyin": "yǐnshí",
+    "meaning": {
+      "vi": "Chế độ ăn uống",
+      "en": "diet; food and drink"
+    }
+  },
+  {
+    "id": "hskpdf-5-0907",
+    "hanzi": "印刷",
+    "pinyin": "yìnshuā",
+    "meaning": {
+      "vi": "In ấn",
+      "en": "to print; printing"
+    }
+  },
+  {
+    "id": "hskpdf-5-0910",
+    "hanzi": "硬件",
+    "pinyin": "yìngjiàn",
+    "meaning": {
+      "vi": "Phần cứng",
+      "en": "hardware"
+    }
+  },
+  {
+    "id": "hskpdf-5-0914",
+    "hanzi": "用户",
+    "pinyin": "yònghù",
+    "meaning": {
+      "vi": "người dùng dịch vụ",
+      "en": "user; subscriber"
+    }
+  },
+  {
+    "id": "hskpdf-5-0923",
+    "hanzi": "游泳池",
+    "pinyin": "yóuyǒngchí",
+    "meaning": {
+      "vi": "Hồ bơi, bể bơi",
+      "en": "swimming pool"
+    }
+  },
+  {
+    "id": "hskpdf-5-0930",
+    "hanzi": "羽毛球",
+    "pinyin": "yǔmáoqiú",
+    "meaning": {
+      "vi": "Cầu lông",
+      "en": "badminton"
+    }
+  },
+  {
+    "id": "hskpdf-5-0947",
+    "hanzi": "阅览室",
+    "pinyin": "yuèlǎnshì",
+    "meaning": {
+      "vi": "Phòng đọc sách",
+      "en": "reading room"
+    }
+  },
+  {
+    "id": "hskpdf-5-0951",
+    "hanzi": "灾害",
+    "pinyin": "zāihài",
+    "meaning": {
+      "vi": "Thiên tai, thảm họa",
+      "en": "disaster; calamity"
+    }
+  },
+  {
+    "id": "hskpdf-5-0976",
+    "hanzi": "涨",
+    "pinyin": "zhǎng",
+    "meaning": {
+      "vi": "tăng lên (giá, điểm)",
+      "en": "to rise; to increase"
+    }
+  },
+  {
+    "id": "hskpdf-5-0977",
+    "hanzi": "涨价",
+    "pinyin": "zhǎngjià",
+    "meaning": {
+      "vi": "tăng giá bán",
+      "en": "price increase"
+    }
+  },
+  {
+    "id": "hskpdf-5-0981",
+    "hanzi": "珍贵",
+    "pinyin": "zhēnguì",
+    "meaning": {
+      "vi": "quý giá, trân quý",
+      "en": "precious; valuable"
+    }
+  },
+  {
+    "id": "hskpdf-5-0987",
+    "hanzi": "诊断",
+    "pinyin": "zhěnduàn",
+    "meaning": {
+      "vi": "Chẩn đoán bệnh",
+      "en": "to diagnose"
+    }
+  },
+  {
+    "id": "hskpdf-5-0997",
+    "hanzi": "挣",
+    "pinyin": "zhèng",
+    "meaning": {
+      "vi": "kiếm được, nỗ lực kiếm",
+      "en": "to earn"
+    }
+  },
+  {
+    "id": "hskpdf-5-0998",
+    "hanzi": "挣钱",
+    "pinyin": "zhèngqián",
+    "meaning": {
+      "vi": "kiếm tiền sinh sống",
+      "en": "to make money"
+    }
+  },
+  {
+    "id": "hskpdf-5-1003",
+    "hanzi": "支出",
+    "pinyin": "zhīchū",
+    "meaning": {
+      "vi": "khoản chi tiêu",
+      "en": "expenditure; expenses"
+    }
+  },
+  {
+    "id": "hskpdf-5-1009",
+    "hanzi": "职位",
+    "pinyin": "zhíwèi",
+    "meaning": {
+      "vi": "vị trí công việc",
+      "en": "job position"
+    }
+  },
+  {
+    "id": "hskpdf-5-1010",
+    "hanzi": "职务",
+    "pinyin": "zhíwù",
+    "meaning": {
+      "vi": "chức vụ, nhiệm vụ",
+      "en": "official duty; post"
+    }
+  },
+  {
+    "id": "hskpdf-5-1013",
+    "hanzi": "指标",
+    "pinyin": "zhǐbiāo",
+    "meaning": {
+      "vi": "Chỉ tiêu, chỉ số",
+      "en": "target; index; metric"
+    }
+  },
+  {
+    "id": "hskpdf-5-1025",
+    "hanzi": "中药",
+    "pinyin": "zhōngyào",
+    "meaning": {
+      "vi": "Thuốc Đông y",
+      "en": "traditional Chinese medicine"
+    }
+  },
+  {
+    "id": "hskpdf-5-1033",
+    "hanzi": "主办",
+    "pinyin": "zhǔbàn",
+    "meaning": {
+      "vi": "chủ trì, đăng cai",
+      "en": "to host; to sponsor"
+    }
+  },
+  {
+    "id": "hskpdf-5-1035",
+    "hanzi": "主观",
+    "pinyin": "zhǔguān",
+    "meaning": {
+      "vi": "Chủ quan",
+      "en": "subjective"
+    }
+  },
+  {
+    "id": "hskpdf-5-1053",
+    "hanzi": "资本",
+    "pinyin": "zīběn",
+    "meaning": {
+      "vi": "nguồn vốn, tư bản",
+      "en": "capital"
+    }
+  },
+  {
+    "id": "hskpdf-5-1054",
+    "hanzi": "资产",
+    "pinyin": "zīchǎn",
+    "meaning": {
+      "vi": "tài sản tích lũy",
+      "en": "assets; property"
+    }
+  },
+  {
+    "id": "hskpdf-5-1067",
+    "hanzi": "组织",
+    "pinyin": "zǔzhī",
+    "meaning": {
+      "vi": "tổ chức, điều phối",
+      "en": "to organize; organization"
+    }
+  }
+]

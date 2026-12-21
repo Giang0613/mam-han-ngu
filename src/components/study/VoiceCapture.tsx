@@ -1,0 +1,55 @@
+'use client';
+import {useEffect,useRef,useState} from 'react';
+import {Mic,Square,RotateCcw,AudioLines,Headphones,Check} from 'lucide-react';
+import {useVoiceRecorder} from '@/hooks/useVoiceRecorder';
+import {useLocale} from '@/components/i18n/LocaleProvider';
+import {Button} from '@/components/ui/button';
+import {normalizeShadowingAnswer} from '@/lib/shadowing';
+import {startLiveMandarin,type LiveSpeechStatus} from '@/lib/live-mandarin';
+import {isSpeechCapturing,stopSpeechPlayback,registerSpeechPlayback,clearSpeechPlayback} from '@/lib/speech-session';
+import '@/app/voice-capture.css';
+
+type Props={beforeRecord?:()=>void;onText?:(text:string,replaying?:boolean)=>void;onDraft?:(text:string,review?:boolean)=>void;onBusyChange?:(busy:boolean)=>void;disabled?:boolean;compact?:boolean;reference?:string};
+export function VoiceCapture({beforeRecord,onText,onDraft,onBusyChange,disabled=false,compact=false,reference}:Props){
+ const {t}=useLocale(),[deviceId,setDeviceId]=useState(''),[devices,setDevices]=useState<MediaDeviceInfo[]>([]);
+ const voice=useVoiceRecorder(30000,deviceId,(blob,silent)=>{live.current?.stop();if(!silent)void transcribe(blob);else{setPreview('');onDraft?.('');}}),[recognizing,setRecognizing]=useState(false),[text,setText]=useState(''),[error,setError]=useState(''),[playError,setPlayError]=useState('');
+ const [preview,setPreview]=useState(''),[liveStatus,setLiveStatus]=useState<LiveSpeechStatus>('stopped'),[alternative,setAlternative]=useState(''),[review,setReview]=useState(false),[draft,setDraft]=useState('');
+ const live=useRef<ReturnType<typeof startLiveMandarin>|null>(null),liveText=useRef(''),opening=useRef(false),replay=useRef<HTMLAudioElement>(null),owner=useRef(Symbol('voice-replay')),request=useRef<AbortController|null>(null),generation=useRef(0),mounted=useRef(true),delivered=useRef<Blob|null>(null);
+ const busy=voice.phase!=='idle'||recognizing;
+ useEffect(()=>{onBusyChange?.(busy);},[busy,onBusyChange]);
+ useEffect(()=>{const lifecycle=generation,recognition=live;mounted.current=true;return()=>{mounted.current=false;lifecycle.current++;request.current?.abort();recognition.current?.stop();};},[]);
+ useEffect(()=>{if(voice.phase!=='recording')live.current?.stop();},[voice.phase]);
+ useEffect(()=>{const audio=replay.current,identity=owner.current;return()=>{audio?.pause();clearSpeechPlayback(identity);};},[voice.url]);
+ useEffect(()=>{if(!voice.inputName||!navigator.mediaDevices?.enumerateDevices)return;let active=true;void navigator.mediaDevices.enumerateDevices().then(items=>{if(active)setDevices(items.filter(item=>item.kind==='audioinput'&&item.deviceId));}).catch(()=>{});return()=>{active=false;};},[voice.inputName]);
+ function deliver(value:string,clip:Blob){setText(value);setReview(false);onDraft?.('');if(onText&&delivered.current!==clip){delivered.current=clip;onText(value,!!replay.current&&!replay.current.paused);}}
+ async function transcribe(blob:Blob){
+  request.current?.abort();const abort=new AbortController(),run=++generation.current;request.current=abort;setRecognizing(true);setError('');setReview(false);
+  const timer=setTimeout(()=>abort.abort(),65000);
+  try{
+   const response=await fetch('/api/speech/transcribe',{method:'POST',headers:{'Content-Type':blob.type||'audio/webm'},body:blob,signal:abort.signal}),data=await response.json();
+   if(!response.ok)throw Error(data.error);
+   if(typeof data.text!=='string'||!data.text.trim())throw Error(t('Chưa nhận diện được tiếng Trung. Hãy nói rõ hơn và thử lại.'));
+   if(mounted.current&&run===generation.current){const value=data.text.trim(),other=liveText.current.trim(),different=!!other&&normalizeShadowingAnswer(other)!==normalizeShadowingAnswer(value);setText(value);setDraft(value);setAlternative(different?other:'');if(onText&&delivered.current!==blob){setReview(true);onDraft?.(value,true);}else deliver(value,blob);}
+  }catch(cause){if(mounted.current&&run===generation.current){setError(abort.signal.aborted?t('Đã dừng nhận diện. Bạn có thể thử lại.'):cause instanceof Error?cause.message:t('Chưa nhận diện được tiếng Trung. Hãy nói rõ hơn và thử lại.'));if(liveText.current&&delivered.current!==blob){setDraft(liveText.current);setReview(!!onText);onDraft?.(liveText.current,true);}}}
+  finally{clearTimeout(timer);if(mounted.current&&run===generation.current)setRecognizing(false);}
+ }
+ function cancel(){generation.current++;opening.current=false;request.current?.abort();live.current?.stop();voice.cancel();setRecognizing(false);setError('');setReview(false);setPreview('');onDraft?.('');}
+ async function start(){if(opening.current||busy)return;opening.current=true;const run=++generation.current;setText('');setError('');setPlayError('');setPreview('');setAlternative('');setReview(false);liveText.current='';onDraft?.('');beforeRecord?.();replay.current?.pause();try{const opened=await voice.start();if(opened&&mounted.current&&run===generation.current)live.current=startLiveMandarin(value=>{liveText.current=value;setPreview(value);onDraft?.(value);},setLiveStatus);}finally{if(run===generation.current)opening.current=false;}}
+ function stop(){live.current?.stop();setLiveStatus('stopped');void voice.stop();}
+ async function listen(){const audio=replay.current;if(!audio)return;if(isSpeechCapturing()){setPlayError(t('Dừng ghi âm trước khi phát video.'));return;}audio.muted=false;audio.volume=1;audio.currentTime=0;setPlayError('');try{await audio.play();}catch{setPlayError(t('Chưa phát được bản ghi. Hãy kiểm tra loa hoặc tai nghe và thử lại.'));}}
+ const matched=!!text&&!!reference&&normalizeShadowingAnswer(text)===normalizeShadowingAnswer(reference);
+ return <div className={'voice-capture'+(compact?' compact':'')}>
+  {devices.length>1&&<label className="voice-input-select"><span>{t('Micro thu âm')}</span><select aria-label={t('Chọn micro thu âm')} value={deviceId} disabled={voice.phase!=='idle'} onChange={event=>setDeviceId(event.target.value)}><option value="">{t('Micro mặc định')}</option>{devices.map((device,index)=><option key={device.deviceId} value={device.deviceId}>{device.label||`${t('Micro')} ${index+1}`}</option>)}</select></label>}
+  <div className={'voice-capture-mic '+(voice.phase==='recording'?'recording':'')}><Button type="button" size="icon" className="voice-mic" disabled={disabled||recognizing||voice.phase==='requesting'||voice.phase==='processing'} aria-label={voice.phase==='recording'?t('Dừng ghi âm'):t('Bắt đầu ghi âm')} onClick={()=>voice.phase==='recording'?stop():void start()}>{voice.phase==='recording'?<Square/>:<Mic/>}</Button><strong role="status">{t(recognizing?'AI đang nghe lại bản thu…':voice.phase==='recording'?'Đang ghi âm… nhấn để dừng':voice.phase==='requesting'?'Đang mở micro…':voice.phase==='processing'?'Đang chuẩn bị bản ghi…':'Nhấn để ghi âm giọng của bạn')}</strong></div>
+  {voice.phase==='recording'&&<p className="voice-note" role="status">{t(liveStatus==='listening'?'Chữ hiện trực tiếp khi bạn nói; kết quả còn có thể thay đổi.':'Nhận diện trực tiếp chưa sẵn sàng. Dừng ghi âm để AI trên máy xử lý.')}{deviceId&&' '+t('Nhận diện trực tiếp dùng micro mặc định của trình duyệt.')}</p>}
+  {preview&&!onDraft&&(!text||busy)&&<div className="voice-transcript voice-live" aria-live="polite"><span>{t(busy?'Đang nhận diện trực tiếp':'Kết quả trực tiếp')}</span><p lang="zh-Hans" translate="no">{preview}</p></div>}
+  {voice.phase==='recording'&&<div className="voice-input-meter">{voice.levelAvailable?<><meter min={0} max={1} value={voice.level} aria-label={t('Mức âm micro')}/><span>{t(voice.level>.04?'Đang thu được âm thanh':'Chưa thấy tín hiệu micro')}</span></>:<span>{t('Chưa đo được mức âm trên trình duyệt này. Hãy dừng và nghe lại bản ghi để kiểm tra.')}</span>}{voice.inputName&&<small>{voice.inputName}</small>}</div>}
+  {busy&&<Button type="button" size="sm" variant="ghost" onClick={cancel}>{t(recognizing?'Hủy nhận diện':'Hủy ghi âm')}</Button>}
+  {voice.url&&voice.phase==='idle'&&<div className="voice-replay"><Button type="button" size="sm" variant="outline" onClick={()=>void listen()}><Headphones/>{t('Nghe giọng của tôi')}</Button><audio ref={replay} src={voice.url} controls preload="metadata" aria-label={t('Nghe lại bản ghi của bạn')} onPlay={event=>{const audio=event.currentTarget;stopSpeechPlayback();registerSpeechPlayback(owner.current,()=>audio.pause());}} onPause={()=>clearSpeechPlayback(owner.current)} onEnded={()=>clearSpeechPlayback(owner.current)} onError={()=>setPlayError(t('Chưa phát được bản ghi. Hãy kiểm tra loa hoặc tai nghe và thử lại.'))}/><div className="voice-capture-actions"><Button type="button" size="sm" variant="outline" disabled={recognizing||disabled||voice.silent} onClick={()=>voice.blob.current&&void transcribe(voice.blob.current)}><AudioLines/>{t('Nhờ AI nghe lại')}</Button><Button type="button" size="sm" variant="ghost" onClick={()=>{cancel();voice.reset();setText('');setAlternative('');setPlayError('');}}><RotateCcw/>{t('Xóa bản ghi')}</Button></div></div>}
+  {playError&&<p className="voice-error" role="alert">{playError}</p>}
+  {error?<p className="voice-error" role="alert">{error}</p>:voice.message&&<p className="voice-note" role="status">{t(voice.silent?'Không thu được giọng nói rõ. Kiểm tra micro đang chọn rồi ghi lại.':voice.message.startsWith('Đã ghi âm.')?'Đã ghi âm. Bạn có thể nghe lại bản ghi.':voice.message)}</p>}
+  {review&&<div className="voice-review"><strong>{t('Kiểm tra câu trước khi gửi')}</strong><p className="voice-note">{t(alternative?'Hai kết quả nhận diện khác nhau. Chọn hoặc sửa đúng lời bạn nói.':'Bạn có thể sửa câu nhận diện trước khi gửi.')}</p>{alternative&&<Button type="button" size="sm" variant="outline" onClick={()=>{setDraft(alternative);onDraft?.(alternative,true);}}>{t('Dùng kết quả trực tiếp')}<span lang="zh-Hans" translate="no">{alternative}</span></Button>}<textarea aria-label={t('Sửa câu nhận diện')} lang="zh-Hans" value={draft} maxLength={1200} onChange={event=>{setDraft(event.target.value);onDraft?.(event.target.value,true);}}/><Button type="button" size="sm" disabled={recognizing||disabled||!draft.trim()} onClick={()=>voice.blob.current&&deliver(draft.trim(),voice.blob.current)}><Check/>{t('Gửi câu này vào hội thoại')}</Button></div>}
+  {text&&!review&&(onText?<p className="voice-note" role="status">{t('Đã đưa câu nhận diện vào hội thoại.')}</p>:<div className="voice-transcript" role="status"><span>{t('AI nghe được từ bản thu')}</span><p lang="zh-Hans" translate="no">{text}</p>{alternative&&<small>{t('Kết quả trực tiếp')}: <span lang="zh-Hans" translate="no">{alternative}</span></small>}{reference&&<><strong>{t(matched?'Câu chữ nhận diện khớp câu mẫu.':'Có chữ khác câu mẫu. Nghe lại và đối chiếu.')}</strong><small>{t('Chỉ so khớp văn bản, chưa có điểm phát âm hoặc thanh điệu.')}</small></>}</div>)}
+  <small className="voice-note">{t('Tối đa 30 giây. Nhận diện trực tiếp có thể gửi âm thanh tới dịch vụ của trình duyệt. AI nghe lại bản thu trên máy chủ ứng dụng rồi xóa; không cần API key.')}</small>
+ </div>;
+}
